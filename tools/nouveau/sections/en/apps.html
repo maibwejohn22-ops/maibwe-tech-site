@@ -1,4 +1,4 @@
-<!-- apps — « Our apps » (theme navy). 7 products in a horizontal gallery.
+<!-- apps — « Our apps » (theme navy). 8 products in a horizontal gallery.
      Without JS / reduced motion: a plain grid (CSS default). With motion, apps.js adds .apps--rail:
      ≥ 900 px wide (and ≥ 680 px tall) the stage is sticky and vertical scroll moves the track sideways;
      below that, the list is a native swipe row (scroll-snap). Facts: DESIGN.md § 11. -->
@@ -10,7 +10,7 @@
 
         <header class="apps__intro">
           <p class="eyebrow">Our apps</p>
-          <h2 id="apps-title" class="display apps__title">Seven products, <em>equal care.</em></h2>
+          <h2 id="apps-title" class="display apps__title">Eight products, <em>equal care.</em></h2>
           <p class="lead apps__lead">Some are already on the App Store and Google Play, others are on the way — and each one’s status is always clearly shown.</p>
           <p class="apps__hint" aria-hidden="true"><span class="apps__hint-desk">Keep scrolling</span><span class="apps__hint-touch">Swipe</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p>
@@ -124,13 +124,38 @@
           </li>
 
           <li class="apps__item">
-            <article class="apps__card" aria-labelledby="apps-name-adprotectx">
+            <article class="apps__card" aria-labelledby="apps-name-pdforigami">
               <span class="apps__index" aria-hidden="true">05</span>
+              <h3 class="h3 apps__name" id="apps-name-pdforigami">PDF Origami</h3>
+              <p class="tech apps__kind">Web&nbsp;· Android</p>
+              <p class="chip status status--disponible apps__status">Available</p>
+              <figure class="apps__figure">
+                <span class="apps__num outline-text" aria-hidden="true">05</span>
+                <div class="apps__tilt">
+                  <div class="device-phone apps__phone">
+                    <div class="device-phone__screen">
+                      <img src="/assets/nouveau/img/po-accueil.webp" width="540" height="1173" alt="PDF Origami: the home screen and its tools to read, translate, merge and organize your PDFs" loading="lazy" decoding="async">
+                    </div>
+                  </div>
+                </div>
+              </figure>
+              <p class="apps__pitch">Free PDF tools (merge, split, compress, convert) and AI translation of PDF and Word files — no account, no ads.</p>
+              <p class="apps__for"><span class="apps__for-label">For</span> anyone who works with PDF and Word files</p>
+              <ul class="apps__links" role="list">
+                <li><a class="apps__link" href="https://pdforigami.johnmaibwe.com/en" target="_blank" rel="noopener">Website<span class="sr-only"> — PDF Origami (new tab)</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+                <li><a class="apps__link" href="https://play.google.com/store/apps/details?id=com.johnmaibwe.pdforigami" target="_blank" rel="noopener">Google Play<span class="sr-only"> — PDF Origami (new tab)</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="apps__item">
+            <article class="apps__card" aria-labelledby="apps-name-adprotectx">
+              <span class="apps__index" aria-hidden="true">06</span>
               <h3 class="h3 apps__name" id="apps-name-adprotectx">AdProtectX</h3>
               <p class="tech apps__kind">iPhone</p>
               <p class="chip status status--bientot apps__status">Coming soon to the App Store</p>
               <figure class="apps__figure">
-                <span class="apps__num outline-text" aria-hidden="true">05</span>
+                <span class="apps__num outline-text" aria-hidden="true">06</span>
                 <div class="apps__tilt">
                   <div class="device-phone apps__phone">
                     <div class="device-phone__screen">
@@ -166,12 +191,12 @@
 
           <li class="apps__item">
             <article class="apps__card" aria-labelledby="apps-name-zembo">
-              <span class="apps__index" aria-hidden="true">06</span>
+              <span class="apps__index" aria-hidden="true">07</span>
               <h3 class="h3 apps__name" id="apps-name-zembo">Zembo Music IA</h3>
               <p class="tech apps__kind">Web&nbsp;· iOS&nbsp;· Android</p>
               <p class="chip status status--beta apps__status">Private beta</p>
               <figure class="apps__figure">
-                <span class="apps__num outline-text" aria-hidden="true">06</span>
+                <span class="apps__num outline-text" aria-hidden="true">07</span>
                 <div class="apps__tilt">
                   <div class="device-phone apps__phone">
                     <div class="device-phone__screen">
@@ -207,12 +232,12 @@
 
           <li class="apps__item">
             <article class="apps__card" aria-labelledby="apps-name-castor">
-              <span class="apps__index" aria-hidden="true">07</span>
+              <span class="apps__index" aria-hidden="true">08</span>
               <h3 class="h3 apps__name" id="apps-name-castor">Castor IA</h3>
               <p class="tech apps__kind">Web&nbsp;· iPhone&nbsp;· Android</p>
               <p class="chip status status--conception apps__status">In design</p>
               <figure class="apps__figure">
-                <span class="apps__num outline-text" aria-hidden="true">07</span>
+                <span class="apps__num outline-text" aria-hidden="true">08</span>
                 <div class="apps__tilt">
                   <div class="device-phone apps__phone">
                     <div class="device-phone__screen">
@@ -258,7 +283,7 @@
       <div class="apps__progress" aria-hidden="true">
         <span class="apps__progress-label">01</span>
         <span class="apps__bar"><span class="apps__bar-fill"></span></span>
-        <span class="apps__progress-label">07</span>
+        <span class="apps__progress-label">08</span>
       </div>
     </div>
   </div>

@@ -535,6 +535,9 @@ starting point — keep the facts exact (§ 11). Reuse/adapt the current site's 
 - Optional quiet detail: a single navy pill « Parlons-en → » (`#contact`) after the list.
 
 ### 9.4 `apps` — theme `navy` (+ subtle `bg-signal` optional) — 7 products, ARIA tabs
+(Original brief. As built: a horizontal gallery, see the comment at the top of `sections/apps.html`.
+Since 2026-12-20 it has 8 products — PDF Origami is card 05, one screenshot only (the 700 KB budget
+has no room for a second) — and the h2 reads « Huit produits ».)
 - Head: eyebrow « Produits », h2 « Sept produits, <em>un même soin.</em> », lead « Certains sont
   déjà sur l’App Store et Google Play, d’autres sont en chemin — leur état est toujours indiqué
   clairement. »
@@ -681,7 +684,8 @@ Inventory — `public/assets/nouveau/img/` (WebP, 540 px wide, cwebp q70; ratio 
 | `vm-ajouter.webp` | 23 286 | 540×1170 | VillageMap RDC add-a-village form | « VillageMap RDC : formulaire pour ajouter un village » |
 | `pc-teleprompteur.webp` | 28 344 | 540×1173 | TELEPromptCam Pro prompter (dark) | « TELEPromptCam Pro : le texte défile juste sous la caméra » |
 | `pc-scripts.webp` | 30 698 | 540×1173 | TELEPromptCam Pro scripts list | « TELEPromptCam Pro : la liste des scripts » |
-| **Total** | **239 612** | | | |
+| `po-accueil.webp` | 36 722 | 540×1173 | PDF Origami home (store capture, docuflow `mobile/store/captures/iphone/1-accueil.png`) | « PDF Origami : l’accueil et ses outils pour lire, traduire, fusionner et organiser vos PDF » |
+| **Total** | **276 334** | | | |
 
 Deliberately **not** used: VillageMap « GPS + photos » (shows real coordinates), VillageMap map
 (map tiles, « 0 village »), Campus RDC directory (third-party campus photos). No screenshots exist
@@ -706,7 +710,7 @@ Test on the mobile preset: no horizontal scroll (`document.documentElement.scrol
   francophone Africa**. Service languages: French and English.
 - **8 services:** applications web; applications iOS et Android; logiciels sur mesure; intelligence
   artificielle; automatisation; cloud et bases de données; transformation numérique; maintenance.
-- **7 products** (status must match exactly):
+- **8 products** (status must match exactly):
 
 | Product | What | Status chip | Links (exact) |
 |---|---|---|---|
@@ -717,12 +721,13 @@ Test on the mobile preset: no horizontal scroll (`document.documentElement.scrol
 | AdProtectX | Family filter for ads and unwanted content via iOS encrypted DNS — no VPN, does not read pages | Bientôt sur l’App Store | /adprotectx/support.html · /adprotectx/confidentialite.html |
 | Zembo Music IA | Turns a story or memory into a personalised song; AI-written lyrics in French, English, Spanish, Lingala, Swahili | Bêta privée | `#contact` « Être informé du lancement » |
 | Castor IA | French-language AI assistant (web, iPhone, Android) | En conception | `#contact` « Suivre le projet » |
+| PDF Origami (added 2026-12-20, card 05) | Free PDF tools (merge, split, compress, convert) + AI translation of PDF and Word files, no account, no ads; web + Android app | Disponible | web https://pdforigami.johnmaibwe.com (EN: `/en`) · https://play.google.com/store/apps/details?id=com.johnmaibwe.pdforigami |
 
-- **Numbers you may show:** 7 produits · 4 applications sur l’App Store (Église Connect, Campus RDC,
-  VillageMap RDC, TELEPromptCam Pro) · 3 sur Google Play (Église Connect, Campus RDC, VillageMap RDC) ·
-  8 services · 2 marchés · « plus de 360 téléchargements depuis avril 2026 » (App Store 261 + Google
-  Play 104 first-time downloads, to 7 Oct 2026). Nothing else: no client counts, no percentages,
-  no « 100 % », no years of experience, no response times, no uptime.
+- **Numbers you may show:** 8 produits · 4 applications sur l’App Store (Église Connect, Campus RDC,
+  VillageMap RDC, TELEPromptCam Pro) · 4 sur Google Play (Église Connect, Campus RDC, VillageMap RDC,
+  PDF Origami) · 8 services · 2 marchés · « plus de 360 téléchargements depuis avril 2026 » (App Store
+  261 + Google Play 104 first-time downloads, to 7 Oct 2026, before PDF Origami). Nothing else: no
+  client counts, no percentages, no « 100 % », no years of experience, no response times, no uptime.
 - **Infrastructure & trust:** own server hosted in Québec (OVHcloud, Beauharnois); Docker + Coolify;
   PostgreSQL databases; encrypted backups; HTTPS everywhere + HSTS; Québec Law 25 practices
   (privacy policy at /confidentialite.html, data minimisation, a named person responsible: John
