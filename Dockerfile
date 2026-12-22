@@ -5,6 +5,7 @@ FROM nginxinc/nginx-unprivileged:stable-alpine
 
 COPY deploy/nginx.conf /etc/nginx/conf.d/default.conf
 COPY public/ /usr/share/nginx/html/
+COPY public-scrollcast/ /usr/share/nginx/scrollcast/
 
 EXPOSE 8080
 

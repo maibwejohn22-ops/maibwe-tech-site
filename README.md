@@ -49,8 +49,6 @@ maibwe-tech-site/
 │   ├── confidentialite.html, 404.html, robots.txt, sitemap.xml, site.webmanifest
 │   ├── adprotectx/          # Confidentialité + assistance AdProtectX
 │   ├── promptcam/           # Confidentialité + assistance Scrollcast (ex-PromptCam ; URL données à l'App Store)
-│   ├── scrollcast/          # Page produit Scrollcast FR (générée : tools/scrollcast/build.py)
-│   ├── en/scrollcast/       # Page produit Scrollcast EN (générée : tools/scrollcast/build.py)
 │   └── llms.txt             # Résumé du site pour les assistants IA
 ├── deploy/nginx.conf        # Config nginx (sécurité, cache, gzip, 404)
 ├── Dockerfile               # Image nginx non-root, port 8080
@@ -72,6 +70,9 @@ docker build -t ajm-site . && docker run --rm -p 8080:8080 ajm-site
   Le proxy Traefik de Coolify termine le HTTPS (certificat Let's Encrypt renouvelé automatiquement).
 - **Déploiement** : `git push` sur `main` → l'application GitHub de Coolify reçoit le webhook et
   reconstruit l'image sur le VPS. **Aucune GitHub Action, aucune minute GitHub consommée.**
+- **Scrollcast** : `scrollcast.johnmaibwe.com`, même conteneur ; sa racine est `public-scrollcast/`
+  (pages générées par `tools/scrollcast/build.py`). Les anciennes adresses `/scrollcast/` et
+  `/en/scrollcast/` y redirigent en 301.
 - **Domaine** : `johnmaibwe.com` (canonique) ; `www.johnmaibwe.com` redirige vers lui.
   DNS chez Hostinger : seuls les enregistrements du site (A `@`) pointent vers le VPS ;
   MX, SPF, DKIM et DMARC restent ceux de Hostinger (courriel `john@johnmaibwe.com`).

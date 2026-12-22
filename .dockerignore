@@ -1,5 +1,7 @@
 # Seuls le site (public/) et la config nginx entrent dans l'image.
 *
 !public/
+!public-scrollcast/
 !deploy/nginx.conf
 public/**/.DS_Store
+public-scrollcast/**/.DS_Store

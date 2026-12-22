@@ -4,8 +4,12 @@
     python3 tools/scrollcast/build.py
 
 Outputs (never edit them by hand, they are overwritten):
-    public/scrollcast/index.html      https://johnmaibwe.com/scrollcast/      (fr-CA)
-    public/en/scrollcast/index.html   https://johnmaibwe.com/en/scrollcast/   (en)
+    public-scrollcast/index.html      https://scrollcast.johnmaibwe.com/      (en)
+    public-scrollcast/fr/index.html   https://scrollcast.johnmaibwe.com/fr/   (fr-CA)
+    public-scrollcast/sitemap.xml, robots.txt
+
+public-scrollcast/ is the web root of the subdomain (see deploy/nginx.conf). The company site,
+the support page and the privacy policy stay on johnmaibwe.com.
 
 The visible FAQ and the FAQPage structured data come from the same text below, so they
 cannot drift apart. Only state what the shipped app does (App Store version 2.0.3): check
@@ -19,15 +23,16 @@ import json
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent.parent
-PUBLIC = REPO / "public"
-SITE = "https://johnmaibwe.com"
+PUBLIC = REPO / "public-scrollcast"
+SITE = "https://scrollcast.johnmaibwe.com"
+COMPANY = "https://johnmaibwe.com"
 APP_STORE = "https://apps.apple.com/app/scrollcast-teleprompter/id6762070943"
 APP_ID = "6762070943"
 UPDATED_ISO = "2026-12-21"
 VERSION = "2.0.3"
 LANGUAGES = ["en", "fr", "es", "pt", "ar", "hi", "bn", "ur", "ru", "zh-Hans"]
 PRICES = [("4.99", "P1W"), ("7.99", "P1M"), ("39.99", "P1Y")]  # USD, App Store (U.S.)
-ASSETS = "/assets/scrollcast"
+ASSETS = "/assets"
 SHOTS = ["01-prompter", "02-scripts", "03-editor", "04-settings"]
 
 APPLE_SVG = ('<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 '
@@ -40,8 +45,8 @@ APPLE_SVG = ('<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><p
 T = {
     "en": {
         "lang": "en", "og_locale": "en_CA", "og_alt": "fr_CA",
-        "path": "/en/scrollcast/", "other_path": "/scrollcast/", "other_label": "Français",
-        "other_hreflang": "fr-CA", "home": "/en/",
+        "path": "/", "other_path": "/fr/", "other_label": "Français",
+        "other_hreflang": "fr-CA", "home": COMPANY + "/en/",
         "title": "Scrollcast — iPhone Teleprompter App: Read Your Script on Camera",
         "description": ("Scrollcast is a teleprompter app for iPhone. Your script scrolls right under the front "
                         "camera, so you keep eye contact while you record. 7-day free trial."),
@@ -168,7 +173,7 @@ T = {
         "cta_p": "Try Scrollcast free for 7 days with the yearly plan.",
         "made": "Scrollcast is made in Québec, Canada, by",
         "support": "Support", "privacy": "Privacy policy", "contact": "Contact",
-        "support_href": "/promptcam/support.html#english", "privacy_href": "/promptcam/confidentialite.html",
+        "support_href": COMPANY + "/promptcam/support.html#english", "privacy_href": COMPANY + "/promptcam/confidentialite.html",
         "updated": "Page updated on December 21, 2026 · App version 2.0.3.",
         "trademark": "Apple, iPhone, Apple Intelligence and App Store are trademarks of Apple Inc.",
         "breadcrumb_home": "Home",
@@ -176,8 +181,8 @@ T = {
     },
     "fr": {
         "lang": "fr-CA", "og_locale": "fr_CA", "og_alt": "en_CA",
-        "path": "/scrollcast/", "other_path": "/en/scrollcast/", "other_label": "English",
-        "other_hreflang": "en", "home": "/",
+        "path": "/fr/", "other_path": "/", "other_label": "English",
+        "other_hreflang": "en", "home": COMPANY + "/",
         "title": "Scrollcast — Téléprompteur pour iPhone : lisez votre texte face caméra",
         "description": ("Scrollcast est une app de téléprompteur pour iPhone. Votre texte défile juste sous la "
                         "caméra avant : vous gardez le regard vers l’objectif. Essai gratuit de 7 jours."),
@@ -308,7 +313,7 @@ T = {
         "cta_p": "Essayez Scrollcast gratuitement pendant 7 jours avec le forfait annuel.",
         "made": "Scrollcast est conçue au Québec par",
         "support": "Assistance", "privacy": "Confidentialité", "contact": "Contact",
-        "support_href": "/promptcam/support.html", "privacy_href": "/promptcam/confidentialite.html",
+        "support_href": COMPANY + "/promptcam/support.html", "privacy_href": COMPANY + "/promptcam/confidentialite.html",
         "updated": "Page mise à jour le 21 décembre 2026 · Version de l’app : 2.0.3.",
         "trademark": "Apple, iPhone, Apple Intelligence et App Store sont des marques d’Apple Inc.",
         "breadcrumb_home": "Accueil",
@@ -323,7 +328,7 @@ def e(s: str) -> str:
 
 def jsonld(t: dict) -> str:
     url = SITE + t["path"]
-    app_id = SITE + "/en/scrollcast/#app"
+    app_id = SITE + "/#app"
     plans_en = ["Weekly", "Monthly", "Yearly"]
     offers = []
     for (price, period), name in zip(PRICES, plans_en):
@@ -332,25 +337,27 @@ def jsonld(t: dict) -> str:
                        "priceSpecification": {"@type": "UnitPriceSpecification", "price": price,
                                               "priceCurrency": "USD", "billingDuration": period}})
     graph = [
-        {"@type": "Organization", "@id": SITE + "/#organization", "name": "Applications John Maibwe",
-         "alternateName": "AJM", "url": SITE + "/", "logo": SITE + "/assets/ajm-icon-512.png",
+        {"@type": "Organization", "@id": COMPANY + "/#organization", "name": "Applications John Maibwe",
+         "alternateName": "AJM", "url": COMPANY + "/", "logo": COMPANY + "/assets/ajm-icon-512.png",
          "email": "john@johnmaibwe.com"},
+        {"@type": "WebSite", "@id": SITE + "/#website", "name": "Scrollcast", "url": SITE + "/",
+         "inLanguage": ["en", "fr-CA"], "publisher": {"@id": COMPANY + "/#organization"}},
         {"@type": "MobileApplication", "@id": app_id, "name": "Scrollcast: Teleprompter",
          "alternateName": ["Scrollcast", "PromptCam", "TELEPromptCam Pro"],
-         "description": T["en"]["lead"], "url": SITE + "/en/scrollcast/",
+         "description": T["en"]["lead"], "url": SITE + "/",
          "applicationCategory": "MultimediaApplication", "applicationSubCategory": "Teleprompter",
          "operatingSystem": "iOS 17.0 or later", "softwareVersion": VERSION,
          "downloadUrl": APP_STORE, "installUrl": APP_STORE, "sameAs": [APP_STORE],
          "image": SITE + ASSETS + "/icon-512.png",
          "screenshot": [SITE + ASSETS + f"/{s}.webp" for s in SHOTS],
          "inLanguage": LANGUAGES, "isAccessibleForFree": False, "offers": offers,
-         "publisher": {"@id": SITE + "/#organization"}, "author": {"@id": SITE + "/#organization"}},
+         "publisher": {"@id": COMPANY + "/#organization"}, "author": {"@id": COMPANY + "/#organization"}},
         {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": t["title"],
          "description": t["description"], "inLanguage": t["lang"], "dateModified": UPDATED_ISO,
          "about": {"@id": app_id}, "isPartOf": {"@id": SITE + "/#website"},
          "breadcrumb": {"@id": url + "#breadcrumb"}, "primaryImageOfPage": SITE + ASSETS + "/" + t["og_image"]},
         {"@type": "BreadcrumbList", "@id": url + "#breadcrumb", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": t["breadcrumb_home"], "item": SITE + t["home"]},
+            {"@type": "ListItem", "position": 1, "name": t["breadcrumb_home"], "item": t["home"]},
             {"@type": "ListItem", "position": 2, "name": "Scrollcast", "item": url}]},
         {"@type": "FAQPage", "@id": url + "#faq", "inLanguage": t["lang"], "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
@@ -404,11 +411,10 @@ def page(code: str) -> str:
   <link rel="alternate" hreflang="en" href="{en_url}">
   <link rel="alternate" hreflang="fr-CA" href="{fr_url}">
   <link rel="alternate" hreflang="x-default" href="{en_url}">
-  <link rel="icon" href="/favicon.ico" sizes="32x32">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.png" type="image/png" sizes="96x96">
   <link rel="apple-touch-icon" href="{ASSETS}/icon-512.png">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Applications John Maibwe">
+  <meta property="og:site_name" content="Scrollcast">
   <meta property="og:locale" content="{t['og_locale']}">
   <meta property="og:locale:alternate" content="{t['og_alt']}">
   <meta property="og:title" content="{e(t['og_title'])}">
@@ -547,7 +553,7 @@ def page(code: str) -> str:
 
 
 def main() -> None:
-    for code, out in (("fr", PUBLIC / "scrollcast" / "index.html"), ("en", PUBLIC / "en" / "scrollcast" / "index.html")):
+    for code, out in (("en", PUBLIC / "index.html"), ("fr", PUBLIC / "fr" / "index.html")):
         text = page(code)
         # The structured data must parse, and every FAQ entry must be visible on the page.
         start = text.index('<script type="application/ld+json">') + len('<script type="application/ld+json">')
@@ -557,6 +563,14 @@ def main() -> None:
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(text, encoding="utf-8")
         print(f"{out.relative_to(REPO)}  {len(text.encode()) // 1024} KB")
+    en, fr = SITE + T["en"]["path"], SITE + T["fr"]["path"]
+    alternates = "".join(f'    <xhtml:link rel="alternate" hreflang="{lang}" href="{href}"/>\n'
+                         for lang, href in (("en", en), ("fr-CA", fr), ("x-default", en)))
+    urls = "".join(f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{UPDATED_ISO}</lastmod>\n{alternates}  </url>\n" for u in (en, fr))
+    (PUBLIC / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        f'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n{urls}</urlset>\n', encoding="utf-8")
+    (PUBLIC / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

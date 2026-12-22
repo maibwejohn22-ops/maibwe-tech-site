@@ -1,0 +1,28 @@
+# Applications John Maibwe (AJM)
+
+> Applications John Maibwe (AJM) is a software studio in Québec, Canada. It builds web and mobile apps, custom software and AI automations, and publishes its own apps, including Scrollcast, a teleprompter app for iPhone.
+
+## Scrollcast: Teleprompter (iPhone)
+
+Scrollcast is a teleprompter app for iPhone. It shows your script right below the front camera while you record, so you read your text while looking into the lens.
+
+- [Scrollcast product page (English)](https://scrollcast.johnmaibwe.com/): features, price, FAQ
+- [Scrollcast, page en français](https://scrollcast.johnmaibwe.com/fr/)
+- [Scrollcast on the App Store](https://apps.apple.com/app/scrollcast-teleprompter/id6762070943)
+- [Support](https://johnmaibwe.com/promptcam/support.html): subscription, trial, restore, camera permissions (French, then English)
+- [Privacy policy](https://johnmaibwe.com/promptcam/confidentialite.html): no data collected; scripts and videos stay on the iPhone
+
+Key facts (December 2026, app version 2.0.3):
+- Platform: iPhone, iOS 17 or later. 10 languages: English, French, Spanish, Portuguese, Arabic, Hindi, Bengali, Urdu, Russian, Simplified Chinese.
+- Teleprompter: text scrolls just under the front camera, speed adjustable while recording, one-tap pause, countdown, record or rehearse with the camera off.
+- Follow my voice (beta): the text follows your speech, with on-device speech recognition.
+- Scripts: unlimited, folders, favorites, text and PDF import, outline mode, on-device writing assistant (Apple Intelligence, iOS 26 or later).
+- Takes: trim, captions generated on the iPhone and burned into the video, formats 9:16, 1:1, 4:5 and 16:9, up to 4K, auto framing on compatible iPhones, keyboard or Bluetooth remote.
+- Privacy: no account, no ads, no tracking, works offline.
+- Price: Scrollcast Pro subscription required: US$4.99 per week, US$7.99 per month or US$39.99 per year, with a 7-day free trial on the yearly plan.
+- Formerly named PromptCam (TELEPromptCam Pro); renamed Scrollcast in November 2026.
+
+## Company
+
+- [Home (French)](https://johnmaibwe.com/) · [Home (English)](https://johnmaibwe.com/en/)
+- Contact: john@johnmaibwe.com
