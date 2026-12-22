@@ -28,6 +28,7 @@ SITE = "https://scrollcast.johnmaibwe.com"
 COMPANY = "https://johnmaibwe.com"
 APP_STORE = "https://apps.apple.com/app/scrollcast-teleprompter/id6762070943"
 APP_ID = "6762070943"
+BING_VERIFY = "911430DCED0921DA3C10176C6AD2E66E"  # Bing Webmaster Tools: keep it, or the site is unverified
 UPDATED_ISO = "2026-12-21"
 VERSION = "2.0.3"
 LANGUAGES = ["en", "fr", "es", "pt", "ar", "hi", "bn", "ur", "ru", "zh-Hans"]
@@ -406,6 +407,7 @@ def page(code: str) -> str:
   <meta name="description" content="{e(t['description'])}">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#05070d">
+  <meta name="msvalidate.01" content="{BING_VERIFY}">
   <meta name="apple-itunes-app" content="app-id={APP_ID}">
   <link rel="canonical" href="{url}">
   <link rel="alternate" hreflang="en" href="{en_url}">
