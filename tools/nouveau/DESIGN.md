@@ -459,7 +459,7 @@ starting point — keep the facts exact (§ 11). Reuse/adapt the current site's 
   chip next to the phone shows the current app name (« Église Connect » …), `aria-hidden`.
   Visible pause/play `<button class="hero__pause" aria-pressed>` (WCAG 2.2.2), or stop after one
   cycle on Église Connect. The phone `<figure>` gets
-  `aria-label="Aperçu de nos applications : Église Connect, Campus RDC, VillageMap RDC et TELEPromptCam Pro"`;
+  `aria-label="Aperçu de nos applications : Église Connect, Campus RDC, VillageMap RDC et Scrollcast"`;
   the imgs `alt=""`.
 - **Transformation (desktop ≥ 900, scrubbed over the hero's scroll-out):** the phone rotates into
   the shared iso angle (`rotationX: 55, rotationZ: -38`), scales ~0.8 and drifts up — the same
@@ -554,7 +554,7 @@ has no room for a second) — and the h2 reads « Huit produits ».)
   (exact URLs in § 11; external → new tab with sr-only note). Visual: 1–2 `.device-phone`
   (main + a smaller one offset behind, real screenshots):
   Église Connect `ec-accueil` + `ec-annonces` (or `ec-services`); Campus RDC `cr-accueil`;
-  VillageMap RDC `vm-accueil` + `vm-ajouter`; TELEPromptCam Pro `pc-teleprompteur` + `pc-scripts`.
+  VillageMap RDC `vm-accueil` + `vm-ajouter`; Scrollcast `pc-teleprompteur` + `pc-scripts`.
   **AdProtectX, Zembo Music IA, Castor IA: no screenshots exist** → an inline SVG illustration inside
   the phone frame in the app's spirit (AdProtectX: shield + on/off toggles for categories, cyan-ish
   `--signal` details; Zembo: dark screen, gold waveform, lyric lines as bars, language pills
@@ -682,8 +682,8 @@ Inventory — `public/assets/nouveau/img/` (WebP, 540 px wide, cwebp q70; ratio 
 | `cr-accueil.webp` | 37 338 | 540×1170 | Campus RDC home + search | « Campus RDC : rechercher une université congolaise » |
 | `vm-accueil.webp` | 31 338 | 540×1170 | VillageMap RDC home | « VillageMap RDC : chaque village mérite d’être visible » |
 | `vm-ajouter.webp` | 23 286 | 540×1170 | VillageMap RDC add-a-village form | « VillageMap RDC : formulaire pour ajouter un village » |
-| `pc-teleprompteur.webp` | 28 344 | 540×1173 | TELEPromptCam Pro prompter (dark) | « TELEPromptCam Pro : le texte défile juste sous la caméra » |
-| `pc-scripts.webp` | 30 698 | 540×1173 | TELEPromptCam Pro scripts list | « TELEPromptCam Pro : la liste des scripts » |
+| `pc-teleprompteur.webp` | 28 344 | 540×1173 | Scrollcast prompter (dark) | « Scrollcast : le texte défile juste sous la caméra » |
+| `pc-scripts.webp` | 30 698 | 540×1173 | Scrollcast scripts list | « Scrollcast : la liste des scripts » |
 | `po-accueil.webp` | 36 722 | 540×1173 | PDF Origami home (store capture, docuflow `mobile/store/captures/iphone/1-accueil.png`) | « PDF Origami : l’accueil et ses outils pour lire, traduire, fusionner et organiser vos PDF » |
 | **Total** | **276 334** | | | |
 
@@ -717,14 +717,14 @@ Test on the mobile preset: no horizontal scroll (`document.documentElement.scrol
 | Église Connect | App for Catholic parishes: announcements, Mass times, events, service requests, notifications; mobile app + admin portal + public site | Disponible | web https://www.egliseconnect.ca · App Store https://apps.apple.com/ca/app/%C3%A9glise-connect/id6766056580 · Google Play https://play.google.com/store/apps/details?id=ca.paroisseresurrection.app |
 | Campus RDC | Directory of DR Congo universities: admission, fees, faculties, documents, official contacts | Disponible | https://apps.apple.com/ca/app/campus-rdc/id6764663959 · https://play.google.com/store/apps/details?id=com.campusrdc.mobile |
 | VillageMap RDC | Citizen mapping of DR Congo villages (GPS position + photos) | Disponible | web https://villagemap-rdc.vercel.app · https://apps.apple.com/ca/app/villagemap-rdc/id6784472711 · https://play.google.com/store/apps/details?id=com.maibwetech.villagemaprdc |
-| TELEPromptCam Pro | iPhone teleprompter: text scrolls just under the camera; iCloud sync of scripts | Disponible (iPhone) | https://apps.apple.com/ca/app/telepromptcam-pro/id6762070943 · /promptcam/support.html |
+| Scrollcast | iPhone teleprompter: text scrolls just under the camera; iCloud sync of scripts | Disponible (iPhone) | https://apps.apple.com/ca/app/scrollcast-teleprompter/id6762070943 · /promptcam/support.html |
 | AdProtectX | Family filter for ads and unwanted content via iOS encrypted DNS — no VPN, does not read pages | Bientôt sur l’App Store | /adprotectx/support.html · /adprotectx/confidentialite.html |
 | Zembo Music IA | Turns a story or memory into a personalised song; AI-written lyrics in French, English, Spanish, Lingala, Swahili | Bêta privée | `#contact` « Être informé du lancement » |
 | Castor IA | French-language AI assistant (web, iPhone, Android) | En conception | `#contact` « Suivre le projet » |
 | PDF Origami (added 2026-12-20, card 05) | Free PDF tools (merge, split, compress, convert) + AI translation of PDF and Word files, no account, no ads; web + Android app | Disponible | web https://pdforigami.johnmaibwe.com (EN: `/en`) · https://play.google.com/store/apps/details?id=com.johnmaibwe.pdforigami |
 
 - **Numbers you may show:** 8 produits · 4 applications sur l’App Store (Église Connect, Campus RDC,
-  VillageMap RDC, TELEPromptCam Pro) · 4 sur Google Play (Église Connect, Campus RDC, VillageMap RDC,
+  VillageMap RDC, Scrollcast) · 4 sur Google Play (Église Connect, Campus RDC, VillageMap RDC,
   PDF Origami) · 8 services · 2 marchés · « plus de 360 téléchargements depuis avril 2026 » (App Store
   261 + Google Play 104 first-time downloads, to 7 Oct 2026, before PDF Origami). Nothing else: no
   client counts, no percentages, no « 100 % », no years of experience, no response times, no uptime.

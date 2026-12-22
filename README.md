@@ -48,7 +48,10 @@ maibwe-tech-site/
 │   ├── assets/og-ajm-*.png  # Images de partage social (1200×630)
 │   ├── confidentialite.html, 404.html, robots.txt, sitemap.xml, site.webmanifest
 │   ├── adprotectx/          # Confidentialité + assistance AdProtectX
-│   └── promptcam/           # Confidentialité + assistance PromptCam
+│   ├── promptcam/           # Confidentialité + assistance Scrollcast (ex-PromptCam ; URL données à l'App Store)
+│   ├── scrollcast/          # Page produit Scrollcast FR (générée : tools/scrollcast/build.py)
+│   ├── en/scrollcast/       # Page produit Scrollcast EN (générée : tools/scrollcast/build.py)
+│   └── llms.txt             # Résumé du site pour les assistants IA
 ├── deploy/nginx.conf        # Config nginx (sécurité, cache, gzip, 404)
 ├── Dockerfile               # Image nginx non-root, port 8080
 └── CREDITS.md               # Sources et licences des images

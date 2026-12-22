@@ -651,7 +651,7 @@ AJM.register('hero', function (api) {
     api.onCleanup(function () { stopDefer(); el.classList.remove('hero--defer'); });
   }
 
-  /* 1. Phone screen cycle: Église Connect, Campus RDC, VillageMap RDC, TELEPromptCam Pro, and
+  /* 1. Phone screen cycle: Église Connect, Campus RDC, VillageMap RDC, Scrollcast, and
         back. Each next screen wipes up from the bottom; to come back to the first one (the
         bottom of the stack), the last screen is wiped away the same way. The chip's name list
         ends with a copy of the first name, so its loop is seamless. */
