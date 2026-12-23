@@ -50,6 +50,7 @@ maibwe-tech-site/
 │   ├── adprotectx/          # Confidentialité + assistance AdProtectX
 │   ├── promptcam/           # Confidentialité + assistance Scrollcast (ex-PromptCam ; URL données à l'App Store)
 │   └── llms.txt             # Résumé du site pour les assistants IA
+├── tools/applications/      # Pages des applications Android (/kleara/, /zapio/…) : apps.json + build.py
 ├── deploy/nginx.conf        # Config nginx (sécurité, cache, gzip, 404)
 ├── Dockerfile               # Image nginx non-root, port 8080
 └── CREDITS.md               # Sources et licences des images

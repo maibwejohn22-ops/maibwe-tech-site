@@ -1,0 +1,654 @@
+{
+ "kleara": {
+  "name": "Kleara",
+  "package": "com.maibwetech.kleara",
+  "repo": "kleara",
+  "dir": "store/screenshots/android",
+  "files": [
+   "1.png",
+   "2.png",
+   "3.png"
+  ],
+  "shot": [
+   540,
+   1173
+  ],
+  "accent": "#6a4cff",
+  "glow": "#2a1c6e",
+  "category": "UtilitiesApplication",
+  "fr": {
+   "kind": "Tri de photos par glissement",
+   "title": "Kleara — Trier ses photos en glissant, sur Android",
+   "description": "Kleara aide à trier sa galerie Android : glissez pour garder ou supprimer, retrouvez captures d’écran, photos similaires et grosses vidéos.",
+   "h1": "Triez vos photos d’un simple glissement",
+   "lead": "À gauche pour supprimer, à droite pour garder. Kleara retrouve aussi les captures d’écran oubliées, les photos similaires et les grosses vidéos qui remplissent votre téléphone.",
+   "facts": [
+    "Android",
+    "33 langues",
+    "Sans compte, sans pub",
+    "500 premières photos gratuites"
+   ],
+   "features": [
+    [
+     "Trouver le désordre",
+     "Captures d’écran oubliées",
+     "Photos similaires et rafales, avec la meilleure gardée",
+     "Grosses vidéos",
+     "Tri mois par mois"
+    ],
+    [
+     "Supprimer sans crainte",
+     "Vous vérifiez tout avant de supprimer",
+     "Un toucher sauve une photo",
+     "Les photos supprimées restent récupérables 30 jours"
+    ],
+    [
+     "Privé",
+     "Tout se passe sur votre téléphone",
+     "Aucun envoi dans le cloud",
+     "Ni compte, ni publicité, ni pistage"
+    ]
+   ],
+   "shots": [
+    "Kleara : une photo à garder ou à supprimer d’un glissement",
+    "Kleara : l’espace que vous pouvez libérer",
+    "Kleara : photos similaires et rafales regroupées"
+   ],
+   "faq": [
+    [
+     "Comment supprimer rapidement beaucoup de photos sur Android ?",
+     "Ouvrez Kleara et choisissez un mois ou une catégorie. Glissez à gauche pour supprimer et à droite pour garder, puis vérifiez la sélection avant de confirmer."
+    ],
+    [
+     "Puis-je récupérer une photo supprimée ?",
+     "Oui. Les photos supprimées restent récupérables pendant 30 jours."
+    ],
+    [
+     "Mes photos sont-elles envoyées sur Internet ?",
+     "Non. Le tri se fait sur votre téléphone, sans compte et sans envoi dans le cloud."
+    ],
+    [
+     "Kleara est-elle gratuite ?",
+     "Le téléchargement et le tri de vos 500 premières photos sont gratuits. Ensuite, un achat unique débloque Kleara Pro, sans abonnement."
+    ]
+   ]
+  },
+  "en": {
+   "kind": "Swipe photo cleaner",
+   "title": "Kleara — Swipe to Delete Photos on Android",
+   "description": "Kleara helps you sort your Android gallery: swipe to keep or delete, and find old screenshots, similar photos and large videos.",
+   "h1": "Clean up your photos with a swipe",
+   "lead": "Left to delete, right to keep. Kleara also finds forgotten screenshots, similar photos and the large videos filling up your phone.",
+   "facts": [
+    "Android",
+    "33 languages",
+    "No account, no ads",
+    "First 500 photos free"
+   ],
+   "features": [
+    [
+     "Find the clutter",
+     "Screenshots you forgot about",
+     "Similar photos and bursts, with the best shot kept",
+     "Large videos",
+     "Sorting month by month"
+    ],
+    [
+     "Delete without worry",
+     "Review everything before deleting",
+     "One tap rescues a photo",
+     "Deleted photos can be recovered for 30 days"
+    ],
+    [
+     "Private",
+     "Everything happens on your phone",
+     "No cloud upload",
+     "No account, no ads, no tracking"
+    ]
+   ],
+   "shots": [
+    "Kleara: keep or delete a photo with a swipe",
+    "Kleara: how much space you can free",
+    "Kleara: similar photos and bursts grouped together"
+   ],
+   "faq": [
+    [
+     "How do I delete many photos quickly on Android?",
+     "Open Kleara and pick a month or a category. Swipe left to delete and right to keep, then review your selection before confirming."
+    ],
+    [
+     "Can I get a deleted photo back?",
+     "Yes. Deleted photos can be recovered for 30 days."
+    ],
+    [
+     "Are my photos uploaded anywhere?",
+     "No. Sorting happens on your phone, with no account and no cloud upload."
+    ],
+    [
+     "Is Kleara free?",
+     "The download and your first 500 photos are free. After that, a one-time purchase unlocks Kleara Pro, with no subscription."
+    ]
+   ]
+  }
+ },
+ "zapio": {
+  "name": "Zapio",
+  "package": "com.maibwetech.zapio",
+  "repo": "zapio",
+  "dir": "store/screenshots/android",
+  "files": [
+   "1.png",
+   "2.png",
+   "3.png"
+  ],
+  "shot": [
+   540,
+   1173
+  ],
+  "accent": "#e8433f",
+  "glow": "#4a1420",
+  "category": "UtilitiesApplication",
+  "fr": {
+   "kind": "Télécommande TV par Wi-Fi",
+   "title": "Zapio — Télécommande TV Wi-Fi sur Android",
+   "description": "Télécommande perdue ? Zapio pilote votre téléviseur connecté par le Wi-Fi : Samsung, LG, Android TV, Google TV, Roku et Fire TV.",
+   "h1": "Télécommande perdue ? Votre téléphone la remplace",
+   "lead": "Zapio trouve votre téléviseur connecté sur le Wi-Fi de la maison. Acceptez une fois sur l’écran de la TV, et vous avez la main.",
+   "facts": [
+    "Android",
+    "33 langues",
+    "Sans infrarouge",
+    "Télécommande de base gratuite pour une TV"
+   ],
+   "features": [
+    [
+     "Téléviseurs compatibles",
+     "Samsung (Tizen, 2016 et plus récents)",
+     "LG (webOS)",
+     "Android TV et Google TV",
+     "Roku et Amazon Fire TV"
+    ],
+    [
+     "Inclus gratuitement, pour une TV",
+     "Pavé directionnel, OK, retour, accueil et menu",
+     "Volume, sourdine et chaînes",
+     "Retour haptique"
+    ],
+    [
+     "Avec Zapio Pro",
+     "Pavé tactile et clavier du téléphone",
+     "Raccourcis d’applications et pavé numérique",
+     "Plusieurs téléviseurs"
+    ]
+   ],
+   "shots": [
+    "Zapio : la télécommande à l’écran du téléphone",
+    "Zapio : la recherche automatique du téléviseur",
+    "Zapio : le mode pavé tactile"
+   ],
+   "faq": [
+    [
+     "Zapio fonctionne-t-elle sans infrarouge ?",
+     "Oui. Zapio passe par le Wi-Fi. Le téléphone et le téléviseur doivent être sur le même réseau."
+    ],
+    [
+     "Quels téléviseurs ne sont pas pris en charge ?",
+     "Vizio, Panasonic, Hisense VIDAA et les téléviseurs non connectés ne sont pas pris en charge."
+    ],
+    [
+     "Puis-je allumer la TV avec Zapio ?",
+     "Seulement si le téléviseur garde son réseau actif en veille."
+    ],
+    [
+     "Zapio est-elle gratuite ?",
+     "La télécommande de base est gratuite pour une TV. Un achat unique débloque Zapio Pro, sans abonnement."
+    ]
+   ]
+  },
+  "en": {
+   "kind": "Wi-Fi TV remote",
+   "title": "Zapio — Wi-Fi Smart TV Remote for Android",
+   "description": "Lost the remote? Zapio controls your smart TV over Wi-Fi: Samsung, LG, Android TV, Google TV, Roku and Fire TV.",
+   "h1": "Lost the remote? Use your phone",
+   "lead": "Zapio finds your smart TV on your home Wi-Fi. Accept once on the TV screen, and you are in control.",
+   "facts": [
+    "Android",
+    "33 languages",
+    "No infrared needed",
+    "Basic remote free for one TV"
+   ],
+   "features": [
+    [
+     "Supported TVs",
+     "Samsung (Tizen, 2016 and newer)",
+     "LG (webOS)",
+     "Android TV and Google TV",
+     "Roku and Amazon Fire TV"
+    ],
+    [
+     "Free for one TV",
+     "D-pad, OK, back, home and menu",
+     "Volume, mute and channels",
+     "Haptic feedback"
+    ],
+    [
+     "With Zapio Pro",
+     "Touchpad and phone keyboard",
+     "App shortcuts and number pad",
+     "Several TVs"
+    ]
+   ],
+   "shots": [
+    "Zapio: the remote on your phone screen",
+    "Zapio: finding the TV automatically",
+    "Zapio: touchpad mode"
+   ],
+   "faq": [
+    [
+     "Does Zapio work without infrared?",
+     "Yes. Zapio uses Wi-Fi. Your phone and TV must be on the same network."
+    ],
+    [
+     "Which TVs are not supported?",
+     "Vizio, Panasonic, Hisense VIDAA and non-smart TVs are not supported."
+    ],
+    [
+     "Can Zapio turn my TV on?",
+     "Only if the TV keeps its network on in standby."
+    ],
+    [
+     "Is Zapio free?",
+     "The basic remote is free for one TV. A one-time purchase unlocks Zapio Pro, with no subscription."
+    ]
+   ]
+  }
+ },
+ "pagelo": {
+  "name": "Pagelo",
+  "package": "com.maibwetech.pagelo",
+  "repo": "pagelo-scanner",
+  "dir": "store/screenshots/play",
+  "files": [
+   "1_doc.jpg",
+   "3_text.jpg",
+   "4_home.jpg"
+  ],
+  "shot": [
+   540,
+   960
+  ],
+  "accent": "#4f46e5",
+  "glow": "#1f1c66",
+  "category": "BusinessApplication",
+  "fr": {
+   "kind": "Scanner PDF et OCR",
+   "title": "Pagelo — Scanner PDF hors ligne avec OCR, sur Android",
+   "description": "Pagelo transforme votre téléphone Android en scanner : bords détectés, PDF de plusieurs pages et texte copié (OCR), sans compte ni serveur.",
+   "h1": "Scannez un document. Il reste sur votre téléphone.",
+   "lead": "Visez la feuille : Pagelo détecte les bords, redresse la page et crée un PDF net. Vous pouvez aussi copier le texte du document.",
+   "facts": [
+    "Android",
+    "20 langues",
+    "Sans compte, sans pub",
+    "3 premiers documents gratuits"
+   ],
+   "features": [
+    [
+     "Numériser",
+     "Détection et recadrage automatiques des bords",
+     "Plusieurs pages dans un seul PDF",
+     "Import de photos de documents"
+    ],
+    [
+     "Retrouver et réutiliser",
+     "Copie du texte (OCR sur l’appareil)",
+     "Recherche par nom ou par texte",
+     "Partage par courriel, messagerie ou impression"
+    ],
+    [
+     "Privé",
+     "Ni compte, ni serveur, ni pistage",
+     "Vos scans ne partent que si vous les partagez"
+    ]
+   ],
+   "shots": [
+    "Pagelo : un contrat numérisé en PDF",
+    "Pagelo : le texte copié d’un document",
+    "Pagelo : la liste des documents"
+   ],
+   "faq": [
+    [
+     "Puis-je scanner un document sans créer de compte ?",
+     "Oui. Pagelo n’a ni compte ni serveur : vos documents restent sur votre téléphone."
+    ],
+    [
+     "Comment copier le texte d’une feuille de papier ?",
+     "Numérisez la feuille, puis ouvrez le texte du document. La reconnaissance se fait sur l’appareil."
+    ],
+    [
+     "Puis-je mettre plusieurs pages dans un seul PDF ?",
+     "Oui, ajoutez autant de pages que nécessaire au même document."
+    ],
+    [
+     "Pagelo est-elle gratuite ?",
+     "Les 3 premiers documents sont gratuits. Un paiement unique débloque ensuite Pagelo Pro, sans abonnement."
+    ]
+   ]
+  },
+  "en": {
+   "kind": "PDF scanner with OCR",
+   "title": "Pagelo — Offline PDF Scanner with OCR for Android",
+   "description": "Pagelo turns your Android phone into a scanner: edge detection, multi-page PDFs and text copy (OCR), with no account and no server.",
+   "h1": "Scan a document. Keep it on your phone.",
+   "lead": "Point the camera: Pagelo finds the edges, straightens the page and makes a clean PDF. You can also copy the text of the document.",
+   "facts": [
+    "Android",
+    "20 languages",
+    "No account, no ads",
+    "First 3 documents free"
+   ],
+   "features": [
+    [
+     "Scan",
+     "Automatic edge detection and crop",
+     "Several pages in one PDF",
+     "Import photos of documents"
+    ],
+    [
+     "Find and reuse",
+     "Copy the text (OCR on your device)",
+     "Search by name or by text",
+     "Share by email, messaging or print"
+    ],
+    [
+     "Private",
+     "No account, no server, no tracking",
+     "Scans only leave when you share them"
+    ]
+   ],
+   "shots": [
+    "Pagelo: a contract scanned to PDF",
+    "Pagelo: text copied from a document",
+    "Pagelo: the list of documents"
+   ],
+   "faq": [
+    [
+     "Can I scan a document without an account?",
+     "Yes. Pagelo has no account and no server: your documents stay on your phone."
+    ],
+    [
+     "How do I copy text from a sheet of paper?",
+     "Scan the sheet, then open the document’s text. Recognition runs on your device."
+    ],
+    [
+     "Can I put several pages in one PDF?",
+     "Yes, add as many pages as you need to the same document."
+    ],
+    [
+     "Is Pagelo free?",
+     "The first 3 documents are free. A single payment then unlocks Pagelo Pro, with no subscription."
+    ]
+   ]
+  }
+ },
+ "lunavo": {
+  "name": "Lunavo",
+  "package": "com.maibwetech.lunavo",
+  "repo": "lunavo",
+  "dir": "store/screenshots/android",
+  "files": [
+   "1.jpg",
+   "2.jpg",
+   "3.jpg"
+  ],
+  "shot": [
+   540,
+   1173
+  ],
+  "accent": "#5b6cff",
+  "glow": "#1b1b5c",
+  "category": "HealthApplication",
+  "fr": {
+   "kind": "Sons pour dormir",
+   "title": "Lunavo — Bruit brun, pluie et sons pour dormir, hors ligne",
+   "description": "Lunavo mélange pluie, océan, bruit brun et ventilateur pour dormir. Hors ligne, écran éteint, avec minuterie, sur Android.",
+   "h1": "Vos sons pour dormir, sans publicité qui réveille",
+   "lead": "Mélangez la pluie, les vagues, un feu de camp ou le bruit brun. Lunavo joue hors ligne, écran éteint, avec une minuterie qui s’arrête en douceur.",
+   "facts": [
+    "Android",
+    "33 langues",
+    "Hors ligne",
+    "8 sons gratuits"
+   ],
+   "features": [
+    [
+     "24 sons",
+     "Pluie, vagues, vent, grillons, feu de camp",
+     "Bruit blanc, rose et brun",
+     "Ventilateur, avion, train de nuit"
+    ],
+    [
+     "Vos mélanges",
+     "Plusieurs sons à la fois, chacun à son volume",
+     "Mélanges prêts à écouter",
+     "Vos favoris enregistrés"
+    ],
+    [
+     "Pour la nuit",
+     "Minuterie de 15 minutes à 4 heures",
+     "Fondu progressif",
+     "Continue écran verrouillé"
+    ]
+   ],
+   "shots": [
+    "Lunavo : choisir ses sons pour la nuit",
+    "Lunavo : mélanger pluie, vagues et feu",
+    "Lunavo : la minuterie avec fondu"
+   ],
+   "faq": [
+    [
+     "Lunavo fonctionne-t-elle sans Internet ?",
+     "Oui. Les sons sont dans l’application et jouent hors ligne."
+    ],
+    [
+     "Le bruit brun est-il gratuit ?",
+     "Oui. Le bruit brun, le bruit blanc, la pluie, l’océan, le vent, les grillons, le feu et le ventilateur sont gratuits."
+    ],
+    [
+     "Le son continue-t-il écran éteint ?",
+     "Oui, la lecture continue quand l’écran est verrouillé, jusqu’à la fin de la minuterie si vous en réglez une."
+    ],
+    [
+     "Y a-t-il un abonnement ?",
+     "Non. Huit sons et les mélanges de 3 sons sont gratuits. Un achat unique débloque le reste."
+    ]
+   ]
+  },
+  "en": {
+   "kind": "Sleep sounds",
+   "title": "Lunavo — Offline Brown Noise, Rain and Sleep Sounds",
+   "description": "Lunavo mixes rain, ocean, brown noise and fan sounds for sleep. Offline, screen off, with a timer, on Android.",
+   "h1": "Sleep sounds, with no ad to wake you up",
+   "lead": "Mix rain, waves, a campfire or brown noise. Lunavo plays offline with the screen off, and its timer fades out gently.",
+   "facts": [
+    "Android",
+    "33 languages",
+    "Works offline",
+    "8 free sounds"
+   ],
+   "features": [
+    [
+     "24 sounds",
+     "Rain, waves, wind, crickets, campfire",
+     "White, pink and brown noise",
+     "Fan, airplane, night train"
+    ],
+    [
+     "Your mixes",
+     "Several sounds at once, each with its own volume",
+     "Ready-made mixes",
+     "Save your favourites"
+    ],
+    [
+     "Made for the night",
+     "Timer from 15 minutes to 4 hours",
+     "Gentle fade-out",
+     "Keeps playing on a locked screen"
+    ]
+   ],
+   "shots": [
+    "Lunavo: choosing sounds for the night",
+    "Lunavo: mixing rain, waves and fire",
+    "Lunavo: the sleep timer with fade-out"
+   ],
+   "faq": [
+    [
+     "Does Lunavo work without internet?",
+     "Yes. The sounds are inside the app and play offline."
+    ],
+    [
+     "Is brown noise free?",
+     "Yes. Brown noise, white noise, rain, ocean, wind, crickets, fire and fan are free."
+    ],
+    [
+     "Does it keep playing with the screen off?",
+     "Yes, playback continues on a locked screen, until the timer ends if you set one."
+    ],
+    [
+     "Is there a subscription?",
+     "No. Eight sounds and 3-sound mixes are free. A one-time purchase unlocks the rest."
+    ]
+   ]
+  }
+ },
+ "pianova": {
+  "name": "Pianova",
+  "package": "com.maibwetech.pianova",
+  "repo": "pianova",
+  "dir": "store/android",
+  "files": [
+   "1.jpg",
+   "2.jpg",
+   "3.jpg"
+  ],
+  "shot": [
+   960,
+   540
+  ],
+  "accent": "#e0447c",
+  "glow": "#47163a",
+  "category": "MultimediaApplication",
+  "fr": {
+   "kind": "Piano 88 touches",
+   "title": "Pianova — Piano 88 touches hors ligne, sur Android",
+   "description": "Pianova est un piano de 88 touches pour Android : touches lumineuses pour apprendre, noms des accords, notes en do ré mi, enregistreur.",
+   "h1": "Un piano de 88 touches dans votre poche",
+   "lead": "Suivez les touches lumineuses pour apprendre un morceau : la chanson vous attend. Pianova affiche le nom des accords et les notes en do ré mi.",
+   "facts": [
+    "Android, téléphone et tablette",
+    "33 langues",
+    "Hors ligne",
+    "4 morceaux gratuits"
+   ],
+   "features": [
+    [
+     "Apprendre",
+     "23 morceaux, dont la Lettre à Élise",
+     "Touches lumineuses qui vous attendent",
+     "Jusqu’à 3 étoiles par morceau"
+    ],
+    [
+     "Jouer",
+     "Son d’un piano de concert enregistré",
+     "6 instruments",
+     "Deux claviers à la fois"
+    ],
+    [
+     "Travailler",
+     "Nom des accords affiché",
+     "Notes en do ré mi ou C D E",
+     "Métronome, pédale et enregistreur"
+    ]
+   ],
+   "shots": [
+    "Pianova : le clavier et l’accord affiché",
+    "Pianova : apprendre une chanson note par note",
+    "Pianova : choisir un instrument"
+   ],
+   "faq": [
+    [
+     "Puis-je afficher les notes en do ré mi ?",
+     "Oui, les touches s’affichent en do ré mi ou en C D E."
+    ],
+    [
+     "Pianova fonctionne-t-elle hors ligne ?",
+     "Oui, sans Internet et sans compte."
+    ],
+    [
+     "Quels morceaux puis-je apprendre ?",
+     "23 morceaux, d’« Ah ! vous dirai-je, maman » à la Lettre à Élise et au Canon de Pachelbel."
+    ],
+    [
+     "Pianova est-elle gratuite ?",
+     "Le piano à queue et 4 morceaux sont gratuits. Un achat unique débloque tout, sans abonnement."
+    ]
+   ]
+  },
+  "en": {
+   "kind": "88-key piano",
+   "title": "Pianova — Offline 88-Key Piano for Android",
+   "description": "Pianova is an 88-key piano for Android: glowing keys to learn songs, chord names, Do Re Mi notes and a recorder.",
+   "h1": "An 88-key piano in your pocket",
+   "lead": "Follow the glowing keys to learn a song: it waits for you. Pianova shows the name of every chord and the notes in Do Re Mi.",
+   "facts": [
+    "Android phones and tablets",
+    "33 languages",
+    "Works offline",
+    "4 free songs"
+   ],
+   "features": [
+    [
+     "Learn",
+     "23 songs, including Für Elise",
+     "Glowing keys that wait for you",
+     "Up to 3 stars per song"
+    ],
+    [
+     "Play",
+     "Recorded concert grand sound",
+     "6 instruments",
+     "Two keyboards at once"
+    ],
+    [
+     "Practise",
+     "Chord names on screen",
+     "Notes in Do Re Mi or C D E",
+     "Metronome, pedal and recorder"
+    ]
+   ],
+   "shots": [
+    "Pianova: the keyboard with the chord name",
+    "Pianova: learning a song note by note",
+    "Pianova: choosing an instrument"
+   ],
+   "faq": [
+    [
+     "Can I show notes as Do Re Mi?",
+     "Yes, keys can be labelled Do Re Mi or C D E."
+    ],
+    [
+     "Does Pianova work offline?",
+     "Yes, with no internet and no account."
+    ],
+    [
+     "Which songs can I learn?",
+     "23 songs, from Twinkle Twinkle to Für Elise and Canon in D."
+    ],
+    [
+     "Is Pianova free?",
+     "The grand piano and 4 songs are free. A one-time purchase unlocks everything, with no subscription."
+    ]
+   ]
+  }
+ }
+}
