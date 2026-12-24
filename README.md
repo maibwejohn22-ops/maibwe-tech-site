@@ -51,7 +51,8 @@ maibwe-tech-site/
 │   ├── promptcam/           # Confidentialité + assistance Scrollcast (ex-PromptCam ; URL données à l'App Store)
 │   └── llms.txt             # Résumé du site pour les assistants IA
 ├── tools/applications/      # Pages des applications Android (/kleara/, /zapio/…) : apps.json + build.py ;
-│                            # piano en ligne (/pianova/jouer/) et sons pour dormir (/lunavo/ecouter/) : outils.json
+│                            # piano en ligne (/pianova/jouer/) et sons pour dormir (/lunavo/ecouter/) : outils.json ;
+│                            # guides « télécommande perdue » par marque de télé (/zapio/tv-samsung/…) : guides.json
 ├── deploy/nginx.conf        # Config nginx (sécurité, cache, gzip, 404)
 ├── Dockerfile               # Image nginx non-root, port 8080
 └── CREDITS.md               # Sources et licences des images et des sons

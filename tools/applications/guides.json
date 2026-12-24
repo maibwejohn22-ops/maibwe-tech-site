@@ -1,0 +1,308 @@
+{
+  "zapio": {
+    "fr": {
+      "titre_liens": "Télécommande perdue ? Choisissez votre télé",
+      "autres": "Vous avez une autre télé ?",
+      "suite": "Gratuit pour une télé",
+      "suite_texte": "Flèches, OK, retour, accueil, volume et chaînes. Sans compte ni publicité. Pour Android.",
+      "faq_commune": {
+        "prix": ["Zapio est-elle gratuite ?", "La télécommande de base est gratuite pour une télé : flèches, OK, retour, accueil, volume et chaînes. Un achat unique débloque Zapio Pro (clavier, pavé tactile, raccourcis d’applications, plusieurs télés), sans abonnement."],
+        "infrarouge": ["Mon téléphone doit-il avoir l’infrarouge ?", "Non. Zapio passe par le Wi-Fi. Le téléphone et la télé doivent être sur le même réseau."]
+      },
+      "pages": [
+        {
+          "id": "samsung", "adresse": "tv-samsung", "nom": "Samsung",
+          "titre": "Télécommande Samsung perdue ? Prenez votre téléphone | Zapio",
+          "description": "Contrôlez une Smart TV Samsung avec un téléphone Android, par le Wi-Fi. Et la solution pour choisir « Autoriser » sur la TV sans télécommande.",
+          "h1": "Télécommande Samsung perdue ? Votre téléphone la remplace",
+          "intro": "Une Smart TV Samsung de 2016 ou plus récente obéit à un téléphone Android, sans infrarouge. Il suffit que les deux soient sur le même Wi-Fi.",
+          "etapes": [
+            ["Allumez la TV", "Sans télécommande, appuyez sur son bouton : en bas, au centre ou à droite, près du voyant rouge."],
+            ["Ouvrez Zapio", "Gardez le téléphone sur le même Wi-Fi que la TV. Zapio la trouve toute seule : touchez son nom."],
+            ["Choisissez « Autoriser » sur la TV", "Le message ne s’affiche qu’une fois. Ensuite, la TV reconnaît votre téléphone."]
+          ],
+          "sections": [
+            ["Comment choisir « Autoriser » sans aucune télécommande ?", [
+              "Branchez un clavier d’ordinateur à la prise USB de la TV, avec son fil ou avec son petit récepteur. Les flèches déplacent la sélection, et la touche Entrée valide.",
+              "Selon Samsung, cela dépend du modèle. Une souris ne convient pas : sur ces TV, elle ne sert que dans le navigateur Internet."
+            ]],
+            ["Vous avez refusé par erreur ?", [
+              "Sur la TV, ouvrez Paramètres › Général › Gestionnaire de périphériques externes › Gestionnaire de connexion › Liste des appareils. Sur les modèles récents, ce gestionnaire est dans Paramètres › Connexion. Supprimez Zapio de la liste, puis recommencez."
+            ]],
+            ["Zapio ne trouve pas la TV ?", [
+              "Vérifiez que le téléphone n’est ni sur un réseau invité, ni sur les données mobiles. Vous pouvez aussi ajouter la TV par son adresse IP, affichée dans les réglages réseau de la TV."
+            ]]
+          ],
+          "faq": [
+            ["Quelles TV Samsung fonctionnent avec Zapio ?", "Les Smart TV Samsung à partir de 2016, celles qui utilisent Tizen. Les modèles plus anciens ne sont pas pris en charge."],
+            ["Puis-je allumer la TV avec mon téléphone ?", "Oui si la TV garde son réseau actif en veille, comme la plupart des modèles récents. Sinon, utilisez le bouton de la TV."],
+            "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "lg", "adresse": "tv-lg", "nom": "LG",
+          "titre": "Télécommande LG perdue ? Prenez votre téléphone | Zapio",
+          "description": "Contrôlez une TV LG webOS avec un téléphone Android, par le Wi-Fi. Comment accepter la connexion sans télécommande, et se servir du bouton de la TV.",
+          "h1": "Télécommande LG perdue ? Votre téléphone la remplace",
+          "intro": "Une Smart TV LG sous webOS, vendue depuis 2014, obéit à un téléphone Android sur le même Wi-Fi. Pas besoin d’infrarouge, ni de la télécommande Magic Remote.",
+          "etapes": [
+            ["Allumez la TV", "Sans télécommande, appuyez sur le bouton de la TV. Il est souvent sous l’écran, mais sa place change selon le modèle."],
+            ["Ouvrez Zapio", "Gardez le téléphone sur le même Wi-Fi que la TV. Zapio la trouve toute seule : touchez son nom."],
+            ["Choisissez « Accepter » sur la TV", "La demande ne s’affiche qu’une fois. Ensuite, la TV reconnaît votre téléphone."]
+          ],
+          "sections": [
+            ["Comment accepter sans aucune télécommande ?", [
+              "Branchez une souris ou un clavier d’ordinateur à la prise USB de la TV, avec son fil ou avec son petit récepteur, puis choisissez « Accepter ».",
+              "LG les prend en charge sur ses Smart TV, mais prévient que la saisie peut être limitée sur certains écrans."
+            ]],
+            ["Ce que sait faire le bouton de la TV", [
+              "Un appui ouvre un petit menu à l’écran : éteindre, changer de source, réglages. D’autres appuis avancent dans ce menu, et un appui de plus d’une seconde valide.",
+              "Sur certains modèles, le bouton se pousse aussi sur les côtés pour le volume, et vers le haut ou le bas pour les chaînes."
+            ]],
+            ["Zapio ne trouve pas la TV ?", [
+              "Vérifiez que le téléphone n’est ni sur un réseau invité, ni sur les données mobiles. Sur certains modèles, activez aussi Paramètres › Réseau › LG Connect Apps."
+            ]]
+          ],
+          "faq": [
+            ["Quelles TV LG fonctionnent avec Zapio ?", "Les Smart TV LG sous webOS, à partir de 2014. Les modèles plus anciens ne sont pas pris en charge."],
+            ["Puis-je allumer la TV avec mon téléphone ?", "Oui si la TV garde son réseau actif en veille, avec le réglage « Allumer via Wi-Fi ». Sinon, utilisez le bouton de la TV."],
+            "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "android", "adresse": "android-tv-google-tv", "nom": "Android TV et Google TV",
+          "titre": "Télécommande Android TV ou Google TV perdue ? | Zapio",
+          "description": "Sony, TCL, Philips, Xiaomi, Chromecast avec Google TV : la télé affiche un code, vous le tapez sur un téléphone Android. Aucune télécommande nécessaire.",
+          "h1": "Télécommande Android TV ou Google TV perdue ? Un code suffit",
+          "intro": "Sony, TCL, Philips, Xiaomi, Chromecast avec Google TV : la télé affiche un code, vous le tapez sur votre téléphone Android, et il prend le relais. Vous n’avez pas besoin de l’ancienne télécommande pour commencer.",
+          "etapes": [
+            ["Allumez la télé", "Utilisez son bouton. Un Chromecast ou un boîtier démarre dès qu’il est branché."],
+            ["Ouvrez Zapio", "Gardez le téléphone sur le même Wi-Fi que la télé. Zapio la trouve toute seule : touchez son nom."],
+            ["Tapez le code de 6 caractères", "Il s’affiche sur la télé, une seule fois. S’il est refusé, réessayez : un nouveau code apparaît."]
+          ],
+          "sections": [
+            ["L’appareil n’est plus sur le bon Wi-Fi ?", [
+              "Un Chromecast ou un boîtier retient son ancien réseau. Sur un autre téléphone, créez un partage de connexion avec exactement le même nom et le même mot de passe que l’ancien Wi-Fi : l’appareil s’y connecte tout seul.",
+              "Mettez ensuite votre téléphone sur ce partage, ouvrez Zapio, puis choisissez le nouveau Wi-Fi dans les réglages de la télé. Il faut deux téléphones, le temps de l’opération.",
+              "Si la télé a une prise réseau, un câble branché au routeur règle aussi le problème."
+            ]],
+            ["Votre marque n’est pas dans la liste ?", [
+              "Ce qui compte, c’est le système : cherchez « Android TV » ou « Google TV » à l’allumage ou dans les réglages. Une Hisense sous Google TV fonctionne ; une Hisense sous VIDAA, non."
+            ]]
+          ],
+          "faq": [
+            ["Faut-il créer un compte ?", "Non. Zapio parle directement à la télé, sur votre Wi-Fi, sans compte ni publicité."],
+            ["Puis-je allumer la télé avec mon téléphone ?", "Oui si la télé garde son réseau actif en veille. Sinon, utilisez son bouton."],
+            "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "roku", "adresse": "roku", "nom": "Roku",
+          "titre": "Télécommande Roku perdue ou application bloquée ? | Zapio",
+          "description": "Contrôlez un Roku ou une Roku TV avec un téléphone Android. Le réglage à changer quand les applications de télécommande ne répondent plus depuis fin 2024.",
+          "h1": "Télécommande Roku perdue ? Un réglage, et votre téléphone la remplace",
+          "intro": "Un lecteur Roku ou une Roku TV (TCL, Hisense) répond à un téléphone Android sans aucun code. Un seul réglage compte : depuis décembre 2024, Roku bloque les autres applications de télécommande tant qu’on ne les autorise pas.",
+          "etapes": [
+            ["Autorisez les applications", "Sur le Roku : Paramètres › Système › Paramètres système avancés › Contrôle par applis mobiles, puis « Activé » (Enabled)."],
+            ["Ouvrez Zapio", "Gardez le téléphone sur le même Wi-Fi que le Roku. Zapio le trouve tout seul : touchez son nom."],
+            ["C’est tout", "Aucun code à taper, rien à accepter sur la télé."]
+          ],
+          "sections": [
+            ["Comment changer ce réglage sans télécommande ?", [
+              "Installez l’application officielle de Roku, gratuite : c’est la solution que Roku conseille quand la télécommande est perdue. Servez-vous-en une fois pour choisir « Activé », puis passez à Zapio si vous voulez commander toutes vos télés, même d’autres marques, avec une seule application."
+            ]],
+            ["Que veulent dire les choix du Roku ?", [
+              "Avec « Limited », le choix de départ des Roku récents, les touches des autres applications de télécommande sont bloquées. Avec « Enabled », elles fonctionnent. Zapio n’a besoin de rien d’autre : inutile de choisir « Permissive »."
+            ]],
+            ["Le Roku est resté sur votre ancien Wi-Fi ?", [
+              "Sur un autre téléphone, créez un partage de connexion avec exactement le même nom et le même mot de passe que l’ancien Wi-Fi. Le Roku s’y connecte tout seul. Mettez votre téléphone sur ce partage, puis choisissez le nouveau Wi-Fi dans les paramètres du Roku."
+            ]]
+          ],
+          "faq": [
+            ["Quels Roku fonctionnent avec Zapio ?", "Les lecteurs Roku et les Roku TV, par exemple TCL ou Hisense. Le Roku doit être allumé et relié au Wi-Fi."],
+            ["Commander plusieurs télés est-il gratuit ?", "La version gratuite commande une télé. Zapio Pro, un achat unique, les commande toutes."],
+            "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "firetv", "adresse": "fire-tv", "nom": "Fire TV",
+          "titre": "Télécommande Fire TV perdue ? Prenez votre téléphone | Zapio",
+          "description": "Contrôlez un Fire TV Stick avec un téléphone Android : un code de 4 chiffres suffit. Et l’astuce pour une clé restée sur l’ancien Wi-Fi.",
+          "h1": "Télécommande Fire TV perdue ? Quatre chiffres suffisent",
+          "intro": "Fire TV Stick, Fire TV Cube ou télé Fire TV : un code de 4 chiffres s’affiche à l’écran, vous le tapez sur votre téléphone Android, et il prend le relais. Vous n’avez pas besoin de l’ancienne télécommande.",
+          "etapes": [
+            ["Branchez la Fire TV", "Elle démarre toute seule. Choisissez la bonne entrée HDMI avec le bouton de la télé."],
+            ["Ouvrez Zapio", "Gardez le téléphone sur le même Wi-Fi que la Fire TV. Zapio la trouve toute seule : touchez son nom."],
+            ["Tapez le code de 4 chiffres", "Il s’affiche sur la télé, une seule fois."]
+          ],
+          "sections": [
+            ["Le Wi-Fi a changé, ou la clé a voyagé ?", [
+              "Sans télécommande, une clé restée sur l’ancien Wi-Fi semble perdue. L’astuce : sur un premier téléphone, créez un partage de connexion avec exactement le même nom et le même mot de passe que l’ancien Wi-Fi. La clé s’y connecte toute seule.",
+              "Mettez un second téléphone, avec Zapio, sur ce même partage. Ouvrez alors les paramètres de la Fire TV et choisissez le nouveau Wi-Fi. Vous pouvez ensuite arrêter le partage."
+            ]],
+            ["Zapio ne trouve pas la Fire TV ?", [
+              "Vérifiez que le téléphone n’est ni sur un réseau invité, ni sur les données mobiles, et que la Fire TV est sortie de veille."
+            ]]
+          ],
+          "faq": [
+            ["Quels appareils fonctionnent avec Zapio ?", "Les Fire TV Stick, les Fire TV Cube et les télés Fire TV."],
+            ["Faut-il créer un compte ?", "Non. Zapio parle directement à la Fire TV, sur votre Wi-Fi, sans compte ni publicité."],
+            "infrarouge", "prix"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "titre_liens": "Lost the remote? Choose your TV",
+      "autres": "Have another TV?",
+      "suite": "Free for one TV",
+      "suite_texte": "D-pad, OK, back, home, volume and channels. No account, no ads. For Android.",
+      "faq_commune": {
+        "prix": ["Is Zapio free?", "The basic remote is free for one TV: D-pad, OK, back, home, volume and channels. A one-time purchase unlocks Zapio Pro (keyboard, touchpad, app shortcuts, several TVs), with no subscription."],
+        "infrarouge": ["Does my phone need infrared?", "No. Zapio uses Wi-Fi. Your phone and TV must be on the same network."]
+      },
+      "pages": [
+        {
+          "id": "samsung", "adresse": "samsung-tv", "nom": "Samsung",
+          "titre": "Lost your Samsung TV remote? Use your phone | Zapio",
+          "description": "Control a Samsung smart TV with an Android phone over Wi-Fi. And how to choose “Allow” on the TV when you have no remote at all.",
+          "h1": "Lost your Samsung TV remote? Use your phone",
+          "intro": "A Samsung smart TV from 2016 or newer obeys an Android phone, with no infrared. Both just need to be on the same Wi-Fi.",
+          "etapes": [
+            ["Turn the TV on", "Without a remote, press the button on the TV: bottom center or bottom right, near the red light."],
+            ["Open Zapio", "Keep the phone on the same Wi-Fi as the TV. Zapio finds it by itself: tap its name."],
+            ["Choose “Allow” on the TV", "The message appears only once. After that, the TV knows your phone."]
+          ],
+          "sections": [
+            ["How do I press “Allow” without any remote?", [
+              "Plug a computer keyboard into the TV’s USB port, with its cable or its small receiver. The arrow keys move the selection, and Enter confirms.",
+              "Samsung says support depends on the model. A mouse won’t do: on these TVs, it only works in the Internet app."
+            ]],
+            ["Did you choose “Deny” by mistake?", [
+              "On the TV, open Settings › General › External Device Manager › Device Connection Manager › Device List. On recent models, this manager is under Settings › Connection. Remove Zapio from the list, then try again."
+            ]],
+            ["Zapio can’t find the TV?", [
+              "Check that the phone is not on a guest network or on mobile data. You can also add the TV by its IP address, shown in the TV’s network settings."
+            ]]
+          ],
+          "faq": [
+            ["Which Samsung TVs work with Zapio?", "Samsung smart TVs from 2016 onwards, the ones that run Tizen. Older models are not supported."],
+            ["Can I turn the TV on from my phone?", "Yes, if the TV keeps its network on in standby, like most recent models. Otherwise, use the button on the TV."],
+            "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "lg", "adresse": "lg-tv", "nom": "LG",
+          "titre": "Lost your LG TV remote? Use your phone | Zapio",
+          "description": "Control an LG webOS TV with an Android phone over Wi-Fi. How to accept the connection without a remote, and what the button on the TV can do.",
+          "h1": "Lost your LG TV remote? Use your phone",
+          "intro": "An LG smart TV with webOS, sold since 2014, obeys an Android phone on the same Wi-Fi. No infrared and no Magic Remote needed.",
+          "etapes": [
+            ["Turn the TV on", "Without a remote, press the button on the TV. It is often under the screen, but its place depends on the model."],
+            ["Open Zapio", "Keep the phone on the same Wi-Fi as the TV. Zapio finds it by itself: tap its name."],
+            ["Choose “Accept” on the TV", "The request appears only once. After that, the TV knows your phone."]
+          ],
+          "sections": [
+            ["How do I accept without any remote?", [
+              "Plug a computer mouse or keyboard into the TV’s USB port, with its cable or its small receiver, then choose “Accept”.",
+              "LG supports them on its smart TVs, but warns that input may be limited on some screens."
+            ]],
+            ["What the button on the TV can do", [
+              "One press opens a small menu on the screen: turn off, change input, settings. More presses move through the menu, and holding the button for over a second selects.",
+              "On some models, you can also push the button sideways for the volume, and up or down for the channels."
+            ]],
+            ["Zapio can’t find the TV?", [
+              "Check that the phone is not on a guest network or on mobile data. On some models, also turn on Settings › Network › LG Connect Apps."
+            ]]
+          ],
+          "faq": [
+            ["Which LG TVs work with Zapio?", "LG smart TVs with webOS, from 2014 onwards. Older models are not supported."],
+            ["Can I turn the TV on from my phone?", "Yes, if the TV keeps its network on in standby, with the “Turn on via Wi-Fi” setting. Otherwise, use the button on the TV."],
+            "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "android", "adresse": "android-tv-google-tv", "nom": "Android TV and Google TV",
+          "titre": "Lost your Android TV or Google TV remote? | Zapio",
+          "description": "Sony, TCL, Philips, Xiaomi, Chromecast with Google TV: the TV shows a code, you type it on an Android phone. No remote needed.",
+          "h1": "Lost your Android TV or Google TV remote? A code is enough",
+          "intro": "Sony, TCL, Philips, Xiaomi, Chromecast with Google TV: the TV shows a code, you type it on your Android phone, and it takes over. You don’t need the old remote to start.",
+          "etapes": [
+            ["Turn the TV on", "Use its button. A Chromecast or a TV box starts as soon as it is plugged in."],
+            ["Open Zapio", "Keep the phone on the same Wi-Fi as the TV. Zapio finds it by itself: tap its name."],
+            ["Type the 6-character code", "It appears on the TV, only once. If it is refused, try again: a new code appears."]
+          ],
+          "sections": [
+            ["Is the device no longer on the right Wi-Fi?", [
+              "A Chromecast or a TV box remembers its old network. On another phone, create a hotspot with exactly the same name and password as the old Wi-Fi: the device connects to it by itself.",
+              "Then put your phone on that hotspot, open Zapio, and choose the new Wi-Fi in the TV settings. You need two phones while you do this.",
+              "If the TV has a network port, a cable to the router also solves the problem."
+            ]],
+            ["Your brand is not in the list?", [
+              "What matters is the system: look for “Android TV” or “Google TV” at startup or in the settings. A Hisense with Google TV works; a Hisense with VIDAA does not."
+            ]]
+          ],
+          "faq": [
+            ["Do I need to create an account?", "No. Zapio talks directly to the TV, on your Wi-Fi, with no account and no ads."],
+            ["Can I turn the TV on from my phone?", "Yes, if the TV keeps its network on in standby. Otherwise, use its button."],
+            "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "roku", "adresse": "roku", "nom": "Roku",
+          "titre": "Lost your Roku remote, or remote app blocked? | Zapio",
+          "description": "Control a Roku or a Roku TV with an Android phone. The setting to change when remote apps stopped working after the December 2024 update.",
+          "h1": "Lost your Roku remote? One setting, and your phone replaces it",
+          "intro": "A Roku player or a Roku TV (TCL, Hisense) answers an Android phone without any code. Only one setting matters: since December 2024, Roku blocks other remote apps until you allow them.",
+          "etapes": [
+            ["Allow remote apps", "On the Roku: Settings › System › Advanced system settings › Control by mobile apps, then “Enabled”."],
+            ["Open Zapio", "Keep the phone on the same Wi-Fi as the Roku. Zapio finds it by itself: tap its name."],
+            ["That’s all", "No code to type, nothing to accept on the TV."]
+          ],
+          "sections": [
+            ["How do I change this setting without a remote?", [
+              "Install Roku’s own free app: it is what Roku recommends when the remote is lost. Use it once to choose “Enabled”, then switch to Zapio if you want a single app for all your TVs, even from other brands."
+            ]],
+            ["What do the Roku choices mean?", [
+              "With “Limited”, the starting choice on recent Roku devices, the buttons of other remote apps are blocked. With “Enabled”, they work. That is all Zapio needs: no need to choose “Permissive”."
+            ]],
+            ["Is the Roku still on your old Wi-Fi?", [
+              "On another phone, create a hotspot with exactly the same name and password as the old Wi-Fi. The Roku connects to it by itself. Put your phone on that hotspot, then choose the new Wi-Fi in the Roku settings."
+            ]]
+          ],
+          "faq": [
+            ["Which Roku devices work with Zapio?", "Roku players and Roku TVs, for example TCL or Hisense. The Roku must be on and connected to Wi-Fi."],
+            ["Is controlling several TVs free?", "The free version controls one TV. Zapio Pro, a one-time purchase, controls them all."],
+            "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "firetv", "adresse": "fire-tv", "nom": "Fire TV",
+          "titre": "Lost your Fire TV remote? Use your phone | Zapio",
+          "description": "Control a Fire TV Stick with an Android phone: a 4-digit code is enough. And the trick for a stick still on your old Wi-Fi.",
+          "h1": "Lost your Fire TV remote? Four digits are enough",
+          "intro": "Fire TV Stick, Fire TV Cube or Fire TV set: a 4-digit code appears on the screen, you type it on your Android phone, and it takes over. You don’t need the old remote.",
+          "etapes": [
+            ["Plug in the Fire TV", "It starts by itself. Choose the right HDMI input with the button on the TV."],
+            ["Open Zapio", "Keep the phone on the same Wi-Fi as the Fire TV. Zapio finds it by itself: tap its name."],
+            ["Type the 4-digit code", "It appears on the TV, only once."]
+          ],
+          "sections": [
+            ["New Wi-Fi, or a stick that travelled?", [
+              "Without a remote, a stick still set to the old Wi-Fi looks lost. The trick: on a first phone, create a hotspot with exactly the same name and password as the old Wi-Fi. The stick connects to it by itself.",
+              "Put a second phone, with Zapio, on that same hotspot. Then open the Fire TV settings and choose the new Wi-Fi. You can now turn the hotspot off."
+            ]],
+            ["Zapio can’t find the Fire TV?", [
+              "Check that the phone is not on a guest network or on mobile data, and that the Fire TV is awake."
+            ]]
+          ],
+          "faq": [
+            ["Which devices work with Zapio?", "Fire TV Stick, Fire TV Cube and Fire TV sets."],
+            ["Do I need to create an account?", "No. Zapio talks directly to the Fire TV, on your Wi-Fi, with no account and no ads."],
+            "infrarouge", "prix"
+          ]
+        }
+      ]
+    }
+  }
+}

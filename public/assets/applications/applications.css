@@ -146,3 +146,26 @@ footer nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 12px 0; }
 .more strong { color: var(--text); font-size: 17px; }
 .trial { margin: 14px 0 0; }
 .trial a { display: inline-block; padding: 8px 0; font-weight: 600; }
+
+/* Online tools and guides */
+.outil { padding: 24px 0 40px; }
+.fil { font-size: 14px; color: var(--muted); margin: 0 0 14px; }
+.fil a { display: inline-block; padding: 6px 0; }
+.outil h1 { font-size: clamp(30px, 5vw, 46px); margin: 0 0 12px; }
+.outil .lead { margin: 0 0 24px; max-width: 40em; }
+.suite {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 16px 20px; margin: 24px 0 0; padding: 20px;
+  background: var(--card-hi); border: 1px solid var(--line); border-radius: var(--radius);
+}
+.suite img { border-radius: 15px; }
+.suite p { flex: 1 1 260px; margin: 0; color: var(--muted); }
+.suite strong { display: block; color: var(--text); font-size: 19px; line-height: 1.3; }
+.texte p { max-width: 42em; color: #d3daea; }
+.liens { list-style: none; margin: 16px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 12px; }
+.liens a { display: inline-block; padding: 11px 18px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); text-decoration: none; font-weight: 600; }
+.liens a:hover { background: var(--card-hi); }
+.outil ~ section { padding: 36px 0; }
+.outil .steps { margin: 0; }
+.steps h2 { font-size: 20px; line-height: 1.25; letter-spacing: 0; margin: 0 0 6px; }
+.guide h2 { font-size: clamp(22px, 2.6vw, 28px); margin: 36px 0 8px; }
+.guide h2:first-child { margin-top: 0; }

@@ -11,13 +11,15 @@ Outputs (never edit them by hand, they are overwritten):
     public/<app>/index.html       https://johnmaibwe.com/<app>/      (fr-CA)
     public/en/<app>/index.html    https://johnmaibwe.com/en/<app>/   (en)
     public/<app>/<tool>/…         the online piano (pianova) and sleep sounds (lunavo)
+    public/<app>/<guide>/…        how to do without a lost remote, one page per kind of TV (zapio)
     public/assets/applications/   icons, manifests; screenshots, share images (--images only)
     public/assets/outils/         sounds of the online tools (--sounds only)
     public/sitemap.xml            the block between the « applications » markers
 
-Texts come from apps.json (apps) and outils.json (online tools). Only state what the published
-app does. The visible FAQ and the FAQPage structured data share the same text, so they cannot
-drift apart. Styles: public/assets/applications/applications.css and public/assets/outils/outils.css.
+Texts come from apps.json (apps), outils.json (online tools) and guides.json (guides). Only state
+what the published app does. The visible FAQ and the FAQPage structured data share the same text,
+so they cannot drift apart. Styles: public/assets/applications/applications.css (every page) and
+public/assets/outils/outils.css (online tools).
 Scripts: page.js (one-tap install, share) on every page, piano.js or sons.js on the tools.
 """
 from __future__ import annotations
@@ -40,6 +42,7 @@ TOOL = "/assets/outils"
 UPDATED = "2026-12-24"
 APPS = json.loads((HERE / "apps.json").read_text(encoding="utf-8"))
 TOOLS = json.loads((HERE / "outils.json").read_text(encoding="utf-8"))
+GUIDES = json.loads((HERE / "guides.json").read_text(encoding="utf-8"))
 
 UI = {
     "fr": dict(lang="fr-CA", skip="Aller au contenu", home="/", other="English", get="Disponible sur", feat="Ce que fait l’app",
@@ -93,6 +96,12 @@ def tool_path(slug: str, lg: str, ident: str | None = None) -> str:
     return path(f"{slug}/{page['adresse']}", lg)
 
 
+def guide_links(slug: str, lg: str, here: str = "") -> str:
+    """One link per guide of the app, except the page we are on."""
+    return "".join(f'<li><a href="{path(slug + "/" + p["adresse"], lg)}">{esc(p["nom"])}</a></li>'
+                   for p in GUIDES[slug][lg]["pages"] if p["id"] != here)
+
+
 def play(app: dict, place: str) -> str:
     """Store link that says where the visit comes from: Play Console reads the utm_* parameters,
     and the app can read « referrer » after the install."""
@@ -103,6 +112,12 @@ def play(app: dict, place: str) -> str:
 def button(slug: str, lg: str, place: str) -> str:
     return (f'<a class="btn" href="{esc(play(APPS[slug], place))}" rel="noopener">{PLAY_SVG}'
             f'<span><small>{UI[lg]["get"]}</small>Google Play</span></a>')
+
+
+def breadcrumbs(trail: list) -> dict:
+    """trail: (name, address) of each page, from the app page to this one."""
+    return {"@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i, "name": name, "item": SITE + to} for i, (name, to) in enumerate(trail, 1)]}
 
 
 def questions(faq: list) -> str:
@@ -204,6 +219,16 @@ def page(slug: str, lg: str) -> str:
     trial = ""
     if slug in TOOLS:
         trial = f'\n          <p class="trial"><a href="{tool_path(slug, lg)}">{esc(TOOLS[slug][lg]["lien"])}</a></p>'
+    guides = ""
+    if slug in GUIDES:
+        guides = f"""
+    <section aria-labelledby="guides">
+      <div class="wrap">
+        <h2 id="guides">{esc(GUIDES[slug][lg]['titre_liens'])}</h2>
+        <ul class="liens" role="list">{guide_links(slug, lg)}</ul>
+      </div>
+    </section>
+"""
     cards = "".join(
         f'\n          <article class="card"><h3>{esc(c[0])}</h3><ul>'
         + "".join(f"<li>{esc(x)}</li>" for x in c[1:]) + "</ul></article>" for c in t["features"])
@@ -238,7 +263,7 @@ def page(slug: str, lg: str) -> str:
         </div>
       </div>
     </section>
-
+{guides}
     <section aria-labelledby="gallery">
       <div class="wrap">
         <h2 id="gallery">{u['shots']}</h2>
@@ -371,9 +396,7 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
         {"@type": "WebApplication", "@id": url + "#outil", "name": p["h1"], "url": url, "description": p["description"],
          "applicationCategory": app["category"], "operatingSystem": "Any", "browserRequirements": "Requires JavaScript",
          "isAccessibleForFree": True, "inLanguage": UI[lg]["lang"], "publisher": PUBLISHER},
-        {"@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": i, "name": name, "item": SITE + to}
-            for i, (name, to) in enumerate([*trail, (p["h1"], paths[lg])], 1)]},
+        breadcrumbs([*trail, (p["h1"], paths[lg])]),
     ]
     if "faq" in p:
         ld.append(faq_ld(url, lg, p["faq"]))
@@ -418,6 +441,55 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
     return shell(slug, lg, paths, p["titre"], p["description"], ld, main, TOOLS[slug]["outil"], credit)
 
 
+# ---------- Guides: the lost remote, one page per kind of TV (Zapio) ----------
+
+def guide_page(slug: str, lg: str, p: dict) -> str:
+    app, t = APPS[slug], GUIDES[slug][lg]
+    paths = {x: path(f"{slug}/{next(q for q in GUIDES[slug][x]['pages'] if q['id'] == p['id'])['adresse']}", x) for x in UI}
+    url, btn = SITE + paths[lg], button(slug, lg, f"{slug}-{p['id']}")
+    faq = [t["faq_commune"][x] if isinstance(x, str) else x for x in p["faq"]]
+    ld = [breadcrumbs([(app["name"], path(slug, lg)), (p["h1"], paths[lg])]), faq_ld(url, lg, faq)]
+    steps = "".join(f'\n          <li class="card"><h2>{esc(a)}</h2><p>{esc(b)}</p></li>' for a, b in p["etapes"])
+    text = "".join(f"\n        <h2>{esc(title)}</h2>" + "".join(f"\n        <p>{esc(x)}</p>" for x in body)
+                   for title, body in p["sections"])
+    main = f"""    <section class="outil" aria-labelledby="h1">
+      <div class="wrap">
+        <nav class="fil" aria-label="{TOOL_UI[lg]['trail']}"><a href="{path(slug, lg)}">{esc(app['name'])}</a></nav>
+        <h1 id="h1">{esc(p['h1'])}</h1>
+        <p class="lead">{esc(p['intro'])}</p>
+        <ol class="steps" role="list">{steps}
+        </ol>
+        <div class="suite">
+          <img src="{IMG}/{slug}-icon.webp" width="64" height="64" alt="">
+          <p><strong>{esc(t['suite'])}</strong>{esc(t['suite_texte'])}</p>
+          {btn}
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap texte guide">{text}
+      </div>
+    </section>
+
+    <section aria-labelledby="faq">
+      <div class="wrap">
+        <div class="faq">
+          <h2 id="faq">{UI[lg]['faq']}</h2>{questions(faq)}
+        </div>
+        <p class="again">{btn}</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="autres">
+      <div class="wrap">
+        <h2 id="autres">{esc(t['autres'])}</h2>
+        <ul class="liens" role="list">{guide_links(slug, lg, p['id'])}</ul>
+      </div>
+    </section>"""
+    return shell(slug, lg, paths, p["titre"], p["description"], ld, main)
+
+
 def manifest(slug: str) -> str:
     """Lets Chrome (Android) open Google Play's install window on top of the page."""
     app = APPS[slug]
@@ -434,6 +506,8 @@ def sitemap() -> None:
     f = PUBLIC / "sitemap.xml"
     pages = [{lg: path(s, lg) for lg in UI} for s in APPS]
     pages += [{lg: tool_path(s, lg, p.get("id")) for lg in UI} for s in TOOLS for p in TOOLS[s]["fr"]["pages"]]
+    pages += [{lg: path(f"{s}/{GUIDES[s][lg]['pages'][i]['adresse']}", lg) for lg in UI}
+              for s in GUIDES for i in range(len(GUIDES[s]["fr"]["pages"]))]
     rows = "".join(
         f"  <url><loc>{SITE + paths[lg]}</loc><lastmod>{UPDATED}</lastmod><priority>0.8</priority>"
         f'<xhtml:link rel="alternate" hreflang="fr-CA" href="{SITE + paths["fr"]}"/>'
@@ -503,8 +577,11 @@ def main() -> None:
     tools = [(s, lg, p) for s in TOOLS for lg in UI for p in TOOLS[s][lg]["pages"]]
     for slug, lg, p in tools:
         write(path(f"{slug}/{p['adresse']}", lg), tool_page(slug, lg, p))
+    guides = [(s, lg, p) for s in GUIDES for lg in UI for p in GUIDES[s][lg]["pages"]]
+    for slug, lg, p in guides:
+        write(path(f"{slug}/{p['adresse']}", lg), guide_page(slug, lg, p))
     sitemap()
-    print(f"{len(APPS) * len(UI)} app pages, {len(tools)} tool pages")
+    print(f"{len(APPS) * len(UI)} app pages, {len(tools)} tool pages, {len(guides)} guides")
 
 
 if __name__ == "__main__":
