@@ -413,5 +413,102 @@
         }
       ]
     }
+  },
+  "kleara": {
+    "outil": "photos",
+    "fr": {
+      "lien": "Trouver ses photos en double, en ligne",
+      "nom": "Photos en double",
+      "suite": "Sur votre téléphone, triez d’un glissement",
+      "suite_texte": "Kleara regroupe les photos prises coup sur coup, les captures d’écran et les grosses vidéos. À gauche pour supprimer, à droite pour garder. Pour Android.",
+      "partage": "Trouve tes photos en double sans les envoyer, c’est gratuit :",
+      "boutons": {
+        "dossier": "Choisir un dossier",
+        "fichiers": "Choisir des photos",
+        "aide": "Vos photos restent sur votre appareil. Sur un ordinateur, vous pouvez aussi les glisser ici.",
+        "copier": "Copier la liste des photos en trop",
+        "ranger": "Déplacer les photos en trop dans un dossier à part"
+      },
+      "textes": {
+        "cherche": "Recherche des photos…",
+        "lit": "{n} photos lues sur {total}",
+        "lues": ["{n} photo comparée.", "{n} photos comparées."],
+        "rien": "Aucune photo trouvée ici.",
+        "illisibles": ["{n} photo n’a pas pu être lue : ce navigateur n’ouvre pas son format (HEIC, par exemple).", "{n} photos n’ont pas pu être lues : ce navigateur n’ouvre pas leur format (HEIC, par exemple)."],
+        "trouvees": ["{n} photo en trop", "{n} photos en trop"],
+        "aucune": "Aucune photo en trop",
+        "copies": "La même photo, en plusieurs copies",
+        "melange": "Des copies, et des photos presque pareilles",
+        "proches": "Presque pareilles : touchez celles dont vous n’avez pas besoin",
+        "en_trop": "En trop",
+        "a_garder": "À garder",
+        "copie": "La liste est copiée. Collez-la où vous voulez.",
+        "a_part": "Photos en trop",
+        "rangees": ["{n} photo déplacée dans le dossier « Photos en trop ».", "{n} photos déplacées dans le dossier « Photos en trop »."],
+        "restees": ["{n} photo n’a pas pu être déplacée. Elle est restée à sa place.", "{n} photos n’ont pas pu être déplacées. Elles sont restées à leur place."]
+      },
+      "pages": [
+        {
+          "adresse": "photos-en-double",
+          "titre": "Photos en double : les trouver en ligne, sans les envoyer | Kleara",
+          "description": "Trouvez les photos en double ou presque pareilles, directement dans votre navigateur. Gratuit, sans compte : vos photos ne quittent pas votre appareil.",
+          "h1": "Trouvez vos photos en double",
+          "intro": "Choisissez un dossier ou des photos : l’outil réunit les copies et les photos presque pareilles. Rien n’est envoyé, rien n’est supprimé.",
+          "faq": [
+            ["Mes photos sont-elles envoyées sur Internet ?", "Non. Votre navigateur les lit et les compare lui-même. Pour le vérifier, ouvrez cette page, coupez Internet, puis choisissez vos photos : l’outil marche encore."],
+            ["Trouve-t-il les copies faites par WhatsApp ?", "Oui, si vous choisissez aussi ces copies : vous pouvez ajouter plusieurs dossiers, l’un après l’autre. L’outil compare ce que montrent les photos, pas leur nom ni leur taille. Il reconnaît donc une copie plus petite ou plus compressée."],
+            ["Quelle photo faut-il garder ?", "Dans un groupe de copies, l’outil garde le plus gros fichier, presque toujours l’original. Touchez une photo pour changer son étiquette. Quand les photos sont seulement presque pareilles, il vous laisse choisir."],
+            ["Comment supprimer les photos en trop ?", "Cette page ne supprime rien. Sur un ordinateur, avec Chrome ou Edge, un bouton les déplace dans un dossier à part, à effacer quand vous avez tout vérifié. Sur un téléphone Android, l’application Kleara supprime d’un glissement, et les photos restent récupérables 30 jours à partir d’Android 11."]
+          ]
+        }
+      ]
+    },
+    "en": {
+      "lien": "Find your duplicate photos, online",
+      "nom": "Duplicate photos",
+      "suite": "On your phone, sort with a swipe",
+      "suite_texte": "Kleara groups photos taken one after another, screenshots and big videos. Left to delete, right to keep. For Android.",
+      "partage": "Find your duplicate photos without uploading them, it’s free:",
+      "boutons": {
+        "dossier": "Choose a folder",
+        "fichiers": "Choose photos",
+        "aide": "Your photos stay on your device. On a computer, you can also drop them here.",
+        "copier": "Copy the list of extra photos",
+        "ranger": "Move the extra photos to a separate folder"
+      },
+      "textes": {
+        "cherche": "Looking for photos…",
+        "lit": "{n} of {total} photos read",
+        "lues": ["{n} photo compared.", "{n} photos compared."],
+        "rien": "No photos found here.",
+        "illisibles": ["{n} photo could not be read: this browser does not open its format (HEIC, for example).", "{n} photos could not be read: this browser does not open their format (HEIC, for example)."],
+        "trouvees": ["{n} extra photo", "{n} extra photos"],
+        "aucune": "No extra photos",
+        "copies": "The same photo, several copies",
+        "melange": "Copies, and near-identical shots",
+        "proches": "Almost the same: tap the ones you don’t need",
+        "en_trop": "Extra",
+        "a_garder": "Keep",
+        "copie": "The list is copied. Paste it wherever you like.",
+        "a_part": "Extra photos",
+        "rangees": ["{n} photo moved to the “Extra photos” folder.", "{n} photos moved to the “Extra photos” folder."],
+        "restees": ["{n} photo could not be moved. It is still in its place.", "{n} photos could not be moved. They are still in their place."]
+      },
+      "pages": [
+        {
+          "adresse": "duplicate-photos",
+          "titre": "Find Duplicate Photos Online, Free and Private | Kleara",
+          "description": "Find duplicate and near-identical photos right in your browser. Free, with no account: your photos never leave your device.",
+          "h1": "Find your duplicate photos",
+          "intro": "Choose a folder or some photos: the tool groups copies and near-identical shots. Nothing is uploaded, nothing is deleted.",
+          "faq": [
+            ["Are my photos sent over the internet?", "No. Your browser reads and compares them by itself. To check, open this page, turn off the internet, then choose your photos: the tool still works."],
+            ["Does it find copies made by WhatsApp?", "Yes, if you choose those copies too: you can add several folders, one after another. The tool compares what the photos show, not their name or size. So it recognises a smaller or more compressed copy."],
+            ["Which photo should I keep?", "In a group of copies, the tool keeps the biggest file, almost always the original. Tap a photo to change its label. When photos are only almost the same, it lets you choose."],
+            ["How do I delete the extra photos?", "This page deletes nothing. On a computer, with Chrome or Edge, a button moves them to a separate folder, for you to delete once you have checked everything. On an Android phone, the Kleara app deletes with a swipe, and photos can be recovered for 30 days on Android 11 and later."]
+          ]
+        }
+      ]
+    }
   }
 }

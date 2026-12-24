@@ -13,7 +13,7 @@ Outputs (never edit them by hand, they are overwritten):
     public/<app>/index.html       https://johnmaibwe.com/<app>/      (fr-CA)
     public/en/<app>/index.html    https://johnmaibwe.com/en/<app>/   (en), the same in es/ and pt/
     public/es/index.html, pt/…    the front page of the languages that the home page does not speak
-    public/<app>/<tool>/…         the online piano (pianova) and sleep sounds (lunavo)
+    public/<app>/<tool>/…         the online piano (pianova), sleep sounds (lunavo) and duplicate photos (kleara)
     public/<app>/<guide>/…        how to do without a lost remote, one page per kind of TV (zapio)
     public/pianova/<keyboard>/    a piano keyboard to print; its PDF files (--pdf only)
     public/assets/applications/   icons, manifests; screenshots, share images (--images only)
@@ -26,7 +26,7 @@ English, and from one file per added language (es.json, pt.json) with the same s
 keyboard has its four languages in clavier.json. Only state what the published app does. The visible FAQ and the FAQPage structured data share the same text,
 so they cannot drift apart. Styles: public/assets/applications/applications.css (every page) and
 public/assets/outils/outils.css (online tools).
-Scripts: page.js (one-tap install, share) on every page, piano.js or sons.js on the tools.
+Scripts: page.js (one-tap install, share) on every page, piano.js, sons.js or photos.js on the tools.
 """
 from __future__ import annotations
 
@@ -407,7 +407,7 @@ def front(lg: str) -> str:
     return shell(None, lg, {x: UI[x]["home"] for x in FRONT}, t["title"], t["description"], ld, main)
 
 
-# ---------- Online tools: a piano (Pianova) and sleep sounds (Lunavo) ----------
+# ---------- Online tools: a piano (Pianova), sleep sounds (Lunavo), duplicate photos (Kleara) ----------
 
 SOLFEGE = {"fr": "Do Ré Mi Fa Sol La Si", "en": "Do Re Mi Fa Sol La Si", "es": "Do Re Mi Fa Sol La Si", "pt": "Dó Ré Mi Fá Sol Lá Si"}
 
@@ -541,6 +541,29 @@ def sleep(slug: str, lg: str, p: dict) -> tuple[str, str, dict]:
 """, t["textes"]
 
 
+def finder(slug: str, lg: str, p: dict) -> tuple[str, str, dict]:
+    """The buttons that choose photos, where the groups go, and the texts their script needs."""
+    t = TOOLS[slug][lg]
+    b = {k: esc(x) for k, x in t["boutons"].items()}
+    return f"""<div class="reglages" id="choix">
+            <button type="button" id="dossier">{b['dossier']}</button>
+            <button type="button" id="fichiers">{b['fichiers']}</button>
+            <input type="file" id="dossier-entree" webkitdirectory hidden>
+            <input type="file" id="fichiers-entree" accept="image/*" multiple hidden>
+          </div>
+          <p class="aide">{b['aide']}</p>
+          <progress id="avance" hidden></progress>
+          <p id="etat" role="status"></p>
+          <div id="resultat" hidden>
+            <div class="reglages">
+              <strong id="bilan"></strong>
+              <button type="button" id="ranger">{b['ranger']}</button>
+              <button type="button" id="copier">{b['copier']}</button>
+            </div>
+            <ol id="groupes" role="list"></ol>
+          </div>""", "", t["textes"]
+
+
 def tool_page(slug: str, lg: str, p: dict) -> str:
     app, t, u = APPS[slug], TOOLS[slug][lg], TOOL_UI[lg]
     ident = p.get("id")
@@ -555,13 +578,21 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
     ]
     if "faq" in p:
         ld.append(faq_ld(url, lg, p["faq"]))
-    player, reading, data = {"piano": piano, "sons": sleep}[TOOLS[slug]["outil"]](slug, lg, p)
+    player, reading, data = {"piano": piano, "sons": sleep, "photos": finder}[TOOLS[slug]["outil"]](slug, lg, p)
     credit = printable = ""
     if TOOLS[slug]["outil"] == "piano":
         credit, printable = CREDIT[lg], f' <a href="{keyboard_path(lg)}">{esc(KEYBOARD[lg]["nom"])} (PDF)</a>'
     crumbs = " › ".join(f'<a href="{to}">{esc(name)}</a>' for name, to in trail)
     others = "".join(f'<li><a href="{tool_path(slug, lg, x["id"])}">{esc(x["nom"])}</a></li>'
                      for x in t["pages"] if x.get("id", ident) != ident)
+    if others:
+        others = f"""
+    <section aria-labelledby="autres">
+      <div class="wrap">
+        <h2 id="autres">{esc(t['autres'])}</h2>
+        <ul class="liens" role="list">{others}</ul>
+      </div>
+    </section>"""
     faq = f"""
     <section aria-labelledby="faq">
       <div class="wrap">
@@ -589,13 +620,7 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
         </div>
       </div>
     </section>
-{reading}{faq}
-    <section aria-labelledby="autres">
-      <div class="wrap">
-        <h2 id="autres">{esc(t['autres'])}</h2>
-        <ul class="liens" role="list">{others}</ul>
-      </div>
-    </section>
+{reading}{faq}{others}
     <script type="application/json" id="textes">{json.dumps(data, ensure_ascii=False).replace('</', '<' + chr(92) + '/')}</script>"""
     return shell(slug, lg, paths, p["titre"], p["description"], ld, main, TOOLS[slug]["outil"], credit)
 

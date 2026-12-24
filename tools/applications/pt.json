@@ -303,6 +303,53 @@
           ]
         }
       ]
+    },
+    "kleara": {
+      "lien": "Encontrar suas fotos duplicadas, online",
+      "nom": "Fotos duplicadas",
+      "suite": "No celular, organize com um gesto",
+      "suite_texte": "O Kleara agrupa as fotos tiradas uma atrás da outra, as capturas de tela e os vídeos grandes. Para a esquerda, apaga; para a direita, guarda. Para Android.",
+      "partage": "Encontre suas fotos duplicadas sem enviar nada, é grátis:",
+      "boutons": {
+        "dossier": "Escolher uma pasta",
+        "fichiers": "Escolher fotos",
+        "aide": "Suas fotos ficam no seu aparelho. No computador, você também pode arrastá-las para cá.",
+        "copier": "Copiar a lista das fotos que sobram",
+        "ranger": "Mover as fotos que sobram para uma pasta separada"
+      },
+      "textes": {
+        "cherche": "Procurando fotos…",
+        "lit": "{n} fotos lidas de {total}",
+        "lues": ["{n} foto comparada.", "{n} fotos comparadas."],
+        "rien": "Nenhuma foto encontrada aqui.",
+        "illisibles": ["Não foi possível ler {n} foto: este navegador não abre o formato dela (HEIC, por exemplo).", "Não foi possível ler {n} fotos: este navegador não abre o formato delas (HEIC, por exemplo)."],
+        "trouvees": ["{n} foto que sobra", "{n} fotos que sobram"],
+        "aucune": "Nenhuma foto sobrando",
+        "copies": "A mesma foto, em várias cópias",
+        "melange": "Cópias e fotos quase iguais",
+        "proches": "Quase iguais: toque nas que você não precisa",
+        "en_trop": "Sobra",
+        "a_garder": "Guardar",
+        "copie": "A lista foi copiada. Cole onde quiser.",
+        "a_part": "Fotos que sobram",
+        "rangees": ["{n} foto movida para a pasta “Fotos que sobram”.", "{n} fotos movidas para a pasta “Fotos que sobram”."],
+        "restees": ["Não foi possível mover {n} foto. Ela continua no lugar.", "Não foi possível mover {n} fotos. Elas continuam no lugar."]
+      },
+      "pages": [
+        {
+          "adresse": "fotos-duplicadas",
+          "titre": "Encontrar fotos duplicadas online, sem enviar nada | Kleara",
+          "description": "Encontre fotos duplicadas ou quase iguais direto no navegador. Grátis e sem conta: suas fotos não saem do seu aparelho.",
+          "h1": "Encontre suas fotos duplicadas",
+          "intro": "Escolha uma pasta ou algumas fotos: a ferramenta reúne as cópias e as fotos quase iguais. Nada é enviado e nada é apagado.",
+          "faq": [
+            ["Minhas fotos são enviadas pela internet?", "Não. O próprio navegador lê e compara as fotos. Para conferir, abra esta página, desligue a internet e escolha suas fotos: a ferramenta continua funcionando."],
+            ["Ela encontra as cópias feitas pelo WhatsApp?", "Sim, se você também escolher essas cópias: dá para adicionar várias pastas, uma depois da outra. A ferramenta compara o que as fotos mostram, não o nome nem o tamanho. Por isso ela reconhece uma cópia menor ou mais comprimida."],
+            ["Qual foto devo guardar?", "Em um grupo de cópias, a ferramenta guarda o maior arquivo, quase sempre o original. Toque em uma foto para mudar a etiqueta. Quando as fotos são só quase iguais, ela deixa você escolher."],
+            ["Como apago as fotos que sobram?", "Esta página não apaga nada. No computador, com Chrome ou Edge, um botão move as fotos para uma pasta separada, que você pode apagar depois de conferir tudo. No celular Android, o app Kleara apaga com um gesto, e as fotos podem ser recuperadas por 30 dias a partir do Android 11."]
+          ]
+        }
+      ]
     }
   },
   "guides": {
