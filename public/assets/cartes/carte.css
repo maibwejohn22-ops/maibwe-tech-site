@@ -1,0 +1,96 @@
+/* Cards played on the piano (tools/cartes/build.py). Comes on top of applications.css and outils.css. */
+@font-face {
+  font-family: "Playfair Display"; font-style: italic; font-weight: 700; font-display: swap;
+  src: url("playfair-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Playfair Display"; font-style: italic; font-weight: 700; font-display: swap;
+  src: url("playfair-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* The form */
+.creer { display: grid; gap: 16px; }
+@media (min-width: 640px) { .creer { grid-template-columns: 1fr 1fr; } .creer > .large { grid-column: 1 / -1; } }
+.creer label { display: grid; gap: 6px; font-weight: 600; min-width: 0; }
+.creer input, .creer select {
+  width: 100%; min-height: 52px; padding: 0 14px; font: inherit; font-weight: 400; color: var(--text);
+  background: #171d30; border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 12px;
+}
+.creer input::placeholder { color: #8b96ae; }
+.creer .prive { margin: 0; font-size: 14px; color: var(--muted); }
+.whatsapp { background: #0b7a43; }
+
+/* Send buttons: below the form and below the card */
+.envoi { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; width: 100%; max-width: 620px; }
+.envoi > * { flex: 1 1 210px; }
+.envoi button.autre, .carte .autre {
+  font: inherit; font-size: 16px; font-weight: 600; min-height: 52px; padding: 0 18px; color: var(--text); cursor: pointer;
+  background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.24); border-radius: 14px;
+}
+.carte button.btn, .creer button.btn { min-height: 52px; padding: 0 24px; font: inherit; font-weight: 700; color: #fff; background: var(--accent); border: 0; border-radius: 14px; cursor: pointer; }
+.carte button:focus-visible, .creer button:focus-visible, .creer input:focus-visible, .creer select:focus-visible { outline: 3px solid var(--accent-ink); outline-offset: 2px; }
+
+/* The card: it covers the page */
+.carte { display: none; }
+.carte-ouverte body { overflow: hidden; }
+.carte-ouverte body > :not(.carte) { visibility: hidden; }
+.carte-ouverte .carte {
+  position: fixed; inset: 0; z-index: 10; display: grid; grid-template-rows: 1fr auto; gap: 18px;
+  overflow-y: auto; overscroll-behavior: contain; padding: 56px 14px max(18px, env(safe-area-inset-bottom)); text-align: center;
+}
+.nouvel-an .carte {
+  background:
+    radial-gradient(1.5px 1.5px at 12% 18%, #fff, transparent), radial-gradient(1px 1px at 27% 9%, #fff, transparent),
+    radial-gradient(1.5px 1.5px at 44% 24%, #ffe9c4, transparent), radial-gradient(1px 1px at 63% 12%, #fff, transparent),
+    radial-gradient(1.5px 1.5px at 81% 21%, #cfe4ff, transparent), radial-gradient(1px 1px at 91% 38%, #fff, transparent),
+    radial-gradient(1px 1px at 7% 43%, #fff, transparent), radial-gradient(1px 1px at 72% 47%, #fff, transparent),
+    radial-gradient(130% 75% at 50% 112%, #7b2457 0%, #2a1550 46%, #0a0a20 100%) #0a0a20;
+}
+.anniversaire .carte { background: radial-gradient(120% 80% at 50% 110%, #f0716b 0%, #a22d6b 42%, #35185f 100%) #35185f; }
+#ciel { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.scene, .bas { position: relative; min-width: 0; }
+.fermer {
+  position: absolute; z-index: 1; top: 10px; right: 10px; width: 44px; height: 44px; padding: 0; font-size: 28px; line-height: 1;
+  color: #fff; background: rgba(0, 0, 0, 0.28); border: 0; border-radius: 50%; cursor: pointer;
+}
+.scene { display: grid; place-items: center; }
+.scene p { margin: 0; }
+.couverture, .voeu { grid-area: 1 / 1; max-width: 100%; }
+
+/* Closed */
+.couverture { display: grid; justify-items: center; gap: 14px; }
+.couverture .pour { font-size: 20px; color: #ffe9d2; }
+.carte .couverture button.btn { min-height: 60px; padding: 0 30px; font-size: 19px; margin-top: 14px; }
+.couverture small { font-size: 15px; color: #e8dcef; }
+.grand { display: block; font: italic 700 clamp(40px, 13vw, 88px)/1.12 "Playfair Display", Georgia, serif; overflow-wrap: anywhere; color: #ffe3a6; }
+.voeu { visibility: hidden; }
+.carte:not([data-etat="fermee"]) .voeu { visibility: visible; }
+.carte:not([data-etat="fermee"]) .couverture { display: none; }
+
+/* Open: each line comes with the music */
+.voeu > * { opacity: 0; transform: translateY(12px); transition: opacity 0.9s, transform 0.9s; }
+.voeu > .vue { opacity: 1; transform: none; }
+.formule { display: block; font: italic 700 clamp(28px, 8vw, 54px)/1.15 "Playfair Display", Georgia, serif; color: #fff; }
+.voeu .souhait { margin: 16px auto 0; max-width: 24em; font-size: clamp(18px, 4.8vw, 23px); line-height: 1.45; color: #fbeef6; }
+.voeu .signature { margin-top: 12px; font: italic 700 clamp(22px, 6vw, 32px)/1.2 "Playfair Display", Georgia, serif; color: #ffe3a6; }
+@media (prefers-reduced-motion: reduce) { .voeu > * { transform: none; transition: opacity 0.4s; } }
+
+/* Keyboard */
+.bas { display: grid; gap: 14px; justify-items: center; }
+.consigne { margin: 0; min-height: 1.5em; font-size: 18px; font-weight: 700; color: #fff; }
+.carte #clavier { width: 100%; max-width: 620px; height: clamp(120px, 23svh, 210px); }
+.carte #clavier button { cursor: pointer; border-radius: 0 0 8px 8px; }
+.carte:not([data-etat="jeu"]) #clavier { pointer-events: none; }
+.carte[data-etat="fermee"] #clavier { opacity: 0.55; }
+#clavier .blanche.jouee { background: linear-gradient(#ffd27a, #fff1cf 70%); box-shadow: 0 0 22px #ffcf70; }
+
+/* Afterwards */
+.apres, .bas > .envoi { display: none; }
+.carte[data-vue="essai"] .bas > .envoi { display: flex; }
+.carte[data-vue="recue"][data-etat="jeu"] .apres { display: grid; gap: 14px; justify-items: center; width: 100%; max-width: 620px; animation: arrive 0.6s; }
+@keyframes arrive { from { opacity: 0; } }
+.apres .suite { margin: 4px 0 0; width: 100%; text-align: left; background: rgba(0, 0, 0, 0.32); }
+.apres .suite p { color: #eadff0; font-size: 16px; line-height: 1.45; }
+.apres > a { color: #ffe3a6; }
