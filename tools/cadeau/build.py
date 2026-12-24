@@ -107,7 +107,7 @@ def card(app: str, lg: str) -> str:
             <img src="/assets/applications/{app}-icon.webp" width="72" height="72" alt="">
             <p class="nom"><strong>{APPS[app]['name']} Pro</strong><span class="offert avant">{esc(DATA[lg]['offert'])}</span><br>{esc(kind)}</p>
             <p class="contenu">{esc(gift)}</p>
-            <a class="btn" href="{esc(store(app))}" rel="noopener">{PLAY_SVG}<span><small>{UI[lg]['get']}</small>Google Play</span><span class="sr-only">{APPS[app]['name']}</span></a>
+            <a class="btn" href="{esc(store(app))}" rel="noopener">{PLAY_SVG}<span><small>{UI[lg]['get']}</small>Google Play</span> <span class="sr-only">{APPS[app]['name']}</span></a>
           </li>"""
 
 
