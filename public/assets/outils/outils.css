@@ -1,0 +1,80 @@
+/* Online tools of the Android apps: the piano and the sleep sounds
+   (tools/applications/build.py). Comes on top of applications.css. */
+[hidden] { display: none !important; }
+.outil { padding: 24px 0 40px; }
+.fil { font-size: 14px; color: var(--muted); margin: 0 0 14px; }
+.fil a { display: inline-block; padding: 6px 0; }
+.outil h1 { font-size: clamp(30px, 5vw, 46px); margin: 0 0 12px; }
+.outil .lead { margin: 0 0 24px; max-width: 40em; }
+
+/* The tool */
+.jeu { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; }
+.reglages { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 0 0 14px; }
+.reglages label { font-size: 14px; color: var(--muted); display: inline-flex; align-items: center; gap: 8px; min-width: 0; }
+.reglages select { max-width: 220px; min-width: 0; }
+.jeu button, .jeu select, .partage button {
+  font: inherit; font-size: 16px; font-weight: 600; color: var(--text); min-height: 44px; padding: 0 14px;
+  background: #171d30; border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 12px; cursor: pointer;
+}
+.jeu button:hover:enabled, .partage button:hover { background: #222a43; }
+.jeu button:disabled { opacity: 0.4; cursor: default; }
+.jeu button:focus-visible, .jeu select:focus-visible, .jeu input:focus-visible, .partage button:focus-visible { outline: 3px solid var(--accent-ink); outline-offset: 2px; }
+.partage { margin: 14px 0 0; }
+
+/* Piano */
+.octaves { display: inline-flex; gap: 8px; margin-left: auto; }
+#avance { flex: 1; min-width: 90px; height: 10px; accent-color: var(--accent); }
+#clavier {
+  position: relative; display: flex; height: clamp(190px, 30vw, 270px);
+  touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none;
+}
+#clavier button { font-size: 13px; min-height: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+#clavier .blanche {
+  flex: 1 1 0; min-width: 0; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 10px;
+  color: #3c4358; background: linear-gradient(#e9ebf2, #fff 30%); border: 1px solid #8b91a3; border-radius: 0 0 8px 8px;
+}
+#clavier .noire {
+  position: absolute; z-index: 1; top: 0; left: calc(100% / var(--n) * var(--i)); width: calc(100% / var(--n) * 0.6); height: 61%;
+  transform: translateX(-50%); background: linear-gradient(#3a3f4f, #0c0e15 85%); border: 1px solid #000; border-radius: 0 0 6px 6px;
+}
+#clavier .suivante { background: var(--accent); color: #fff; animation: appel 1.1s ease-in-out infinite; }
+#clavier .appui { filter: brightness(0.78); }
+#clavier .noire.appui { filter: brightness(1.9); }
+@keyframes appel { 50% { filter: brightness(1.35); } }
+@media (prefers-reduced-motion: reduce) { #clavier .suivante { animation: none; } }
+.bravo { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 14px 0 0; }
+.bravo strong { font-size: 18px; }
+
+/* Sleep sounds */
+.sons ul { list-style: none; margin: 0 0 16px; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+@media (min-width: 720px) { .sons ul { grid-template-columns: repeat(4, 1fr); } }
+.sons li { min-width: 0; }
+.jeu .son {
+  width: 100%; min-height: 112px; padding: 12px 8px; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 6px; text-align: center; line-height: 1.2; font-size: 16px; font-weight: 600; border-radius: 16px;
+}
+.son svg { width: 32px; height: 32px; flex: none; }
+.jeu .son[aria-pressed="true"] { background: var(--accent); border-color: var(--accent-ink); color: #fff; }
+a.son { color: var(--muted); text-decoration: none; border: 1px dashed rgba(255, 255, 255, 0.28); }
+a.son:hover { background: var(--card-hi); }
+a.son small { font-size: 13px; font-weight: 400; color: var(--accent-ink); text-decoration: underline; }
+.sons input { width: 100%; height: 36px; margin: 4px 0 0; accent-color: var(--accent); }
+.sons .reglages { margin: 0; }
+#etat { font-size: 15px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+/* What comes after the tool */
+.suite {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 16px 20px; margin: 24px 0 0; padding: 20px;
+  background: var(--card-hi); border: 1px solid var(--line); border-radius: var(--radius);
+}
+.suite img { border-radius: 15px; }
+.suite p { flex: 1 1 260px; margin: 0; color: var(--muted); }
+.suite strong { display: block; color: var(--text); font-size: 19px; line-height: 1.3; }
+.partition { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 14px; }
+.partition span { display: block; color: var(--muted); font-size: 16px; }
+.partition b { font-size: clamp(18px, 2.6vw, 22px); letter-spacing: 0.01em; word-spacing: 0.15em; }
+.texte p { max-width: 42em; color: #d3daea; }
+.liens { list-style: none; margin: 16px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 12px; }
+.liens a { display: inline-block; padding: 11px 18px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); text-decoration: none; font-weight: 600; }
+.liens a:hover { background: var(--card-hi); }
+.outil ~ section { padding: 36px 0; }
