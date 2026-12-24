@@ -8,6 +8,7 @@ Scrollcast is a teleprompter app for iPhone. It shows your script right below th
 
 - [Scrollcast product page (English)](https://scrollcast.johnmaibwe.com/): features, price, FAQ
 - [Scrollcast, page en français](https://scrollcast.johnmaibwe.com/fr/)
+- [Free online teleprompter](https://scrollcast.johnmaibwe.com/online-teleprompter/): paste a script and read it full screen in any browser; speed, text size, mirror mode, keyboard control, no account. Also in [French](https://scrollcast.johnmaibwe.com/fr/prompteur-en-ligne/), [Spanish](https://scrollcast.johnmaibwe.com/es/teleprompter-online/) and [Portuguese](https://scrollcast.johnmaibwe.com/pt/teleprompter-online/)
 - [Scrollcast on the App Store](https://apps.apple.com/app/scrollcast-teleprompter/id6762070943)
 - [Support](https://johnmaibwe.com/promptcam/support.html): subscription, trial, restore, camera permissions (French, then English)
 - [Privacy policy](https://johnmaibwe.com/promptcam/confidentialite.html): no data collected; scripts and videos stay on the iPhone

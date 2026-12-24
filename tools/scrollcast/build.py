@@ -1,12 +1,16 @@
 #!/usr/bin/env python3
-"""Build the Scrollcast product pages (French and English).
+"""Build the Scrollcast product pages (French and English) and its online teleprompter (four languages).
 
     python3 tools/scrollcast/build.py
 
 Outputs (never edit them by hand, they are overwritten):
     public-scrollcast/index.html      https://scrollcast.johnmaibwe.com/      (en)
     public-scrollcast/fr/index.html   https://scrollcast.johnmaibwe.com/fr/   (fr-CA)
+    public-scrollcast/<tool_path>     the online teleprompter: /online-teleprompter/, /fr/prompteur-en-ligne/…
     public-scrollcast/sitemap.xml, robots.txt
+
+The texts of the teleprompter are in prompteur.json, its script and styles in
+public-scrollcast/assets/prompter.js and prompter.css.
 
 public-scrollcast/ is the web root of the subdomain (see deploy/nginx.conf). The company site,
 the support page and the privacy policy stay on johnmaibwe.com.
@@ -29,12 +33,13 @@ COMPANY = "https://johnmaibwe.com"
 APP_STORE = "https://apps.apple.com/app/scrollcast-teleprompter/id6762070943"
 APP_ID = "6762070943"
 BING_VERIFY = "911430DCED0921DA3C10176C6AD2E66E"  # Bing Webmaster Tools: keep it, or the site is unverified
-UPDATED_ISO = "2026-12-21"
+UPDATED_ISO = "2026-12-24"
 VERSION = "2.0.3"
 LANGUAGES = ["en", "fr", "es", "pt", "ar", "hi", "bn", "ur", "ru", "zh-Hans"]
 PRICES = [("4.99", "P1W"), ("7.99", "P1M"), ("39.99", "P1Y")]  # USD, App Store (U.S.)
 ASSETS = "/assets"
 SHOTS = ["01-prompter", "02-scripts", "03-editor", "04-settings"]
+PROMPTER = json.loads((Path(__file__).resolve().parent / "prompteur.json").read_text(encoding="utf-8"))
 
 APPLE_SVG = ('<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 '
              '1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54'
@@ -175,7 +180,7 @@ T = {
         "made": "Scrollcast is made in Québec, Canada, by",
         "support": "Support", "privacy": "Privacy policy", "contact": "Contact",
         "support_href": COMPANY + "/promptcam/support.html#english", "privacy_href": COMPANY + "/promptcam/confidentialite.html",
-        "updated": "Page updated on December 21, 2026 · App version 2.0.3.",
+        "updated": "Page updated on December 24, 2026 · App version 2.0.3.",
         "trademark": "Apple, iPhone, Apple Intelligence and App Store are trademarks of Apple Inc.",
         "breadcrumb_home": "Home",
         "category": "Teleprompter",
@@ -315,7 +320,7 @@ T = {
         "made": "Scrollcast est conçue au Québec par",
         "support": "Assistance", "privacy": "Confidentialité", "contact": "Contact",
         "support_href": COMPANY + "/promptcam/support.html", "privacy_href": COMPANY + "/promptcam/confidentialite.html",
-        "updated": "Page mise à jour le 21 décembre 2026 · Version de l’app : 2.0.3.",
+        "updated": "Page mise à jour le 24 décembre 2026 · Version de l’app : 2.0.3.",
         "trademark": "Apple, iPhone, Apple Intelligence et App Store sont des marques d’Apple Inc.",
         "breadcrumb_home": "Accueil",
         "category": "Téléprompteur",
@@ -373,11 +378,53 @@ def store_button(t: dict) -> str:
             f'<span><small>{e(t["btn_small"])}</small>{e(t["btn_big"])}</span></a>')
 
 
+def alternates(paths: dict) -> dict:
+    """The address of the page for each language, and for visitors of any other one. Languages alone:
+    announced as « fr-CA », a French page is not the one Google shows in France or in Kinshasa."""
+    return {**{code: SITE + path for code, path in paths.items()}, "x-default": SITE + paths["en"]}
+
+
+def head(t: dict, path: str, paths: dict, ld: str, extra: str = "") -> str:
+    """The <head> of every page. t: title, description, og_title, og_image, og_locale."""
+    url = SITE + path
+    links = "\n".join(f'  <link rel="alternate" hreflang="{code}" href="{to}">' for code, to in alternates(paths).items())
+    other = f'\n  <meta property="og:locale:alternate" content="{t["og_alt"]}">' if "og_alt" in t else ""
+    og_title = t.get("og_title", t["title"])
+    return f"""<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{e(t['title'])}</title>
+  <meta name="description" content="{e(t['description'])}">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#05070d">
+  <meta name="msvalidate.01" content="{BING_VERIFY}">
+  <meta name="apple-itunes-app" content="app-id={APP_ID}">
+  <link rel="canonical" href="{url}">
+{links}
+  <link rel="icon" href="/favicon.png" type="image/png" sizes="96x96">
+  <link rel="apple-touch-icon" href="{ASSETS}/icon-512.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Scrollcast">
+  <meta property="og:locale" content="{t['og_locale']}">{other}
+  <meta property="og:title" content="{e(og_title)}">
+  <meta property="og:description" content="{e(t['description'])}">
+  <meta property="og:url" content="{url}">
+  <meta property="og:image" content="{SITE}{ASSETS}/{t['og_image']}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{e(og_title)}">
+  <meta name="twitter:description" content="{e(t['description'])}">
+  <meta name="twitter:image" content="{SITE}{ASSETS}/{t['og_image']}">
+  <link rel="stylesheet" href="{ASSETS}/scrollcast.css">{extra}
+  <script type="application/ld+json">
+{ld}
+  </script>
+</head>"""
+
+
 def page(code: str) -> str:
     t = T[code]
-    url = SITE + t["path"]
-    other = SITE + t["other_path"]
-    en_url, fr_url = SITE + T["en"]["path"], SITE + T["fr"]["path"]
     steps = "\n".join(f'          <li class="card"><h3>{e(h)}</h3><p>{e(p)}</p></li>' for h, p in t["steps"])
     feats = []
     for h, tag, items in t["features"]:
@@ -400,40 +447,7 @@ def page(code: str) -> str:
     facts = "".join(f"<li>{e(f)}</li>" for f in t["facts"])
     return f"""<!doctype html>
 <html lang="{t['lang']}">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{e(t['title'])}</title>
-  <meta name="description" content="{e(t['description'])}">
-  <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="theme-color" content="#05070d">
-  <meta name="msvalidate.01" content="{BING_VERIFY}">
-  <meta name="apple-itunes-app" content="app-id={APP_ID}">
-  <link rel="canonical" href="{url}">
-  <link rel="alternate" hreflang="en" href="{en_url}">
-  <link rel="alternate" hreflang="fr-CA" href="{fr_url}">
-  <link rel="alternate" hreflang="x-default" href="{en_url}">
-  <link rel="icon" href="/favicon.png" type="image/png" sizes="96x96">
-  <link rel="apple-touch-icon" href="{ASSETS}/icon-512.png">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Scrollcast">
-  <meta property="og:locale" content="{t['og_locale']}">
-  <meta property="og:locale:alternate" content="{t['og_alt']}">
-  <meta property="og:title" content="{e(t['og_title'])}">
-  <meta property="og:description" content="{e(t['description'])}">
-  <meta property="og:url" content="{url}">
-  <meta property="og:image" content="{SITE}{ASSETS}/{t['og_image']}">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{e(t['og_title'])}">
-  <meta name="twitter:description" content="{e(t['description'])}">
-  <meta name="twitter:image" content="{SITE}{ASSETS}/{t['og_image']}">
-  <link rel="stylesheet" href="{ASSETS}/scrollcast.css">
-  <script type="application/ld+json">
-{jsonld(t)}
-  </script>
-</head>
+{head(t, t['path'], {c: T[c]['path'] for c in T}, jsonld(t))}
 <body>
   <a class="sr-only" href="#main">{e(t['skip'])}</a>
   <header class="top">
@@ -460,6 +474,7 @@ def page(code: str) -> str:
           <h1 id="h1">{e(t['h1'])}</h1>
           <p class="lead">{e(t['lead'])}</p>
           {store_button(t)}
+          <p class="trial"><a href="{PROMPTER[code]['tool_path']}">{e(PROMPTER[code]['link'])}</a></p>
           <ul class="facts" role="list">{facts}</ul>
         </div>
         <figure class="hero-shot"><img src="{ASSETS}/01-prompter.webp" width="600" height="1304" alt="{e(t['hero_alt'])}" fetchpriority="high"></figure>
@@ -554,6 +569,150 @@ def page(code: str) -> str:
 """
 
 
+# ---------- Online teleprompter ----------
+
+ICONS = {  # 24 × 24, drawn with lines
+    "play": '<path d="M8 5v14l11-7z" fill="currentColor"/>',
+    "pause": '<path d="M8 5v14M16 5v14" stroke-width="4"/>',
+    "flip": '<path d="M12 3v18M9 7 4 17h5zM15 7l5 10h-5z"/>',
+    "restart": '<path d="M4 11a8 8 0 1 1 2.3 6.7M4 5v6h6"/>',
+    "close": '<path d="M6 6l12 12M18 6 6 18"/>',
+}
+
+
+def icon(name: str, css: str = "icon") -> str:
+    return (f'<svg class="{css}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
+            f'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ICONS[name]}</svg>')
+
+
+def prompter(code: str) -> str:
+    """The page of the online teleprompter. Shared texts (footer, store button) come from T when it speaks the language."""
+    t = {**T.get(code, {}), **PROMPTER[code]}
+    t.pop("og_title", None), t.pop("og_alt", None)
+    u, paths = t["ui"], {c: PROMPTER[c]["tool_path"] for c in PROMPTER}
+    url = SITE + t["tool_path"]
+    ld = json.dumps({"@context": "https://schema.org", "@graph": [
+        {"@type": "WebApplication", "@id": url + "#tool", "name": t["h1"], "url": url, "description": t["description"],
+         "applicationCategory": "MultimediaApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript",
+         "isAccessibleForFree": True, "inLanguage": t["lang"],
+         "publisher": {"@type": "Organization", "@id": COMPANY + "/#organization", "name": "Applications John Maibwe", "url": COMPANY + "/"}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Scrollcast", "item": SITE + t["path"]},
+            {"@type": "ListItem", "position": 2, "name": t["h1"], "item": url}]},
+        {"@type": "FAQPage", "@id": url + "#faq", "inLanguage": t["lang"], "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in t["faq"]]},
+    ]}, ensure_ascii=False, indent=1).replace("</", "<\\/")
+    nav = "".join(f'<a href="{to}" hreflang="{c}" lang="{c}">{c.upper()}</a>' for c, to in paths.items() if c != code)
+    steps = "".join(f'\n          <li class="card"><h3>{e(h)}</h3><p>{e(p)}</p></li>' for h, p in t["steps"])
+    faq = "".join(f"\n          <details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in t["faq"])
+
+    def slider(name: str, low: int, high: int, by: int) -> str:
+        return (f'<label>{e(u[name])} <b id="{name}-now"></b>'
+                f'<input type="range" id="{name}" min="{low}" max="{high}" step="{by}"></label>')
+
+    def button(ident: str, content: str) -> str:
+        return f'<button type="button" id="{ident}" aria-label="{e(u[ident])}">{content}</button>'
+
+    files = (f'\n  <link rel="stylesheet" href="{ASSETS}/prompter.css">'
+             f'\n  <script src="{ASSETS}/prompter.js" defer></script>')
+    said = json.dumps({k: u[k] for k in ("count", "unit", "left", "play", "pause")}, ensure_ascii=False).replace("</", "<\\/")
+    return f"""<!doctype html>
+<html lang="{t['lang']}">
+{head(t, t['tool_path'], paths, ld, files)}
+<body>
+  <a class="sr-only" href="#main">{e(t['skip'])}</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="{t['home']}" aria-label="{e(t['brand_label'])}">
+        <img src="/assets/ajm-icon.svg" alt="" width="34" height="34">
+        <span><small>APPLICATIONS</small><b>JOHN MAIBWE</b></span>
+      </a>
+      <nav aria-label="Scrollcast">{nav}</nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="tool" aria-labelledby="h1">
+      <div class="wrap">
+        <p class="trail"><a href="{t['path']}">Scrollcast</a></p>
+        <h1 id="h1">{e(t['h1'])}</h1>
+        <p class="lead">{e(t['lead'])}</p>
+        <div class="panel">
+          <label class="sr-only" for="script">{e(u['text'])}</label>
+          <textarea id="script" dir="auto" autocomplete="off" spellcheck="false">{e(t['sample'])}</textarea>
+          <p id="count" role="status"></p>
+          <div class="sliders">
+            {slider("speed", 60, 260, 10)}
+            {slider("size", 4, 18, 1)}
+            {slider("width", 40, 100, 5)}
+          </div>
+          <div class="checks">
+            <label><input type="checkbox" id="mirror"> {e(u['mirror'])}</label>
+            <label><input type="checkbox" id="countdown"> {e(u['countdown'])}</label>
+          </div>
+          <button type="button" class="btn" id="start">{e(u['start'])}</button>
+          <p class="keys">{e(u['keys'])}</p>
+        </div>
+        <div class="next">
+          <img src="{ASSETS}/icon-512.webp" width="64" height="64" alt="">
+          <p><strong>{e(t['next'])}</strong>{e(t['next_text'])}</p>
+          {store_button(t)}
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how">
+      <div class="wrap">
+        <h2 id="how">{e(t['how_h2'])}</h2>
+        <ol class="steps">{steps}
+        </ol>
+      </div>
+    </section>
+
+    <section aria-labelledby="faq">
+      <div class="wrap">
+        <div class="faq">
+          <h2 id="faq">{e(t['faq_h2'])}</h2>{faq}
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="stage" tabindex="-1" aria-label="{e(u['stage'])}">
+    <div id="pane"><div id="scroll" dir="auto"></div></div>
+    <p id="count3" hidden></p>
+    <div id="bar">
+      {button("play", icon("play", "to-play") + icon("pause", "to-pause"))}
+      {button("slower", "−")}
+      <span id="speed-stage"></span>
+      {button("faster", "+")}
+      {button("smaller", "A−")}
+      {button("larger", "A+")}
+      {button("flip", icon("flip"))}
+      {button("restart", icon("restart"))}
+      {button("close", icon("close"))}
+      <p id="left"></p>
+    </div>
+    <progress id="progress" max="1" value="0" aria-hidden="true"></progress>
+  </dialog>
+  <script type="application/json" id="ui">{said}</script>
+
+  <footer>
+    <div class="wrap">
+      <p>{e(t['made'])} <a href="{t['home']}">Applications John Maibwe (AJM)</a>.</p>
+      <nav aria-label="{e(t['contact'])}">
+        <a href="{t['support_href']}">{e(t['support'])}</a>
+        <a href="{t['privacy_href']}">{e(t['privacy'])}</a>
+        <a href="mailto:john@johnmaibwe.com">{e(t['contact'])}</a>
+      </nav>
+      <p>{e(t['trademark'])}</p>
+    </div>
+  </footer>
+</body>
+</html>
+"""
+
+
 def main() -> None:
     for code, out in (("en", PUBLIC / "index.html"), ("fr", PUBLIC / "fr" / "index.html")):
         text = page(code)
@@ -565,10 +724,15 @@ def main() -> None:
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(text, encoding="utf-8")
         print(f"{out.relative_to(REPO)}  {len(text.encode()) // 1024} KB")
-    en, fr = SITE + T["en"]["path"], SITE + T["fr"]["path"]
-    alternates = "".join(f'    <xhtml:link rel="alternate" hreflang="{lang}" href="{href}"/>\n'
-                         for lang, href in (("en", en), ("fr-CA", fr), ("x-default", en)))
-    urls = "".join(f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{UPDATED_ISO}</lastmod>\n{alternates}  </url>\n" for u in (en, fr))
+    for code in PROMPTER:
+        out = PUBLIC / PROMPTER[code]["tool_path"].strip("/") / "index.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(prompter(code), encoding="utf-8")
+        print(f"{out.relative_to(REPO)}")
+    urls = ""
+    for paths in ({c: T[c]["path"] for c in T}, {c: PROMPTER[c]["tool_path"] for c in PROMPTER}):
+        links = "".join(f'    <xhtml:link rel="alternate" hreflang="{code}" href="{to}"/>\n' for code, to in alternates(paths).items())
+        urls += "".join(f"  <url>\n    <loc>{SITE + to}</loc>\n    <lastmod>{UPDATED_ISO}</lastmod>\n{links}  </url>\n" for to in paths.values())
     (PUBLIC / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
         f'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n{urls}</urlset>\n', encoding="utf-8")

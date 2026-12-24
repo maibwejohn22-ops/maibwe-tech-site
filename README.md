@@ -74,7 +74,8 @@ docker build -t ajm-site . && docker run --rm -p 8080:8080 ajm-site
 - **Déploiement** : `git push` sur `main` → l'application GitHub de Coolify reçoit le webhook et
   reconstruit l'image sur le VPS. **Aucune GitHub Action, aucune minute GitHub consommée.**
 - **Scrollcast** : `scrollcast.johnmaibwe.com`, même conteneur ; sa racine est `public-scrollcast/`
-  (pages générées par `tools/scrollcast/build.py`). Les anciennes adresses `/scrollcast/` et
+  (pages générées par `tools/scrollcast/build.py`, dont le prompteur en ligne gratuit en 4 langues ;
+  ses textes sont dans `tools/scrollcast/prompteur.json`). Les anciennes adresses `/scrollcast/` et
   `/en/scrollcast/` y redirigent en 301.
 - **Domaine** : `johnmaibwe.com` (canonique) ; `www.johnmaibwe.com` redirige vers lui.
   DNS chez Hostinger : seuls les enregistrements du site (A `@`) pointent vers le VPS ;
