@@ -40,6 +40,7 @@
      jusqu'au 10 janvier 2027 au soir, à l'heure de l'appareil. À retirer ensuite. */
   const app = location.pathname.match(/\/(pianova|lunavo|zapio|kleara)\//)?.[1];
   if (app && new Date() < new Date(2027, 0, 11)) {
+    document.querySelectorAll('.cadeau').forEach((phrase) => { phrase.hidden = false; }); // Cartes au piano.
     const [page, texte] = {
       en: ['/en/gift/', 'New Year gift: {app} Pro is free until January 10'],
       es: ['/es/regalo/', 'Regalo de Año Nuevo: {app} Pro gratis hasta el 10 de enero'],

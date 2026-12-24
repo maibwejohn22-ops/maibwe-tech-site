@@ -193,6 +193,95 @@
    }
   }
  },
+ "voeux": [
+  {
+   "carte": "nouvel-an", "interface": "fr", "langue": "ln", "nom_langue": "lingala", "campagne": "carte-bonana",
+   "adresse": "carte-bonana",
+   "nom": "Carte « Bonana » au piano",
+   "titre": "Carte « Bonana » au piano : bonne année en lingala | Pianova",
+   "description": "Écrivez un prénom et souhaitez « Bonana » par WhatsApp. La carte s’ouvre en musique, au piano, avec un feu d’artifice. Gratuit, sans compte et sans publicité.",
+   "h1": "Carte « Bonana » au piano : bonne année en lingala",
+   "intro": "Écrivez un prénom, puis envoyez le lien. La carte dit « Bonana » en musique, avec un feu d’artifice qui suit les notes.",
+   "apercu": "Bonana ! Une carte au piano 🎹",
+   "image": "Bonana !",
+   "formule": "Bonana {annee} !",
+   "formule_nom": ["Bonana {annee},", "{nom} !"],
+   "messages": [
+    "Nzambe apambola yo na mbula oyo ya sika.",
+    "Nzambe apambola libota na bino na mbula oyo ya sika.",
+    "Esengo, kimia mpe nzoto kolongono na mbula oyo ya sika."
+   ],
+   "partage": "Bonana ! Une carte au piano 🎹 À ouvrir avec le son :",
+   "partage_nom": "Bonana {nom} ! Une carte au piano 🎹 À ouvrir avec le son :",
+   "question": ["Que veut dire « Bonana » ?", "« Bonne année », en lingala, la langue que l’on entend partout à Kinshasa."]
+  },
+  {
+   "carte": "nouvel-an", "interface": "fr", "langue": "sw", "nom_langue": "swahili", "campagne": "carte-mwaka-mpya",
+   "adresse": "carte-heri-ya-mwaka-mpya",
+   "nom": "Carte « Heri ya Mwaka Mpya » au piano",
+   "titre": "Carte « Heri ya Mwaka Mpya » au piano : bonne année en swahili | Pianova",
+   "description": "Écrivez un prénom et souhaitez « Heri ya Mwaka Mpya » par WhatsApp. La carte s’ouvre en musique, au piano, avec un feu d’artifice. Gratuit, sans compte et sans publicité.",
+   "h1": "Carte « Heri ya Mwaka Mpya » au piano : bonne année en swahili",
+   "intro": "Écrivez un prénom, puis envoyez le lien. La carte dit « Heri ya Mwaka Mpya » en musique, avec un feu d’artifice qui suit les notes.",
+   "apercu": "Heri ya Mwaka Mpya ! Une carte au piano 🎹",
+   "image": "Heri ya Mwaka Mpya !",
+   "formule": "Heri ya Mwaka Mpya {annee} !",
+   "formule_nom": ["Heri ya Mwaka Mpya {annee},", "{nom} !"],
+   "messages": [
+    "Mungu akubariki katika mwaka huu mpya.",
+    "Mungu aibariki familia yako katika mwaka huu mpya.",
+    "Nakutakia afya njema, amani na furaha.",
+    "Nakukumbuka, ingawa tuko mbali."
+   ],
+   "partage": "Heri ya Mwaka Mpya ! Une carte au piano 🎹 À ouvrir avec le son :",
+   "partage_nom": "Heri ya Mwaka Mpya {nom} ! Une carte au piano 🎹 À ouvrir avec le son :",
+   "question": ["Que veut dire « Heri ya Mwaka Mpya » ?", "« Bonne année », en swahili. On le dit dans l’est de la RDC, en Tanzanie et au Kenya."]
+  },
+  {
+   "carte": "nouvel-an", "interface": "fr", "langue": "ht", "nom_langue": "créole haïtien", "campagne": "carte-bon-ane",
+   "adresse": "carte-bon-ane",
+   "nom": "Carte « Bòn ane » au piano",
+   "titre": "Carte « Bòn ane » au piano : bonne année en créole haïtien | Pianova",
+   "description": "Écrivez un prénom et souhaitez « Bòn ane » par WhatsApp. La carte s’ouvre en musique, au piano, avec un feu d’artifice. Gratuit, sans compte et sans publicité.",
+   "h1": "Carte « Bòn ane » au piano : bonne année en créole haïtien",
+   "intro": "Écrivez un prénom, puis envoyez le lien. La carte dit « Bòn ane » en musique, avec un feu d’artifice qui suit les notes.",
+   "apercu": "Bòn ane ! Une carte au piano 🎹",
+   "image": "Bòn ane !",
+   "formule": "Bòn ane {annee} !",
+   "formule_nom": ["Bòn ane {annee},", "{nom} !"],
+   "messages": [
+    "Se pou Bondye beni w pandan tout ane sa a.",
+    "Se pou Bondye beni fanmi w pandan tout ane sa a.",
+    "Mwen swete w sante, lajwa ak lapè.",
+    "M ap panse avè w, menm si nou lwen."
+   ],
+   "partage": "Bòn ane ! Une carte au piano 🎹 À ouvrir avec le son :",
+   "partage_nom": "Bòn ane {nom} ! Une carte au piano 🎹 À ouvrir avec le son :",
+   "question": ["Que veut dire « Bòn ane » ?", "« Bonne année », en créole haïtien."]
+  },
+  {
+   "carte": "nouvel-an", "interface": "en", "langue": "sw", "nom_langue": "Swahili", "campagne": "carte-mwaka-mpya",
+   "adresse": "heri-ya-mwaka-mpya",
+   "nom": "“Heri ya Mwaka Mpya” piano card",
+   "titre": "“Heri ya Mwaka Mpya” card: Happy New Year in Swahili | Pianova",
+   "description": "Type a name and wish “Heri ya Mwaka Mpya” on WhatsApp. The card opens with piano music and fireworks. Free, with no account and no ads.",
+   "h1": "“Heri ya Mwaka Mpya” piano card: Happy New Year in Swahili",
+   "intro": "Type a name, then send the link. The card says “Heri ya Mwaka Mpya” with music, and the fireworks follow the notes.",
+   "apercu": "Heri ya Mwaka Mpya! A piano card 🎹",
+   "image": "Heri ya Mwaka Mpya!",
+   "formule": "Heri ya Mwaka Mpya {annee}!",
+   "formule_nom": ["Heri ya Mwaka Mpya {annee},", "{nom}!"],
+   "messages": [
+    "Mungu akubariki katika mwaka huu mpya.",
+    "Mungu aibariki familia yako katika mwaka huu mpya.",
+    "Nakutakia afya njema, amani na furaha.",
+    "Nakukumbuka, ingawa tuko mbali."
+   ],
+   "partage": "Heri ya Mwaka Mpya! A piano card 🎹 Best with the sound on:",
+   "partage_nom": "Heri ya Mwaka Mpya {nom}! A piano card 🎹 Best with the sound on:",
+   "question": ["What does “Heri ya Mwaka Mpya” mean?", "“Happy New Year”, in Swahili. People say it in Kenya, Tanzania and the east of the DR Congo."]
+  }
+ ],
  "textes": {
   "fr": {
    "pour": "Pour qui ?",
@@ -219,10 +308,12 @@
    "fermer": "Fermer la carte",
    "suite": "Envie de continuer ?",
    "suite_texte": "Pianova allume les touches une par une, comme ici. Le piano à queue et 5 morceaux sont gratuits, sans publicité et sans Internet.",
+   "cadeau": "Jusqu’au 10 janvier, Pianova Pro est offert : les 24 morceaux, sans rien payer.",
    "essayer": "Essayer le piano en ligne",
    "autres": "Aussi au piano",
    "partage": "Une carte au piano 🎹 À ouvrir avec le son :",
    "partage_nom": "Une carte au piano pour {nom} 🎹 À ouvrir avec le son :",
+   "voeux": "Dire bonne année en :",
    "questions": [
     ["Est-ce gratuit ?", "Oui, sans compte et sans publicité. Envoyez autant de cartes que vous voulez."],
     ["Faut-il installer une application pour ouvrir la carte ?", "Non. Elle s’ouvre dans le navigateur d’un téléphone, d’une tablette ou d’un ordinateur."],
@@ -255,10 +346,12 @@
    "fermer": "Close the card",
    "suite": "Want to keep playing?",
    "suite_texte": "Pianova lights up the keys one by one, just like here. The grand piano and 5 songs are free, with no ads and no internet needed.",
+   "cadeau": "Until January 10, Pianova Pro is a gift: all 24 songs, with nothing to pay.",
    "essayer": "Try the online piano",
    "autres": "Also on the piano",
    "partage": "A piano card 🎹 Best with the sound on:",
    "partage_nom": "A piano card for {nom} 🎹 Best with the sound on:",
+   "voeux": "Say Happy New Year in:",
    "questions": [
     ["Is it free?", "Yes, with no account and no ads. Send as many cards as you like."],
     ["Do people need an app to open the card?", "No. It opens in the browser of a phone, a tablet or a computer."],
@@ -291,6 +384,7 @@
    "fermer": "Cerrar la tarjeta",
    "suite": "¿Quieres seguir tocando?",
    "suite_texte": "Pianova ilumina las teclas una por una, igual que aquí. El piano de cola y 5 canciones son gratis, sin anuncios y sin internet.",
+   "cadeau": "Hasta el 10 de enero, Pianova Pro es un regalo: las 24 canciones, sin pagar nada.",
    "essayer": "Probar el piano en línea",
    "autres": "También al piano",
    "partage": "Una tarjeta al piano 🎹 Mejor con sonido:",
@@ -327,6 +421,7 @@
    "fermer": "Fechar o cartão",
    "suite": "Quer continuar tocando?",
    "suite_texte": "O Pianova acende as teclas uma por uma, como aqui. O piano de cauda e 5 músicas são grátis, sem anúncios e sem internet.",
+   "cadeau": "Até 10 de janeiro, o Pianova Pro é um presente: as 24 músicas, sem pagar nada.",
    "essayer": "Testar o piano online",
    "autres": "Também ao piano",
    "partage": "Um cartão ao piano 🎹 Melhor com o som ligado:",

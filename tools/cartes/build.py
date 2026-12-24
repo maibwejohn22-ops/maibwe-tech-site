@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Build the cards played on the piano: New Year and birthday, in four languages.
+"""Build the cards played on the piano: New Year and birthday, in four languages. The New Year wish
+also exists in Lingala, Swahili and Haitian Creole, on pages that otherwise speak French or English.
 
     python3 tools/cartes/build.py            # pages + sitemap entries
     python3 tools/cartes/build.py --images   # also (re)create the preview images
@@ -9,6 +10,7 @@ Outputs (never edit them by hand, they are overwritten):
     public/pianova/<card>/index.html        https://johnmaibwe.com/pianova/<card>/      (fr-CA)
     public/<lg>/pianova/<card>/index.html   https://johnmaibwe.com/<lg>/pianova/<card>/ (en, es, pt)
     public/assets/cartes/<card>-<lg>.jpg    what WhatsApp shows with the link (--images only)
+                        <card>-<wish>-<lg>.jpg   the same for a wish in another language
     public/sitemap.xml                      the block between the « cartes » markers
 
 Texts and tunes come from cartes.json. The names are written in the link after « # », a part that
@@ -39,6 +41,7 @@ ASSETS = "/assets/cartes"
 UPDATED = "2026-12-24"
 DATA = json.loads((HERE / "cartes.json").read_text(encoding="utf-8"))
 APP = json.loads((REPO / "tools/applications/apps.json").read_text(encoding="utf-8"))["pianova"]
+WISHES = [{**DATA["cartes"][w["carte"]][w["interface"]], **w} for w in DATA["voeux"]]  # The card, with its own words.
 
 UI = {
     "fr": dict(lang="fr-CA", og="fr_CA", name="Français", skip="Aller au contenu", trail="Vous êtes ici", langs="Autres langues",
@@ -80,8 +83,19 @@ def root(lg: str) -> str:
     return "/" if lg == "fr" else f"/{lg}/"
 
 
-def path(card: str, lg: str) -> str:
-    return f"{root(lg)}pianova/{DATA['cartes'][card][lg]['adresse']}/"
+def path(card: str, lg: str, wish: dict | None = None) -> str:
+    return f"{root(lg)}pianova/{(wish or DATA['cartes'][card][lg])['adresse']}/"
+
+
+def picture(card: str, lg: str, wish: dict | None = None) -> str:
+    return f"{card}-{wish['langue']}-{lg}.jpg" if wish else f"{card}-{lg}.jpg"
+
+
+def translations(card: str, wish: dict | None = None) -> dict[str, str]:
+    """The addresses of the same page, for each language of the buttons."""
+    if wish:
+        return {w["interface"]: path(card, w["interface"], w) for w in WISHES if (w["carte"], w["langue"]) == (card, wish["langue"])}
+    return {lg: path(card, lg) for lg in UI}
 
 
 def or_english(address: str, lg: str) -> str:
@@ -90,31 +104,47 @@ def or_english(address: str, lg: str) -> str:
     return here if (PUBLIC / here.strip("/") / "index.html").exists() else f"/en/{address}"
 
 
-def store(card: str) -> str:
+def store(campaign: str) -> str:
     """Store link that says where the visit comes from, as on the other pages of the site."""
-    origin = f"utm_source=johnmaibwe.com&utm_medium=site&utm_campaign={DATA['cartes'][card]['campagne']}"
+    origin = f"utm_source=johnmaibwe.com&utm_medium=site&utm_campaign={campaign}"
     return f"https://play.google.com/store/apps/details?id={APP['package']}&{origin}&referrer={quote(origin)}"
 
 
-def app_strip(card: str, lg: str) -> str:
+def app_strip(campaign: str, lg: str) -> str:
+    """The app, below the card. page.js shows the last sentence as long as the gift lasts."""
     t = DATA["textes"][lg]
     return f"""<div class="suite">
           <img src="/assets/applications/pianova-icon.webp" width="64" height="64" alt="">
-          <p><strong>{esc(t['suite'])}</strong>{esc(t['suite_texte'])}</p>
-          <a class="btn" href="{esc(store(card))}" rel="noopener">{PLAY_SVG}<span><small>{UI[lg]['get']}</small>Google Play</span></a>
+          <p><strong>{esc(t['suite'])}</strong>{esc(t['suite_texte'])} <b class="cadeau" hidden>{esc(t['cadeau'])}</b></p>
+          <a class="btn" href="{esc(store(campaign))}" rel="noopener">{PLAY_SVG}<span><small>{UI[lg]['get']}</small>Google Play</span></a>
         </div>"""
 
 
-def page(card: str, lg: str) -> str:
-    c, t, u = DATA["cartes"][card][lg], DATA["textes"][lg], UI[lg]
-    paths = {x: path(card, x) for x in UI}
+def wish_links(card: str, lg: str, wish: dict | None) -> str:
+    """The same card with the wish in another language."""
+    words = [w for w in WISHES if (w["carte"], w["interface"]) == (card, lg)]
+    if not words:
+        return ""
+    pages = [(None, UI[lg]["name"].lower() if lg == "fr" else UI[lg]["name"]), *((w, w["nom_langue"]) for w in words)]
+    links = "".join(f'<li><a href="{path(card, lg, w)}">{esc(name)}</a></li>' for w, name in pages if w != wish)
+    return f"""
+        <p class="voeux">{esc(DATA['textes'][lg]['voeux'])}</p>
+        <ul class="liens" role="list">{links}</ul>"""
+
+
+def page(card: str, lg: str, wish: dict | None = None) -> str:
+    base, t, u = DATA["cartes"][card][lg], DATA["textes"][lg], UI[lg]
+    c = wish or base
+    campaign = c.get("campagne", DATA["cartes"][card]["campagne"])
+    messages = [*wish["messages"], *base["messages"]] if wish else base["messages"]
+    paths = translations(card, wish)
     url, app_page = SITE + paths[lg], or_english("pianova/", lg)
     online = f"{app_page}{UI['en' if app_page.startswith('/en/') else lg]['play']}/"
     learn, lesson_text = c.get("morceau", ("", ""))
     lesson = f"{root(lg)}pianova/{learn}/"
     if not learn or not (PUBLIC / lesson.strip("/") / "index.html").exists():  # No page for this song in this language.
         lesson, lesson_text = online, t["essayer"]
-    faq = [*t["questions"], [t["question_musique"], c["musique"]]]
+    faq = [*([wish["question"]] if wish else []), *t["questions"], [t["question_musique"], c["musique"]]]
     ld = script({"@context": "https://schema.org", "@graph": [
         {"@type": "WebApplication", "@id": url + "#outil", "name": c["h1"], "url": url, "description": c["description"],
          "applicationCategory": APP["category"], "operatingSystem": "Any", "browserRequirements": "Requires JavaScript",
@@ -126,16 +156,20 @@ def page(card: str, lg: str) -> str:
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
     ]})
     texts = script({
-        **{k: t[k] for k in ("carte_pour", "carte", "signe", "attente", "jouez", "bravo", "partage", "partage_nom")},
-        **{k: c[k] for k in ("formule", "formule_nom", "messages")},
-        "nom_air": c["air"], "air": DATA["airs"][card], "notes": u["notes"], "ballons": card == "anniversaire",
+        **{k: t[k] for k in ("carte_pour", "carte", "signe", "attente", "jouez", "bravo")},
+        **{k: c.get(k) or t[k] for k in ("partage", "partage_nom")},
+        "formule": c["formule"], "formule_nom": c["formule_nom"], "messages": messages, "nom_air": c["air"], "air": DATA["airs"][card], "notes": u["notes"], "ballons": card == "anniversaire",
     })
     alternates = "".join(f'\n  <link rel="alternate" hreflang="{x}" href="{SITE + to}">'
-                         for x, to in [*paths.items(), ("x-default", paths["en"])])
-    langs = " ".join(f'<a href="{paths[x]}" hreflang="{UI[x]["lang"]}" lang="{x}">{UI[x]["name"]}</a>' for x in UI if x != lg)
-    options = "".join(f"<option>{esc(m)}</option>" for m in c["messages"])
+                         for x, to in [*paths.items(), ("x-default", paths["en"])]) if len(paths) > 1 else ""
+    langs = " ".join(f'<a href="{to}" hreflang="{UI[x]["lang"]}" lang="{x}">{UI[x]["name"]}</a>' for x, to in paths.items() if x != lg)
+    langs = langs and f'      <nav aria-label="{u["langs"]}">{langs}</nav>\n'
+    options = "".join(f"<option>{esc(m)}</option>" for m in base["messages"])
+    if wish:  # carte.js counts the messages in this order.
+        own = "".join(f'<option lang="{wish["langue"]}">{esc(m)}</option>' for m in wish["messages"])
+        options = f'<optgroup label="{esc(wish["nom_langue"].capitalize())}">{own}</optgroup><optgroup label="{u["name"]}">{options}</optgroup>'
     questions = "".join(f"\n          <details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in faq)
-    others = "".join(f'<li><a href="{path(x, lg)}">{esc(DATA["cartes"][x][lg]["nom"])}</a></li>' for x in DATA["cartes"] if x != card)
+    others = "".join(f'<li><a href="{path(x, lg)}">{esc(DATA["cartes"][x][lg]["nom"])}</a></li>' for x in DATA["cartes"] if wish or x != card)
     credit = u["credit"].format(
         name='<a href="https://sfzinstruments.github.io/pianos/salamander" rel="noopener">Salamander Grand Piano</a>',
         licence=f'<a href="https://creativecommons.org/licenses/by/3.0/{u["deed"]}" rel="license noopener">CC BY 3.0</a>')
@@ -157,7 +191,7 @@ def page(card: str, lg: str) -> str:
   <meta property="og:locale" content="{u['og']}">
   <meta property="og:title" content="{esc(c['apercu'])}">
   <meta property="og:description" content="{esc(t['son'])}">
-  <meta property="og:image" content="{SITE}{ASSETS}/{card}-{lg}.jpg">
+  <meta property="og:image" content="{SITE}{ASSETS}/{picture(card, lg, wish)}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
@@ -184,7 +218,7 @@ def page(card: str, lg: str) -> str:
       <div class="wrap">
         <nav class="fil" aria-label="{u['trail']}"><a href="{app_page}">Pianova</a></nav>
         <h1 id="h1">{esc(c['h1'])}</h1>
-        <p class="lead">{esc(c['intro'])}</p>
+        <p class="lead">{esc(c['intro'])}</p>{wish_links(card, lg, wish)}
         <form class="jeu creer" id="creer" autocomplete="off">
           <label>{esc(t['pour'])} <input id="a" maxlength="30" placeholder="{esc(t['prenom'])}"></label>
           <label>{esc(t['de'])} <input id="de" maxlength="30" placeholder="{esc(t['votre_prenom'])}"></label>
@@ -195,7 +229,7 @@ def page(card: str, lg: str) -> str:
           </div>
           <p class="prive large">{esc(t['prive'])}</p>
         </form>
-        {app_strip(card, lg)}
+        {app_strip(campaign, lg)}
       </div>
     </section>
 
@@ -218,8 +252,7 @@ def page(card: str, lg: str) -> str:
   <footer>
     <div class="wrap">
       <p>Pianova {u['made']} <a href="{or_english('', lg)}">Applications John Maibwe (AJM)</a>.</p>
-      <nav aria-label="{u['langs']}">{langs}</nav>
-      <nav aria-label="Pianova">
+{langs}      <nav aria-label="Pianova">
         <a href="/pianova/confidentialite.html">{u['privacy']}</a>
         <a href="mailto:john@johnmaibwe.com">{u['contact']}</a>
       </nav>
@@ -238,7 +271,7 @@ def page(card: str, lg: str) -> str:
         <small>{esc(t['son'])}</small>
       </div>
       <div class="voeu">
-        <span class="formule" id="formule"></span>
+        <span class="formule" id="formule"{f' lang="{wish["langue"]}"' if wish else ''}></span>
         <bdi class="grand" id="nom"></bdi>
         <p class="souhait" id="souhait"></p>
         <p class="signature" id="signature" dir="auto"></p>
@@ -255,7 +288,7 @@ def page(card: str, lg: str) -> str:
           <button type="button" class="btn" id="mon_tour">{esc(t['mon_tour'])}</button>
           <button type="button" class="autre" id="revoir">{esc(t['revoir'])}</button>
         </div>
-        {app_strip(card, lg)}
+        {app_strip(campaign, lg)}
         <a href="{lesson}">{esc(lesson_text)}</a>
       </div>
     </div>
@@ -270,10 +303,12 @@ def page(card: str, lg: str) -> str:
 def sitemap() -> None:
     """First block of the file: the other scripts add theirs at the end."""
     rows = ""
-    for card in DATA["cartes"]:
-        paths = {lg: SITE + path(card, lg) for lg in UI}
-        links = "".join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{to}"/>' for x, to in [*paths.items(), ("x-default", paths["en"])])
-        rows += "".join(f"  <url><loc>{to}</loc><lastmod>{UPDATED}</lastmod><priority>0.8</priority>{links}</url>\n" for to in paths.values())
+    groups = [translations(card) for card in DATA["cartes"]]
+    groups += {w["langue"]: translations(w["carte"], w) for w in WISHES}.values()
+    for paths in groups:
+        links = "".join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{SITE + to}"/>'
+                        for x, to in [*paths.items(), ("x-default", paths["en"])]) if len(paths) > 1 else ""
+        rows += "".join(f"  <url><loc>{SITE + to}</loc><lastmod>{UPDATED}</lastmod><priority>0.8</priority>{links}</url>\n" for to in paths.values())
     f = PUBLIC / "sitemap.xml"
     x = re.sub(r"  <!-- cartes: start -->.*?<!-- cartes: end -->\n", "", f.read_text(encoding="utf-8"), flags=re.S)
     head, tail = re.split(r"(?<=xhtml\">)\n", x, maxsplit=1)
@@ -327,33 +362,33 @@ def images() -> None:
     skies = {"nouvel-an": "radial-gradient(130% 90% at 50% 112%, #7b2457 0%, #2a1550 46%, #0a0a20 100%)",
              "anniversaire": "radial-gradient(120% 95% at 50% 110%, #f0716b 0%, #a22d6b 42%, #35185f 100%)"}
     for card, drawing in (("nouvel-an", fireworks), ("anniversaire", balloons)):
-        for lg in UI:
-            title = DATA["cartes"][card][lg]["image"]
+        for lg, wish in [*((lg, None) for lg in UI), *((w["interface"], w) for w in WISHES if w["carte"] == card)]:
+            title = (wish or DATA["cartes"][card][lg])["image"]
             with tempfile.TemporaryDirectory() as folder:
                 source, shot = Path(folder, "image.html"), Path(folder, "image.png")
                 source.write_text(f"""<!doctype html><meta charset="utf-8"><style>
                   @font-face {{ font-family: P; src: url("{font}"); }}
                   body {{ margin: 0; width: 1200px; height: 630px; overflow: hidden; background: {skies[card]}; text-align: center; color: #fff; }}
                   svg {{ position: absolute; inset: 0; }} div {{ position: absolute; inset: 0; padding: 150px 150px 0; }}
-                  b {{ display: block; font: 116px/1.06 P; color: #ffe3a6; text-shadow: 0 4px 30px rgba(0, 0, 0, .55); }}
+                  b {{ display: block; text-wrap: balance; font: 116px/1.06 P; color: #ffe3a6; text-shadow: 0 4px 30px rgba(0, 0, 0, .55); }}
                   span {{ display: block; margin-top: 22px; font: 600 40px "Inter", "Liberation Sans", Arial, sans-serif; text-shadow: 0 2px 16px rgba(0, 0, 0, .7); }}
                   </style><svg viewBox="0 0 1200 630">{drawing(random.Random(7))}{keys()}</svg>
                   <div><b>{esc(title)}</b><span>{esc(DATA['textes'][lg]['carte'])}</span></div>""", encoding="utf-8")
                 subprocess.run([chrome(), "--headless", "--no-sandbox", "--disable-gpu", "--hide-scrollbars", "--window-size=1200,630",
                                 f"--user-data-dir={folder}/profil", f"--screenshot={shot}", source.as_uri()], check=True, capture_output=True, timeout=60)
-                Image.open(shot).convert("RGB").save(PUBLIC / ASSETS.strip("/") / f"{card}-{lg}.jpg", quality=84, optimize=True)
+                Image.open(shot).convert("RGB").save(PUBLIC / ASSETS.strip("/") / picture(card, lg, wish), quality=84, optimize=True)
 
 
 def main() -> None:
     if "--images" in sys.argv:
         images()
-    for card in DATA["cartes"]:
-        for lg in UI:
-            target = PUBLIC / path(card, lg).strip("/") / "index.html"
-            target.parent.mkdir(parents=True, exist_ok=True)
-            target.write_text(page(card, lg), encoding="utf-8")
+    pages = [*((card, lg, None) for card in DATA["cartes"] for lg in UI), *((w["carte"], w["interface"], w) for w in WISHES)]
+    for card, lg, wish in pages:
+        target = PUBLIC / path(card, lg, wish).strip("/") / "index.html"
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(page(card, lg, wish), encoding="utf-8")
     sitemap()
-    print(f"{len(DATA['cartes']) * len(UI)} card pages")
+    print(f"{len(pages)} card pages")
 
 
 if __name__ == "__main__":
