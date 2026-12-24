@@ -13,7 +13,7 @@ Outputs (never edit them by hand, they are overwritten):
     public/<app>/index.html       https://johnmaibwe.com/<app>/      (fr-CA)
     public/en/<app>/index.html    https://johnmaibwe.com/en/<app>/   (en), the same in es/ and pt/
     public/es/index.html, pt/…    the front page of the languages that the home page does not speak
-    public/<app>/<tool>/…         the online piano (pianova) and sleep sounds (lunavo)
+    public/<app>/<tool>/…         the online piano (pianova), sleep sounds (lunavo) and duplicate photos (kleara)
     public/<app>/<guide>/…        how to do without a lost remote, one page per kind of TV (zapio)
     public/pianova/<keyboard>/    a piano keyboard to print; its PDF files (--pdf only)
     public/assets/applications/   icons, manifests; screenshots, share images (--images only)
@@ -26,7 +26,7 @@ English, and from one file per added language (es.json, pt.json) with the same s
 keyboard has its four languages in clavier.json. Only state what the published app does. The visible FAQ and the FAQPage structured data share the same text,
 so they cannot drift apart. Styles: public/assets/applications/applications.css (every page) and
 public/assets/outils/outils.css (online tools).
-Scripts: page.js (one-tap install, share) on every page, piano.js or sons.js on the tools.
+Scripts: page.js (one-tap install, share) on every page, piano.js, sons.js or photos.js on the tools.
 """
 from __future__ import annotations
 
@@ -62,22 +62,22 @@ for added in ("es", "pt"):
             group[app_slug][added] = translation
 
 UI = {
-    "fr": dict(lang="fr-CA", skip="Aller au contenu", home="/", name="Français", get="Disponible sur", feat="Ce que fait l’app",
+    "fr": dict(lang="fr-CA", skip="Aller au contenu", home="/", name="Français", get="Disponible sur", brief="{}, en bref", feat="Ce que fait l’app",
                shots="L’app en images", faq="Questions", more="Nos autres applications Android", privacy="Confidentialité",
                contact="Contact", brand="Retour à l’accueil d’Applications John Maibwe", made="est conçue au Québec par",
                marks="Google Play et Android sont des marques de Google LLC. Les autres marques appartiennent à leurs propriétaires.",
                og="fr_CA", nav="Pages de l’application"),
-    "en": dict(lang="en", skip="Skip to content", home="/en/", name="English", get="Get it on", feat="What the app does",
+    "en": dict(lang="en", skip="Skip to content", home="/en/", name="English", get="Get it on", brief="{} in short", feat="What the app does",
                shots="See the app", faq="Questions", more="Our other Android apps", privacy="Privacy",
                contact="Contact", brand="Back to the Applications John Maibwe home page", made="is made in Québec by",
                marks="Google Play and Android are trademarks of Google LLC. Other trademarks belong to their owners.",
                og="en_CA", nav="App pages"),
-    "es": dict(lang="es", skip="Ir al contenido", home="/es/", name="Español", get="Disponible en", feat="Qué hace la app",
+    "es": dict(lang="es", skip="Ir al contenido", home="/es/", name="Español", get="Disponible en", brief="{}, en resumen", feat="Qué hace la app",
                shots="La app en imágenes", faq="Preguntas", more="Nuestras otras apps para Android", privacy="Privacidad",
                contact="Contacto", brand="Volver a la portada de Applications John Maibwe", made="es una app creada en Quebec por",
                marks="Google Play y Android son marcas de Google LLC. Las demás marcas pertenecen a sus propietarios.",
                og="es_LA", nav="Páginas de la app"),
-    "pt": dict(lang="pt-BR", skip="Ir para o conteúdo", home="/pt/", name="Português", get="Disponível no", feat="O que o app faz",
+    "pt": dict(lang="pt-BR", skip="Ir para o conteúdo", home="/pt/", name="Português", get="Disponível no", brief="{}, em resumo", feat="O que o app faz",
                shots="O app em imagens", faq="Perguntas", more="Nossos outros apps para Android", privacy="Privacidade",
                contact="Contato", brand="Voltar à página inicial da Applications John Maibwe", made="é um app criado no Quebec por",
                marks="Google Play e Android são marcas da Google LLC. As outras marcas pertencem aos seus donos.",
@@ -315,6 +315,18 @@ def page(slug: str, lg: str) -> str:
       </div>
     </section>
 """
+    # One paragraph that says what the app is, for whom and what is free: search engines and assistants
+    # such as ChatGPT quote passages, not whole pages.
+    brief = ""
+    if "bref" in t:
+        brief = f"""
+    <section aria-labelledby="bref">
+      <div class="wrap">
+        <h2 id="bref">{esc(u['brief'].format(app['name']))}</h2>
+        <p class="lead">{esc(t['bref'])}</p>
+      </div>
+    </section>
+"""
     cards = "".join(
         f'\n          <article class="card"><h3>{esc(c[0])}</h3><ul>'
         + "".join(f"<li>{esc(x)}</li>" for x in c[1:]) + "</ul></article>" for c in t["features"])
@@ -337,7 +349,7 @@ def page(slug: str, lg: str) -> str:
         <figure class="hero-shot"><img src="{IMG}/{slug}-{lg}-1.webp" width="{w}" height="{h}" alt="{esc(t['shots'][0])}" fetchpriority="high"></figure>
       </div>
     </section>
-
+{brief}
     <section aria-labelledby="features">
       <div class="wrap">
         <h2 id="features">{u['feat']}</h2>
@@ -407,7 +419,7 @@ def front(lg: str) -> str:
     return shell(None, lg, {x: UI[x]["home"] for x in FRONT}, t["title"], t["description"], ld, main)
 
 
-# ---------- Online tools: a piano (Pianova) and sleep sounds (Lunavo) ----------
+# ---------- Online tools: a piano (Pianova), sleep sounds (Lunavo), duplicate photos (Kleara) ----------
 
 SOLFEGE = {"fr": "Do Ré Mi Fa Sol La Si", "en": "Do Re Mi Fa Sol La Si", "es": "Do Re Mi Fa Sol La Si", "pt": "Dó Ré Mi Fá Sol Lá Si"}
 
@@ -541,6 +553,29 @@ def sleep(slug: str, lg: str, p: dict) -> tuple[str, str, dict]:
 """, t["textes"]
 
 
+def finder(slug: str, lg: str, p: dict) -> tuple[str, str, dict]:
+    """The buttons that choose photos, where the groups go, and the texts their script needs."""
+    t = TOOLS[slug][lg]
+    b = {k: esc(x) for k, x in t["boutons"].items()}
+    return f"""<div class="reglages" id="choix">
+            <button type="button" id="dossier">{b['dossier']}</button>
+            <button type="button" id="fichiers">{b['fichiers']}</button>
+            <input type="file" id="dossier-entree" webkitdirectory hidden>
+            <input type="file" id="fichiers-entree" accept="image/*" multiple hidden>
+          </div>
+          <p class="aide">{b['aide']}</p>
+          <progress id="avance" hidden></progress>
+          <p id="etat" role="status"></p>
+          <div id="resultat" hidden>
+            <div class="reglages">
+              <strong id="bilan"></strong>
+              <button type="button" id="ranger">{b['ranger']}</button>
+              <button type="button" id="copier">{b['copier']}</button>
+            </div>
+            <ol id="groupes" role="list"></ol>
+          </div>""", "", t["textes"]
+
+
 def tool_page(slug: str, lg: str, p: dict) -> str:
     app, t, u = APPS[slug], TOOLS[slug][lg], TOOL_UI[lg]
     ident = p.get("id")
@@ -555,13 +590,21 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
     ]
     if "faq" in p:
         ld.append(faq_ld(url, lg, p["faq"]))
-    player, reading, data = {"piano": piano, "sons": sleep}[TOOLS[slug]["outil"]](slug, lg, p)
+    player, reading, data = {"piano": piano, "sons": sleep, "photos": finder}[TOOLS[slug]["outil"]](slug, lg, p)
     credit = printable = ""
     if TOOLS[slug]["outil"] == "piano":
         credit, printable = CREDIT[lg], f' <a href="{keyboard_path(lg)}">{esc(KEYBOARD[lg]["nom"])} (PDF)</a>'
     crumbs = " › ".join(f'<a href="{to}">{esc(name)}</a>' for name, to in trail)
     others = "".join(f'<li><a href="{tool_path(slug, lg, x["id"])}">{esc(x["nom"])}</a></li>'
                      for x in t["pages"] if x.get("id", ident) != ident)
+    if others:
+        others = f"""
+    <section aria-labelledby="autres">
+      <div class="wrap">
+        <h2 id="autres">{esc(t['autres'])}</h2>
+        <ul class="liens" role="list">{others}</ul>
+      </div>
+    </section>"""
     faq = f"""
     <section aria-labelledby="faq">
       <div class="wrap">
@@ -589,13 +632,7 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
         </div>
       </div>
     </section>
-{reading}{faq}
-    <section aria-labelledby="autres">
-      <div class="wrap">
-        <h2 id="autres">{esc(t['autres'])}</h2>
-        <ul class="liens" role="list">{others}</ul>
-      </div>
-    </section>
+{reading}{faq}{others}
     <script type="application/json" id="textes">{json.dumps(data, ensure_ascii=False).replace('</', '<' + chr(92) + '/')}</script>"""
     return shell(slug, lg, paths, p["titre"], p["description"], ld, main, TOOLS[slug]["outil"], credit)
 

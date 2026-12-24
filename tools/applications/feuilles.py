@@ -82,7 +82,12 @@ li p {{ font-size: 27px; line-height: 1.2; color: #4b5165; margin-bottom: 8px; }
   color: #fff; background: var(--c); border-radius: 999px; }}
 .row b span {{ font-size: calc(min(var(--w), 1) * var(--l) * 1em); }}
 .row b.black {{ background: {INK}; border: 0.06em solid var(--c); }}
-.row b i {{ position: absolute; left: 0; right: 0; top: 104%; text-align: center; font: 600 20px/1 Inter, Arial, sans-serif; color: #4b5165; }}
+.row .run {{ position: relative; display: flex; align-items: center; gap: 0.16em; }}
+.row .run b + b ~ i {{ border-top: 3px solid #b9bdca; padding-top: 4px; }}
+.row i {{ position: absolute; left: 0; right: 0; top: 104%; text-align: center; font: 600 20px/1 Inter, Arial, sans-serif; color: #4b5165; }}
+li.beside {{ display: flex; align-items: center; gap: 30px; }}
+li.beside .row {{ flex: none; }}
+li.beside p {{ order: 1; flex: 1; min-width: 330px; margin: 0; font-size: 26px; text-wrap: balance; }}
 .row em {{ font: 700 27px/1 Inter, Arial, sans-serif; margin-left: 14px; white-space: nowrap; }}
 .key {{ font-size: 25px; color: #4b5165; margin-top: 26px; }}
 .foot {{ display: flex; align-items: center; gap: 24px; margin-top: 24px; padding-top: 24px; border-top: 3px solid #e6e0d2; }}
@@ -102,7 +107,7 @@ li p {{ font-size: 27px; line-height: 1.2; color: #4b5165; margin-bottom: 8px; }
 # The notes are as large as the page allows: their size is the font size of the list.
 FIT = """<script>
 const list = document.querySelector('ol');
-const tooBig = () => list.scrollHeight > list.clientHeight || [...list.querySelectorAll('.row')].some((r) => r.scrollWidth > r.clientWidth);
+const tooBig = () => list.scrollHeight > list.clientHeight || [...list.querySelectorAll('.row, .beside')].some((r) => r.scrollWidth > r.clientWidth);
 for (let size = 104; size > 20 && (list.style.fontSize = size + 'px') && tooBig(); size--);
 </script>"""
 
@@ -178,6 +183,8 @@ def sheet(lang: str, t: dict, title: str, notes: str, words: list[str], names: l
     marks = {n: t["low"] for n in used if n in low or n[-1] == "3"} | ({"G5": t["high"]} if "G5" in used else {})
     every = [b for _, line, _ in lines for _, b in line]
     beat = max(set(every), key=every.count)
+    # Many lines: the words stand beside the notes, not above them, so that the notes stay large.
+    beside = ' class="beside"' if len(lines) > 6 and all(text for text, _, _ in lines) else ""
     out = []
     for text, line, times in lines:
         chips = []
@@ -187,11 +194,16 @@ def sheet(lang: str, t: dict, title: str, notes: str, words: list[str], names: l
             wide = 1.75 if b >= 2 * beat else 0.8 if b <= beat / 2 else 1  # long, short or usual
             letter = {1: 0.54, 2: 0.42, 3: 0.37}.get(len(name), 0.33)
             ink = f";color:{INK}" if note[0] == "E" and not sharp else ""
-            mark = f"<i>{marks[note]}</i>" if note in marks else ""
-            chips.append(f'<b{" class=black" if sharp else ""} style="--w:{wide};--l:{letter};--c:{COLOURS[note[0]]}{ink}"><span>{name}</span>{mark}</b>')
+            chip = f'<b{" class=black" if sharp else ""} style="--w:{wide};--l:{letter};--c:{COLOURS[note[0]]}{ink}"><span>{name}</span></b>'
+            mark = marks.get(note, "")
+            if chips and mark and chips[-1][0] == mark:  # Neighbours share one mark.
+                chips[-1][1] += chip
+            else:
+                chips.append([mark, chip])
+        row = "".join(f'<span class="run">{notes}<i>{mark}</i></span>' if mark else notes for mark, notes in chips)
         again = f"<em>{esc(t['twice'])}</em>" if times > 1 else ""
-        space = ' style="padding-bottom:26px"' if any(n in marks for n, _ in line) else ""
-        out.append(f"<li{space}>" + (f"<p>{esc(text)}</p>" if text else "") + f'<div class="row">{"".join(chips)}{again}</div></li>')
+        space = ' style="padding-bottom:32px"' if any(mark for mark, _ in chips) else ""
+        out.append(f"<li{beside}{space}>" + (f"<p>{esc(text)}</p>" if text else "") + f'<div class="row">{row}{again}</div></li>')
     legend = " ".join([t["long"]] * any(b >= 2 * beat for b in every) + [t["short"]] * any(b <= beat / 2 for b in every))
     return (f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><title>{esc(title)}</title><style>{STYLE.replace("ACCENT", accent)}</style></head><body>'
             f'<p class="top">{esc(t["top"])}</p><h1 style="font-size:{82 if len(title) <= 20 else 70}px">{esc(title)}</h1><p class="sub">{esc(t["sub"])}</p>'

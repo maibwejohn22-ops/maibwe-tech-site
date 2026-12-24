@@ -6,6 +6,7 @@
       "description": "O Kleara ajuda a organizar a galeria do Android: deslize para manter ou apagar e encontre prints antigos, fotos parecidas e vídeos pesados.",
       "h1": "Limpe suas fotos deslizando o dedo",
       "lead": "Para a esquerda, apagar; para a direita, manter. O Kleara também encontra prints esquecidos, fotos parecidas e os vídeos pesados que enchem o celular.",
+      "bref": "O Kleara é um aplicativo para Android que ajuda a limpar as fotos do celular e a liberar espaço. Você desliza para a esquerda para apagar e para a direita para manter, mês a mês. Ele também reúne os prints, as fotos tiradas em sequência e os vídeos pesados. Nada é apagado antes da sua revisão, e suas fotos não saem do celular. Sem anúncios, sem conta e sem assinatura: as primeiras 500 fotos são grátis e depois uma compra única desbloqueia o resto.",
       "facts": ["Android", "33 idiomas", "Sem conta e sem anúncios", "Primeiras 500 fotos grátis"],
       "features": [
         ["Encontra o que sobra", "Prints de tela esquecidos", "Fotos parecidas e sequências, com a melhor já escolhida", "Vídeos pesados", "Limpeza mês a mês"],
@@ -26,6 +27,7 @@
       "description": "Perdeu o controle remoto? O Zapio controla sua Smart TV por Wi-Fi: Samsung, LG, Android TV, Google TV, Roku e Fire TV.",
       "h1": "Perdeu o controle remoto? Use o celular",
       "lead": "O Zapio encontra sua Smart TV no Wi-Fi de casa. Aceite uma única vez na tela da TV e o controle é seu.",
+      "bref": "O Zapio é um aplicativo para Android que substitui o controle remoto de uma Smart TV pelo Wi-Fi. Ele ajuda quando o controle sumiu, quebrou ou está sem pilhas, mesmo que o celular não tenha infravermelho. Funciona com TVs Samsung (2016 em diante), LG, Android TV, Google TV e Roku, e com o Amazon Fire TV. Sem anúncios, sem conta e sem assinatura: o controle básico é grátis para uma TV e uma compra única desbloqueia o resto.",
       "facts": ["Android", "33 idiomas", "Não precisa de infravermelho", "Controle básico grátis para uma TV"],
       "features": [
         ["TVs compatíveis", "Samsung (Tizen, 2016 em diante)", "LG (webOS)", "Android TV e Google TV", "Roku e Amazon Fire TV"],
@@ -66,6 +68,7 @@
       "description": "O Lunavo mistura chuva, ondas, ruído marrom e ventilador para dormir. Sem internet, com a tela apagada e com timer, no Android.",
       "h1": "Sons para dormir, sem anúncio para te acordar",
       "lead": "Misture chuva, ondas, uma fogueira ou ruído marrom. O Lunavo toca sem internet e com a tela apagada, e o timer abaixa o volume aos poucos.",
+      "bref": "O Lunavo é um aplicativo para Android com sons para dormir, relaxar ou se concentrar: ruído branco, rosa e marrom, chuva, ondas, vento, fogueira, ventilador. Você mistura vários sons e define um timer de 15 minutos a 4 horas que abaixa o volume aos poucos. Funciona sem internet e com a tela apagada. Sem anúncios, sem conta e sem assinatura: oito sons, incluindo o ruído marrom, e as misturas de 3 sons são grátis. Uma compra única desbloqueia os 24 sons.",
       "facts": ["Android", "33 idiomas", "Funciona sem internet", "8 sons grátis"],
       "features": [
         ["24 sons", "Chuva, ondas, vento, grilos, fogueira", "Ruído branco, rosa e marrom", "Ventilador, avião, trem noturno"],
@@ -86,6 +89,7 @@
       "description": "O Pianova é um piano de 88 teclas para Android: teclas iluminadas para aprender músicas, nome dos acordes, notas em Dó Ré Mi e gravador.",
       "h1": "Um piano de 88 teclas no seu bolso",
       "lead": "Siga as teclas iluminadas para aprender uma música: elas esperam por você. O Pianova mostra o nome de cada acorde e as notas em Dó Ré Mi.",
+      "bref": "O Pianova é um aplicativo para Android que transforma o celular ou o tablet em um piano de 88 teclas, com o som gravado de um piano de concerto real. É bom para quem está começando: as teclas acendem e a música espera a nota certa. As notas aparecem em Dó Ré Mi ou em C D E, com o nome de cada acorde. Funciona sem internet. Sem anúncios, sem conta e sem assinatura: o piano de cauda e 5 músicas são grátis, e uma compra única desbloqueia as 24 músicas e os 6 instrumentos.",
       "facts": ["Celulares e tablets Android", "33 idiomas", "Funciona sem internet", "5 músicas grátis"],
       "features": [
         ["Aprender", "24 músicas, entre elas Para Elisa", "Teclas iluminadas que esperam por você", "Até 3 estrelas por música"],
@@ -121,14 +125,14 @@
         {
           "adresse": "tocar",
           "titre": "Piano virtual online grátis, com notas Dó Ré Mi | Pianova",
-          "description": "Toque piano no navegador com os dedos, o mouse ou o teclado do computador. Nome das notas e 6 músicas para aprender, sem cadastro.",
+          "description": "Toque piano no navegador com os dedos, o mouse ou o teclado do computador. Nome das notas e 7 músicas para aprender, sem cadastro.",
           "h1": "Piano virtual online",
           "intro": "Toque nas teclas e pronto. Escolha uma música: a próxima tecla acende e espera por você.",
           "faq": [
             ["Como tocar com o teclado do computador?", "A fileira do meio (A S D F…) toca as teclas brancas a partir do dó central. A fileira de cima toca as teclas pretas."],
             ["Este piano é grátis?", "Sim, sem conta e sem anúncios. Funciona no navegador do celular, do tablet ou do computador."],
             ["Posso mudar o nome das notas?", "Sim. O menu Notas mostra Dó Ré Mi, C D E ou as teclas sem nome."],
-            ["Qual é a diferença para o app Pianova?", "O app tem 88 teclas em vez de 37, 24 músicas em vez de 6, seis instrumentos, metrônomo e gravador. Funciona sem internet."]
+            ["Qual é a diferença para o app Pianova?", "O app tem 88 teclas em vez de 37, 24 músicas em vez de 7, seis instrumentos, metrônomo e gravador. Funciona sem internet."]
           ]
         },
         {
@@ -144,6 +148,24 @@
             ["Onde coloco a mão direita?", "O primeiro sol é o que fica à direita do dó central. O dó, o ré, o mi e o fá são os seguintes, mais à direita."],
             ["É fácil de tocar?", "Sim. São 25 notas, tocadas com uma só mão. O único salto grande está na terceira linha, de um sol para o sol mais agudo."],
             ["Quem compôs esta melodia?", "Mildred J. Hill, uma pianista americana. Ela foi publicada em 1893 como “Good Morning to All” e hoje está em domínio público."]
+          ]
+        },
+        {
+          "adresse": "tocar/valsa-da-despedida",
+          "id": "auld",
+          "nom": "Valsa da Despedida (Auld Lang Syne)",
+          "titre": "Valsa da Despedida (Auld Lang Syne): notas no piano | Pianova",
+          "description": "Notas fáceis da Valsa da Despedida (Auld Lang Syne) em Dó Ré Mi, linha por linha, com um piano online que acende a próxima tecla. Sem teclas pretas.",
+          "h1": "Valsa da Despedida (Auld Lang Syne) no piano",
+          "intro": "A melodia da meia-noite do Ano Novo, conhecida no Brasil como Valsa da Despedida. Só sete teclas brancas, com a mão direita. Siga a tecla acesa: ela espera por você.",
+          "paroles_langue": "en",
+          "paroles": ["Should auld acquaintance be forgot,", "And never brought to mind?", "Should auld acquaintance be forgot,", "And days of auld lang syne?", "For auld lang syne, my dear,", "For auld lang syne,", "We’ll take a cup o’ kindness yet,", "For auld lang syne."],
+          "aide": "“Sol (grave)” e “lá (grave)” ficam à esquerda do dó central.",
+          "carte": "nouvel-an",
+          "faq": [
+            ["Onde coloco a mão direita?", "A primeira nota é o sol à esquerda do dó central. Depois a mão fica perto do dó central e sobe no máximo até o lá."],
+            ["É fácil de tocar?", "Sim. São 56 notas, mas as linhas 3, 5 e 7 são iguais, e as linhas 4 e 8 também. Não há teclas pretas."],
+            ["De onde vem esta música?", "Da Escócia. Robert Burns escreveu a letra em 1788, a partir de uma canção antiga. A melodia está em domínio público."]
           ]
         },
         {
@@ -300,6 +322,53 @@
           "reponse": [
             "Cada onda sobe e desce em 8 a 12 segundos, nunca com a mesma força. Não há gaivotas nem vozes.",
             "Adicione um pouco de chuva para suavizar o silêncio entre duas ondas."
+          ]
+        }
+      ]
+    },
+    "kleara": {
+      "lien": "Encontrar suas fotos duplicadas, online",
+      "nom": "Fotos duplicadas",
+      "suite": "No celular, organize com um gesto",
+      "suite_texte": "O Kleara agrupa as fotos tiradas uma atrás da outra, as capturas de tela e os vídeos grandes. Para a esquerda, apaga; para a direita, guarda. Para Android.",
+      "partage": "Encontre suas fotos duplicadas sem enviar nada, é grátis:",
+      "boutons": {
+        "dossier": "Escolher uma pasta",
+        "fichiers": "Escolher fotos",
+        "aide": "Suas fotos ficam no seu aparelho. No computador, você também pode arrastá-las para cá.",
+        "copier": "Copiar a lista das fotos que sobram",
+        "ranger": "Mover as fotos que sobram para uma pasta separada"
+      },
+      "textes": {
+        "cherche": "Procurando fotos…",
+        "lit": "{n} fotos lidas de {total}",
+        "lues": ["{n} foto comparada.", "{n} fotos comparadas."],
+        "rien": "Nenhuma foto encontrada aqui.",
+        "illisibles": ["Não foi possível ler {n} foto: este navegador não abre o formato dela (HEIC, por exemplo).", "Não foi possível ler {n} fotos: este navegador não abre o formato delas (HEIC, por exemplo)."],
+        "trouvees": ["{n} foto que sobra", "{n} fotos que sobram"],
+        "aucune": "Nenhuma foto sobrando",
+        "copies": "A mesma foto, em várias cópias",
+        "melange": "Cópias e fotos quase iguais",
+        "proches": "Quase iguais: toque nas que você não precisa",
+        "en_trop": "Sobra",
+        "a_garder": "Guardar",
+        "copie": "A lista foi copiada. Cole onde quiser.",
+        "a_part": "Fotos que sobram",
+        "rangees": ["{n} foto movida para a pasta “Fotos que sobram”.", "{n} fotos movidas para a pasta “Fotos que sobram”."],
+        "restees": ["Não foi possível mover {n} foto. Ela continua no lugar.", "Não foi possível mover {n} fotos. Elas continuam no lugar."]
+      },
+      "pages": [
+        {
+          "adresse": "fotos-duplicadas",
+          "titre": "Encontrar fotos duplicadas online, sem enviar nada | Kleara",
+          "description": "Encontre fotos duplicadas ou quase iguais direto no navegador. Grátis e sem conta: suas fotos não saem do seu aparelho.",
+          "h1": "Encontre suas fotos duplicadas",
+          "intro": "Escolha uma pasta ou algumas fotos: a ferramenta reúne as cópias e as fotos quase iguais. Nada é enviado e nada é apagado.",
+          "faq": [
+            ["Minhas fotos são enviadas pela internet?", "Não. O próprio navegador lê e compara as fotos. Para conferir, abra esta página, desligue a internet e escolha suas fotos: a ferramenta continua funcionando."],
+            ["Ela encontra as cópias feitas pelo WhatsApp?", "Sim, se você também escolher essas cópias: dá para adicionar várias pastas, uma depois da outra. A ferramenta compara o que as fotos mostram, não o nome nem o tamanho. Por isso ela reconhece uma cópia menor ou mais comprimida."],
+            ["Qual foto devo guardar?", "Em um grupo de cópias, a ferramenta guarda o maior arquivo, quase sempre o original. Toque em uma foto para mudar a etiqueta. Quando as fotos são só quase iguais, ela deixa você escolher."],
+            ["Como apago as fotos que sobram?", "Esta página não apaga nada. No computador, com Chrome ou Edge, um botão move as fotos para uma pasta separada, que você pode apagar depois de conferir tudo. No celular Android, o app Kleara apaga com um gesto, e as fotos podem ser recuperadas por 30 dias a partir do Android 11."]
           ]
         }
       ]

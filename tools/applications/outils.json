@@ -6,6 +6,10 @@
         "bpm": 96,
         "notes": "G4:0.75 G4:0.25 A4 G4 C5 B4:2 | G4:0.75 G4:0.25 A4 G4 D5 C5:2 | G4:0.75 G4:0.25 G5 E5 C5 B4 A4 | F5:0.75 F5:0.25 E5 C5 D5 C5:3"
       },
+      "auld": {
+        "bpm": 88,
+        "notes": "G3 C4:1.5 C4:0.5 C4 E4 D4:1.5 C4:0.5 D4 | E4 C4:1.5 C4:0.5 E4 G4 A4:3 | A4 G4:1.5 E4:0.5 E4 C4 D4:1.5 C4:0.5 D4 | E4 C4:1.5 A3:0.5 A3 G3 C4:3 | A4 G4:1.5 E4:0.5 E4 C4 D4:1.5 C4:0.5 D4 | A4 G4:1.5 E4:0.5 E4 G4 A4:3 | A4 G4:1.5 E4:0.5 E4 C4 D4:1.5 C4:0.5 D4 | E4 C4:1.5 A3:0.5 A3 G3 C4:3"
+      },
       "twinkle": {
         "bpm": 100,
         "notes": "C4 C4 G4 G4 A4 A4 G4:2 | F4 F4 E4 E4 D4 D4 C4:2 | G4 G4 F4 F4 E4 E4 D4:2 | G4 G4 F4 F4 E4 E4 D4:2 | C4 C4 G4 G4 A4 A4 G4:2 | F4 F4 E4 E4 D4 D4 C4:2"
@@ -47,14 +51,14 @@
         {
           "adresse": "jouer",
           "titre": "Piano en ligne gratuit, avec les notes en do ré mi | Pianova",
-          "description": "Jouez du piano dans votre navigateur, au doigt, à la souris ou au clavier. Notes en do ré mi et 6 morceaux à apprendre, sans inscription.",
+          "description": "Jouez du piano dans votre navigateur, au doigt, à la souris ou au clavier. Notes en do ré mi et 7 morceaux à apprendre, sans inscription.",
           "h1": "Piano en ligne",
           "intro": "Touchez le clavier et jouez. Choisissez un morceau : la touche à jouer s’allume et vous attend.",
           "faq": [
             ["Comment jouer avec le clavier de l’ordinateur ?", "La rangée du milieu (A S D F… ou Q S D F… selon votre clavier) joue les touches blanches à partir du do du milieu. La rangée du dessus joue les touches noires."],
             ["Ce piano est-il gratuit ?", "Oui, sans compte ni publicité. Il fonctionne dans le navigateur, sur téléphone, tablette et ordinateur."],
             ["Peut-on changer le nom des notes ?", "Oui. Le menu « Notes » affiche do ré mi, C D E, ou aucun nom sur les touches."],
-            ["Quelle différence avec l’application Pianova ?", "L’application a 88 touches au lieu de 37, 24 morceaux au lieu de 6, six instruments, un métronome et un enregistreur. Elle fonctionne sans Internet."]
+            ["Quelle différence avec l’application Pianova ?", "L’application a 88 touches au lieu de 37, 24 morceaux au lieu de 7, six instruments, un métronome et un enregistreur. Elle fonctionne sans Internet."]
           ]
         },
         {
@@ -71,6 +75,24 @@
             ["Où placer la main droite ?", "Le premier sol est celui qui se trouve à droite du do du milieu. Les do, ré, mi et fa sont ceux d’après, vers la droite."],
             ["Ce morceau est-il facile ?", "Oui. Il compte 25 notes et se joue d’une seule main. Le seul grand saut est dans la troisième phrase, d’un sol au sol plus aigu."],
             ["Qui a composé cet air ?", "Mildred J. Hill, une pianiste américaine. Il est paru en 1893 sous le titre « Good Morning to All » et il est aujourd’hui dans le domaine public."]
+          ]
+        },
+        {
+          "adresse": "jouer/ce-n-est-qu-un-au-revoir",
+          "id": "auld",
+          "nom": "Ce n’est qu’un au revoir",
+          "titre": "Ce n’est qu’un au revoir au piano : notes faciles | Pianova",
+          "description": "Les notes de « Ce n’est qu’un au revoir » (Auld Lang Syne) en do ré mi, ligne par ligne, avec un piano en ligne qui allume la touche à jouer. Sans touche noire.",
+          "h1": "« Ce n’est qu’un au revoir » au piano",
+          "intro": "L’air que l’on chante à minuit, le 31 décembre. Sept touches blanches suffisent, à la main droite. Suivez la touche allumée : elle vous attend.",
+          "paroles_langue": "en",
+          "paroles": ["Should auld acquaintance be forgot,", "And never brought to mind?", "Should auld acquaintance be forgot,", "And days of auld lang syne?", "For auld lang syne, my dear,", "For auld lang syne,", "We’ll take a cup o’ kindness yet,", "For auld lang syne."],
+          "aide": "« Sol (grave) » et « la (grave) » sont à gauche du do du milieu.",
+          "carte": "nouvel-an",
+          "faq": [
+            ["Où placer la main droite ?", "La première note est le sol à gauche du do du milieu. La main reste ensuite près du do du milieu et monte au plus haut jusqu’au la."],
+            ["Ce morceau est-il facile ?", "Oui. Il compte 56 notes, mais les lignes 3, 5 et 7 sont pareilles, et les lignes 4 et 8 aussi. Il n’y a aucune touche noire."],
+            ["D’où vient cette chanson ?", "D’Écosse. Robert Burns en a écrit les paroles en 1788, à partir d’une vieille chanson. Jacques Sevin l’a traduite en français en 1920. La mélodie est dans le domaine public."]
           ]
         },
         {
@@ -158,14 +180,14 @@
         {
           "adresse": "play",
           "titre": "Free Online Piano with Note Names and Songs | Pianova",
-          "description": "Play piano in your browser with your fingers, your mouse or your computer keyboard. Note names and 6 songs to learn, with no sign-up.",
+          "description": "Play piano in your browser with your fingers, your mouse or your computer keyboard. Note names and 7 songs to learn, with no sign-up.",
           "h1": "Online piano",
           "intro": "Tap the keys and play. Pick a song: the next key lights up and waits for you.",
           "faq": [
             ["How do I play with my computer keyboard?", "The middle row (A S D F…) plays the white keys from middle C. The row above plays the black keys."],
             ["Is this piano free?", "Yes, with no account and no ads. It runs in the browser on phones, tablets and computers."],
             ["Can I change the note names?", "Yes. The Notes menu shows C D E, Do Re Mi, or no name on the keys."],
-            ["How is the Pianova app different?", "The app has 88 keys instead of 37, 24 songs instead of 6, six instruments, a metronome and a recorder. It works offline."]
+            ["How is the Pianova app different?", "The app has 88 keys instead of 37, 24 songs instead of 7, six instruments, a metronome and a recorder. It works offline."]
           ]
         },
         {
@@ -182,6 +204,23 @@
             ["Where do I put my right hand?", "The first G is the one to the right of middle C. The C, D, E and F you need are the next ones up, further to the right."],
             ["Is Happy Birthday easy to play?", "Yes. It has 25 notes and you play it with one hand. The only big jump is in the third line, from G up to the higher G."],
             ["Who wrote this tune?", "Mildred J. Hill, an American pianist. It came out in 1893 as “Good Morning to All” and it is now in the public domain."]
+          ]
+        },
+        {
+          "adresse": "play/auld-lang-syne",
+          "id": "auld",
+          "nom": "Auld Lang Syne",
+          "titre": "Auld Lang Syne: Easy Piano Notes with Letters | Pianova",
+          "description": "Easy letter notes for Auld Lang Syne, line by line, with an online piano that lights up the next key to play. One hand, no black keys.",
+          "h1": "Auld Lang Syne on piano",
+          "intro": "The song for midnight on New Year’s Eve. You only need seven white keys and your right hand. Follow the lit key: it waits for you.",
+          "paroles": ["Should auld acquaintance be forgot,", "And never brought to mind?", "Should auld acquaintance be forgot,", "And days of auld lang syne?", "For auld lang syne, my dear,", "For auld lang syne,", "We’ll take a cup o’ kindness yet,", "For auld lang syne."],
+          "aide": "“G (low)” and “A (low)” are to the left of middle C.",
+          "carte": "nouvel-an",
+          "faq": [
+            ["Where do I put my right hand?", "The first note is the G to the left of middle C. After that, your hand stays around middle C and goes no higher than A."],
+            ["Is Auld Lang Syne easy to play?", "Yes. It has 56 notes, but lines 3, 5 and 7 are the same, and so are lines 4 and 8. There are no black keys."],
+            ["What does “auld lang syne” mean?", "It is Scots for “old long since”, or “times long past”. Robert Burns wrote the words in 1788, from an old song. The tune is in the public domain."]
           ]
         },
         {
@@ -410,6 +449,103 @@
           "intro": "Slow waves, like a beach at night. Play them on their own or with rain. Free, with no account and no ads.",
           "question": "Slow waves",
           "reponse": ["Each wave rises and falls back in 8 to 12 seconds, never with quite the same strength. There are no seagulls and no voices.", "Add a little rain to soften the quiet between two waves."]
+        }
+      ]
+    }
+  },
+  "kleara": {
+    "outil": "photos",
+    "fr": {
+      "lien": "Trouver ses photos en double, en ligne",
+      "nom": "Photos en double",
+      "suite": "Sur votre téléphone, triez d’un glissement",
+      "suite_texte": "Kleara regroupe les photos prises coup sur coup, les captures d’écran et les grosses vidéos. À gauche pour supprimer, à droite pour garder. Pour Android.",
+      "partage": "Trouve tes photos en double sans les envoyer, c’est gratuit :",
+      "boutons": {
+        "dossier": "Choisir un dossier",
+        "fichiers": "Choisir des photos",
+        "aide": "Vos photos restent sur votre appareil. Sur un ordinateur, vous pouvez aussi les glisser ici.",
+        "copier": "Copier la liste des photos en trop",
+        "ranger": "Déplacer les photos en trop dans un dossier à part"
+      },
+      "textes": {
+        "cherche": "Recherche des photos…",
+        "lit": "{n} photos lues sur {total}",
+        "lues": ["{n} photo comparée.", "{n} photos comparées."],
+        "rien": "Aucune photo trouvée ici.",
+        "illisibles": ["{n} photo n’a pas pu être lue : ce navigateur n’ouvre pas son format (HEIC, par exemple).", "{n} photos n’ont pas pu être lues : ce navigateur n’ouvre pas leur format (HEIC, par exemple)."],
+        "trouvees": ["{n} photo en trop", "{n} photos en trop"],
+        "aucune": "Aucune photo en trop",
+        "copies": "La même photo, en plusieurs copies",
+        "melange": "Des copies, et des photos presque pareilles",
+        "proches": "Presque pareilles : touchez celles dont vous n’avez pas besoin",
+        "en_trop": "En trop",
+        "a_garder": "À garder",
+        "copie": "La liste est copiée. Collez-la où vous voulez.",
+        "a_part": "Photos en trop",
+        "rangees": ["{n} photo déplacée dans le dossier « Photos en trop ».", "{n} photos déplacées dans le dossier « Photos en trop »."],
+        "restees": ["{n} photo n’a pas pu être déplacée. Elle est restée à sa place.", "{n} photos n’ont pas pu être déplacées. Elles sont restées à leur place."]
+      },
+      "pages": [
+        {
+          "adresse": "photos-en-double",
+          "titre": "Photos en double : les trouver en ligne, sans les envoyer | Kleara",
+          "description": "Trouvez les photos en double ou presque pareilles, directement dans votre navigateur. Gratuit, sans compte : vos photos ne quittent pas votre appareil.",
+          "h1": "Trouvez vos photos en double",
+          "intro": "Choisissez un dossier ou des photos : l’outil réunit les copies et les photos presque pareilles. Rien n’est envoyé, rien n’est supprimé.",
+          "faq": [
+            ["Mes photos sont-elles envoyées sur Internet ?", "Non. Votre navigateur les lit et les compare lui-même. Pour le vérifier, ouvrez cette page, coupez Internet, puis choisissez vos photos : l’outil marche encore."],
+            ["Trouve-t-il les copies faites par WhatsApp ?", "Oui, si vous choisissez aussi ces copies : vous pouvez ajouter plusieurs dossiers, l’un après l’autre. L’outil compare ce que montrent les photos, pas leur nom ni leur taille. Il reconnaît donc une copie plus petite ou plus compressée."],
+            ["Quelle photo faut-il garder ?", "Dans un groupe de copies, l’outil garde le plus gros fichier, presque toujours l’original. Touchez une photo pour changer son étiquette. Quand les photos sont seulement presque pareilles, il vous laisse choisir."],
+            ["Comment supprimer les photos en trop ?", "Cette page ne supprime rien. Sur un ordinateur, avec Chrome ou Edge, un bouton les déplace dans un dossier à part, à effacer quand vous avez tout vérifié. Sur un téléphone Android, l’application Kleara supprime d’un glissement, et les photos restent récupérables 30 jours à partir d’Android 11."]
+          ]
+        }
+      ]
+    },
+    "en": {
+      "lien": "Find your duplicate photos, online",
+      "nom": "Duplicate photos",
+      "suite": "On your phone, sort with a swipe",
+      "suite_texte": "Kleara groups photos taken one after another, screenshots and big videos. Left to delete, right to keep. For Android.",
+      "partage": "Find your duplicate photos without uploading them, it’s free:",
+      "boutons": {
+        "dossier": "Choose a folder",
+        "fichiers": "Choose photos",
+        "aide": "Your photos stay on your device. On a computer, you can also drop them here.",
+        "copier": "Copy the list of extra photos",
+        "ranger": "Move the extra photos to a separate folder"
+      },
+      "textes": {
+        "cherche": "Looking for photos…",
+        "lit": "{n} of {total} photos read",
+        "lues": ["{n} photo compared.", "{n} photos compared."],
+        "rien": "No photos found here.",
+        "illisibles": ["{n} photo could not be read: this browser does not open its format (HEIC, for example).", "{n} photos could not be read: this browser does not open their format (HEIC, for example)."],
+        "trouvees": ["{n} extra photo", "{n} extra photos"],
+        "aucune": "No extra photos",
+        "copies": "The same photo, several copies",
+        "melange": "Copies, and near-identical shots",
+        "proches": "Almost the same: tap the ones you don’t need",
+        "en_trop": "Extra",
+        "a_garder": "Keep",
+        "copie": "The list is copied. Paste it wherever you like.",
+        "a_part": "Extra photos",
+        "rangees": ["{n} photo moved to the “Extra photos” folder.", "{n} photos moved to the “Extra photos” folder."],
+        "restees": ["{n} photo could not be moved. It is still in its place.", "{n} photos could not be moved. They are still in their place."]
+      },
+      "pages": [
+        {
+          "adresse": "duplicate-photos",
+          "titre": "Find Duplicate Photos Online, Free and Private | Kleara",
+          "description": "Find duplicate and near-identical photos right in your browser. Free, with no account: your photos never leave your device.",
+          "h1": "Find your duplicate photos",
+          "intro": "Choose a folder or some photos: the tool groups copies and near-identical shots. Nothing is uploaded, nothing is deleted.",
+          "faq": [
+            ["Are my photos sent over the internet?", "No. Your browser reads and compares them by itself. To check, open this page, turn off the internet, then choose your photos: the tool still works."],
+            ["Does it find copies made by WhatsApp?", "Yes, if you choose those copies too: you can add several folders, one after another. The tool compares what the photos show, not their name or size. So it recognises a smaller or more compressed copy."],
+            ["Which photo should I keep?", "In a group of copies, the tool keeps the biggest file, almost always the original. Tap a photo to change its label. When photos are only almost the same, it lets you choose."],
+            ["How do I delete the extra photos?", "This page deletes nothing. On a computer, with Chrome or Edge, a button moves them to a separate folder, for you to delete once you have checked everything. On an Android phone, the Kleara app deletes with a swipe, and photos can be recovered for 30 days on Android 11 and later."]
+          ]
         }
       ]
     }

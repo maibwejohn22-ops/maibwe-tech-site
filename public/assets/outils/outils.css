@@ -1,4 +1,4 @@
-/* Online tools of the Android apps: the piano and the sleep sounds
+/* Online tools of the Android apps: the piano, the sleep sounds and the duplicate photos
    (tools/applications/build.py). Comes on top of applications.css. */
 [hidden] { display: none !important; }
 
@@ -57,6 +57,25 @@ a.son small { font-size: 13px; font-weight: 400; color: var(--accent-ink); text-
 .sons input { width: 100%; height: 36px; margin: 4px 0 0; accent-color: var(--accent); }
 .sons .reglages { margin: 0; }
 #etat { font-size: 15px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+/* Duplicate photos */
+.photos .aide { margin: 0; color: var(--muted); font-size: 15px; }
+.jeu #dossier { background: var(--accent); border-color: var(--accent-ink); color: #fff; }
+.photos progress { display: block; width: 100%; margin: 16px 0 0; }
+.photos #etat { margin: 14px 0 0; }
+.photos #etat:empty { display: none; }
+#resultat { margin-top: 18px; }
+#bilan { font-size: 20px; margin-right: auto; }
+#groupes { list-style: none; margin: 0; padding: 0; display: grid; gap: 24px; }
+#groupes p { margin: 0 0 8px; color: var(--muted); font-size: 15px; }
+#groupes div { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
+#groupes button { display: grid; align-content: start; gap: 4px; min-width: 0; padding: 8px; text-align: left; }
+#groupes canvas { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; background: var(--card-hi); }
+#groupes strong { font-size: 15px; }
+#groupes small { font-size: 13px; font-weight: 400; color: var(--muted); overflow-wrap: anywhere; }
+#groupes [aria-pressed="true"] { border-color: #ff9d94; }
+#groupes [aria-pressed="true"] strong { color: #ff9d94; }
+#groupes [aria-pressed="true"] canvas { opacity: 0.45; }
 
 /* The notes of a song */
 .partition { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 14px; }
