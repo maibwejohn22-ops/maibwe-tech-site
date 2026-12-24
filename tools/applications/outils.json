@@ -31,8 +31,8 @@
     "fr": {
       "lien": "Essayer le piano en ligne",
       "nom": "Piano en ligne",
-      "suite": "88 touches et 23 morceaux dans l’application",
-      "suite_texte": "Pianova marche sans Internet, sur téléphone et tablette Android. Le piano à queue et 4 morceaux sont gratuits.",
+      "suite": "88 touches et 24 morceaux dans l’application",
+      "suite_texte": "Pianova marche sans Internet, sur téléphone et tablette Android. Le piano à queue et 5 morceaux sont gratuits.",
       "autres": "D’autres morceaux à apprendre",
       "partage": "Essaie ce piano en ligne, il t’apprend un morceau :",
       "textes": {
@@ -47,14 +47,14 @@
         {
           "adresse": "jouer",
           "titre": "Piano en ligne gratuit, avec les notes en do ré mi | Pianova",
-          "description": "Jouez du piano dans votre navigateur, au doigt, à la souris ou au clavier. Notes en do ré mi et 5 morceaux à apprendre, sans inscription.",
+          "description": "Jouez du piano dans votre navigateur, au doigt, à la souris ou au clavier. Notes en do ré mi et 6 morceaux à apprendre, sans inscription.",
           "h1": "Piano en ligne",
           "intro": "Touchez le clavier et jouez. Choisissez un morceau : la touche à jouer s’allume et vous attend.",
           "faq": [
             ["Comment jouer avec le clavier de l’ordinateur ?", "La rangée du milieu (A S D F… ou Q S D F… selon votre clavier) joue les touches blanches à partir du do du milieu. La rangée du dessus joue les touches noires."],
             ["Ce piano est-il gratuit ?", "Oui, sans compte ni publicité. Il fonctionne dans le navigateur, sur téléphone, tablette et ordinateur."],
             ["Peut-on changer le nom des notes ?", "Oui. Le menu « Notes » affiche do ré mi, C D E, ou aucun nom sur les touches."],
-            ["Quelle différence avec l’application Pianova ?", "L’application a 88 touches au lieu de 37, 23 morceaux au lieu de 5, six instruments, un métronome et un enregistreur. Elle fonctionne sans Internet."]
+            ["Quelle différence avec l’application Pianova ?", "L’application a 88 touches au lieu de 37, 24 morceaux au lieu de 6, six instruments, un métronome et un enregistreur. Elle fonctionne sans Internet."]
           ]
         },
         {
@@ -142,8 +142,8 @@
     "en": {
       "lien": "Try the online piano",
       "nom": "Online piano",
-      "suite": "88 keys and 23 songs in the app",
-      "suite_texte": "Pianova works offline, on Android phones and tablets. The grand piano and 4 songs are free.",
+      "suite": "88 keys and 24 songs in the app",
+      "suite_texte": "Pianova works offline, on Android phones and tablets. The grand piano and 5 songs are free.",
       "autres": "More songs to learn",
       "partage": "Try this online piano, it teaches you a tune:",
       "textes": {
@@ -158,14 +158,14 @@
         {
           "adresse": "play",
           "titre": "Free Online Piano with Note Names and Songs | Pianova",
-          "description": "Play piano in your browser with your fingers, your mouse or your computer keyboard. Note names and 5 songs to learn, with no sign-up.",
+          "description": "Play piano in your browser with your fingers, your mouse or your computer keyboard. Note names and 6 songs to learn, with no sign-up.",
           "h1": "Online piano",
           "intro": "Tap the keys and play. Pick a song: the next key lights up and waits for you.",
           "faq": [
             ["How do I play with my computer keyboard?", "The middle row (A S D F…) plays the white keys from middle C. The row above plays the black keys."],
             ["Is this piano free?", "Yes, with no account and no ads. It runs in the browser on phones, tablets and computers."],
             ["Can I change the note names?", "Yes. The Notes menu shows C D E, Do Re Mi, or no name on the keys."],
-            ["How is the Pianova app different?", "The app has 88 keys instead of 37, 23 songs instead of 5, six instruments, a metronome and a recorder. It works offline."]
+            ["How is the Pianova app different?", "The app has 88 keys instead of 37, 24 songs instead of 6, six instruments, a metronome and a recorder. It works offline."]
           ]
         },
         {

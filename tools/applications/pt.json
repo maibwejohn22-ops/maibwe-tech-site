@@ -86,9 +86,9 @@
       "description": "O Pianova é um piano de 88 teclas para Android: teclas iluminadas para aprender músicas, nome dos acordes, notas em Dó Ré Mi e gravador.",
       "h1": "Um piano de 88 teclas no seu bolso",
       "lead": "Siga as teclas iluminadas para aprender uma música: elas esperam por você. O Pianova mostra o nome de cada acorde e as notas em Dó Ré Mi.",
-      "facts": ["Celulares e tablets Android", "33 idiomas", "Funciona sem internet", "4 músicas grátis"],
+      "facts": ["Celulares e tablets Android", "33 idiomas", "Funciona sem internet", "5 músicas grátis"],
       "features": [
-        ["Aprender", "23 músicas, entre elas Para Elisa", "Teclas iluminadas que esperam por você", "Até 3 estrelas por música"],
+        ["Aprender", "24 músicas, entre elas Para Elisa", "Teclas iluminadas que esperam por você", "Até 3 estrelas por música"],
         ["Tocar", "Som gravado de um piano de concerto", "6 instrumentos", "Dois teclados ao mesmo tempo"],
         ["Praticar", "Nome dos acordes na tela", "Notas em Dó Ré Mi ou C D E", "Metrônomo, pedal e gravador"]
       ],
@@ -96,8 +96,8 @@
       "faq": [
         ["Posso ver as notas em Dó Ré Mi?", "Sim, as teclas mostram Dó Ré Mi ou C D E."],
         ["O Pianova funciona sem internet?", "Sim, sem internet e sem conta."],
-        ["Quais músicas posso aprender?", "23 músicas, de Brilha, Brilha, Estrelinha a Para Elisa e ao Cânone em Ré."],
-        ["O Pianova é grátis?", "O piano de cauda e 4 músicas são grátis. Uma compra única desbloqueia tudo, sem assinatura."]
+        ["Quais músicas posso aprender?", "24 músicas, de Parabéns pra você e Brilha, Brilha, Estrelinha a Para Elisa e ao Cânone em Ré."],
+        ["O Pianova é grátis?", "O piano de cauda e 5 músicas são grátis. Uma compra única desbloqueia tudo, sem assinatura."]
       ]
     }
   },
@@ -105,8 +105,8 @@
     "pianova": {
       "lien": "Testar o piano online",
       "nom": "Piano online",
-      "suite": "88 teclas e 23 músicas no app",
-      "suite_texte": "O Pianova funciona sem internet, em celulares e tablets Android. O piano de cauda e 4 músicas são grátis.",
+      "suite": "88 teclas e 24 músicas no app",
+      "suite_texte": "O Pianova funciona sem internet, em celulares e tablets Android. O piano de cauda e 5 músicas são grátis.",
       "autres": "Mais músicas para aprender",
       "partage": "Teste este piano online, ele ensina uma música:",
       "textes": {
@@ -121,14 +121,14 @@
         {
           "adresse": "tocar",
           "titre": "Piano virtual online grátis, com notas Dó Ré Mi | Pianova",
-          "description": "Toque piano no navegador com os dedos, o mouse ou o teclado do computador. Nome das notas e 5 músicas para aprender, sem cadastro.",
+          "description": "Toque piano no navegador com os dedos, o mouse ou o teclado do computador. Nome das notas e 6 músicas para aprender, sem cadastro.",
           "h1": "Piano virtual online",
           "intro": "Toque nas teclas e pronto. Escolha uma música: a próxima tecla acende e espera por você.",
           "faq": [
             ["Como tocar com o teclado do computador?", "A fileira do meio (A S D F…) toca as teclas brancas a partir do dó central. A fileira de cima toca as teclas pretas."],
             ["Este piano é grátis?", "Sim, sem conta e sem anúncios. Funciona no navegador do celular, do tablet ou do computador."],
             ["Posso mudar o nome das notas?", "Sim. O menu Notas mostra Dó Ré Mi, C D E ou as teclas sem nome."],
-            ["Qual é a diferença para o app Pianova?", "O app tem 88 teclas em vez de 37, 23 músicas em vez de 5, seis instrumentos, metrônomo e gravador. Funciona sem internet."]
+            ["Qual é a diferença para o app Pianova?", "O app tem 88 teclas em vez de 37, 24 músicas em vez de 6, seis instrumentos, metrônomo e gravador. Funciona sem internet."]
           ]
         },
         {
