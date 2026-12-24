@@ -1,0 +1,55 @@
+/* New Year gift page (tools/cadeau/build.py). Comes on top of applications.css and outils.css. */
+.fini .avant { display: none; }
+
+.annonce { padding: 32px 0 28px; }
+.annonce .wrap { display: grid; gap: 28px 40px; align-items: center; }
+.annonce .wrap > * { min-width: 0; }
+.annonce h1 { font-size: clamp(32px, 5.4vw, 54px); }
+.annonce .lead { margin: 0; }
+.reste {
+  display: inline-block; margin: 20px 0 0; padding: 8px 16px; border-radius: 999px;
+  background: #ffe09a; color: #16301f; font-weight: 700; font-variant-numeric: tabular-nums;
+}
+@media (min-width: 860px) {
+  .annonce { padding: 56px 0 36px; }
+  .annonce .wrap { grid-template-columns: 1.1fr 0.9fr; }
+  .cadeaux { grid-column: 1 / -1; }
+}
+
+/* The box: the four icons come out of it once */
+.boite { position: relative; width: min(82%, 400px); margin: 0 auto; padding-top: 19%; }
+.boite svg { display: block; width: 100%; height: auto; }
+.boite img {
+  position: absolute; z-index: 1; width: 21%; height: auto; border-radius: 22%; box-shadow: 0 10px 26px rgba(0, 0, 0, 0.5);
+  left: calc(6% + 22.5% * var(--i)); top: 9%; transform: rotate(calc(-10deg + 7deg * var(--i)));
+  animation: sortir 0.8s cubic-bezier(0.2, 1.2, 0.4, 1) calc(0.1s * var(--i)) backwards;
+}
+.boite img:nth-of-type(2), .boite img:nth-of-type(3) { top: 0; }
+@keyframes sortir { from { opacity: 0; transform: translateY(130px) scale(0.5); } }
+@media (prefers-reduced-motion: reduce) { .boite img { animation: none; } }
+
+/* The four apps */
+.cadeaux { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+@media (min-width: 720px) { .cadeaux { grid-template-columns: 1fr 1fr; } }
+.cadeaux li { display: grid; grid-template-columns: 72px 1fr; grid-template-rows: auto 1fr auto; gap: 14px 16px; align-items: center; }
+.cadeaux img { width: 72px; height: 72px; border-radius: 17px; }
+.cadeaux .nom { line-height: 1.4; }
+.cadeaux strong { color: var(--text); font-size: 21px; white-space: nowrap; }
+.cadeaux .offert { margin-left: 10px; padding: 2px 10px; border-radius: 999px; background: #ffe09a; color: #16301f; font-size: 13px; font-weight: 700; white-space: nowrap; }
+.cadeaux .contenu, .cadeaux .btn { grid-column: 1 / -1; }
+.cadeaux .contenu { align-self: start; color: #d3daea; }
+
+/* Send it */
+.whatsapp { background: #0b7a43; }
+.envoi { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; max-width: 520px; margin: 0 auto; }
+.envoi > * { flex: 1 1 200px; }
+.envoi .autre {
+  font: inherit; font-weight: 600; min-height: 52px; padding: 0 18px; color: var(--text); cursor: pointer;
+  background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.24); border-radius: 14px;
+}
+.envoi .autre:focus-visible { outline: 3px solid var(--accent-ink); outline-offset: 2px; }
+.iphone { margin: 16px 0 0; color: #d3daea; }
+.cta-box { background: linear-gradient(160deg, #0d4a3a, #08201d); }
+.annonce ~ section { padding: 36px 0; }
+.annonce ~ section h2 { margin-bottom: 20px; }
+.annonce ~ section .cta h2 { margin-bottom: 12px; }
