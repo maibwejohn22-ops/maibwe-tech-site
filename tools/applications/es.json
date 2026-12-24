@@ -9,13 +9,13 @@
       "facts": ["Android", "33 idiomas", "Sin cuenta ni anuncios", "Primeras 500 fotos gratis"],
       "features": [
         ["Encuentra lo que sobra", "Capturas de pantalla olvidadas", "Fotos parecidas y ráfagas, con la mejor toma ya elegida", "Videos pesados", "Orden mes a mes"],
-        ["Borra sin miedo", "Revisa todo antes de borrar", "Un toque rescata una foto", "Las fotos borradas se pueden recuperar durante 30 días"],
+        ["Borra sin miedo", "Revisa todo antes de borrar", "Un toque rescata una foto", "Las fotos borradas se pueden recuperar durante 30 días (Android 11 o posterior)"],
         ["Privada", "Todo pasa en tu teléfono", "Nada se sube a la nube", "Sin cuenta, sin anuncios, sin rastreo"]
       ],
       "shots": ["Kleara: conservar o borrar una foto deslizando el dedo", "Kleara: cuánto espacio puedes liberar", "Kleara: fotos parecidas y ráfagas agrupadas"],
       "faq": [
         ["¿Cómo borro muchas fotos rápido en Android?", "Abre Kleara y elige un mes o una categoría. Desliza a la izquierda para borrar y a la derecha para conservar. Luego revisa tu selección antes de confirmar."],
-        ["¿Puedo recuperar una foto borrada?", "Sí. Las fotos borradas se pueden recuperar durante 30 días."],
+        ["¿Puedo recuperar una foto borrada?", "Sí, durante 30 días, a partir de Android 11: están en la papelera de tu app de fotos, por ejemplo Google Fotos. Las versiones anteriores de Android no tienen papelera: Kleara te avisa antes de borrar."],
         ["¿Mis fotos se suben a algún lugar?", "No. Todo pasa en tu teléfono, sin cuenta y sin nube."],
         ["¿Kleara es gratis?", "La descarga y tus primeras 500 fotos son gratis. Después, un pago único desbloquea Kleara Pro, sin suscripción."]
       ]

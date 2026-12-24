@@ -9,13 +9,13 @@
       "facts": ["Android", "33 idiomas", "Sem conta e sem anúncios", "Primeiras 500 fotos grátis"],
       "features": [
         ["Encontra o que sobra", "Prints de tela esquecidos", "Fotos parecidas e sequências, com a melhor já escolhida", "Vídeos pesados", "Limpeza mês a mês"],
-        ["Apague sem medo", "Reveja tudo antes de apagar", "Um toque salva uma foto", "Fotos apagadas podem ser recuperadas por 30 dias"],
+        ["Apague sem medo", "Reveja tudo antes de apagar", "Um toque salva uma foto", "Fotos apagadas podem ser recuperadas por 30 dias (Android 11 ou superior)"],
         ["Privado", "Tudo acontece no seu celular", "Nada vai para a nuvem", "Sem conta, sem anúncios, sem rastreamento"]
       ],
       "shots": ["Kleara: manter ou apagar uma foto deslizando o dedo", "Kleara: quanto espaço você pode liberar", "Kleara: fotos parecidas e sequências agrupadas"],
       "faq": [
         ["Como apagar muitas fotos rápido no Android?", "Abra o Kleara e escolha um mês ou uma categoria. Deslize para a esquerda para apagar e para a direita para manter. Depois, reveja a seleção antes de confirmar."],
-        ["Posso recuperar uma foto apagada?", "Sim. As fotos apagadas podem ser recuperadas por 30 dias."],
+        ["Posso recuperar uma foto apagada?", "Sim, por 30 dias, a partir do Android 11: elas ficam na lixeira do seu app de fotos, como o Google Fotos. As versões anteriores do Android não têm lixeira: o Kleara avisa antes de apagar."],
         ["Minhas fotos são enviadas para algum lugar?", "Não. Tudo acontece no seu celular, sem conta e sem nuvem."],
         ["O Kleara é grátis?", "O download e as primeiras 500 fotos são grátis. Depois, uma compra única desbloqueia o Kleara Pro, sem assinatura."]
       ]

@@ -40,7 +40,7 @@
      "Supprimer sans crainte",
      "Vous vérifiez tout avant de supprimer",
      "Un toucher sauve une photo",
-     "Les photos supprimées restent récupérables 30 jours"
+     "Les photos supprimées restent récupérables 30 jours (Android 11 et plus)"
     ],
     [
      "Privé",
@@ -61,7 +61,7 @@
     ],
     [
      "Puis-je récupérer une photo supprimée ?",
-     "Oui. Les photos supprimées restent récupérables pendant 30 jours."
+     "Oui, pendant 30 jours, à partir d’Android 11 : elles sont dans la corbeille de votre application de photos, par exemple Google Photos. Les versions plus anciennes d’Android n’ont pas de corbeille : Kleara vous prévient avant d’effacer."
     ],
     [
      "Mes photos sont-elles envoyées sur Internet ?",
@@ -97,7 +97,7 @@
      "Delete without worry",
      "Review everything before deleting",
      "One tap rescues a photo",
-     "Deleted photos can be recovered for 30 days"
+     "Deleted photos can be recovered for 30 days (Android 11 and later)"
     ],
     [
      "Private",
@@ -118,7 +118,7 @@
     ],
     [
      "Can I get a deleted photo back?",
-     "Yes. Deleted photos can be recovered for 30 days."
+     "Yes, for 30 days, on Android 11 and later: they are in the trash of your photo app, such as Google Photos. Older versions of Android have no trash: Kleara warns you before erasing anything."
     ],
     [
      "Are my photos uploaded anywhere?",
