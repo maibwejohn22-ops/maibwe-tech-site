@@ -15,7 +15,8 @@ Outputs (never edit them by hand, they are overwritten):
     public/en/<app>/index.html    https://johnmaibwe.com/en/<app>/   (en), the same in es/ and pt/
     public/es/index.html, pt/…    the front page of the languages that the home page does not speak
     public/<app>/<tool>/…         the online piano (pianova), sleep sounds (lunavo) and duplicate photos (kleara)
-    public/<app>/<guide>/…        how to do without a lost remote, one page per kind of TV (zapio)
+    public/<app>/<guide>/…        how to do without a lost remote, one page per kind of TV (zapio), and how to
+                                  make room on a full phone (kleara)
     public/pianova/<keyboard>/    a piano keyboard to print; its PDF files (--pdf only)
     public/<app>/<challenge>/     31 small tasks to tick (pianova, kleara); the calendar to print (--defis only)
     public/assets/applications/   icons, manifests; screenshots, share images (--images only)
@@ -187,6 +188,17 @@ def guide_links(slug: str, lg: str, here: str = "") -> str:
                    for p in GUIDES[slug][lg]["pages"] if p["id"] != here)
 
 
+def guide_list(slug: str, lg: str, ident: str = "guides") -> str:
+    """The section that lists every guide of the app, on the pages that are not guides."""
+    return f"""
+    <section aria-labelledby="{ident}">
+      <div class="wrap">
+        <h2 id="{ident}">{esc(GUIDES[slug][lg]['titre_liens'])}</h2>
+        <ul class="liens" role="list">{guide_links(slug, lg)}</ul>
+      </div>
+    </section>"""
+
+
 def play(app: dict, place: str) -> str:
     """Store link that says where the visit comes from: Play Console reads the utm_* parameters,
     and the app can read « referrer » after the install."""
@@ -321,16 +333,7 @@ def page(slug: str, lg: str) -> str:
         trial = f'\n          <p class="trial"><a href="{tool_path(slug, lg)}">{esc(TOOLS[slug][lg]["lien"])}</a></p>'
     if slug in CHALLENGES:
         trial += f'\n          <p class="trial"><a href="{challenge_path(slug, lg)}">{esc(CHALLENGES[slug][lg]["nom"])}</a></p>'
-    guides = ""
-    if slug in GUIDES:
-        guides = f"""
-    <section aria-labelledby="guides">
-      <div class="wrap">
-        <h2 id="guides">{esc(GUIDES[slug][lg]['titre_liens'])}</h2>
-        <ul class="liens" role="list">{guide_links(slug, lg)}</ul>
-      </div>
-    </section>
-"""
+    guides = guide_list(slug, lg) + "\n" if slug in GUIDES else ""
     # One paragraph that says what the app is, for whom and what is free: search engines and assistants
     # such as ChatGPT quote passages, not whole pages.
     brief = ""
@@ -407,14 +410,7 @@ def front(lg: str) -> str:
     tools = "".join(f'<li><a href="{tool_path(s, lg, p.get("id"))}">{esc(p.get("nom", p["h1"]))}</a></li>'
                     for s in TOOLS for p in TOOLS[s][lg]["pages"])
     tools += "".join(f'<li><a href="{challenge_path(s, lg)}">{esc(CHALLENGES[s][lg]["nom"])}</a></li>' for s in CHALLENGES)
-    guides = "".join(f"""
-
-    <section aria-labelledby="guides-{s}">
-      <div class="wrap">
-        <h2 id="guides-{s}">{esc(GUIDES[s][lg]['titre_liens'])}</h2>
-        <ul class="liens" role="list">{guide_links(s, lg)}</ul>
-      </div>
-    </section>""" for s in GUIDES)
+    guides = "".join("\n" + guide_list(s, lg, f"guides-{s}") for s in GUIDES)
     main = f"""    <section class="outil" aria-labelledby="h1">
       <div class="wrap">
         <h1 id="h1">{esc(t['h1'])}</h1>
@@ -624,6 +620,8 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
         <ul class="liens" role="list">{others}</ul>
       </div>
     </section>"""
+    if slug in GUIDES:
+        others += guide_list(slug, lg)
     faq = f"""
     <section aria-labelledby="faq">
       <div class="wrap">
@@ -656,7 +654,7 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
     return shell(slug, lg, paths, p["titre"], p["description"], ld, main, TOOLS[slug]["outil"], credit)
 
 
-# ---------- Guides: the lost remote, one page per kind of TV (Zapio) ----------
+# ---------- Guides: the lost remote, one page per kind of TV (Zapio); the full phone (Kleara) ----------
 
 def guide_page(slug: str, lg: str, p: dict) -> str:
     app, t = APPS[slug], GUIDES[slug][lg]
@@ -668,13 +666,19 @@ def guide_page(slug: str, lg: str, p: dict) -> str:
     steps = "".join(f'\n          <li class="card"><h2>{esc(a)}</h2><p>{esc(b)}</p></li>' for a, b in p["etapes"])
     text = "".join(f"\n        <h2>{esc(title)}</h2>" + "".join(f"\n        <p>{esc(x)}</p>" for x in body)
                    for title, body in p["sections"])
+    beyond = {"outil": lambda: (tool_path(slug, lg), TOOLS[slug][lg]["lien"]),
+              "defi": lambda: (challenge_path(slug, lg), CHALLENGES[slug][lg]["nom"])}
+    more = ""
+    if "vers" in p:  # the free tool or the challenge that goes with this guide
+        to, name = beyond[p["vers"]]()
+        more = f'\n        <p class="trial"><a href="{to}">{esc(name)}</a></p>'
     main = f"""    <section class="outil" aria-labelledby="h1">
       <div class="wrap">
         <nav class="fil" aria-label="{TOOL_UI[lg]['trail']}"><a href="{path(slug, lg)}">{esc(app['name'])}</a></nav>
         <h1 id="h1">{h1}</h1>
         <p class="lead">{esc(p['intro'])}</p>
         <ol class="steps" role="list">{steps}
-        </ol>
+        </ol>{more}
         <div class="suite">
           <img src="{IMG}/{slug}-icon.webp" width="64" height="64" alt="">
           <p><strong>{esc(t['suite'])}</strong>{esc(t['suite_texte'])}</p>

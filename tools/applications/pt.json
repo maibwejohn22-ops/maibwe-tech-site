@@ -579,6 +579,137 @@
           ]
         }
       ]
+    },
+    "kleara": {
+      "titre_liens": "Celular cheio? Libere espaço",
+      "autres": "Outras formas de liberar espaço",
+      "suite": "Organize suas fotos com um gesto",
+      "suite_texte": "O Kleara reúne os prints, as fotos em sequência e os vídeos pesados. Para a esquerda, apaga; para a direita, guarda. Para Android.",
+      "faq_commune": {
+        "prix": ["O Kleara é grátis?", "O download e as primeiras 500 fotos são grátis. Depois, uma compra única desbloqueia o Kleara Pro, sem assinatura."],
+        "prive": ["O Kleara envia minhas fotos para a internet?", "Não. Tudo acontece no seu celular, sem conta e sem nuvem."]
+      },
+      "pages": [
+        {
+          "id": "corbeille", "adresse": "fotos-apagadas-armazenamento-cheio", "nom": "Apaguei fotos e continua cheio",
+          "titre": "Apagou fotos e o armazenamento continua cheio? | Kleara",
+          "description": "Uma foto apagada fica 30 dias na lixeira e ocupa o mesmo espaço. Como esvaziar a lixeira no Samsung, no Google Fotos e nos seus arquivos.",
+          "h1": "Apagou fotos e o celular continua cheio?",
+          "intro": "Olhe primeiro na lixeira. Uma foto apagada fica lá 30 dias e ocupa o mesmo espaço de antes. Esvazie a lixeira e o espaço volta na hora.",
+          "etapes": [
+            ["Google Fotos", "Toque em Coleções, Lixeira, nos três pontos e em “Esvaziar lixeira”."],
+            ["Galeria da Samsung", "Toque nas três linhas e depois em Lixeira. Toque em “Esvaziar”, ou em “Editar” para selecionar tudo e apagar."],
+            ["Seus arquivos", "No app Meus Arquivos ou no Files do Google, abra o menu e depois a Lixeira. Os vídeos e documentos apagados também esperam lá."]
+          ],
+          "sections": [
+            ["Por que o espaço não volta na hora?", [
+              "Desde o Android 11, o celular guarda a foto apagada por 30 dias, caso você mude de ideia. Mesmo depois de uma grande limpeza, o armazenamento quase não muda enquanto a lixeira estiver cheia.",
+              "Olhe a lixeira uma última vez antes de esvaziar. Depois disso, essas fotos não voltam mais."
+            ]],
+            ["“Liberar espaço” no Google Fotos é a mesma coisa?", [
+              "Não. Esse botão tira do celular as fotos que já têm backup na sua Conta do Google. Você continua vendo as fotos no Google Fotos, com internet. Ele fica embaixo da sua foto do perfil: “Liberar espaço neste dispositivo”.",
+              "Apagar uma foto no Google Fotos vai mais longe. Se ela tem backup, também sai da sua conta e dos seus outros aparelhos."
+            ]],
+            ["A lixeira está vazia e ainda falta espaço?", [
+              "Abra Configurações e depois Armazenamento: o celular mostra o que ocupa mais espaço. Olhe principalmente os vídeos, o WhatsApp e os filmes ou músicas baixados para usar sem internet.",
+              "Um minuto de vídeo pode pesar o mesmo que vinte fotos. O Kleara lista seus vídeos do mais pesado ao mais leve: comece pelos primeiros."
+            ]]
+          ],
+          "faq": [
+            ["Quanto tempo uma foto fica na lixeira?", "30 dias no Google Fotos e na Galeria da Samsung. Depois, ela é apagada para sempre."],
+            ["Dá para recuperar uma foto depois de esvaziar a lixeira?", "Não, a menos que você tenha uma cópia em outro lugar, por exemplo em um computador."],
+            ["Para onde vão as fotos apagadas com o Kleara?", "Para a lixeira do seu app de fotos, por 30 dias, a partir do Android 11. O Kleara lembra você de esvaziar a lixeira para liberar o espaço na hora."],
+            "prix"
+          ]
+        },
+        {
+          "id": "captures", "adresse": "apagar-prints", "nom": "Apagar todos os prints",
+          "titre": "Como apagar todos os prints de uma vez | Kleara",
+          "description": "Samsung, Google Fotos, Files do Google: onde ficam suas capturas de tela, como apagar todas juntas e como guardar as que importam.",
+          "h1": "Como apagar todos os prints de uma vez",
+          "intro": "Um código, uma receita, um endereço: um print costuma servir uma vez só e depois fica anos no celular. O aparelho guarda as capturas de tela em um álbum à parte, então dá para apagar todas juntas.",
+          "etapes": [
+            ["No Samsung", "Abra a Galeria, Álbuns e depois Capturas de tela. Segure uma imagem, toque no círculo no canto superior esquerdo para selecionar tudo e depois na lixeira."],
+            ["No Google Fotos", "Toque em Coleções e depois em Capturas de tela. Segure uma imagem, escolha as outras e toque na lixeira."],
+            ["No Files do Google", "Abra o menu e depois Liberar espaço. Em “Capturas de tela antigas”, toque em “Selecionar arquivos”: são as de mais de quatro semanas."]
+          ],
+          "sections": [
+            ["Como guardar os que importam?", [
+              "Apagar tudo é rápido, mas uma passagem, um recibo ou uma senha de Wi-Fi vão embora junto.",
+              "O Kleara mostra seus prints um por um: para a esquerda, apaga; para a direita, guarda. No final, você vê tudo o que vai ser apagado, e um toque salva uma imagem."
+            ]],
+            ["Apagou e eles ainda ocupam espaço?", [
+              "Eles esperam 30 dias na lixeira. Esvazie a lixeira no seu app de fotos para liberar o espaço na hora."
+            ]],
+            ["Os prints também enchem sua Conta do Google?", [
+              "No Google Fotos, toque na sua foto do perfil, depois em Configurações do Google Fotos, Backup e “Backup das pastas do dispositivo”. Desative a pasta das capturas de tela: os próximos prints ficam só no celular."
+            ]]
+          ],
+          "faq": [
+            ["Os prints que recebo pelo WhatsApp ficam nesse álbum?", "Não. Eles têm outro nome e ficam com as fotos do WhatsApp. No Kleara, você encontra esses prints com suas outras fotos, mês a mês."],
+            ["Apagar um print apaga a mensagem ou a passagem original?", "Não. Um print é só uma imagem da sua tela. O original continua onde estava."],
+            "prive", "prix"
+          ]
+        },
+        {
+          "id": "whatsapp", "adresse": "whatsapp-armazenamento-cheio", "nom": "O WhatsApp enche meu celular", "vers": "outil",
+          "titre": "O WhatsApp está enchendo seu celular? | Kleara",
+          "description": "Arquivos grandes, fotos de grupos, cópias escondidas das fotos enviadas: onde o WhatsApp guarda tudo no Android e como apagar.",
+          "h1": "O WhatsApp está enchendo seu celular?",
+          "intro": "O WhatsApp pode salvar sozinho as fotos e os vídeos dos seus grupos, até os que você nunca abre. Ele também guarda uma cópia do que você envia. Dá para liberar espaço sem perder suas mensagens.",
+          "etapes": [
+            ["Apague os arquivos grandes", "No WhatsApp, abra Configurações, Armazenamento e dados e depois Gerenciar armazenamento. Comece pelos itens com mais de 5 MB."],
+            ["Pare o download automático", "Em “Armazenamento e dados”, em “Download automático de mídia”, desmarque as fotos e os vídeos. Eles carregam quando você tocar neles."],
+            ["Apague as fotos duplicadas", "A mesma imagem costuma chegar de vários grupos. Nossa ferramenta grátis encontra as cópias sem enviar suas fotos."]
+          ],
+          "sections": [
+            ["Onde ficam as fotos que você enviou pelo WhatsApp?", [
+              "No Android, o WhatsApp guarda as fotos que você envia em uma pasta chamada Sent, que a galeria não mostra. Abra seu gerenciador de arquivos, ative os arquivos ocultos nas configurações dele e siga este caminho: Armazenamento interno › Android › media › com.whatsapp › WhatsApp › Media › WhatsApp Images › Sent. Os vídeos têm a mesma pasta em WhatsApp Video.",
+              "A foto original costuma continuar na sua galeria. Confira só as que você tirou direto no WhatsApp: às vezes, essa cópia é a única."
+            ]],
+            ["A “Visibilidade de mídia” libera espaço?", [
+              "Não. Essa opção, em Configurações › Conversas, impede que as próximas fotos recebidas apareçam na sua galeria, mas elas continuam no WhatsApp. Ela serve para não misturar as imagens dos grupos com as suas fotos."
+            ]],
+            ["Apagou um arquivo e o espaço não volta?", [
+              "O próprio WhatsApp explica: se há várias cópias de um arquivo, é preciso apagar todas. Olhe também na lixeira da galeria, onde as fotos apagadas esperam 30 dias."
+            ]]
+          ],
+          "faq": [
+            ["Vou perder minhas conversas?", "Não. “Gerenciar armazenamento” apaga fotos, vídeos e arquivos, não as mensagens escritas."],
+            ["O Kleara também organiza as fotos do WhatsApp?", "Sim, as que sua galeria mostra. Elas ficam com suas outras fotos, mês a mês."],
+            "prive", "prix"
+          ]
+        },
+        {
+          "id": "trier", "adresse": "organizar-fotos-celular", "nom": "Organizar milhares de fotos", "vers": "defi",
+          "titre": "Como organizar milhares de fotos no celular | Kleara",
+          "description": "Por onde começar, quanto tempo leva e como não se arrepender: um método simples para um celular Android, cinco minutos por vez.",
+          "h1": "Como organizar milhares de fotos no celular",
+          "intro": "Não tente fazer tudo de uma vez. Comece pelo que pesa mais e depois avance um mês por vez. A uma foto por segundo, 300 fotos levam cinco minutos.",
+          "etapes": [
+            ["Primeiro, os vídeos pesados", "São eles que enchem um celular mais rápido. Apague os que você não vai mais ver."],
+            ["Depois, as fotos quase iguais", "Dez fotos do mesmo bolo? Guarde a melhor."],
+            ["Então, um mês por vez", "Comece pelo mês passado, que você lembra bem. Cinco minutos já bastam para avançar."]
+          ],
+          "sections": [
+            ["Guardar ou apagar? Três perguntas", [
+              "Está nítida? Mostra uma pessoa ou um momento que você quer rever? Você tem uma melhor? Na dúvida, guarde: você volta a ela depois."
+            ]],
+            ["Faça uma cópia antes de começar", [
+              "Uma Conta do Google oferece 15 GB grátis, divididos entre Google Fotos, Gmail e Drive. Com um computador, conecte o celular e copie a pasta DCIM: as fotos tiradas com a câmera estão lá."
+            ]],
+            ["Como o Kleara faz?", [
+              "O Kleara mostra suas fotos uma por uma: deslize para a esquerda para apagar, para a direita para guardar. Os vídeos pesados, os prints e as fotos tiradas em sequência têm cada um a sua lista. O resto fica organizado por mês.",
+              "Ele lembra o que você já organizou, então você continua de onde parou. Nada é apagado antes da sua última revisão."
+            ]]
+          ],
+          "faq": [
+            ["Quanto tempo leva para organizar 5.000 fotos?", "A uma foto por segundo, um pouco menos de uma hora e meia no total. Com cinco minutos por dia, você termina em 17 dias."],
+            ["E se eu apagar uma foto por engano?", "Antes de confirmar, um toque salva a foto. Depois, ela fica 30 dias na lixeira, a partir do Android 11."],
+            "prive", "prix"
+          ]
+        }
+      ]
     }
   }
 }

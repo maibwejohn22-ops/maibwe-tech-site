@@ -374,5 +374,269 @@
         }
       ]
     }
+  },
+  "kleara": {
+    "fr": {
+      "titre_liens": "Téléphone plein ? Faites de la place",
+      "autres": "D’autres façons de faire de la place",
+      "suite": "Triez vos photos d’un glissement",
+      "suite_texte": "Kleara rassemble les captures d’écran, les rafales et les grosses vidéos. À gauche pour supprimer, à droite pour garder. Pour Android.",
+      "faq_commune": {
+        "prix": ["Kleara est-elle gratuite ?", "Le téléchargement et le tri de vos 500 premières photos sont gratuits. Ensuite, un achat unique débloque Kleara Pro, sans abonnement."],
+        "prive": ["Kleara envoie-t-elle mes photos sur Internet ?", "Non. Le tri se fait sur votre téléphone, sans compte et sans envoi dans le cloud."]
+      },
+      "pages": [
+        {
+          "id": "corbeille", "adresse": "photos-supprimees-stockage-plein", "nom": "Photos supprimées, mais toujours pas de place",
+          "titre": "Photos supprimées, mais stockage toujours plein ? | Kleara",
+          "description": "Une photo supprimée reste 30 jours dans la corbeille et prend toujours la même place. Comment la vider sur Samsung, dans Google Photos et dans vos fichiers.",
+          "h1": "Vous avez supprimé des photos, mais le téléphone est toujours plein ?",
+          "intro": "Regardez d’abord dans la corbeille. Une photo supprimée y reste 30 jours et prend toujours la même place. Videz-la : l’espace revient tout de suite.",
+          "etapes": [
+            ["Google Photos", "Touchez Collections, Corbeille, les trois points, puis « Vider la corbeille »."],
+            ["Galerie de Samsung", "Touchez les trois lignes, puis Corbeille. Touchez « Vider », ou « Modifier » pour tout choisir et supprimer."],
+            ["Vos fichiers", "Dans Mes fichiers ou Files by Google, ouvrez le menu, puis Corbeille. Les vidéos et les documents supprimés y attendent aussi."]
+          ],
+          "sections": [
+            ["Pourquoi la place ne revient-elle pas tout de suite ?", [
+              "Depuis Android 11, le téléphone met une photo supprimée de côté pendant 30 jours, au cas où vous changeriez d’avis. Même après un grand ménage, le stockage ne bouge presque pas tant que la corbeille est pleine.",
+              "Parcourez la corbeille une dernière fois avant de la vider. Ensuite, ces photos ne reviennent plus."
+            ]],
+            ["« Libérer de l’espace » dans Google Photos, est-ce la même chose ?", [
+              "Non. Ce bouton enlève du téléphone les photos déjà sauvegardées dans votre compte Google. Vous les voyez encore dans Google Photos, avec Internet. Il est sous votre photo de profil : « Libérer de l’espace sur cet appareil ».",
+              "Supprimer une photo dans Google Photos va plus loin. Si elle est sauvegardée, elle part aussi de votre compte et de vos autres appareils."
+            ]],
+            ["La corbeille est vide, et il n’y a toujours pas de place ?", [
+              "Ouvrez Paramètres, puis Stockage : le téléphone montre ce qui pèse le plus. Regardez surtout les vidéos, WhatsApp, et les films ou la musique gardés pour les avoir sans Internet.",
+              "Une minute de vidéo peut peser autant que vingt photos. Kleara range vos vidéos de la plus lourde à la plus légère : commencez par les premières."
+            ]]
+          ],
+          "faq": [
+            ["Combien de temps une photo reste-t-elle dans la corbeille ?", "30 jours dans Google Photos et dans la Galerie de Samsung. Ensuite, elle est effacée pour toujours."],
+            ["Peut-on récupérer une photo après avoir vidé la corbeille ?", "Non, sauf si vous en gardez une copie ailleurs, par exemple sur un ordinateur."],
+            ["Où vont les photos supprimées avec Kleara ?", "Dans la corbeille de votre application de photos, pour 30 jours, à partir d’Android 11. Kleara vous rappelle de la vider pour libérer la place tout de suite."],
+            "prix"
+          ]
+        },
+        {
+          "id": "captures", "adresse": "supprimer-captures-ecran", "nom": "Supprimer toutes ses captures d’écran",
+          "titre": "Supprimer toutes ses captures d’écran d’un coup | Kleara",
+          "description": "Samsung, Google Photos, Files by Google : où se rangent vos captures d’écran, comment les supprimer ensemble et garder celles qui comptent.",
+          "h1": "Supprimer toutes ses captures d’écran d’un coup",
+          "intro": "Un code, une recette, une adresse : une capture sert souvent une seule fois, puis reste des années. Votre téléphone les range dans un album à part. Vous pouvez donc les supprimer ensemble.",
+          "etapes": [
+            ["Sur Samsung", "Ouvrez Galerie, Albums, puis Captures d’écran. Restez appuyé sur une image, touchez le rond en haut à gauche pour tout choisir, puis la corbeille."],
+            ["Dans Google Photos", "Touchez Collections, puis Captures d’écran. Restez appuyé sur une image, choisissez les autres, puis touchez la corbeille."],
+            ["Dans Files by Google", "Ouvrez le menu, puis Nettoyer. Sous « Anciennes captures d’écran », touchez « Sélectionner des fichiers » : ce sont celles de plus de quatre semaines."]
+          ],
+          "sections": [
+            ["Comment garder celles qui comptent ?", [
+              "Tout supprimer va vite, mais un billet, un reçu ou un mot de passe Wi-Fi partent avec le reste.",
+              "Kleara montre vos captures l’une après l’autre : à gauche pour supprimer, à droite pour garder. À la fin, vous revoyez tout ce qui va partir, et un toucher sauve une image."
+            ]],
+            ["Supprimées, mais elles prennent encore de la place ?", [
+              "Elles attendent 30 jours dans la corbeille. Videz-la dans votre application de photos pour retrouver l’espace tout de suite."
+            ]],
+            ["Vos captures remplissent aussi votre compte Google ?", [
+              "Dans Google Photos, touchez votre photo de profil, puis Paramètres de Google Photos, Sauvegarde et « Dossiers de l’appareil à sauvegarder ». Désactivez le dossier des captures d’écran : les prochaines resteront seulement sur le téléphone."
+            ]]
+          ],
+          "faq": [
+            ["Les captures reçues par WhatsApp sont-elles dans cet album ?", "Non. Elles portent un autre nom et sont avec les photos de WhatsApp. Dans Kleara, vous les trouvez avec vos autres photos, mois par mois."],
+            ["Supprimer une capture efface-t-il le message ou le billet d’origine ?", "Non. Une capture est une simple image de votre écran. L’original reste là où il était."],
+            "prive", "prix"
+          ]
+        },
+        {
+          "id": "whatsapp", "adresse": "whatsapp-stockage-plein", "nom": "WhatsApp remplit le téléphone", "vers": "outil",
+          "titre": "WhatsApp remplit votre téléphone ? Faites de la place | Kleara",
+          "description": "Gros fichiers, photos des groupes, copies cachées des photos envoyées : où WhatsApp les garde sur Android, et comment les supprimer.",
+          "h1": "WhatsApp remplit votre téléphone ?",
+          "intro": "WhatsApp peut enregistrer tout seul les photos et les vidéos de vos groupes, même celles que vous n’ouvrez jamais. Il garde aussi une copie de celles que vous envoyez. Vous pouvez faire de la place sans perdre vos messages.",
+          "etapes": [
+            ["Supprimez les gros fichiers", "Dans WhatsApp, ouvrez Paramètres, Stockage et données, puis Gérer le stockage. Commencez par les éléments de plus de 5 Mo."],
+            ["Arrêtez le téléchargement automatique", "Dans « Stockage et données », sous « Téléchargement automatique des médias », décochez les photos et les vidéos. Elles se chargeront quand vous les toucherez."],
+            ["Supprimez les photos en double", "La même image arrive souvent de plusieurs groupes. Notre outil gratuit retrouve les copies, sans envoyer vos photos."]
+          ],
+          "sections": [
+            ["Où sont les photos envoyées par WhatsApp ?", [
+              "Sur Android, WhatsApp garde les photos que vous envoyez dans un dossier nommé Sent, que la galerie ne montre pas. Ouvrez votre gestionnaire de fichiers, affichez les fichiers cachés dans ses paramètres, puis suivez ce chemin : Stockage interne › Android › media › com.whatsapp › WhatsApp › Media › WhatsApp Images › Sent. Les vidéos ont le même dossier dans WhatsApp Video.",
+              "La photo d’origine est en général encore dans votre galerie. Vérifiez seulement celles que vous avez prises directement dans WhatsApp : cette copie est parfois la seule."
+            ]],
+            ["« Visibilité des médias » libère-t-elle de la place ?", [
+              "Non. Ce réglage, dans Paramètres › Discussions, empêche les prochaines photos reçues d’apparaître dans votre galerie, mais elles restent dans WhatsApp. Il sert à ne plus mélanger les images des groupes et vos photos."
+            ]],
+            ["Un fichier est supprimé, mais la place ne revient pas ?", [
+              "WhatsApp le précise : si un fichier existe en plusieurs exemplaires, il faut supprimer toutes les copies. Regardez aussi dans la corbeille de votre galerie, où les photos supprimées attendent 30 jours."
+            ]]
+          ],
+          "faq": [
+            ["Vais-je perdre mes conversations ?", "Non. « Gérer le stockage » supprime des photos, des vidéos et des fichiers, pas les messages écrits."],
+            ["Kleara trie-t-elle aussi les photos de WhatsApp ?", "Oui, celles que votre galerie montre. Elles sont avec vos autres photos, mois par mois."],
+            "prive", "prix"
+          ]
+        },
+        {
+          "id": "trier", "adresse": "trier-photos-telephone", "nom": "Trier des milliers de photos", "vers": "defi",
+          "titre": "Trier des milliers de photos sur son téléphone | Kleara",
+          "description": "Par où commencer, combien de temps compter et comment ne rien regretter : une méthode simple pour un téléphone Android, cinq minutes à la fois.",
+          "h1": "Trier des milliers de photos sur son téléphone",
+          "intro": "N’essayez pas de tout faire d’un coup. Commencez par ce qui pèse lourd, puis avancez un mois à la fois. À une photo par seconde, 300 photos prennent cinq minutes.",
+          "etapes": [
+            ["D’abord, les grosses vidéos", "Ce sont elles qui remplissent un téléphone le plus vite. Supprimez celles que vous ne regarderez plus."],
+            ["Ensuite, les photos presque pareilles", "Dix photos du même gâteau ? Gardez la meilleure."],
+            ["Puis un mois à la fois", "Commencez par le mois dernier, dont vous vous souvenez bien. Cinq minutes suffisent pour avancer."]
+          ],
+          "sections": [
+            ["Garder ou supprimer ? Trois questions", [
+              "Est-elle nette ? Montre-t-elle une personne ou un moment que vous voulez revoir ? En avez-vous une meilleure ? Si vous hésitez, gardez-la : vous y reviendrez plus tard."
+            ]],
+            ["Faites une copie avant de commencer", [
+              "Un compte Google offre 15 Go gratuits, partagés entre Google Photos, Gmail et Drive. Avec un ordinateur, branchez le téléphone et copiez le dossier DCIM : les photos prises avec l’appareil photo y sont."
+            ]],
+            ["Comment fait Kleara ?", [
+              "Kleara affiche vos photos l’une après l’autre : glissez à gauche pour supprimer, à droite pour garder. Les grosses vidéos, les captures d’écran et les photos prises coup sur coup ont chacune leur liste. Le reste est rangé par mois.",
+              "Elle se souvient de ce que vous avez déjà trié : vous reprenez là où vous en étiez. Rien n’est supprimé avant votre dernière vérification."
+            ]]
+          ],
+          "faq": [
+            ["Combien de temps faut-il pour trier 5 000 photos ?", "À une photo par seconde, un peu moins d’une heure et demie en tout. À cinq minutes par jour, c’est fini en 17 jours."],
+            ["Et si je supprime une photo par erreur ?", "Avant de confirmer, un toucher la sauve. Après, elle reste 30 jours dans la corbeille, à partir d’Android 11."],
+            "prive", "prix"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "titre_liens": "Phone full? Make some room",
+      "autres": "Other ways to make room",
+      "suite": "Sort your photos with a swipe",
+      "suite_texte": "Kleara gathers screenshots, bursts and big videos. Left to delete, right to keep. For Android.",
+      "faq_commune": {
+        "prix": ["Is Kleara free?", "The download and your first 500 photos are free. After that, a one-time purchase unlocks Kleara Pro, with no subscription."],
+        "prive": ["Does Kleara upload my photos?", "No. Sorting happens on your phone, with no account and no cloud upload."]
+      },
+      "pages": [
+        {
+          "id": "corbeille", "adresse": "deleted-photos-storage-still-full", "nom": "Deleted photos, but still no space",
+          "titre": "Deleted photos, but storage still full? | Kleara",
+          "description": "A deleted photo stays in the trash for 30 days and takes up just as much space. How to empty it on Samsung, in Google Photos and in your files.",
+          "h1": "You deleted photos, but your phone is still full?",
+          "intro": "Look in the trash first. A deleted photo stays there for 30 days and takes up just as much space. Empty it, and the space comes back right away.",
+          "etapes": [
+            ["Google Photos", "Tap Collections, Trash, the three dots, then “Empty trash”."],
+            ["Samsung Gallery", "Tap the three lines, then Trash. Tap “Empty”, or “Edit” to select everything and delete it."],
+            ["Your files", "In My Files or Files by Google, open the menu, then Trash. Deleted videos and documents wait there too."]
+          ],
+          "sections": [
+            ["Why doesn’t the space come back right away?", [
+              "Since Android 11, your phone sets a deleted photo aside for 30 days, in case you change your mind. Even after a big cleanup, your storage barely moves as long as the trash is full.",
+              "Look through the trash one last time before you empty it. After that, those photos are gone for good."
+            ]],
+            ["Is “Free up space” in Google Photos the same thing?", [
+              "No. That button removes from your phone the photos already backed up to your Google Account. You still see them in Google Photos, with an internet connection. It is under your profile picture: “Free up space on this device”.",
+              "Deleting a photo in Google Photos goes further. If it is backed up, it also leaves your account and your other devices."
+            ]],
+            ["The trash is empty, and there is still no space?", [
+              "Open Settings, then Storage: your phone shows what takes up the most room. Look at videos first, then WhatsApp, and at movies or music saved for offline use.",
+              "One minute of video can weigh as much as twenty photos. Kleara lists your videos from heaviest to lightest: start at the top."
+            ]]
+          ],
+          "faq": [
+            ["How long does a photo stay in the trash?", "30 days in Google Photos and in Samsung Gallery. After that, it is erased for good."],
+            ["Can I get a photo back after emptying the trash?", "No, unless you keep a copy somewhere else, on a computer for example."],
+            ["Where do photos deleted with Kleara go?", "To the trash of your photo app, for 30 days, on Android 11 and later. Kleara reminds you to empty it to get the space back right away."],
+            "prix"
+          ]
+        },
+        {
+          "id": "captures", "adresse": "delete-all-screenshots", "nom": "Delete all your screenshots",
+          "titre": "Delete all your screenshots at once on Android | Kleara",
+          "description": "Samsung, Google Photos, Files by Google: where your screenshots are, how to delete them together, and how to keep the ones that matter.",
+          "h1": "Delete all your screenshots at once",
+          "intro": "A code, a recipe, an address: most screenshots are useful once, then stay for years. Your phone keeps them in an album of their own, so you can delete them together.",
+          "etapes": [
+            ["On Samsung", "Open Gallery, Albums, then Screenshots. Press and hold one image, tap the circle at the top left to select them all, then the trash icon."],
+            ["In Google Photos", "Tap Collections, then Screenshots. Press and hold one image, select the others, then tap the trash icon."],
+            ["In Files by Google", "Open the menu, then Clean. Under “Old screenshots”, tap “Select files”: these are the ones older than four weeks."]
+          ],
+          "sections": [
+            ["How do I keep the ones that matter?", [
+              "Deleting everything is quick, but a ticket, a receipt or a Wi-Fi password goes with the rest.",
+              "Kleara shows your screenshots one by one: left to delete, right to keep. At the end, you see everything that is about to go, and one tap saves an image."
+            ]],
+            ["Deleted, but still taking up space?", [
+              "They wait in the trash for 30 days. Empty it in your photo app to get the space back right away."
+            ]],
+            ["Are screenshots filling your Google Account too?", [
+              "In Google Photos, tap your profile picture, then Photos settings, Backup and “Back up device folders”. Turn off the screenshots folder: the next ones will stay on your phone only."
+            ]]
+          ],
+          "faq": [
+            ["Are screenshots received on WhatsApp in that album?", "No. They have another name and sit with the WhatsApp photos. In Kleara, you find them with your other photos, month by month."],
+            ["Does deleting a screenshot delete the original message or ticket?", "No. A screenshot is just a picture of your screen. The original stays where it was."],
+            "prive", "prix"
+          ]
+        },
+        {
+          "id": "whatsapp", "adresse": "whatsapp-storage-full", "nom": "WhatsApp is filling up my phone", "vers": "outil",
+          "titre": "WhatsApp filling up your phone? Make room | Kleara",
+          "description": "Big files, group photos, hidden copies of the photos you send: where WhatsApp keeps them on Android, and how to delete them.",
+          "h1": "Is WhatsApp filling up your phone?",
+          "intro": "WhatsApp can save the photos and videos of your groups by itself, even the ones you never open. It also keeps a copy of those you send. You can make room without losing your messages.",
+          "etapes": [
+            ["Delete the big files", "In WhatsApp, open Settings, Storage and data, then Manage storage. Start with the items larger than 5 MB."],
+            ["Stop automatic downloads", "In “Storage and data”, under “Media auto-download”, untick photos and videos. They will load when you tap them."],
+            ["Delete duplicate photos", "The same picture often arrives from several groups. Our free tool finds the copies without uploading your photos."]
+          ],
+          "sections": [
+            ["Where are the photos you sent on WhatsApp?", [
+              "On Android, WhatsApp keeps the photos you send in a folder called Sent, which your gallery doesn’t show. Open your file manager, show hidden files in its settings, then follow this path: Internal storage › Android › media › com.whatsapp › WhatsApp › Media › WhatsApp Images › Sent. Videos have the same folder in WhatsApp Video.",
+              "The original photo is usually still in your gallery. Just check the ones you took directly in WhatsApp: that copy is sometimes the only one."
+            ]],
+            ["Does “Media visibility” free up space?", [
+              "No. This setting, in Settings › Chats, stops the next photos you receive from showing in your gallery, but they stay in WhatsApp. It keeps group pictures from mixing with your own photos."
+            ]],
+            ["You deleted a file, but the space doesn’t come back?", [
+              "WhatsApp says it: if there are several copies of a file, you need to delete them all. Also look in the trash of your gallery, where deleted photos wait for 30 days."
+            ]]
+          ],
+          "faq": [
+            ["Will I lose my chats?", "No. “Manage storage” deletes photos, videos and files, not written messages."],
+            ["Does Kleara sort WhatsApp photos too?", "Yes, the ones your gallery shows. They are with your other photos, month by month."],
+            "prive", "prix"
+          ]
+        },
+        {
+          "id": "trier", "adresse": "sort-phone-photos", "nom": "Sort thousands of photos", "vers": "defi",
+          "titre": "How to sort thousands of photos on your phone | Kleara",
+          "description": "Where to start, how long it takes and how to avoid regrets: a simple method for an Android phone, five minutes at a time.",
+          "h1": "How to sort thousands of photos on your phone",
+          "intro": "Don’t try to do it all in one go. Start with what weighs the most, then move one month at a time. At one photo per second, 300 photos take five minutes.",
+          "etapes": [
+            ["First, the big videos", "They fill up a phone the fastest. Delete the ones you won’t watch again."],
+            ["Then, the photos that look alike", "Ten photos of the same cake? Keep the best one."],
+            ["Then one month at a time", "Start with last month, which you remember well. Five minutes are enough to make progress."]
+          ],
+          "sections": [
+            ["Keep or delete? Three questions", [
+              "Is it sharp? Does it show a person or a moment you want to see again? Do you have a better one? If you can’t decide, keep it: you can come back to it later."
+            ]],
+            ["Make a copy before you start", [
+              "A Google Account comes with 15 GB for free, shared between Google Photos, Gmail and Drive. With a computer, plug in your phone and copy the DCIM folder: the photos taken with your camera are there."
+            ]],
+            ["How does Kleara do it?", [
+              "Kleara shows your photos one by one: swipe left to delete, right to keep. Big videos, screenshots and photos taken one after another each have their own list. The rest is sorted by month.",
+              "It remembers what you have already sorted, so you pick up where you left off. Nothing is deleted before your final review."
+            ]]
+          ],
+          "faq": [
+            ["How long does it take to sort 5,000 photos?", "At one photo per second, a little under an hour and a half in total. At five minutes a day, you are done in 17 days."],
+            ["What if I delete a photo by mistake?", "Before you confirm, one tap saves it. After that, it stays in the trash for 30 days, on Android 11 and later."],
+            "prive", "prix"
+          ]
+        }
+      ]
+    }
   }
 }

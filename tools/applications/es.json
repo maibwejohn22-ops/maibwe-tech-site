@@ -579,6 +579,137 @@
           ]
         }
       ]
+    },
+    "kleara": {
+      "titre_liens": "¿Teléfono lleno? Haz espacio",
+      "autres": "Otras formas de hacer espacio",
+      "suite": "Ordena tus fotos con un gesto",
+      "suite_texte": "Kleara reúne las capturas de pantalla, las ráfagas y los videos pesados. A la izquierda para borrar, a la derecha para conservar. Para Android.",
+      "faq_commune": {
+        "prix": ["¿Kleara es gratis?", "La descarga y tus primeras 500 fotos son gratis. Después, un pago único desbloquea Kleara Pro, sin suscripción."],
+        "prive": ["¿Kleara sube mis fotos a internet?", "No. Todo pasa en tu teléfono, sin cuenta y sin nube."]
+      },
+      "pages": [
+        {
+          "id": "corbeille", "adresse": "fotos-borradas-almacenamiento-lleno", "nom": "Borré fotos y sigue lleno",
+          "titre": "¿Borraste fotos y el almacenamiento sigue lleno? | Kleara",
+          "description": "Una foto borrada se queda 30 días en la papelera y ocupa lo mismo. Cómo vaciarla en Samsung, en Google Fotos y en tus archivos.",
+          "h1": "¿Borraste fotos y tu teléfono sigue lleno?",
+          "intro": "Mira primero en la papelera. Una foto borrada se queda ahí 30 días y ocupa lo mismo que antes. Vacíala y el espacio vuelve enseguida.",
+          "etapes": [
+            ["Google Fotos", "Toca Colecciones, Papelera, los tres puntos y «Vaciar la papelera»."],
+            ["Galería de Samsung", "Toca las tres líneas y luego Papelera. Toca «Vaciar», o «Editar» para seleccionar todo y borrarlo."],
+            ["Tus archivos", "En Mis archivos o Files de Google, abre el menú y luego Papelera. Ahí también esperan los videos y documentos borrados."]
+          ],
+          "sections": [
+            ["¿Por qué el espacio no vuelve enseguida?", [
+              "Desde Android 11, el teléfono guarda aparte una foto borrada durante 30 días, por si cambias de idea. Aunque borres muchas, el almacenamiento casi no se mueve mientras la papelera está llena.",
+              "Revisa la papelera por última vez antes de vaciarla. Después, esas fotos ya no se recuperan."
+            ]],
+            ["¿«Liberar espacio» en Google Fotos es lo mismo?", [
+              "No. Ese botón quita del teléfono las fotos que ya tienen copia de seguridad en tu cuenta de Google. Las sigues viendo en Google Fotos, con internet. Está debajo de tu foto de perfil: «Liberar espacio en este dispositivo».",
+              "Borrar una foto en Google Fotos va más lejos. Si tiene copia de seguridad, también desaparece de tu cuenta y de tus otros dispositivos."
+            ]],
+            ["¿La papelera está vacía y sigue sin haber espacio?", [
+              "Abre Ajustes (o Configuración) y luego Almacenamiento: el teléfono muestra qué ocupa más. Mira sobre todo los videos, WhatsApp y las películas o la música descargadas para usarlas sin internet.",
+              "Un minuto de video puede pesar lo mismo que veinte fotos. Kleara ordena tus videos del más pesado al más ligero: empieza por los primeros."
+            ]]
+          ],
+          "faq": [
+            ["¿Cuánto tiempo se queda una foto en la papelera?", "30 días en Google Fotos y en la Galería de Samsung. Después se borra para siempre."],
+            ["¿Puedo recuperar una foto después de vaciar la papelera?", "No, salvo que guardes una copia en otro lugar, por ejemplo en una computadora."],
+            ["¿A dónde van las fotos borradas con Kleara?", "A la papelera de tu app de fotos, durante 30 días, a partir de Android 11. Kleara te recuerda vaciarla para recuperar el espacio enseguida."],
+            "prix"
+          ]
+        },
+        {
+          "id": "captures", "adresse": "borrar-capturas-de-pantalla", "nom": "Borrar todas las capturas de pantalla",
+          "titre": "Borrar todas las capturas de pantalla a la vez | Kleara",
+          "description": "Samsung, Google Fotos, Files de Google: dónde están tus capturas de pantalla, cómo borrarlas juntas y cómo conservar las que importan.",
+          "h1": "Borrar todas las capturas de pantalla a la vez",
+          "intro": "Un código, una receta, una dirección: una captura suele servir una sola vez y luego se queda años. Tu teléfono las guarda en un álbum aparte, así que puedes borrarlas juntas.",
+          "etapes": [
+            ["En Samsung", "Abre Galería, Álbumes y luego Capturas de pantalla. Mantén pulsada una imagen, toca el círculo de arriba a la izquierda para seleccionar todo y luego la papelera."],
+            ["En Google Fotos", "Toca Colecciones y luego Capturas de pantalla. Mantén pulsada una imagen, elige las demás y toca la papelera."],
+            ["En Files de Google", "Abre el menú y la sección de limpieza. En «Capturas de pantalla antiguas», toca «Seleccionar archivos»: son las de más de cuatro semanas."]
+          ],
+          "sections": [
+            ["¿Cómo conservo las que importan?", [
+              "Borrar todo es rápido, pero un boleto, un recibo o una clave de Wi-Fi se van con el resto.",
+              "Kleara muestra tus capturas una por una: a la izquierda para borrar, a la derecha para conservar. Al final ves todo lo que se va a borrar, y un toque salva una imagen."
+            ]],
+            ["¿Las borraste y siguen ocupando espacio?", [
+              "Esperan 30 días en la papelera. Vacíala en tu app de fotos para recuperar el espacio enseguida."
+            ]],
+            ["¿Tus capturas también llenan tu cuenta de Google?", [
+              "En Google Fotos, toca tu foto de perfil, luego Configuración de Fotos, Copia de seguridad y la opción de las carpetas del dispositivo. Desactiva la carpeta de capturas de pantalla: las próximas se quedarán solo en el teléfono."
+            ]]
+          ],
+          "faq": [
+            ["¿Las capturas que recibo por WhatsApp están en ese álbum?", "No. Tienen otro nombre y están con las fotos de WhatsApp. En Kleara las encuentras con tus otras fotos, mes por mes."],
+            ["¿Borrar una captura borra el mensaje o el boleto original?", "No. Una captura es solo una imagen de tu pantalla. El original se queda donde estaba."],
+            "prive", "prix"
+          ]
+        },
+        {
+          "id": "whatsapp", "adresse": "whatsapp-almacenamiento-lleno", "nom": "WhatsApp llena mi teléfono", "vers": "outil",
+          "titre": "¿WhatsApp llena tu teléfono? Haz espacio | Kleara",
+          "description": "Archivos pesados, fotos de grupos, copias ocultas de las fotos que envías: dónde las guarda WhatsApp en Android y cómo borrarlas.",
+          "h1": "¿WhatsApp llena tu teléfono?",
+          "intro": "WhatsApp puede guardar solo las fotos y los videos de tus grupos, incluso los que nunca abres. También guarda una copia de los que envías. Puedes hacer espacio sin perder tus mensajes.",
+          "etapes": [
+            ["Borra los archivos pesados", "En WhatsApp, abre Ajustes, Almacenamiento y datos, y luego Administrar almacenamiento. Empieza por los de más de 5 MB."],
+            ["Detén la descarga automática", "En «Almacenamiento y datos», en «Descarga automática», desmarca las fotos y los videos. Se cargarán cuando los toques."],
+            ["Borra las fotos duplicadas", "La misma imagen suele llegar de varios grupos. Nuestra herramienta gratis encuentra las copias sin subir tus fotos."]
+          ],
+          "sections": [
+            ["¿Dónde están las fotos que enviaste por WhatsApp?", [
+              "En Android, WhatsApp guarda las fotos que envías en una carpeta llamada Sent, que la galería no muestra. Abre tu administrador de archivos, activa los archivos ocultos en sus ajustes y sigue esta ruta: Almacenamiento interno › Android › media › com.whatsapp › WhatsApp › Media › WhatsApp Images › Sent. Los videos tienen la misma carpeta en WhatsApp Video.",
+              "La foto original suele seguir en tu galería. Revisa solo las que tomaste directamente en WhatsApp: a veces esa copia es la única."
+            ]],
+            ["¿«Visibilidad de archivos multimedia» libera espacio?", [
+              "No. Este ajuste, en Ajustes › Chats, evita que las próximas fotos recibidas aparezcan en tu galería, pero siguen en WhatsApp. Sirve para no mezclar las imágenes de los grupos con tus fotos."
+            ]],
+            ["¿Borraste un archivo y el espacio no vuelve?", [
+              "WhatsApp lo aclara: si hay varias copias de un archivo, tienes que borrarlas todas. Mira también en la papelera de tu galería, donde las fotos borradas esperan 30 días."
+            ]]
+          ],
+          "faq": [
+            ["¿Voy a perder mis chats?", "No. «Administrar almacenamiento» borra fotos, videos y archivos, no los mensajes escritos."],
+            ["¿Kleara también ordena las fotos de WhatsApp?", "Sí, las que tu galería muestra. Están con tus otras fotos, mes por mes."],
+            "prive", "prix"
+          ]
+        },
+        {
+          "id": "trier", "adresse": "ordenar-fotos-telefono", "nom": "Ordenar miles de fotos", "vers": "defi",
+          "titre": "Cómo ordenar miles de fotos en el teléfono | Kleara",
+          "description": "Por dónde empezar, cuánto tiempo toma y cómo no arrepentirte: un método sencillo para un teléfono Android, cinco minutos a la vez.",
+          "h1": "Cómo ordenar miles de fotos en el teléfono",
+          "intro": "No intentes hacerlo todo de una vez. Empieza por lo que más pesa y luego avanza un mes a la vez. A una foto por segundo, 300 fotos toman cinco minutos.",
+          "etapes": [
+            ["Primero, los videos pesados", "Son los que más rápido llenan un teléfono. Borra los que no volverás a ver."],
+            ["Después, las fotos casi iguales", "¿Diez fotos del mismo pastel? Conserva la mejor."],
+            ["Luego, un mes a la vez", "Empieza por el mes pasado, que recuerdas bien. Cinco minutos bastan para avanzar."]
+          ],
+          "sections": [
+            ["¿Conservar o borrar? Tres preguntas", [
+              "¿Está nítida? ¿Muestra a una persona o un momento que quieres volver a ver? ¿Tienes una mejor? Si dudas, consérvala: ya volverás a ella."
+            ]],
+            ["Haz una copia antes de empezar", [
+              "Una cuenta de Google ofrece 15 GB gratis, compartidos entre Google Fotos, Gmail y Drive. Con una computadora, conecta el teléfono y copia la carpeta DCIM: ahí están las fotos tomadas con la cámara."
+            ]],
+            ["¿Cómo lo hace Kleara?", [
+              "Kleara muestra tus fotos una por una: desliza a la izquierda para borrar, a la derecha para conservar. Los videos pesados, las capturas de pantalla y las fotos tomadas una tras otra tienen cada uno su lista. El resto está ordenado por mes.",
+              "Recuerda lo que ya ordenaste, así que sigues donde lo dejaste. Nada se borra antes de tu última revisión."
+            ]]
+          ],
+          "faq": [
+            ["¿Cuánto tiempo toma ordenar 5000 fotos?", "A una foto por segundo, un poco menos de una hora y media en total. Con cinco minutos al día, terminas en 17 días."],
+            ["¿Y si borro una foto por error?", "Antes de confirmar, un toque la salva. Después, se queda 30 días en la papelera, a partir de Android 11."],
+            "prive", "prix"
+          ]
+        }
+      ]
     }
   }
 }
