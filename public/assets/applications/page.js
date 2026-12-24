@@ -35,4 +35,21 @@
       }
     } catch { /* Partage refermé par la personne. */ }
   });
+
+  /* Cadeau du Nouvel An (tools/cadeau/) : un bandeau en haut des pages des quatre applications,
+     jusqu'au 10 janvier 2027 au soir, à l'heure de l'appareil. À retirer ensuite. */
+  const app = location.pathname.match(/\/(pianova|lunavo|zapio|kleara)\//)?.[1];
+  if (app && new Date() < new Date(2027, 0, 11)) {
+    const [page, texte] = {
+      en: ['/en/gift/', 'New Year gift: {app} Pro is free until January 10'],
+      es: ['/es/regalo/', 'Regalo de Año Nuevo: {app} Pro gratis hasta el 10 de enero'],
+      pt: ['/pt/presente/', 'Presente de Ano Novo: {app} Pro grátis até 10 de janeiro'],
+    }[document.documentElement.lang.slice(0, 2)] ?? ['/cadeau/', 'Cadeau du Nouvel An\u00a0: {app} Pro est gratuit jusqu’au 10 janvier'];
+    const bandeau = document.createElement('a');
+    bandeau.className = 'bandeau';
+    bandeau.href = page;
+    bandeau.textContent = texte.replace('{app}', app[0].toUpperCase() + app.slice(1));
+    bandeau.style.cssText = 'display:block;padding:12px 16px;text-align:center;text-wrap:balance;line-height:1.35;font-weight:700;color:#16301f;background:#ffe09a';
+    document.querySelector('.top')?.before(bandeau);
+  }
 })();

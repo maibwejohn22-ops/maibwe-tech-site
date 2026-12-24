@@ -1,0 +1,174 @@
+{
+  "fr": {
+    "adresse": "cadeau/",
+    "titre": "Cadeau du Nouvel An : 4 applications Android, version Pro gratuite",
+    "description": "Pianova, Lunavo, Zapio et Kleara : la version Pro est gratuite jusqu’au 10 janvier 2027. Installez, ouvrez, tout est débloqué. Sans abonnement ni publicité.",
+    "h1": "Quatre applications Android, version Pro offerte",
+    "lead": "Installez une application et ouvrez-la au plus tard le 10 janvier : tout est débloqué. Rien à payer, pas de compte à créer.",
+    "reste": "Encore {n} jours",
+    "dernier": "Dernier jour",
+    "iphone": ["Vous avez un iPhone ? Ces applications sont pour Android.", "Envoyez le cadeau à quelqu’un"],
+    "fini_h1": "Le cadeau du Nouvel An est terminé",
+    "fini_lead": "Ces quatre applications restent gratuites à installer. Qui les a ouvertes avant le 11 janvier garde la version Pro tant que l’application reste installée.",
+    "offert": "Offert",
+    "applications": {
+      "pianova": ["Piano 88 touches", "Les 24 morceaux à apprendre, 6 instruments, deux claviers à la fois, métronome et enregistrements illimités."],
+      "lunavo": ["Sons pour dormir", "Les 24 sons, jusqu’à 8 à la fois, tous les mélanges prêts et vos propres mélanges enregistrés."],
+      "zapio": ["Télécommande TV par Wi-Fi", "Clavier du téléphone, pavé tactile, raccourcis d’applications et plusieurs téléviseurs. Pour Samsung, LG, Android TV, Google TV, Roku et Fire TV."],
+      "kleara": ["Tri de photos par glissement", "Tri illimité, photos similaires, rafales et grosses vidéos. Vous vérifiez tout avant de supprimer."]
+    },
+    "partage_h2": "Envoyez-le à vos proches",
+    "partage_texte": "Un message suffit : la personne choisit son application et l’installe depuis Google Play.",
+    "whatsapp": "Envoyer par WhatsApp",
+    "autrement": "Autre façon",
+    "copie": "Lien copié",
+    "message": "Cadeau du Nouvel An : 4 applications Android en version Pro, gratuites jusqu’au 10 janvier. Un piano, des sons pour dormir, une télécommande TV et un tri de photos.",
+    "etapes_h2": "Comment recevoir le cadeau",
+    "etapes": [
+      ["Installez", "Touchez « Google Play » sous l’application de votre choix. Vous pouvez prendre les quatre."],
+      ["Ouvrez", "Ouvrez l’application au plus tard le 10 janvier. Si vous l’aviez déjà, mettez-la d’abord à jour."],
+      ["Profitez", "Un écran vous annonce le cadeau. La version Pro reste débloquée tant que l’application est installée."]
+    ],
+    "faq_h2": "Questions",
+    "faq": [
+      ["Est-ce vraiment gratuit ?", "Oui. Il n’y a rien à payer, pas de carte bancaire à donner, pas d’abonnement et rien à annuler ensuite."],
+      ["Que se passe-t-il après le 10 janvier ?", "Vous gardez la version Pro tant que l’application reste installée. Les personnes qui l’ouvrent pour la première fois après cette date ont la version gratuite."],
+      ["J’ai déjà l’application. Est-ce que j’ai droit au cadeau ?", "Oui. Mettez-la à jour dans Google Play, puis ouvrez-la au plus tard le 10 janvier."],
+      ["Et si je change de téléphone ?", "Le cadeau est pour le téléphone où vous ouvrez l’application. Installée sur un autre téléphone après le 10 janvier, elle revient à la version gratuite."],
+      ["Et sur iPhone ?", "Ces applications sont faites pour Android. Depuis un iPhone, vous pouvez envoyer le cadeau à quelqu’un qui a un téléphone Android, et essayer le piano et les sons pour dormir dans le navigateur."]
+    ],
+    "essayer_h2": "Essayez d’abord, sans rien installer",
+    "essayer": [["pianova/jouer/", "Jouer du piano en ligne"], ["lunavo/ecouter/", "Écouter les sons pour dormir"]],
+    "image": ["Version Pro offerte", "jusqu’au 10 janvier"],
+    "image_note": "4 applications Android"
+  },
+  "en": {
+    "adresse": "gift/",
+    "titre": "New Year Gift: 4 Android Apps, Pro Version Free",
+    "description": "Pianova, Lunavo, Zapio and Kleara: the Pro version is free until January 10, 2027. Install, open, and everything is unlocked. No subscription, no ads.",
+    "h1": "Four Android apps, with the Pro version free",
+    "lead": "Install an app and open it by January 10: everything is unlocked. Nothing to pay and no account to create.",
+    "reste": "{n} days left",
+    "dernier": "Last day",
+    "iphone": ["On an iPhone? These apps are for Android.", "Send the gift to someone"],
+    "fini_h1": "The New Year gift is over",
+    "fini_lead": "All four apps are still free to install. Anyone who opened them before January 11 keeps the Pro version for as long as the app stays installed.",
+    "offert": "Free",
+    "applications": {
+      "pianova": ["88-key piano", "All 24 songs to learn, 6 instruments, two keyboards at once, a metronome and unlimited recordings."],
+      "lunavo": ["Sleep sounds", "All 24 sounds, up to 8 at once, every ready-made mix and your own saved mixes."],
+      "zapio": ["Wi-Fi TV remote", "Phone keyboard, touchpad, app shortcuts and several TVs. For Samsung, LG, Android TV, Google TV, Roku and Fire TV."],
+      "kleara": ["Swipe photo cleaner", "Unlimited sorting, similar photos, bursts and large videos. You review everything before deleting."]
+    },
+    "partage_h2": "Send it to someone",
+    "partage_texte": "One message is enough: they pick an app and install it from Google Play.",
+    "whatsapp": "Send with WhatsApp",
+    "autrement": "Another way",
+    "copie": "Link copied",
+    "message": "New Year gift: 4 Android apps with the Pro version free until January 10. A piano, sleep sounds, a TV remote and a photo cleaner.",
+    "etapes_h2": "How to get the gift",
+    "etapes": [
+      ["Install", "Tap “Google Play” under the app you like. You can take all four."],
+      ["Open", "Open the app by January 10. If you already had it, update it first."],
+      ["Enjoy", "A screen tells you about the gift. Pro stays unlocked for as long as the app is installed."]
+    ],
+    "faq_h2": "Questions",
+    "faq": [
+      ["Is it really free?", "Yes. There is nothing to pay, no card to enter, no subscription and nothing to cancel later."],
+      ["What happens after January 10?", "You keep the Pro version for as long as the app stays installed. People who first open it after that date get the free version."],
+      ["I already have the app. Do I get the gift?", "Yes. Update it in Google Play, then open it by January 10."],
+      ["What if I change phones?", "The gift is for the phone where you open the app. Installed on another phone after January 10, it goes back to the free version."],
+      ["What about iPhone?", "These apps are made for Android. From an iPhone, you can send the gift to someone who has an Android phone, and try the piano and the sleep sounds in your browser."]
+    ],
+    "essayer_h2": "Try first, with nothing to install",
+    "essayer": [["pianova/play/", "Play the piano online"], ["lunavo/listen/", "Listen to the sleep sounds"]],
+    "image": ["Pro version free", "until January 10"],
+    "image_note": "4 Android apps"
+  },
+  "es": {
+    "adresse": "regalo/",
+    "titre": "Regalo de Año Nuevo: 4 apps para Android con la versión Pro gratis",
+    "description": "Pianova, Lunavo, Zapio y Kleara: la versión Pro es gratis hasta el 10 de enero de 2027. Instala, abre y todo queda desbloqueado. Sin suscripción ni anuncios.",
+    "h1": "Cuatro apps para Android, con la versión Pro de regalo",
+    "lead": "Instala una app y ábrela a más tardar el 10 de enero: todo queda desbloqueado. No hay nada que pagar ni cuenta que crear.",
+    "reste": "Quedan {n} días",
+    "dernier": "Último día",
+    "iphone": ["¿Tienes un iPhone? Estas apps son para Android.", "Envía el regalo a alguien"],
+    "fini_h1": "El regalo de Año Nuevo ha terminado",
+    "fini_lead": "Las cuatro apps se siguen instalando gratis. Quien las abrió antes del 11 de enero conserva la versión Pro mientras la app siga instalada.",
+    "offert": "Gratis",
+    "applications": {
+      "pianova": ["Piano de 88 teclas", "Las 24 canciones para aprender, 6 instrumentos, dos teclados a la vez, metrónomo y grabaciones ilimitadas."],
+      "lunavo": ["Sonidos para dormir", "Los 24 sonidos, hasta 8 a la vez, todas las mezclas listas y tus propias mezclas guardadas."],
+      "zapio": ["Control remoto de TV por Wi-Fi", "Teclado del teléfono, panel táctil, accesos directos a apps y varios televisores. Para Samsung, LG, Android TV, Google TV, Roku y Fire TV."],
+      "kleara": ["Limpiador de fotos", "Orden ilimitado, fotos similares, ráfagas y videos grandes. Revisas todo antes de borrar."]
+    },
+    "partage_h2": "Envíalo a tu gente",
+    "partage_texte": "Basta un mensaje: la persona elige su app y la instala desde Google Play.",
+    "whatsapp": "Enviar por WhatsApp",
+    "autrement": "De otra forma",
+    "copie": "Enlace copiado",
+    "message": "Regalo de Año Nuevo: 4 apps para Android con la versión Pro gratis hasta el 10 de enero. Un piano, sonidos para dormir, un control remoto de TV y un limpiador de fotos.",
+    "etapes_h2": "Cómo recibir el regalo",
+    "etapes": [
+      ["Instala", "Toca «Google Play» debajo de la app que prefieras. Puedes llevarte las cuatro."],
+      ["Abre", "Abre la app a más tardar el 10 de enero. Si ya la tenías, actualízala primero."],
+      ["Disfruta", "Una pantalla te anuncia el regalo. La versión Pro sigue desbloqueada mientras la app esté instalada."]
+    ],
+    "faq_h2": "Preguntas",
+    "faq": [
+      ["¿Es gratis de verdad?", "Sí. No hay nada que pagar, no se pide tarjeta, no hay suscripción y no hay nada que cancelar después."],
+      ["¿Qué pasa después del 10 de enero?", "Conservas la versión Pro mientras la app siga instalada. Quienes la abran por primera vez después de esa fecha tendrán la versión gratuita."],
+      ["Ya tengo la app. ¿También recibo el regalo?", "Sí. Actualízala en Google Play y ábrela a más tardar el 10 de enero."],
+      ["¿Y si cambio de teléfono?", "El regalo es para el teléfono donde abres la app. Instalada en otro teléfono después del 10 de enero, vuelve a la versión gratuita."],
+      ["¿Y en iPhone?", "Estas apps están hechas para Android. Desde un iPhone puedes enviar el regalo a alguien que tenga un teléfono Android, y probar el piano y los sonidos para dormir en el navegador."]
+    ],
+    "essayer_h2": "Prueba primero, sin instalar nada",
+    "essayer": [["pianova/tocar/", "Tocar el piano en línea"], ["lunavo/escuchar/", "Escuchar los sonidos para dormir"]],
+    "image": ["Versión Pro gratis", "hasta el 10 de enero"],
+    "image_note": "4 apps para Android"
+  },
+  "pt": {
+    "adresse": "presente/",
+    "titre": "Presente de Ano Novo: 4 apps Android com a versão Pro grátis",
+    "description": "Pianova, Lunavo, Zapio e Kleara: a versão Pro é grátis até 10 de janeiro de 2027. Instale, abra e tudo fica desbloqueado. Sem assinatura e sem anúncios.",
+    "h1": "Quatro apps Android, com a versão Pro de presente",
+    "lead": "Instale um app e abra-o até 10 de janeiro: tudo fica desbloqueado. Nada a pagar e nenhuma conta para criar.",
+    "reste": "Faltam {n} dias",
+    "dernier": "Último dia",
+    "iphone": ["Está no iPhone? Estes apps são para Android.", "Envie o presente para alguém"],
+    "fini_h1": "O presente de Ano Novo acabou",
+    "fini_lead": "Os quatro apps continuam grátis para instalar. Quem os abriu antes de 11 de janeiro fica com a versão Pro enquanto o app continuar instalado.",
+    "offert": "Grátis",
+    "applications": {
+      "pianova": ["Piano de 88 teclas", "As 24 músicas para aprender, 6 instrumentos, dois teclados ao mesmo tempo, metrônomo e gravações ilimitadas."],
+      "lunavo": ["Sons para dormir", "Os 24 sons, até 8 ao mesmo tempo, todos os mixes prontos e seus próprios mixes salvos."],
+      "zapio": ["Controle remoto de TV por Wi-Fi", "Teclado do celular, touchpad, atalhos de apps e várias TVs. Para Samsung, LG, Android TV, Google TV, Roku e Fire TV."],
+      "kleara": ["Limpeza de fotos", "Organização ilimitada, fotos parecidas, sequências e vídeos grandes. Você revisa tudo antes de apagar."]
+    },
+    "partage_h2": "Envie para quem você gosta",
+    "partage_texte": "Uma mensagem basta: a pessoa escolhe o app e instala pelo Google Play.",
+    "whatsapp": "Enviar pelo WhatsApp",
+    "autrement": "De outro jeito",
+    "copie": "Link copiado",
+    "message": "Presente de Ano Novo: 4 apps Android com a versão Pro grátis até 10 de janeiro. Um piano, sons para dormir, um controle remoto de TV e uma limpeza de fotos.",
+    "etapes_h2": "Como receber o presente",
+    "etapes": [
+      ["Instale", "Toque em “Google Play” no app que preferir. Você pode levar os quatro."],
+      ["Abra", "Abra o app até 10 de janeiro. Se você já tinha o app, atualize primeiro."],
+      ["Aproveite", "Uma tela avisa do presente. A versão Pro continua desbloqueada enquanto o app estiver instalado."]
+    ],
+    "faq_h2": "Perguntas",
+    "faq": [
+      ["É grátis mesmo?", "Sim. Não há nada a pagar, nenhum cartão a informar, nenhuma assinatura e nada para cancelar depois."],
+      ["O que acontece depois de 10 de janeiro?", "Você fica com a versão Pro enquanto o app continuar instalado. Quem abrir pela primeira vez depois dessa data terá a versão gratuita."],
+      ["Já tenho o app. Também ganho o presente?", "Sim. Atualize pelo Google Play e abra até 10 de janeiro."],
+      ["E se eu trocar de celular?", "O presente vale para o celular em que você abre o app. Instalado em outro celular depois de 10 de janeiro, ele volta à versão gratuita."],
+      ["E no iPhone?", "Estes apps são feitos para Android. De um iPhone, você pode enviar o presente para alguém que tem um celular Android e experimentar o piano e os sons para dormir no navegador."]
+    ],
+    "essayer_h2": "Experimente antes, sem instalar nada",
+    "essayer": [["pianova/tocar/", "Tocar piano online"], ["lunavo/ouvir/", "Ouvir os sons para dormir"]],
+    "image": ["Versão Pro grátis", "até 10 de janeiro"],
+    "image_note": "4 apps Android"
+  }
+}

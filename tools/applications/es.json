@@ -86,9 +86,9 @@
       "description": "Pianova es un piano de 88 teclas para Android: teclas iluminadas para aprender canciones, nombre de los acordes, notas en Do Re Mi y grabadora.",
       "h1": "Un piano de 88 teclas en tu bolsillo",
       "lead": "Sigue las teclas iluminadas para aprender una canción: te espera. Pianova muestra el nombre de cada acorde y las notas en Do Re Mi.",
-      "facts": ["Teléfonos y tablets Android", "33 idiomas", "Funciona sin internet", "4 canciones gratis"],
+      "facts": ["Teléfonos y tablets Android", "33 idiomas", "Funciona sin internet", "5 canciones gratis"],
       "features": [
-        ["Aprender", "23 canciones, entre ellas Para Elisa", "Teclas iluminadas que te esperan", "Hasta 3 estrellas por canción"],
+        ["Aprender", "24 canciones, entre ellas Para Elisa", "Teclas iluminadas que te esperan", "Hasta 3 estrellas por canción"],
         ["Tocar", "Sonido grabado de un piano de concierto", "6 instrumentos", "Dos teclados a la vez"],
         ["Practicar", "Nombre de los acordes en pantalla", "Notas en Do Re Mi o C D E", "Metrónomo, pedal y grabadora"]
       ],
@@ -96,8 +96,8 @@
       "faq": [
         ["¿Puedo ver las notas en Do Re Mi?", "Sí, las teclas muestran Do Re Mi o C D E."],
         ["¿Pianova funciona sin internet?", "Sí, sin internet y sin cuenta."],
-        ["¿Qué canciones puedo aprender?", "23 canciones, desde Estrellita, ¿dónde estás? hasta Para Elisa y el Canon en re."],
-        ["¿Pianova es gratis?", "El piano de cola y 4 canciones son gratis. Un pago único desbloquea todo, sin suscripción."]
+        ["¿Qué canciones puedo aprender?", "24 canciones, desde Cumpleaños feliz y Estrellita, ¿dónde estás? hasta Para Elisa y el Canon en re."],
+        ["¿Pianova es gratis?", "El piano de cola y 5 canciones son gratis. Un pago único desbloquea todo, sin suscripción."]
       ]
     }
   },
@@ -105,8 +105,8 @@
     "pianova": {
       "lien": "Probar el piano en línea",
       "nom": "Piano en línea",
-      "suite": "88 teclas y 23 canciones en la app",
-      "suite_texte": "Pianova funciona sin internet, en teléfonos y tablets Android. El piano de cola y 4 canciones son gratis.",
+      "suite": "88 teclas y 24 canciones en la app",
+      "suite_texte": "Pianova funciona sin internet, en teléfonos y tablets Android. El piano de cola y 5 canciones son gratis.",
       "autres": "Más canciones para aprender",
       "partage": "Prueba este piano en línea, te enseña una melodía:",
       "textes": {
@@ -121,14 +121,14 @@
         {
           "adresse": "tocar",
           "titre": "Piano virtual en línea gratis, con notas Do Re Mi | Pianova",
-          "description": "Toca el piano en tu navegador con los dedos, el ratón o el teclado de la computadora. Nombre de las notas y 5 canciones para aprender, sin registro.",
+          "description": "Toca el piano en tu navegador con los dedos, el ratón o el teclado de la computadora. Nombre de las notas y 6 canciones para aprender, sin registro.",
           "h1": "Piano virtual en línea",
           "intro": "Toca las teclas y listo. Elige una canción: la siguiente tecla se ilumina y te espera.",
           "faq": [
             ["¿Cómo toco con el teclado de la computadora?", "La fila del medio (A S D F…) toca las teclas blancas desde el do central. La fila de arriba toca las teclas negras."],
             ["¿Este piano es gratis?", "Sí, sin cuenta y sin anuncios. Funciona en el navegador del teléfono, la tablet o la computadora."],
             ["¿Puedo cambiar el nombre de las notas?", "Sí. El menú Notas muestra Do Re Mi, C D E o las teclas sin nombre."],
-            ["¿En qué se diferencia la app Pianova?", "La app tiene 88 teclas en lugar de 37, 23 canciones en lugar de 5, seis instrumentos, metrónomo y grabadora. Funciona sin internet."]
+            ["¿En qué se diferencia la app Pianova?", "La app tiene 88 teclas en lugar de 37, 24 canciones en lugar de 6, seis instrumentos, metrónomo y grabadora. Funciona sin internet."]
           ]
         },
         {
