@@ -14,7 +14,8 @@
 .jeu button:hover:enabled, .partage button:hover { background: #222a43; }
 .jeu button:disabled { opacity: 0.4; cursor: default; }
 .jeu button:focus-visible, .jeu select:focus-visible, .jeu input:focus-visible, .partage button:focus-visible { outline: 3px solid var(--accent-ink); outline-offset: 2px; }
-.partage { margin: 14px 0 0; }
+.partage { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin: 14px 0 0; }
+.partage a { padding: 8px 0; font-weight: 600; }
 
 /* Piano */
 .octaves { display: inline-flex; gap: 8px; margin-left: auto; }

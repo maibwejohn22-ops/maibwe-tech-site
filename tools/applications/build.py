@@ -6,6 +6,7 @@
                                                    # and the app repositories next to this one)
     python3 tools/applications/build.py --sounds   # also (re)create the sounds of the online tools
                                                    # (needs numpy, ffmpeg and the same repositories)
+    python3 tools/applications/build.py --pdf      # also (re)create the printable keyboard: see imprimer.py
 
 Outputs (never edit them by hand, they are overwritten):
     public/<app>/index.html       https://johnmaibwe.com/<app>/      (fr-CA)
@@ -13,13 +14,15 @@ Outputs (never edit them by hand, they are overwritten):
     public/es/index.html, pt/…    the front page of the languages that the home page does not speak
     public/<app>/<tool>/…         the online piano (pianova) and sleep sounds (lunavo)
     public/<app>/<guide>/…        how to do without a lost remote, one page per kind of TV (zapio)
+    public/pianova/<keyboard>/    a piano keyboard to print; its PDF files (--pdf only)
     public/assets/applications/   icons, manifests; screenshots, share images (--images only)
-    public/assets/outils/         sounds of the online tools (--sounds only)
+    public/assets/outils/         sounds of the online tools (--sounds only), pictures of the
+                                  printable keyboard (--pdf only)
     public/sitemap.xml            the block between the « applications » markers
 
 Texts come from apps.json (apps), outils.json (online tools) and guides.json (guides) for French and
-English, and from one file per added language (es.json, pt.json) with the same shape. Only state
-what the published app does. The visible FAQ and the FAQPage structured data share the same text,
+English, and from one file per added language (es.json, pt.json) with the same shape. The printable
+keyboard has its four languages in clavier.json. Only state what the published app does. The visible FAQ and the FAQPage structured data share the same text,
 so they cannot drift apart. Styles: public/assets/applications/applications.css (every page) and
 public/assets/outils/outils.css (online tools).
 Scripts: page.js (one-tap install, share) on every page, piano.js or sons.js on the tools.
@@ -35,6 +38,8 @@ import sys
 from pathlib import Path
 from urllib.parse import quote
 
+import imprimer
+
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parent.parent
 PUBLIC = REPO / "public"
@@ -45,6 +50,7 @@ UPDATED = "2026-12-24"
 APPS = json.loads((HERE / "apps.json").read_text(encoding="utf-8"))
 TOOLS = json.loads((HERE / "outils.json").read_text(encoding="utf-8"))
 GUIDES = json.loads((HERE / "guides.json").read_text(encoding="utf-8"))
+KEYBOARD = json.loads((HERE / "clavier.json").read_text(encoding="utf-8"))
 for added in ("es", "pt"):
     texts = json.loads((HERE / f"{added}.json").read_text(encoding="utf-8"))
     for group, name in ((APPS, "apps"), (TOOLS, "outils"), (GUIDES, "guides")):
@@ -146,6 +152,11 @@ def tool_path(slug: str, lg: str, ident: str | None = None) -> str:
     """Address of an online tool page; without ident, the page that leads to the others."""
     page = next(p for p in TOOLS[slug][lg]["pages"] if p.get("id") == ident)
     return path(f"{slug}/{page['adresse']}", lg)
+
+
+def keyboard_path(lg: str) -> str:
+    """Address of the page of the printable keyboard."""
+    return path(f"pianova/{KEYBOARD[lg]['adresse']}", lg)
 
 
 def guide_links(slug: str, lg: str, here: str = "") -> str:
@@ -496,6 +507,9 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
     if "faq" in p:
         ld.append(faq_ld(url, lg, p["faq"]))
     player, reading, data = {"piano": piano, "sons": sleep}[TOOLS[slug]["outil"]](slug, lg, p)
+    credit = printable = ""
+    if TOOLS[slug]["outil"] == "piano":
+        credit, printable = CREDIT[lg], f' <a href="{keyboard_path(lg)}">{esc(KEYBOARD[lg]["nom"])} (PDF)</a>'
     crumbs = " › ".join(f'<a href="{to}">{esc(name)}</a>' for name, to in trail)
     others = "".join(f'<li><a href="{tool_path(slug, lg, x["id"])}">{esc(x["nom"])}</a></li>'
                      for x in t["pages"] if x.get("id", ident) != ident)
@@ -516,7 +530,7 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
         <div class="jeu {TOOLS[slug]['outil']}">
           {player}
         </div>
-        <p class="partage"><button type="button" data-partager="{esc(t['partage'])}" data-copie="{u['copied']}">{u['share']}</button></p>
+        <p class="partage"><button type="button" data-partager="{esc(t['partage'])}" data-copie="{u['copied']}">{u['share']}</button>{printable}</p>
         <div class="suite">
           <img src="{IMG}/{slug}-icon.webp" width="64" height="64" alt="">
           <p><strong>{esc(t['suite'])}</strong>{esc(t['suite_texte'])}</p>
@@ -532,7 +546,6 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
       </div>
     </section>
     <script type="application/json" id="textes">{json.dumps(data, ensure_ascii=False).replace('</', '<' + chr(92) + '/')}</script>"""
-    credit = CREDIT[lg] if TOOLS[slug]["outil"] == "piano" else ""
     return shell(slug, lg, paths, p["titre"], p["description"], ld, main, TOOLS[slug]["outil"], credit)
 
 
@@ -586,6 +599,80 @@ def guide_page(slug: str, lg: str, p: dict) -> str:
     return shell(slug, lg, paths, p["titre"], p["description"], ld, main)
 
 
+# ---------- A piano keyboard to print (Pianova) ----------
+
+def keyboard_page(lg: str) -> str:
+    app, t, tool = APPS["pianova"], KEYBOARD[lg], TOOLS["pianova"][lg]
+    paths = {x: keyboard_path(x) for x in UI}
+    url = SITE + paths[lg]
+    ld = [breadcrumbs([(app["name"], path("pianova", lg)), (t["h1"], paths[lg])]), faq_ld(url, lg, t["faq"])]
+    files = "".join(f'\n          <a class="btn" href="{paths[lg]}{name}"><span><small>{esc(where)}</small>{esc(label)}</span></a>'
+                    for _, name, label, where in t["fichiers"])
+    w, h = (round(mm / 25.4 * 72) for mm in imprimer.PAPERS[t["fichiers"][0][0]])
+    views = "".join(f'\n          <figure><img src="{TOOL}/clavier/{lg}-{n}.webp" width="{w}" height="{h}" alt="" decoding="async">'
+                    f"<figcaption>{esc(caption)}</figcaption></figure>" for n, caption in t["vues"])
+    steps = "".join(f'\n          <li class="card"><h3>{esc(a)}</h3><p>{esc(b)}</p></li>' for a, b in t["etapes"])
+    links = f'<li><a href="{tool_path("pianova", lg)}">{esc(tool["nom"])}</a></li>' + "".join(
+        f'<li><a href="{tool_path("pianova", lg, p["id"])}">{esc(p["nom"])}</a></li>' for p in tool["pages"] if "id" in p)
+    main = f"""    <section class="outil" aria-labelledby="h1">
+      <div class="wrap">
+        <nav class="fil" aria-label="{TOOL_UI[lg]['trail']}"><a href="{path('pianova', lg)}">{esc(app['name'])}</a></nav>
+        <h1 id="h1">{esc(t['h1'])}</h1>
+        <p class="lead">{esc(t['intro'])}</p>
+        <p class="feuilles">{files}
+        </p>
+        <div class="vues">{views}
+        </div>
+        <div class="suite">
+          <img src="{IMG}/pianova-icon.webp" width="64" height="64" alt="">
+          <p><strong>{esc(tool['suite'])}</strong>{esc(tool['suite_texte'])}</p>
+          {button('pianova', lg, 'pianova-clavier')}
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="comment">
+      <div class="wrap">
+        <h2 id="comment">{esc(t['comment'])}</h2>
+        <ol class="steps" role="list">{steps}
+        </ol>
+      </div>
+    </section>
+
+    <section aria-labelledby="faq">
+      <div class="wrap">
+        <div class="faq">
+          <h2 id="faq">{UI[lg]['faq']}</h2>{questions(t['faq'])}
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="autres">
+      <div class="wrap">
+        <h2 id="autres">{esc(t['autres'])}</h2>
+        <ul class="liens" role="list">{links}</ul>
+      </div>
+    </section>"""
+    return shell("pianova", lg, paths, t["titre"], t["description"], ld, main)
+
+
+def keyboard_files() -> None:
+    """The PDF files, next to their page, and the pictures of the page."""
+    for lg, t in KEYBOARD.items():
+        tool, u = TOOLS["pianova"], TOOL_UI[lg]
+        notes = tool[lg]["textes"]["notes"]
+        names = SOLFEGE[lg].split() if notes == "solfege" else list("CDEFGAB")
+        files = []
+        for paper, name, *_ in t["fichiers"]:
+            files.append(PUBLIC / keyboard_path(lg).strip("/") / name)
+            imprimer.print_pdf(imprimer.sheets(
+                UI[lg]["lang"], t, paper, names, APPS["pianova"]["accent"], [p for p in tool[lg]["pages"] if "id" in p],
+                lambda song: written(tool["morceaux"][song]["notes"], notes, lg), f"{u['help_hold']} {u['help_low']}",
+                SITE + path("pianova", lg), SITE + tool_path("pianova", lg)), files[-1])
+        for n, _ in t["vues"]:
+            imprimer.picture(files[0], n, PUBLIC / TOOL.strip("/") / f"clavier/{lg}-{n}.webp")
+
+
 def manifest(slug: str) -> str:
     """Lets Chrome (Android) open Google Play's install window on top of the page."""
     app = APPS[slug]
@@ -605,6 +692,7 @@ def sitemap() -> None:
     pages += [{lg: tool_path(s, lg, p.get("id")) for lg in UI} for s in TOOLS for p in TOOLS[s]["fr"]["pages"]]
     pages += [{lg: path(f"{s}/{GUIDES[s][lg]['pages'][i]['adresse']}", lg) for lg in UI}
               for s in GUIDES for i in range(len(GUIDES[s]["fr"]["pages"]))]
+    pages.append({lg: keyboard_path(lg) for lg in UI})
     rows = "".join(
         f"  <url><loc>{SITE + to}</loc><lastmod>{UPDATED}</lastmod><priority>0.8</priority>"
         + "".join(f'<xhtml:link rel="alternate" hreflang="{code}" href="{link}"/>' for code, link in alternates(paths).items())
@@ -669,6 +757,8 @@ def main() -> None:
         images()
     if "--sounds" in sys.argv:
         sounds()
+    if "--pdf" in sys.argv:
+        keyboard_files()
     for lg in FRONT:
         write(UI[lg]["home"], front(lg))
     for slug in APPS:
@@ -681,6 +771,8 @@ def main() -> None:
     guides = [(s, lg, p) for s in GUIDES for lg in UI for p in GUIDES[s][lg]["pages"]]
     for slug, lg, p in guides:
         write(path(f"{slug}/{p['adresse']}", lg), guide_page(slug, lg, p))
+    for lg in UI:
+        write(keyboard_path(lg), keyboard_page(lg))
     sitemap()
     print(f"{len(FRONT)} front pages, {len(APPS) * len(UI)} app pages, {len(tools)} tool pages, {len(guides)} guides")
 

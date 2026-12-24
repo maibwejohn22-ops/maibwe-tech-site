@@ -54,6 +54,7 @@ maibwe-tech-site/
 ├── tools/applications/      # Pages des applications Android (/kleara/, /zapio/…) : apps.json + build.py ;
 │                            # piano en ligne (/pianova/jouer/) et sons pour dormir (/lunavo/ecouter/) : outils.json ;
 │                            # guides « télécommande perdue » par marque de télé (/zapio/tv-samsung/…) : guides.json ;
+│                            # clavier de piano à imprimer (/pianova/clavier-a-imprimer/) : clavier.json + imprimer.py ;
 │                            # espagnol et portugais, mêmes textes dans la même forme : es.json, pt.json
 ├── deploy/nginx.conf        # Config nginx (sécurité, cache, gzip, 404)
 ├── Dockerfile               # Image nginx non-root, port 8080
