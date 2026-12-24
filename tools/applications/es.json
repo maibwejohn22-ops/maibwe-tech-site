@@ -1,0 +1,515 @@
+{
+  "apps": {
+    "kleara": {
+      "kind": "Limpiador de fotos",
+      "title": "Kleara — Borrar fotos deslizando el dedo, en Android",
+      "description": "Kleara te ayuda a ordenar la galería de Android: desliza para conservar o borrar, y encuentra capturas viejas, fotos parecidas y videos pesados.",
+      "h1": "Limpia tus fotos deslizando el dedo",
+      "lead": "A la izquierda para borrar, a la derecha para conservar. Kleara también encuentra capturas olvidadas, fotos parecidas y los videos pesados que llenan tu teléfono.",
+      "facts": ["Android", "33 idiomas", "Sin cuenta ni anuncios", "Primeras 500 fotos gratis"],
+      "features": [
+        ["Encuentra lo que sobra", "Capturas de pantalla olvidadas", "Fotos parecidas y ráfagas, con la mejor toma ya elegida", "Videos pesados", "Orden mes a mes"],
+        ["Borra sin miedo", "Revisa todo antes de borrar", "Un toque rescata una foto", "Las fotos borradas se pueden recuperar durante 30 días (Android 11 o posterior)"],
+        ["Privada", "Todo pasa en tu teléfono", "Nada se sube a la nube", "Sin cuenta, sin anuncios, sin rastreo"]
+      ],
+      "shots": ["Kleara: conservar o borrar una foto deslizando el dedo", "Kleara: cuánto espacio puedes liberar", "Kleara: fotos parecidas y ráfagas agrupadas"],
+      "faq": [
+        ["¿Cómo borro muchas fotos rápido en Android?", "Abre Kleara y elige un mes o una categoría. Desliza a la izquierda para borrar y a la derecha para conservar. Luego revisa tu selección antes de confirmar."],
+        ["¿Puedo recuperar una foto borrada?", "Sí, durante 30 días, a partir de Android 11: están en la papelera de tu app de fotos, por ejemplo Google Fotos. Las versiones anteriores de Android no tienen papelera: Kleara te avisa antes de borrar."],
+        ["¿Mis fotos se suben a algún lugar?", "No. Todo pasa en tu teléfono, sin cuenta y sin nube."],
+        ["¿Kleara es gratis?", "La descarga y tus primeras 500 fotos son gratis. Después, un pago único desbloquea Kleara Pro, sin suscripción."]
+      ]
+    },
+    "zapio": {
+      "kind": "Control remoto de TV por Wi-Fi",
+      "title": "Zapio — Control remoto para Smart TV por Wi-Fi, en Android",
+      "description": "¿Perdiste el control remoto? Zapio controla tu Smart TV por Wi-Fi: Samsung, LG, Android TV, Google TV, Roku y Fire TV.",
+      "h1": "¿Perdiste el control remoto? Usa tu teléfono",
+      "lead": "Zapio encuentra tu Smart TV en el Wi-Fi de tu casa. Acepta una sola vez en la pantalla de la TV y ya tienes el mando.",
+      "facts": ["Android", "33 idiomas", "No necesita infrarrojo", "Control básico gratis para una TV"],
+      "features": [
+        ["TV compatibles", "Samsung (Tizen, 2016 y posteriores)", "LG (webOS)", "Android TV y Google TV", "Roku y Amazon Fire TV"],
+        ["Gratis para una TV", "Flechas, OK, atrás, inicio y menú", "Volumen, silencio y canales", "Vibración al tocar"],
+        ["Con Zapio Pro", "Panel táctil y teclado del teléfono", "Accesos directos a apps y teclado numérico", "Varias TV"]
+      ],
+      "shots": ["Zapio: el control remoto en la pantalla del teléfono", "Zapio: la TV aparece sola", "Zapio: el panel táctil"],
+      "faq": [
+        ["¿Zapio funciona sin infrarrojo?", "Sí. Zapio usa el Wi-Fi. El teléfono y la TV deben estar en la misma red."],
+        ["¿Qué TV no son compatibles?", "Las Vizio, Panasonic, Hisense VIDAA y las TV que no son inteligentes."],
+        ["¿Zapio puede encender la TV?", "Solo si la TV mantiene su red activa en reposo."],
+        ["¿Zapio es gratis?", "El control básico es gratis para una TV. Un pago único desbloquea Zapio Pro, sin suscripción."]
+      ]
+    },
+    "pagelo": {
+      "kind": "Escáner PDF con OCR",
+      "title": "Pagelo — Escáner PDF sin internet, con OCR, para Android",
+      "description": "Pagelo convierte tu teléfono Android en un escáner: detección de bordes, PDF de varias páginas y copia del texto (OCR), sin cuenta y sin servidor.",
+      "h1": "Escanea un documento. Guárdalo en tu teléfono.",
+      "lead": "Apunta con la cámara: Pagelo encuentra los bordes, endereza la página y crea un PDF limpio. También puedes copiar el texto del documento.",
+      "facts": ["Android", "20 idiomas", "Sin cuenta ni anuncios", "Primeros 3 documentos gratis"],
+      "features": [
+        ["Escanear", "Detección automática de bordes y recorte", "Varias páginas en un solo PDF", "Importa fotos de documentos"],
+        ["Encontrar y reutilizar", "Copia el texto (OCR en tu teléfono)", "Busca por nombre o por texto", "Comparte por correo o mensaje, o imprime"],
+        ["Privado", "Sin cuenta, sin servidor, sin rastreo", "Un escaneo solo sale de tu teléfono cuando tú lo compartes"]
+      ],
+      "shots": ["Pagelo: un contrato escaneado en PDF", "Pagelo: texto copiado de un documento", "Pagelo: la lista de documentos"],
+      "faq": [
+        ["¿Puedo escanear un documento sin crear una cuenta?", "Sí. Pagelo no tiene cuenta ni servidor: tus documentos se quedan en tu teléfono."],
+        ["¿Cómo copio el texto de una hoja de papel?", "Escanea la hoja y abre el texto del documento. El reconocimiento se hace en tu teléfono."],
+        ["¿Puedo poner varias páginas en un solo PDF?", "Sí, agrega todas las páginas que necesites al mismo documento."],
+        ["¿Pagelo es gratis?", "Los primeros 3 documentos son gratis. Después, un pago único desbloquea Pagelo Pro, sin suscripción."]
+      ]
+    },
+    "lunavo": {
+      "kind": "Sonidos para dormir",
+      "title": "Lunavo — Ruido marrón, lluvia y sonidos para dormir sin internet",
+      "description": "Lunavo mezcla lluvia, olas, ruido marrón y ventilador para dormir. Sin internet, con la pantalla apagada y con temporizador, en Android.",
+      "h1": "Sonidos para dormir, sin anuncios que te despierten",
+      "lead": "Mezcla lluvia, olas, una fogata o ruido marrón. Lunavo suena sin internet y con la pantalla apagada, y su temporizador baja el volumen poco a poco.",
+      "facts": ["Android", "33 idiomas", "Funciona sin internet", "8 sonidos gratis"],
+      "features": [
+        ["24 sonidos", "Lluvia, olas, viento, grillos, fogata", "Ruido blanco, rosa y marrón", "Ventilador, avión, tren nocturno"],
+        ["Tus mezclas", "Varios sonidos a la vez, cada uno con su volumen", "Mezclas listas para escuchar", "Guarda tus favoritas"],
+        ["Hecha para la noche", "Temporizador de 15 minutos a 4 horas", "Apagado suave", "Sigue sonando con la pantalla bloqueada"]
+      ],
+      "shots": ["Lunavo: elegir los sonidos de la noche", "Lunavo: mezclar lluvia, olas y fuego", "Lunavo: el temporizador con apagado suave"],
+      "faq": [
+        ["¿Lunavo funciona sin internet?", "Sí. Los sonidos están dentro de la app y suenan sin conexión."],
+        ["¿El ruido marrón es gratis?", "Sí. Ruido marrón, ruido blanco, lluvia, olas, viento, grillos, fogata y ventilador son gratis."],
+        ["¿Sigue sonando con la pantalla apagada?", "Sí, sigue con la pantalla bloqueada, hasta que termine el temporizador si pones uno."],
+        ["¿Hay suscripción?", "No. Ocho sonidos y las mezclas de 3 sonidos son gratis. Un pago único desbloquea el resto."]
+      ]
+    },
+    "pianova": {
+      "kind": "Piano de 88 teclas",
+      "title": "Pianova — Piano de 88 teclas sin internet para Android",
+      "description": "Pianova es un piano de 88 teclas para Android: teclas iluminadas para aprender canciones, nombre de los acordes, notas en Do Re Mi y grabadora.",
+      "h1": "Un piano de 88 teclas en tu bolsillo",
+      "lead": "Sigue las teclas iluminadas para aprender una canción: te espera. Pianova muestra el nombre de cada acorde y las notas en Do Re Mi.",
+      "facts": ["Teléfonos y tablets Android", "33 idiomas", "Funciona sin internet", "4 canciones gratis"],
+      "features": [
+        ["Aprender", "23 canciones, entre ellas Para Elisa", "Teclas iluminadas que te esperan", "Hasta 3 estrellas por canción"],
+        ["Tocar", "Sonido grabado de un piano de concierto", "6 instrumentos", "Dos teclados a la vez"],
+        ["Practicar", "Nombre de los acordes en pantalla", "Notas en Do Re Mi o C D E", "Metrónomo, pedal y grabadora"]
+      ],
+      "shots": ["Pianova: el teclado con el nombre del acorde", "Pianova: aprender una canción nota por nota", "Pianova: elegir un instrumento"],
+      "faq": [
+        ["¿Puedo ver las notas en Do Re Mi?", "Sí, las teclas muestran Do Re Mi o C D E."],
+        ["¿Pianova funciona sin internet?", "Sí, sin internet y sin cuenta."],
+        ["¿Qué canciones puedo aprender?", "23 canciones, desde Estrellita, ¿dónde estás? hasta Para Elisa y el Canon en re."],
+        ["¿Pianova es gratis?", "El piano de cola y 4 canciones son gratis. Un pago único desbloquea todo, sin suscripción."]
+      ]
+    }
+  },
+  "outils": {
+    "pianova": {
+      "lien": "Probar el piano en línea",
+      "nom": "Piano en línea",
+      "suite": "88 teclas y 23 canciones en la app",
+      "suite_texte": "Pianova funciona sin internet, en teléfonos y tablets Android. El piano de cola y 4 canciones son gratis.",
+      "autres": "Más canciones para aprender",
+      "partage": "Prueba este piano en línea, te enseña una melodía:",
+      "textes": {
+        "notes": "solfege",
+        "ecouter": "Escuchar",
+        "arreter": "Detener",
+        "parfait": "¡Perfecto, ni una nota equivocada!",
+        "erreur": "¡Muy bien! Solo una nota equivocada.",
+        "erreurs": "¡Muy bien! {n} notas equivocadas."
+      },
+      "pages": [
+        {
+          "adresse": "tocar",
+          "titre": "Piano virtual en línea gratis, con notas Do Re Mi | Pianova",
+          "description": "Toca el piano en tu navegador con los dedos, el ratón o el teclado de la computadora. Nombre de las notas y 5 canciones para aprender, sin registro.",
+          "h1": "Piano virtual en línea",
+          "intro": "Toca las teclas y listo. Elige una canción: la siguiente tecla se ilumina y te espera.",
+          "faq": [
+            ["¿Cómo toco con el teclado de la computadora?", "La fila del medio (A S D F…) toca las teclas blancas desde el do central. La fila de arriba toca las teclas negras."],
+            ["¿Este piano es gratis?", "Sí, sin cuenta y sin anuncios. Funciona en el navegador del teléfono, la tablet o la computadora."],
+            ["¿Puedo cambiar el nombre de las notas?", "Sí. El menú Notas muestra Do Re Mi, C D E o las teclas sin nombre."],
+            ["¿En qué se diferencia la app Pianova?", "La app tiene 88 teclas en lugar de 37, 23 canciones en lugar de 5, seis instrumentos, metrónomo y grabadora. Funciona sin internet."]
+          ]
+        },
+        {
+          "adresse": "tocar/cumpleanos-feliz",
+          "id": "birthday",
+          "nom": "Cumpleaños feliz",
+          "titre": "Cumpleaños feliz en piano: notas fáciles Do Re Mi | Pianova",
+          "description": "Notas fáciles de Cumpleaños feliz en Do Re Mi, línea por línea, con un piano en línea que ilumina la siguiente tecla. Una sola mano, sin teclas negras.",
+          "h1": "Cumpleaños feliz en piano",
+          "intro": "Cuatro líneas cortas para la mano derecha, sin teclas negras. Sigue la tecla iluminada: te espera.",
+          "carte": "anniversaire",
+          "faq": [
+            ["¿Dónde pongo la mano derecha?", "El primer sol es el que está a la derecha del do central. El do, el re, el mi y el fa son los siguientes, más a la derecha."],
+            ["¿Es fácil de tocar?", "Sí. Tiene 25 notas y se toca con una sola mano. El único salto grande está en la tercera línea, de un sol al sol más agudo."],
+            ["¿Quién compuso esta melodía?", "Mildred J. Hill, una pianista estadounidense. Se publicó en 1893 como «Good Morning to All» y hoy es de dominio público."]
+          ]
+        },
+        {
+          "adresse": "tocar/estrellita-donde-estas",
+          "id": "twinkle",
+          "nom": "Estrellita, ¿dónde estás?",
+          "titre": "Estrellita, ¿dónde estás? en piano: notas Do Re Mi | Pianova",
+          "description": "Notas fáciles de Estrellita, ¿dónde estás? en Do Re Mi, con un piano en línea que ilumina la siguiente tecla.",
+          "h1": "Estrellita, ¿dónde estás? en piano",
+          "intro": "Seis líneas cortas, y las dos últimas repiten las dos primeras. Sigue la tecla iluminada: te espera."
+        },
+        {
+          "adresse": "tocar/para-elisa",
+          "id": "elise",
+          "nom": "Para Elisa",
+          "titre": "Para Elisa en piano: notas fáciles Do Re Mi | Pianova",
+          "description": "Notas fáciles del tema de Para Elisa de Beethoven en Do Re Mi, solo para la mano derecha, con un piano en línea que ilumina la siguiente tecla.",
+          "h1": "Para Elisa en piano",
+          "intro": "Uno de los temas más conocidos del piano, para la mano derecha y con solo dos teclas negras. Sigue la tecla iluminada: te espera.",
+          "aide": "«Do (grave)» es el do central y «mi (grave)» es el primer mi a su derecha. El signo ♯ indica la tecla negra justo a la derecha de la nota.",
+          "faq": [
+            [
+              "¿Dónde pongo la mano derecha?",
+              "El primer mi es el segundo a la derecha del do central. Después la mano baja hasta el do central, al principio de la segunda línea."
+            ],
+            [
+              "¿Qué significa el signo ♯?",
+              "Es un sostenido: toca la tecla negra justo a la derecha de la nota. Re♯ está a la derecha del re y sol♯ a la derecha del sol."
+            ],
+            [
+              "¿Es la pieza completa?",
+              "No. Es el tema del principio, sin la mano izquierda: 35 notas, suficientes para reconocer la melodía. La pieza completa de Beethoven dura unos tres minutos."
+            ]
+          ]
+        },
+        {
+          "adresse": "tocar/himno-a-la-alegria",
+          "id": "ode",
+          "nom": "Himno a la alegría",
+          "titre": "Himno a la alegría en piano: notas fáciles Do Re Mi | Pianova",
+          "description": "Notas fáciles del Himno a la alegría de Beethoven en Do Re Mi, solo para la mano derecha, con un piano en línea que ilumina la siguiente tecla.",
+          "h1": "Himno a la alegría en piano",
+          "intro": "El tema del último movimiento de la Novena sinfonía de Beethoven, para la mano derecha. Sigue la tecla iluminada."
+        },
+        {
+          "adresse": "tocar/maria-tenia-un-corderito",
+          "id": "mary",
+          "nom": "María tenía un corderito",
+          "titre": "María tenía un corderito en piano: notas Do Re Mi | Pianova",
+          "description": "Notas fáciles de María tenía un corderito (Mary Had a Little Lamb) en Do Re Mi, con un piano en línea que ilumina la siguiente tecla.",
+          "h1": "María tenía un corderito en piano",
+          "intro": "Solo necesitas cuatro notas: do, re, mi y sol. Sigue la tecla iluminada."
+        },
+        {
+          "adresse": "tocar/martinillo",
+          "id": "jacques",
+          "nom": "Martinillo (Frère Jacques)",
+          "titre": "Martinillo (Frère Jacques) en piano: notas Do Re Mi | Pianova",
+          "description": "Notas fáciles de Martinillo, también llamada Fray Santiago o Frère Jacques, en Do Re Mi, con un piano en línea que ilumina la siguiente tecla.",
+          "h1": "Martinillo en piano",
+          "intro": "También se llama Fray Santiago y, en francés, Frère Jacques. Cuatro frases cortas, y cada una se toca dos veces: una buena primera canción. Sigue la tecla iluminada."
+        }
+      ]
+    },
+    "lunavo": {
+      "lien": "Escuchar en línea",
+      "nom": "Sonidos en línea",
+      "suite": "La app suena con la pantalla apagada y sin internet",
+      "suite_texte": "Lunavo tiene 24 sonidos, 8 de ellos gratis, y un temporizador de 15 minutos a 4 horas. Para Android.",
+      "autres": "Más sonidos para escuchar",
+      "partage": "Escucha estos sonidos para dormir, son gratis:",
+      "application": "En la app",
+      "sons": {
+        "rain": "Lluvia",
+        "ocean": "Olas del mar",
+        "white": "Ruido blanco",
+        "brown": "Ruido marrón",
+        "wind": "Viento",
+        "crickets": "Grillos",
+        "fire": "Fogata",
+        "fan": "Ventilador"
+      },
+      "textes": {
+        "charge": "Cargando…",
+        "echec": "El sonido no cargó. Revisa tu conexión y vuelve a tocarlo.",
+        "reste": "Se apaga en {t}",
+        "fini": "El temporizador apagó el sonido."
+      },
+      "pages": [
+        {
+          "adresse": "escuchar",
+          "titre": "Sonidos para dormir en línea: lluvia, olas, ruido marrón | Lunavo",
+          "description": "Escucha lluvia, olas del mar, ruido blanco o ruido marrón en tu navegador. Mezcla sonidos y pon un temporizador, sin registro.",
+          "h1": "Sonidos para dormir en línea",
+          "intro": "Toca un sonido para escucharlo, agrega otro y pon el temporizador. Gratis, sin cuenta y sin anuncios.",
+          "faq": [
+            ["¿Sigue sonando cuando se apaga la pantalla del teléfono?", "No siempre: un navegador puede cortar el sonido. La app Lunavo sigue sonando con la pantalla apagada, incluso sin internet."],
+            ["¿Se oye un corte cuando el sonido se repite?", "No. Cada sonido está calculado para que su final se una con su principio."],
+            ["¿De dónde vienen estos sonidos?", "Los crea un programa. No se grabaron en la calle, así que no hay voces, autos ni perros que ladran."],
+            ["¿A qué volumen conviene escucharlos?", "Lo más bajo que te sirva, sobre todo con audífonos o cerca de un niño."]
+          ]
+        },
+        {
+          "adresse": "escuchar/ruido-blanco",
+          "id": "white",
+          "nom": "Ruido blanco",
+          "titre": "Ruido blanco en línea, gratis y sin anuncios | Lunavo",
+          "description": "Escucha ruido blanco en tu navegador, con temporizador y control de volumen. Mézclalo con lluvia u olas del mar.",
+          "h1": "Ruido blanco en línea",
+          "intro": "Un soplido claro y constante. Escúchalo solo o mézclalo con lluvia. Gratis, sin cuenta y sin anuncios.",
+          "question": "¿Qué es el ruido blanco?",
+          "reponse": [
+            "El ruido blanco contiene todas las frecuencias audibles con la misma energía, un poco como la luz blanca contiene todos los colores. Suena como un soplido claro, parecido al de una radio entre dos emisoras.",
+            "Si te parece muy agudo, prueba el ruido marrón: es más grave y más suave."
+          ]
+        },
+        {
+          "adresse": "escuchar/ruido-marron",
+          "id": "brown",
+          "nom": "Ruido marrón",
+          "titre": "Ruido marrón en línea, gratis y sin anuncios | Lunavo",
+          "description": "Escucha ruido marrón en tu navegador, con temporizador y control de volumen. Un murmullo grave y suave, como una cascada a lo lejos.",
+          "h1": "Ruido marrón en línea",
+          "intro": "Un murmullo grave y suave, como una cascada a lo lejos. Gratis, sin cuenta y sin anuncios.",
+          "question": "¿Qué es el ruido marrón?",
+          "reponse": [
+            "El ruido marrón tiene muchos más graves que agudos: su energía se divide entre cuatro en cada octava. El nombre no viene de un color, sino del movimiento browniano, descrito por el botánico Robert Brown.",
+            "Unos audífonos o un altavoz reproducen sus graves mejor que el altavoz de un teléfono."
+          ]
+        },
+        {
+          "adresse": "escuchar/sonido-de-lluvia",
+          "id": "rain",
+          "nom": "Sonido de lluvia",
+          "titre": "Sonido de lluvia para dormir, gratis y sin anuncios | Lunavo",
+          "description": "Escucha una lluvia constante en tu navegador, sin truenos, y pon un temporizador. Mézclala con olas del mar o ruido marrón.",
+          "h1": "Sonido de lluvia en línea",
+          "intro": "Una lluvia constante, sin truenos. Escúchala sola o con olas del mar. Gratis, sin cuenta y sin anuncios.",
+          "question": "Una lluvia que nada interrumpe",
+          "reponse": [
+            "Un programa crea esta lluvia: un fondo constante y miles de gotas colocadas al azar. No hay truenos, ni ráfagas, ni tráfico.",
+            "Agrega un poco de ruido marrón para una lluvia más apagada, como si la oyeras desde adentro."
+          ]
+        },
+        {
+          "adresse": "escuchar/olas-del-mar",
+          "id": "ocean",
+          "nom": "Olas del mar",
+          "titre": "Sonido de olas del mar en línea, sin anuncios | Lunavo",
+          "description": "Escucha olas lentas en tu navegador, con temporizador y control de volumen. Mézclalas con lluvia.",
+          "h1": "Olas del mar en línea",
+          "intro": "Olas lentas, como en una playa de noche. Escúchalas solas o con lluvia. Gratis, sin cuenta y sin anuncios.",
+          "question": "Olas lentas",
+          "reponse": [
+            "Cada ola sube y baja en 8 a 12 segundos, nunca con la misma fuerza. No hay gaviotas ni voces.",
+            "Agrega un poco de lluvia para suavizar el silencio entre dos olas."
+          ]
+        }
+      ]
+    }
+  },
+  "guides": {
+    "zapio": {
+      "titre_liens": "¿Perdiste el control remoto? Elige tu TV",
+      "autres": "¿Tienes otra TV?",
+      "suite": "Gratis para una TV",
+      "suite_texte": "Flechas, OK, atrás, inicio, volumen y canales. Sin cuenta ni anuncios. Para Android.",
+      "faq_commune": {
+        "prix": ["¿Zapio es gratis?", "El control básico es gratis para una TV: flechas, OK, atrás, inicio, volumen y canales. Un pago único desbloquea Zapio Pro (teclado, panel táctil, accesos directos a apps, varias TV), sin suscripción."],
+        "infrarouge": ["¿Mi teléfono necesita infrarrojo?", "No. Zapio usa el Wi-Fi. El teléfono y la TV deben estar en la misma red."]
+      },
+      "pages": [
+        {
+          "id": "samsung",
+          "adresse": "control-remoto-samsung",
+          "nom": "Samsung",
+          "titre": "¿Perdiste el control de tu TV Samsung? Usa tu teléfono | Zapio",
+          "description": "Controla una Smart TV Samsung con un teléfono Android por Wi-Fi. Y cómo elegir «Permitir» en la TV cuando no tienes ningún control remoto.",
+          "h1": "¿Perdiste el control remoto de tu TV Samsung? Usa tu teléfono",
+          "intro": "Una Smart TV Samsung de 2016 o más reciente obedece a un teléfono Android, sin infrarrojo. Solo hace falta que los dos estén en el mismo Wi-Fi.",
+          "etapes": [
+            ["Enciende la TV", "Sin control remoto, pulsa el botón de la TV: abajo en el centro o abajo a la derecha, cerca de la luz roja."],
+            ["Abre Zapio", "Deja el teléfono en el mismo Wi-Fi que la TV. Zapio la encuentra solo: toca su nombre."],
+            ["Elige «Permitir» en la TV", "El mensaje aparece una sola vez. Después, la TV ya conoce tu teléfono."]
+          ],
+          "sections": [
+            ["¿Cómo elijo «Permitir» sin ningún control remoto?", [
+              "Conecta un teclado de computadora al puerto USB de la TV, con su cable o con su pequeño receptor. Las flechas mueven la selección y Enter confirma.",
+              "Samsung indica que depende del modelo. Un mouse no sirve: en estas TV, solo funciona en la app Internet."
+            ]],
+            ["¿Elegiste «Denegar» por error?", [
+              "En la TV, abre Configuración (o Ajustes) › General › Administrador de dispositivos externos › Administrador de conexión de dispositivos › Lista de dispositivos. En los modelos recientes, este administrador está en Configuración › Conexión. Quita Zapio de la lista y vuelve a intentarlo."
+            ]],
+            ["¿Zapio no encuentra la TV?", [
+              "Revisa que el teléfono no esté en una red de invitados ni usando datos móviles. También puedes agregar la TV por su dirección IP, que aparece en los ajustes de red de la TV."
+            ]]
+          ],
+          "faq": [
+            ["¿Qué TV Samsung funcionan con Zapio?", "Las Smart TV Samsung desde 2016, las que usan Tizen. Los modelos anteriores no son compatibles."],
+            ["¿Puedo encender la TV desde el teléfono?", "Sí, si la TV mantiene su red activa en reposo, como la mayoría de los modelos recientes. Si no, usa el botón de la TV."],
+            "infrarouge",
+            "prix"
+          ]
+        },
+        {
+          "id": "lg",
+          "adresse": "control-remoto-lg",
+          "nom": "LG",
+          "titre": "¿Perdiste el control de tu TV LG? Usa tu teléfono | Zapio",
+          "description": "Controla una TV LG webOS con un teléfono Android por Wi-Fi. Cómo aceptar la conexión sin control remoto y qué hace el botón de la TV.",
+          "h1": "¿Perdiste el control remoto de tu TV LG? Usa tu teléfono",
+          "intro": "Una Smart TV LG con webOS, vendida desde 2014, obedece a un teléfono Android en el mismo Wi-Fi. Sin infrarrojo y sin Magic Remote.",
+          "etapes": [
+            ["Enciende la TV", "Sin control remoto, pulsa el botón de la TV. Suele estar debajo de la pantalla, pero depende del modelo."],
+            ["Abre Zapio", "Deja el teléfono en el mismo Wi-Fi que la TV. Zapio la encuentra solo: toca su nombre."],
+            ["Elige «Aceptar» en la TV", "La solicitud aparece una sola vez. Después, la TV ya conoce tu teléfono."]
+          ],
+          "sections": [
+            ["¿Cómo acepto sin ningún control remoto?", [
+              "Conecta un mouse o un teclado de computadora al puerto USB de la TV, con su cable o con su pequeño receptor, y elige «Aceptar».",
+              "LG los admite en sus Smart TV, pero advierte que pueden estar limitados en algunas pantallas."
+            ]],
+            ["Qué hace el botón de la TV", [
+              "Una pulsación abre un pequeño menú en la pantalla: apagar, cambiar de entrada, ajustes. Con más pulsaciones te mueves por el menú y, si lo mantienes más de un segundo, seleccionas.",
+              "En algunos modelos, también puedes empujar el botón hacia los lados para el volumen, y hacia arriba o abajo para los canales."
+            ]],
+            ["¿Zapio no encuentra la TV?", [
+              "Revisa que el teléfono no esté en una red de invitados ni usando datos móviles. En algunos modelos, activa también Configuración › Red › LG Connect Apps."
+            ]]
+          ],
+          "faq": [
+            ["¿Qué TV LG funcionan con Zapio?", "Las Smart TV LG con webOS, desde 2014. Los modelos anteriores no son compatibles."],
+            ["¿Puedo encender la TV desde el teléfono?", "Sí, si la TV mantiene su red activa en reposo, con el ajuste «Encender vía Wi-Fi». Si no, usa el botón de la TV."],
+            "infrarouge",
+            "prix"
+          ]
+        },
+        {
+          "id": "android",
+          "adresse": "control-remoto-android-tv-google-tv",
+          "nom": "Android TV y Google TV",
+          "titre": "¿Perdiste el control de tu Android TV o Google TV? | Zapio",
+          "description": "Sony, TCL, Philips, Xiaomi, Chromecast con Google TV: la TV muestra un código y lo escribes en un teléfono Android. No necesitas el control remoto.",
+          "h1": "¿Perdiste el control de tu Android TV o Google TV? Basta un código",
+          "intro": "Sony, TCL, Philips, Xiaomi, Chromecast con Google TV: la TV muestra un código, lo escribes en tu teléfono Android y este toma el mando. No necesitas el control anterior para empezar.",
+          "etapes": [
+            ["Enciende la TV", "Usa su botón. Un Chromecast o un TV Box arranca en cuanto lo conectas."],
+            ["Abre Zapio", "Deja el teléfono en el mismo Wi-Fi que la TV. Zapio la encuentra solo: toca su nombre."],
+            ["Escribe el código de 6 caracteres", "Aparece en la TV una sola vez. Si lo rechaza, vuelve a intentarlo: aparece un código nuevo."]
+          ],
+          "sections": [
+            ["¿El aparato ya no está en el Wi-Fi correcto?", [
+              "Un Chromecast o un TV Box recuerda su red anterior. En tu teléfono, crea una zona Wi-Fi (hotspot) con exactamente el mismo nombre y la misma contraseña que el Wi-Fi anterior: el aparato se conecta solo.",
+              "Luego abre Zapio en ese mismo teléfono y elige el Wi-Fi nuevo en los ajustes de la TV. Basta un solo teléfono.",
+              "Si la TV tiene un puerto de red, un cable hasta el router también resuelve el problema."
+            ]],
+            ["¿Tu marca no está en la lista?", [
+              "Lo que importa es el sistema: busca «Android TV» o «Google TV» al encenderla o en los ajustes. Una Hisense con Google TV funciona; una Hisense con VIDAA, no."
+            ]]
+          ],
+          "faq": [
+            ["¿Tengo que crear una cuenta?", "No. Zapio habla directamente con la TV, en tu Wi-Fi, sin cuenta y sin anuncios."],
+            ["¿Puedo encender la TV desde el teléfono?", "Sí, si la TV mantiene su red activa en reposo. Si no, usa su botón."],
+            "infrarouge",
+            "prix"
+          ]
+        },
+        {
+          "id": "roku",
+          "adresse": "control-remoto-roku",
+          "nom": "Roku",
+          "titre": "¿Perdiste el control de tu Roku? Usa tu teléfono | Zapio",
+          "description": "Controla un Roku o una Roku TV con un teléfono Android. El ajuste que debes cambiar si las apps de control dejaron de funcionar desde diciembre de 2024.",
+          "h1": "¿Perdiste el control de tu Roku? Un ajuste, y tu teléfono lo reemplaza",
+          "intro": "Un reproductor Roku o una Roku TV (TCL, Hisense) responde a un teléfono Android sin ningún código. Solo importa un ajuste: desde diciembre de 2024, Roku bloquea las otras apps de control hasta que las permites.",
+          "etapes": [
+            ["Permite las apps de control", "En el Roku: Configuración › Sistema › Configuración avanzada del sistema › Control mediante apps móviles, y elige «Activado» (Enabled)."],
+            ["Abre Zapio", "Deja el teléfono en el mismo Wi-Fi que el Roku. Zapio lo encuentra solo: toca su nombre."],
+            ["Eso es todo", "No hay código que escribir ni nada que aceptar en la TV."]
+          ],
+          "sections": [
+            ["¿Cómo cambio ese ajuste sin control remoto?", [
+              "Instala la app gratuita de Roku: es lo que Roku recomienda cuando pierdes el control. Úsala una vez para elegir «Activado» y pasa a Zapio si quieres una sola app para todas tus TV, aunque sean de otras marcas."
+            ]],
+            ["¿Qué significan las opciones de Roku?", [
+              "Con «Limitado» (Limited), la opción inicial en los Roku recientes, los botones de las otras apps de control están bloqueados. Con «Activado» (Enabled), funcionan. Zapio no necesita más: no hace falta elegir «Permisivo» (Permissive)."
+            ]],
+            ["¿El Roku sigue en tu Wi-Fi anterior?", [
+              "En tu teléfono, crea una zona Wi-Fi (hotspot) con exactamente el mismo nombre y la misma contraseña que el Wi-Fi anterior. El Roku se conecta solo. Si el ajuste de arriba ya está en «Activado», abre Zapio en ese mismo teléfono y elige el Wi-Fi nuevo en la configuración del Roku. Si no, hazlo con la app de Roku, en un segundo teléfono conectado a esa zona Wi-Fi."
+            ]]
+          ],
+          "faq": [
+            ["¿Qué Roku funcionan con Zapio?", "Los reproductores Roku y las Roku TV, por ejemplo TCL o Hisense. El Roku debe estar encendido y conectado al Wi-Fi."],
+            ["¿Controlar varias TV es gratis?", "La versión gratuita controla una TV. Zapio Pro, un pago único, las controla todas."],
+            "infrarouge",
+            "prix"
+          ]
+        },
+        {
+          "id": "firetv",
+          "adresse": "control-remoto-fire-tv",
+          "nom": "Fire TV",
+          "titre": "¿Perdiste el control de tu Fire TV? Usa tu teléfono | Zapio",
+          "description": "Controla un Fire TV Stick con un teléfono Android: basta un código de 4 cifras. Y el truco para un stick que sigue en tu Wi-Fi anterior.",
+          "h1": "¿Perdiste el control de tu Fire TV? Bastan cuatro cifras",
+          "intro": "Fire TV Stick, Fire TV Cube o televisor Fire TV: aparece un código de 4 cifras en la pantalla, lo escribes en tu teléfono Android y este toma el mando. No necesitas el control anterior.",
+          "etapes": [
+            ["Conecta el Fire TV", "Arranca solo. Elige la entrada HDMI correcta con el botón de la TV."],
+            ["Abre Zapio", "Deja el teléfono en el mismo Wi-Fi que el Fire TV. Zapio lo encuentra solo: toca su nombre."],
+            ["Escribe el código de 4 cifras", "Aparece en la TV una sola vez."]
+          ],
+          "sections": [
+            ["¿Wi-Fi nuevo, o un stick que viajó?", [
+              "Sin control remoto, un stick que sigue en el Wi-Fi anterior parece perdido. El truco: en tu teléfono, crea una zona Wi-Fi (hotspot) con exactamente el mismo nombre y la misma contraseña que el Wi-Fi anterior. El stick se conecta solo.",
+              "Abre Zapio en ese mismo teléfono, luego la configuración del Fire TV, y elige el Wi-Fi nuevo. Ya puedes apagar la zona Wi-Fi."
+            ]],
+            ["¿Zapio no encuentra el Fire TV?", [
+              "Revisa que el teléfono no esté en una red de invitados ni usando datos móviles, y que el Fire TV no esté en reposo."
+            ]]
+          ],
+          "faq": [
+            ["¿Qué aparatos funcionan con Zapio?", "Fire TV Stick, Fire TV Cube y los televisores Fire TV."],
+            ["¿Tengo que crear una cuenta?", "No. Zapio habla directamente con el Fire TV, en tu Wi-Fi, sin cuenta y sin anuncios."],
+            "infrarouge",
+            "prix"
+          ]
+        },
+        {
+          "id": "wifi",
+          "adresse": "conectar-tv-wifi-sin-control",
+          "nom": "Cambiar el Wi-Fi sin control remoto",
+          "titre": "Conectar la TV al Wi-Fi sin control remoto | Zapio",
+          "description": "¿Router nuevo y control perdido? Basta un teléfono Android: ocupa el lugar del Wi-Fi anterior, la TV se conecta y tú la controlas.",
+          "h1": "Conecta la TV al Wi-Fi sin control remoto, con un solo teléfono",
+          "intro": "La TV sigue buscando el Wi-Fi anterior y, sin control remoto, no puedes darle el nuevo. El truco: tu teléfono toma el nombre del Wi-Fi anterior. La TV se conecta sola y Zapio la controla.",
+          "etapes": [
+            ["Recrea el Wi-Fi anterior", "En los ajustes de tu teléfono Android, abre la zona Wi-Fi (hotspot). Ponle exactamente el nombre y la contraseña del Wi-Fi anterior y actívala."],
+            ["Reinicia la TV", "Desenchúfala, espera un minuto y vuelve a enchufarla. Reconoce el nombre de la red y se conecta sola."],
+            ["Abre Zapio", "En el mismo teléfono, Zapio encuentra la TV: toca su nombre. Con las flechas, abre los ajustes de red de la TV y elige el Wi-Fi nuevo."]
+          ],
+          "sections": [
+            ["Por qué basta un solo teléfono", [
+              "Casi siempre te piden dos teléfonos: uno comparte su conexión y el otro controla la TV. Es que muchas apps, incluida la de Roku, no ven la TV cuando el propio teléfono es la zona Wi-Fi. Zapio también la busca en esa red.",
+              "Cuando la TV ya esté en el Wi-Fi nuevo, apaga la zona Wi-Fi y conecta tu teléfono a ese mismo Wi-Fi. Zapio vuelve a encontrarla."
+            ]],
+            ["Lo que te va a pedir la TV", [
+              "Android TV, Google TV y Fire TV: aparece un código en la pantalla y lo escribes en el teléfono. Nada más.",
+              "Samsung y LG: si este teléfono ya controló la TV, ella lo reconoce. Si no, hay que aceptarlo una vez en la pantalla, con un teclado de computadora conectado al puerto USB.",
+              "Roku: los botones de las otras apps están bloqueados mientras el ajuste «Control mediante apps móviles» no esté en «Activado». Si no lo está, empieza con la app de Roku, en un segundo teléfono."
+            ]],
+            ["¿La TV no se conecta?", [
+              "Revisa el nombre y la contraseña, letra por letra: una mayúscula o un espacio basta para bloquearlo todo. La contraseña anterior suele estar escrita debajo del router anterior, o guardada en las redes de un teléfono.",
+              "Si los ajustes de la zona Wi-Fi lo permiten, elige la banda de 2,4 GHz y la seguridad WPA2: las TV y los sticks más antiguos a menudo solo conocen esas."
+            ]],
+            ["¿Tienes un cable de red?", [
+              "Conecta la TV al router: ya está en la red, sin ningún truco. Zapio la encuentra y eliges el Wi-Fi nuevo en sus ajustes."
+            ]]
+          ],
+          "faq": [
+            ["¿La zona Wi-Fi gasta mis datos móviles?", "Controlar la TV no gasta nada: el teléfono y la TV se comunican directamente. Pero una TV con internet puede descargar actualizaciones. Si tu plan es limitado, desactiva los datos móviles mientras lo haces."],
+            ["¿Necesito la contraseña anterior?", "Sí. La TV solo se conecta sola si el nombre y la contraseña son los mismos que antes."],
+            "infrarouge",
+            "prix"
+          ]
+        }
+      ]
+    }
+  }
+}

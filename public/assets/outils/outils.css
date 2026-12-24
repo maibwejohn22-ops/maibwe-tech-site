@@ -14,7 +14,8 @@
 .jeu button:hover:enabled, .partage button:hover { background: #222a43; }
 .jeu button:disabled { opacity: 0.4; cursor: default; }
 .jeu button:focus-visible, .jeu select:focus-visible, .jeu input:focus-visible, .partage button:focus-visible { outline: 3px solid var(--accent-ink); outline-offset: 2px; }
-.partage { margin: 14px 0 0; }
+.partage { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin: 14px 0 0; }
+.partage a { padding: 8px 0; font-weight: 600; }
 
 /* Piano */
 .octaves { display: inline-flex; gap: 8px; margin-left: auto; }
@@ -61,3 +62,9 @@ a.son small { font-size: 13px; font-weight: 400; color: var(--accent-ink); text-
 .partition { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 14px; }
 .partition span { display: block; color: var(--muted); font-size: 16px; }
 .partition b { font-size: clamp(18px, 2.6vw, 22px); letter-spacing: 0.01em; word-spacing: 0.15em; }
+.morceau { display: grid; gap: 32px; }
+.morceau figure { margin: 0; max-width: 400px; }
+.morceau img { display: block; width: 100%; height: auto; border-radius: 16px; }
+.morceau figcaption { margin-top: 10px; color: var(--muted); font-size: 16px; }
+.morceau figcaption a { color: var(--accent-ink); }
+@media (min-width: 860px) { .morceau { grid-template-columns: minmax(0, 1fr) 360px; align-items: start; } }

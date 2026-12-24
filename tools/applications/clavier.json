@@ -1,0 +1,360 @@
+{
+  "fr": {
+    "adresse": "clavier-a-imprimer",
+    "nom": "Clavier à imprimer",
+    "titre": "Clavier de piano à imprimer, notes en do ré mi (PDF) | Pianova",
+    "description": "Un clavier de piano en papier, à la taille réelle, avec le nom des notes. PDF gratuit, avec quatre airs à jouer et une feuille d’exercice pour la classe.",
+    "h1": "Clavier de piano à imprimer",
+    "intro": "Trois octaves à la taille d’un vrai piano, avec le nom des notes en do ré mi. Le PDF contient aussi quatre airs à jouer et une feuille d’exercice. C’est gratuit, sans inscription.",
+    "fichiers": [
+      [
+        "lettre",
+        "clavier-piano-lettre.pdf",
+        "PDF, format lettre",
+        "Canada, États-Unis"
+      ],
+      [
+        "a4",
+        "clavier-piano-a4.pdf",
+        "PDF, format A4",
+        "Europe, Afrique"
+      ]
+    ],
+    "vues": [
+      [
+        1,
+        "Pages 1 et 2 : le clavier, en deux feuilles à assembler"
+      ],
+      [
+        3,
+        "Page 3 : quatre airs, note par note"
+      ],
+      [
+        4,
+        "Page 4 : écrire le nom des touches"
+      ]
+    ],
+    "comment": "Comment l’assembler",
+    "etapes": [
+      [
+        "Imprimez à 100 %",
+        "Dans la fenêtre d’impression, choisissez « Taille réelle » ou 100 %, jamais « Ajuster à la page ». Le trait de contrôle de la page 1 doit mesurer 5 cm."
+      ],
+      [
+        "Découpez la feuille 2",
+        "Coupez le long des pointillés, au bord gauche des touches."
+      ],
+      [
+        "Collez-la sur la feuille 1",
+        "Posez-la sur la marge de droite, bord à bord avec les touches. Un carton dessous rend le clavier plus solide."
+      ]
+    ],
+    "faq": [
+      [
+        "Quelle est la largeur d’une vraie touche de piano ?",
+        "Une touche blanche mesure environ 23,5 mm de large. Le clavier en papier garde cette largeur, pour que les doigts prennent les bons écarts."
+      ],
+      [
+        "Puis-je le photocopier pour ma classe ?",
+        "Oui, gratuitement et autant de fois que vous voulez. La feuille 1 suffit à chaque élève pour jouer les quatre airs."
+      ],
+      [
+        "Comment entendre les notes ?",
+        "Le piano en ligne les joue dans le navigateur, sans inscription, et allume les touches des quatre airs. L’application Pianova a 88 touches et 23 morceaux, et marche sans Internet."
+      ],
+      [
+        "Un clavier en papier suffit-il pour apprendre ?",
+        "Il aide à trouver les notes et à placer les doigts. Pour entendre ce que l’on joue, il faut un piano, un clavier ou une application."
+      ]
+    ],
+    "autres": "Pour jouer avec le son",
+    "feuille": {
+      "titre": "Clavier de piano à la taille réelle",
+      "numero": "Feuille {n} sur 2",
+      "etapes": [
+        "Imprimez à 100 % (« Taille réelle »).",
+        "Découpez la feuille 2 le long des pointillés.",
+        "Collez-la sur la marge de droite de la feuille 1."
+      ],
+      "controle": "Ce trait doit mesurer 5 cm.",
+      "entendre": "Entendre ces notes",
+      "milieu": "do du milieu",
+      "couper": "Découpez ici",
+      "airs": "Quatre airs à jouer",
+      "exercice": "J’écris le nom des touches",
+      "aide": "Les do sont déjà écrits sur le premier clavier.",
+      "nom": "Nom",
+      "date": "Date",
+      "pied": "Pianova, un piano pour téléphone et tablette Android",
+      "copies": "Copies libres pour la classe et la maison",
+      "cercle": "Le do entouré est le do du milieu."
+    }
+  },
+  "en": {
+    "adresse": "printable-keyboard",
+    "nom": "Printable keyboard",
+    "titre": "Printable Piano Keyboard with Note Names (Free PDF) | Pianova",
+    "description": "A life-size paper piano keyboard with note names. Free PDF, with four songs to play and a worksheet for the classroom.",
+    "h1": "Printable piano keyboard",
+    "intro": "Three octaves at the size of a real piano, with the note names. The PDF also has four songs to play and a worksheet. It is free, with no sign-up.",
+    "fichiers": [
+      [
+        "lettre",
+        "piano-keyboard-letter.pdf",
+        "PDF, Letter size",
+        "United States, Canada"
+      ],
+      [
+        "a4",
+        "piano-keyboard-a4.pdf",
+        "PDF, A4 size",
+        "Rest of the world"
+      ]
+    ],
+    "vues": [
+      [
+        1,
+        "Pages 1 and 2: the keyboard, on two sheets to join"
+      ],
+      [
+        3,
+        "Page 3: four songs, note by note"
+      ],
+      [
+        4,
+        "Page 4: write the names of the keys"
+      ]
+    ],
+    "comment": "How to put it together",
+    "etapes": [
+      [
+        "Print at 100%",
+        "In the print window, choose “Actual size” or 100%, never “Fit to page”. The test line on page 1 must measure 5 cm, just under 2 inches."
+      ],
+      [
+        "Cut sheet 2",
+        "Cut along the dotted line, at the left edge of the keys."
+      ],
+      [
+        "Glue it onto sheet 1",
+        "Lay it on the right margin, right up against the keys. Cardboard underneath makes the keyboard sturdier."
+      ]
+    ],
+    "faq": [
+      [
+        "How wide is a real piano key?",
+        "A white key is about 23.5 mm wide, a little under an inch. The paper keyboard keeps that width, so your fingers learn the right distances."
+      ],
+      [
+        "Can I copy it for my class?",
+        "Yes, for free and as many times as you want. Sheet 1 alone has every note of the four songs."
+      ],
+      [
+        "How do I hear the notes?",
+        "The online piano plays them in your browser, with no sign-up, and lights up the keys of the four songs. The Pianova app has 88 keys and 23 songs, and works offline."
+      ],
+      [
+        "Is a paper keyboard enough to learn?",
+        "It helps you find the notes and place your fingers. To hear what you play, you need a piano, a keyboard or an app."
+      ]
+    ],
+    "autres": "Play with sound",
+    "feuille": {
+      "titre": "Life-size piano keyboard",
+      "numero": "Sheet {n} of 2",
+      "etapes": [
+        "Print at 100% (“Actual size”).",
+        "Cut sheet 2 along the dotted line.",
+        "Glue it onto the right margin of sheet 1."
+      ],
+      "controle": "This line must measure 5 cm, just under 2 inches.",
+      "entendre": "Hear these notes",
+      "milieu": "middle C",
+      "couper": "Cut here",
+      "airs": "Four songs to play",
+      "exercice": "I name the keys",
+      "aide": "The Cs are already written on the first keyboard.",
+      "nom": "Name",
+      "date": "Date",
+      "pied": "Pianova, a piano for Android phones and tablets",
+      "copies": "Free to copy for the classroom and for home",
+      "cercle": "The circled C is middle C."
+    }
+  },
+  "es": {
+    "adresse": "teclado-para-imprimir",
+    "nom": "Teclado para imprimir",
+    "titre": "Teclado de piano para imprimir con notas (PDF gratis) | Pianova",
+    "description": "Un teclado de piano de papel, de tamaño real, con el nombre de las notas. PDF gratis, con cuatro canciones para tocar y una hoja de ejercicios.",
+    "h1": "Teclado de piano para imprimir",
+    "intro": "Tres octavas del tamaño de un piano de verdad, con el nombre de las notas. El PDF incluye también cuatro canciones para tocar y una hoja de ejercicios. Es gratis y sin registro.",
+    "fichiers": [
+      [
+        "a4",
+        "teclado-piano-a4.pdf",
+        "PDF, tamaño A4",
+        "España, Argentina, Perú"
+      ],
+      [
+        "lettre",
+        "teclado-piano-carta.pdf",
+        "PDF, tamaño carta",
+        "México, Colombia, Chile"
+      ]
+    ],
+    "vues": [
+      [
+        1,
+        "Páginas 1 y 2: el teclado, en dos hojas para unir"
+      ],
+      [
+        3,
+        "Página 3: cuatro canciones, nota por nota"
+      ],
+      [
+        4,
+        "Página 4: escribir el nombre de las teclas"
+      ]
+    ],
+    "comment": "Cómo armarlo",
+    "etapes": [
+      [
+        "Imprime al 100 %",
+        "En la ventana de impresión, elige «Tamaño real» o 100 %, nunca «Ajustar a la página». La línea de control de la página 1 debe medir 5 cm."
+      ],
+      [
+        "Recorta la hoja 2",
+        "Corta por la línea de puntos, en el borde izquierdo de las teclas."
+      ],
+      [
+        "Pégala sobre la hoja 1",
+        "Colócala sobre el margen derecho, pegada a las teclas. Un cartón debajo hace el teclado más firme."
+      ]
+    ],
+    "faq": [
+      [
+        "¿Cuánto mide de ancho una tecla de piano?",
+        "Una tecla blanca mide unos 23,5 mm de ancho. El teclado de papel conserva ese ancho, para que los dedos aprendan las distancias correctas."
+      ],
+      [
+        "¿Puedo fotocopiarlo para mi clase?",
+        "Sí, gratis y todas las veces que quieras. La hoja 1 basta para tocar las cuatro canciones."
+      ],
+      [
+        "¿Cómo escucho las notas?",
+        "El piano en línea las toca en el navegador, sin registro, y enciende las teclas de las cuatro canciones. La app Pianova tiene 88 teclas y 23 canciones, y funciona sin internet."
+      ],
+      [
+        "¿Basta un teclado de papel para aprender?",
+        "Ayuda a encontrar las notas y a colocar los dedos. Para oír lo que tocas, necesitas un piano, un teclado o una app."
+      ]
+    ],
+    "autres": "Para tocar con sonido",
+    "feuille": {
+      "titre": "Teclado de piano de tamaño real",
+      "numero": "Hoja {n} de 2",
+      "etapes": [
+        "Imprime al 100 % («Tamaño real»).",
+        "Recorta la hoja 2 por la línea de puntos.",
+        "Pégala sobre el margen derecho de la hoja 1."
+      ],
+      "controle": "Esta línea debe medir 5 cm.",
+      "entendre": "Escuchar estas notas",
+      "milieu": "do central",
+      "couper": "Recorta aquí",
+      "airs": "Cuatro canciones para tocar",
+      "exercice": "Escribo el nombre de las teclas",
+      "aide": "Los do ya están escritos en el primer teclado.",
+      "nom": "Nombre",
+      "date": "Fecha",
+      "pied": "Pianova, un piano para teléfonos y tablets Android",
+      "copies": "Copias libres para la clase y para la casa",
+      "cercle": "El do con un círculo es el do central."
+    }
+  },
+  "pt": {
+    "adresse": "teclado-para-imprimir",
+    "nom": "Teclado para imprimir",
+    "titre": "Teclado de piano para imprimir com notas (PDF grátis) | Pianova",
+    "description": "Um teclado de piano de papel, em tamanho real, com o nome das notas. PDF grátis, com quatro músicas para tocar e uma folha de exercícios.",
+    "h1": "Teclado de piano para imprimir",
+    "intro": "Três oitavas do tamanho de um piano de verdade, com o nome das notas. O PDF traz também quatro músicas para tocar e uma folha de exercícios. É grátis e sem cadastro.",
+    "fichiers": [
+      [
+        "a4",
+        "teclado-de-piano-a4.pdf",
+        "PDF, tamanho A4",
+        "4 páginas"
+      ]
+    ],
+    "vues": [
+      [
+        1,
+        "Páginas 1 e 2: o teclado, em duas folhas para unir"
+      ],
+      [
+        3,
+        "Página 3: quatro músicas, nota por nota"
+      ],
+      [
+        4,
+        "Página 4: escrever o nome das teclas"
+      ]
+    ],
+    "comment": "Como montar",
+    "etapes": [
+      [
+        "Imprima a 100%",
+        "Na janela de impressão, escolha “Tamanho real” ou 100%, nunca “Ajustar à página”. A linha de controle da página 1 deve medir 5 cm."
+      ],
+      [
+        "Recorte a folha 2",
+        "Corte na linha pontilhada, na borda esquerda das teclas."
+      ],
+      [
+        "Cole sobre a folha 1",
+        "Coloque sobre a margem direita, encostada nas teclas. Um papelão embaixo deixa o teclado mais firme."
+      ]
+    ],
+    "faq": [
+      [
+        "Qual é a largura de uma tecla de piano?",
+        "Uma tecla branca tem cerca de 23,5 mm de largura. O teclado de papel mantém essa largura, para os dedos aprenderem as distâncias certas."
+      ],
+      [
+        "Posso fazer cópias para a minha turma?",
+        "Sim, de graça e quantas vezes quiser. A folha 1 basta para tocar as quatro músicas."
+      ],
+      [
+        "Como ouvir as notas?",
+        "O piano online toca as notas no navegador, sem cadastro, e acende as teclas das quatro músicas. O app Pianova tem 88 teclas e 23 músicas, e funciona sem internet."
+      ],
+      [
+        "Um teclado de papel basta para aprender?",
+        "Ele ajuda a encontrar as notas e a posicionar os dedos. Para ouvir o que você toca, é preciso um piano, um teclado ou um app."
+      ]
+    ],
+    "autres": "Para tocar com som",
+    "feuille": {
+      "titre": "Teclado de piano em tamanho real",
+      "numero": "Folha {n} de 2",
+      "etapes": [
+        "Imprima a 100% (“Tamanho real”).",
+        "Recorte a folha 2 na linha pontilhada.",
+        "Cole-a sobre a margem direita da folha 1."
+      ],
+      "controle": "Esta linha deve medir 5 cm.",
+      "entendre": "Ouvir estas notas",
+      "milieu": "dó central",
+      "couper": "Recorte aqui",
+      "airs": "Quatro músicas para tocar",
+      "exercice": "Escrevo o nome das teclas",
+      "aide": "Os dós já estão escritos no primeiro teclado.",
+      "nom": "Nome",
+      "date": "Data",
+      "pied": "Pianova, um piano para celulares e tablets Android",
+      "copies": "Cópias livres para a escola e para casa",
+      "cercle": "O dó com um círculo é o dó central."
+    }
+  }
+}

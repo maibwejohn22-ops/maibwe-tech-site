@@ -239,7 +239,7 @@ def assemble(loc: Locale, css: str, js: str) -> tuple[str, list[str]]:
         errors.append(f"{shell_name}: <html lang> must be \"{loc.lang}\" (found {m.group(1) if m else 'none'})")
     if f'<link rel="canonical" href="{loc.url}">' not in code:
         errors.append(f"{shell_name}: missing <link rel=\"canonical\" href=\"{loc.url}\">")
-    for hl in ("fr-CA", "en-CA", "x-default"):
+    for hl in ("fr", "en", "x-default"):
         if not re.search(rf"""<link rel="alternate" hreflang="{hl}" href="https://johnmaibwe\.com/""", code):
             errors.append(f"{shell_name}: missing <link rel=\"alternate\" hreflang=\"{hl}\" …>")
     if re.search(r"noindex", code, flags=re.I):
