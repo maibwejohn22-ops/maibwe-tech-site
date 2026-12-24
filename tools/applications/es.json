@@ -121,14 +121,29 @@
         {
           "adresse": "tocar",
           "titre": "Piano virtual en línea gratis, con notas Do Re Mi | Pianova",
-          "description": "Toca el piano en tu navegador con los dedos, el ratón o el teclado de la computadora. Nombre de las notas y 4 canciones para aprender, sin registro.",
+          "description": "Toca el piano en tu navegador con los dedos, el ratón o el teclado de la computadora. Nombre de las notas y 5 canciones para aprender, sin registro.",
           "h1": "Piano virtual en línea",
           "intro": "Toca las teclas y listo. Elige una canción: la siguiente tecla se ilumina y te espera.",
           "faq": [
             ["¿Cómo toco con el teclado de la computadora?", "La fila del medio (A S D F…) toca las teclas blancas desde el do central. La fila de arriba toca las teclas negras."],
             ["¿Este piano es gratis?", "Sí, sin cuenta y sin anuncios. Funciona en el navegador del teléfono, la tablet o la computadora."],
             ["¿Puedo cambiar el nombre de las notas?", "Sí. El menú Notas muestra Do Re Mi, C D E o las teclas sin nombre."],
-            ["¿En qué se diferencia la app Pianova?", "La app tiene 88 teclas en lugar de 37, 23 canciones en lugar de 4, seis instrumentos, metrónomo y grabadora. Funciona sin internet."]
+            ["¿En qué se diferencia la app Pianova?", "La app tiene 88 teclas en lugar de 37, 23 canciones en lugar de 5, seis instrumentos, metrónomo y grabadora. Funciona sin internet."]
+          ]
+        },
+        {
+          "adresse": "tocar/cumpleanos-feliz",
+          "id": "birthday",
+          "nom": "Cumpleaños feliz",
+          "titre": "Cumpleaños feliz en piano: notas fáciles Do Re Mi | Pianova",
+          "description": "Notas fáciles de Cumpleaños feliz en Do Re Mi, línea por línea, con un piano en línea que ilumina la siguiente tecla. Una sola mano, sin teclas negras.",
+          "h1": "Cumpleaños feliz en piano",
+          "intro": "Cuatro líneas cortas para la mano derecha, sin teclas negras. Sigue la tecla iluminada: te espera.",
+          "carte": "anniversaire",
+          "faq": [
+            ["¿Dónde pongo la mano derecha?", "El primer sol es el que está a la derecha del do central. El do, el re, el mi y el fa son los siguientes, más a la derecha."],
+            ["¿Es fácil de tocar?", "Sí. Tiene 25 notas y se toca con una sola mano. El único salto grande está en la tercera línea, de un sol al sol más agudo."],
+            ["¿Quién compuso esta melodía?", "Mildred J. Hill, una pianista estadounidense. Se publicó en 1893 como «Good Morning to All» y hoy es de dominio público."]
           ]
         },
         {

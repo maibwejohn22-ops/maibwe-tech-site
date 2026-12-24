@@ -121,14 +121,29 @@
         {
           "adresse": "tocar",
           "titre": "Piano virtual online grátis, com notas Dó Ré Mi | Pianova",
-          "description": "Toque piano no navegador com os dedos, o mouse ou o teclado do computador. Nome das notas e 4 músicas para aprender, sem cadastro.",
+          "description": "Toque piano no navegador com os dedos, o mouse ou o teclado do computador. Nome das notas e 5 músicas para aprender, sem cadastro.",
           "h1": "Piano virtual online",
           "intro": "Toque nas teclas e pronto. Escolha uma música: a próxima tecla acende e espera por você.",
           "faq": [
             ["Como tocar com o teclado do computador?", "A fileira do meio (A S D F…) toca as teclas brancas a partir do dó central. A fileira de cima toca as teclas pretas."],
             ["Este piano é grátis?", "Sim, sem conta e sem anúncios. Funciona no navegador do celular, do tablet ou do computador."],
             ["Posso mudar o nome das notas?", "Sim. O menu Notas mostra Dó Ré Mi, C D E ou as teclas sem nome."],
-            ["Qual é a diferença para o app Pianova?", "O app tem 88 teclas em vez de 37, 23 músicas em vez de 4, seis instrumentos, metrônomo e gravador. Funciona sem internet."]
+            ["Qual é a diferença para o app Pianova?", "O app tem 88 teclas em vez de 37, 23 músicas em vez de 5, seis instrumentos, metrônomo e gravador. Funciona sem internet."]
+          ]
+        },
+        {
+          "adresse": "tocar/parabens-pra-voce",
+          "id": "birthday",
+          "nom": "Parabéns pra Você",
+          "titre": "Parabéns pra Você no piano: notas fáceis Dó Ré Mi | Pianova",
+          "description": "Notas fáceis de Parabéns pra Você em Dó Ré Mi, linha por linha, com um piano online que acende a próxima tecla. Uma só mão, sem teclas pretas.",
+          "h1": "Parabéns pra Você no piano",
+          "intro": "Quatro linhas curtas para a mão direita, sem teclas pretas. Siga a tecla acesa: ela espera por você.",
+          "carte": "anniversaire",
+          "faq": [
+            ["Onde coloco a mão direita?", "O primeiro sol é o que fica à direita do dó central. O dó, o ré, o mi e o fá são os seguintes, mais à direita."],
+            ["É fácil de tocar?", "Sim. São 25 notas, tocadas com uma só mão. O único salto grande está na terceira linha, de um sol para o sol mais agudo."],
+            ["Quem compôs esta melodia?", "Mildred J. Hill, uma pianista americana. Ela foi publicada em 1893 como “Good Morning to All” e hoje está em domínio público."]
           ]
         },
         {
