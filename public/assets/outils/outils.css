@@ -1,11 +1,6 @@
 /* Online tools of the Android apps: the piano and the sleep sounds
    (tools/applications/build.py). Comes on top of applications.css. */
 [hidden] { display: none !important; }
-.outil { padding: 24px 0 40px; }
-.fil { font-size: 14px; color: var(--muted); margin: 0 0 14px; }
-.fil a { display: inline-block; padding: 6px 0; }
-.outil h1 { font-size: clamp(30px, 5vw, 46px); margin: 0 0 12px; }
-.outil .lead { margin: 0 0 24px; max-width: 40em; }
 
 /* The tool */
 .jeu { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; }
@@ -62,19 +57,7 @@ a.son small { font-size: 13px; font-weight: 400; color: var(--accent-ink); text-
 .sons .reglages { margin: 0; }
 #etat { font-size: 15px; color: var(--muted); font-variant-numeric: tabular-nums; }
 
-/* What comes after the tool */
-.suite {
-  display: flex; flex-wrap: wrap; align-items: center; gap: 16px 20px; margin: 24px 0 0; padding: 20px;
-  background: var(--card-hi); border: 1px solid var(--line); border-radius: var(--radius);
-}
-.suite img { border-radius: 15px; }
-.suite p { flex: 1 1 260px; margin: 0; color: var(--muted); }
-.suite strong { display: block; color: var(--text); font-size: 19px; line-height: 1.3; }
+/* The notes of a song */
 .partition { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 14px; }
 .partition span { display: block; color: var(--muted); font-size: 16px; }
 .partition b { font-size: clamp(18px, 2.6vw, 22px); letter-spacing: 0.01em; word-spacing: 0.15em; }
-.texte p { max-width: 42em; color: #d3daea; }
-.liens { list-style: none; margin: 16px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 12px; }
-.liens a { display: inline-block; padding: 11px 18px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); text-decoration: none; font-weight: 600; }
-.liens a:hover { background: var(--card-hi); }
-.outil ~ section { padding: 36px 0; }
