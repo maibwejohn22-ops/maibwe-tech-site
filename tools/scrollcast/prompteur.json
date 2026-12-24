@@ -1,0 +1,148 @@
+{
+  "en": {
+    "tool_path": "/online-teleprompter/",
+    "code": "en",
+    "title": "Free Online Teleprompter: Full Screen, Mirror Mode | Scrollcast",
+    "description": "Paste your script and read it full screen. Speed in words per minute, large text, mirror mode. Free, with no sign-up: your text stays in your browser.",
+    "h1": "Free online teleprompter",
+    "lead": "Paste your script, set the speed and read it full screen. No sign-up: your text stays in this browser.",
+    "link": "Try the free online teleprompter",
+    "sample": "Hello and welcome. This text is an example: paste your own in its place.\n\nSpeak as if to a friend, without rushing. If the text moves too fast, slow it down with the down arrow. Tap the screen to pause, and tap it again to carry on.\n\nPut the screen right below the camera and step back a little: your eyes will stay close to the lens.\n\nThat’s it. Over to you!",
+    "ui": {
+      "text": "Your script", "count": "{words} words, about {time}", "speed": "Speed", "unit": "words/min", "size": "Text size", "width": "Text width",
+      "mirror": "Mirror mode, for a glass teleprompter", "countdown": "3-second countdown", "start": "Start the teleprompter",
+      "keys": "On a keyboard: Space to pause, ↑ ↓ for the speed, ← → to go back or forward, + − for the size, M for the mirror, Esc to leave.",
+      "stage": "Teleprompter", "play": "Play", "pause": "Pause", "slower": "Slower", "faster": "Faster", "smaller": "Smaller text", "larger": "Larger text",
+      "flip": "Mirror", "restart": "Back to the start", "close": "Leave", "left": "{time} left"
+    },
+    "next": "Film yourself while you read, on iPhone",
+    "next_text": "With the Scrollcast app, the text scrolls right below the front camera while you record, and can follow your voice (beta). 7-day free trial with the yearly plan.",
+    "how_h2": "How to use it",
+    "steps": [
+      ["Paste your script", "Short sentences read better. The word count and the duration appear right away."],
+      ["Set the speed and the size", "140 words per minute suits a calm voice. Step back three feet: the letters should still be easy to read."],
+      ["Start and speak", "The text scrolls up to the reading line. A tap or the space bar pauses it."]
+    ],
+    "faq_h2": "Questions",
+    "faq": [
+      ["Which speed should I choose?", "Between 130 and 150 words per minute for a video or a speech. Read the first paragraph aloud and adjust with the ↑ and ↓ keys until the text follows you."],
+      ["What is mirror mode for?", "For a glass teleprompter: the screen lies flat below the glass, which reflects the text backwards. Mirror mode turns it the right way round."],
+      ["Is my script saved or sent anywhere?", "It is not sent anywhere. It stays in this browser, so that you find it on your next visit. To delete it, empty the text box."],
+      ["How do I keep my eyes on the camera?", "Put the screen right below the lens, step back at least three feet and make the text narrower: your eyes move less."],
+      ["Can I use a remote?", "Yes, if it works like a keyboard, as presentation remotes do: next page and previous page move the text by three lines."],
+      ["Can this teleprompter film me?", "No, it only shows the text. To read and film with the same device, you need an app. On iPhone, Scrollcast scrolls your script right below the front camera."]
+    ]
+  },
+  "fr": {
+    "tool_path": "/fr/prompteur-en-ligne/",
+    "code": "fr",
+    "title": "Prompteur en ligne gratuit, plein écran et miroir | Scrollcast",
+    "description": "Collez votre texte et lisez-le en plein écran. Vitesse en mots par minute, grands caractères, mode miroir. Gratuit et sans inscription : votre texte reste chez vous.",
+    "h1": "Prompteur en ligne gratuit",
+    "lead": "Collez votre texte, choisissez la vitesse et lisez-le en plein écran. Sans inscription : votre texte reste dans ce navigateur.",
+    "link": "Essayer le prompteur en ligne gratuit",
+    "sample": "Bonjour et bienvenue. Ce texte est un exemple : collez le vôtre à la place.\n\nParlez comme à un ami, sans vous presser. Si le texte va trop vite, ralentissez-le avec la flèche du bas. Touchez l’écran pour faire une pause, puis touchez-le encore pour repartir.\n\nPlacez l’écran juste sous la caméra et reculez un peu : vos yeux resteront près de l’objectif.\n\nC’est tout. À vous !",
+    "ui": {
+      "text": "Votre texte", "count": "{words} mots, environ {time}", "speed": "Vitesse", "unit": "mots/min", "size": "Taille du texte", "width": "Largeur du texte",
+      "mirror": "Mode miroir, pour un prompteur à vitre", "countdown": "Compte à rebours de 3 secondes", "start": "Lancer le prompteur",
+      "keys": "Au clavier : Espace pour la pause, ↑ ↓ pour la vitesse, ← → pour reculer ou avancer, + − pour la taille, M pour le miroir, Échap pour quitter.",
+      "stage": "Prompteur", "play": "Lire", "pause": "Pause", "slower": "Moins vite", "faster": "Plus vite", "smaller": "Texte plus petit", "larger": "Texte plus grand",
+      "flip": "Miroir", "restart": "Revenir au début", "close": "Quitter", "left": "Reste {time}"
+    },
+    "next": "Filmez-vous en lisant, sur iPhone",
+    "next_text": "Avec l’application Scrollcast, le texte défile juste sous la caméra avant pendant que vous filmez, et peut suivre votre voix (bêta). Essai gratuit de 7 jours avec le forfait annuel.",
+    "how_h2": "Comment s’en servir",
+    "steps": [
+      ["Collez votre texte", "Des phrases courtes se lisent mieux. Le nombre de mots et la durée s’affichent tout de suite."],
+      ["Réglez la vitesse et la taille", "140 mots par minute conviennent à une voix posée. Reculez d’un mètre : les lettres doivent rester faciles à lire."],
+      ["Lancez et parlez", "Le texte monte vers la ligne de lecture. Un toucher ou la barre d’espace le met en pause."]
+    ],
+    "faq_h2": "Questions",
+    "faq": [
+      ["Quelle vitesse choisir ?", "Entre 130 et 150 mots par minute pour une vidéo ou un discours. Lisez le premier paragraphe à voix haute et ajustez avec les touches ↑ et ↓ jusqu’à ce que le texte vous suive."],
+      ["À quoi sert le mode miroir ?", "À lire sur un prompteur à vitre : l’écran est posé à plat sous la vitre, qui renvoie le texte à l’envers. Le mode miroir le remet à l’endroit."],
+      ["Mon texte est-il enregistré ou envoyé quelque part ?", "Il n’est envoyé nulle part. Il reste dans ce navigateur, pour que vous le retrouviez à la prochaine visite. Pour l’effacer, videz la zone de texte."],
+      ["Comment garder les yeux vers la caméra ?", "Placez l’écran juste sous l’objectif, reculez d’au moins un mètre et réduisez la largeur du texte : vos yeux bougent moins."],
+      ["Puis-je utiliser une télécommande ?", "Oui, si elle fonctionne comme un clavier, comme les télécommandes de présentation : page suivante et page précédente déplacent le texte de trois lignes."],
+      ["Ce prompteur peut-il me filmer ?", "Non, il affiche seulement le texte. Pour lire et filmer avec le même appareil, il faut une application. Sur iPhone, Scrollcast fait défiler votre texte juste sous la caméra avant."]
+    ]
+  },
+  "es": {
+    "tool_path": "/es/teleprompter-online/",
+    "code": "es",
+    "lang": "es", "og_locale": "es_ES", "home": "https://johnmaibwe.com/en/", "path": "/",
+    "skip": "Ir al contenido", "brand_label": "Página de inicio de Applications John Maibwe (en inglés)",
+    "btn_small": "Consíguela en el", "btn_big": "App Store", "og_image": "og-scrollcast-en.jpg",
+    "made": "Scrollcast está hecha en Quebec, Canadá, por", "support": "Ayuda (en inglés)", "privacy": "Privacidad (en francés)", "contact": "Contacto",
+    "support_href": "https://johnmaibwe.com/promptcam/support.html#english", "privacy_href": "https://johnmaibwe.com/promptcam/confidentialite.html",
+    "trademark": "Apple, iPhone y App Store son marcas de Apple Inc.",
+    "title": "Teleprompter online gratis: pantalla completa y espejo | Scrollcast",
+    "description": "Pega tu texto y léelo en pantalla completa. Velocidad en palabras por minuto, letra grande, modo espejo. Gratis y sin registro: tu texto se queda en tu navegador.",
+    "h1": "Teleprompter online gratis",
+    "lead": "Pega tu texto, elige la velocidad y léelo en pantalla completa. Sin registro: tu texto se queda en este navegador.",
+    "sample": "Hola y bienvenidos. Este texto es un ejemplo: pega el tuyo en su lugar.\n\nHabla como si fuera a un amigo, sin prisa. Si el texto va muy rápido, hazlo más lento con la flecha hacia abajo. Toca la pantalla para hacer una pausa y vuelve a tocarla para seguir.\n\nPon la pantalla justo debajo de la cámara y aléjate un poco: tus ojos quedarán cerca del objetivo.\n\nEso es todo. ¡Te toca!",
+    "ui": {
+      "text": "Tu texto", "count": "{words} palabras, unos {time}", "speed": "Velocidad", "unit": "palabras/min", "size": "Tamaño del texto", "width": "Ancho del texto",
+      "mirror": "Modo espejo, para un teleprompter de cristal", "countdown": "Cuenta atrás de 3 segundos", "start": "Iniciar el teleprompter",
+      "keys": "Con el teclado: Espacio para la pausa, ↑ ↓ para la velocidad, ← → para retroceder o avanzar, + − para el tamaño, M para el espejo, Esc para salir.",
+      "stage": "Teleprompter", "play": "Leer", "pause": "Pausa", "slower": "Más lento", "faster": "Más rápido", "smaller": "Texto más pequeño", "larger": "Texto más grande",
+      "flip": "Espejo", "restart": "Volver al inicio", "close": "Salir", "left": "Quedan {time}"
+    },
+    "next": "Grábate mientras lees, en iPhone",
+    "next_text": "Con la app Scrollcast, el texto pasa justo debajo de la cámara frontal mientras grabas y puede seguir tu voz (beta). Prueba gratis de 7 días con el plan anual.",
+    "how_h2": "Cómo usarlo",
+    "steps": [
+      ["Pega tu texto", "Las frases cortas se leen mejor. El número de palabras y la duración aparecen al momento."],
+      ["Ajusta la velocidad y el tamaño", "140 palabras por minuto van bien para una voz tranquila. Aléjate un metro: las letras deben seguir siendo fáciles de leer."],
+      ["Inicia y habla", "El texto sube hacia la línea de lectura. Un toque o la barra espaciadora lo pone en pausa."]
+    ],
+    "faq_h2": "Preguntas",
+    "faq": [
+      ["¿Qué velocidad elijo?", "Entre 130 y 150 palabras por minuto para un video o un discurso. Lee el primer párrafo en voz alta y ajusta con las teclas ↑ y ↓ hasta que el texto te siga."],
+      ["¿Para qué sirve el modo espejo?", "Para un teleprompter de cristal: la pantalla queda plana debajo del cristal, que refleja el texto al revés. El modo espejo lo pone al derecho."],
+      ["¿Se guarda o se envía mi texto?", "No se envía a ningún sitio. Se queda en este navegador para que lo encuentres en tu próxima visita. Para borrarlo, vacía el cuadro de texto."],
+      ["¿Cómo mantengo la mirada en la cámara?", "Pon la pantalla justo debajo del objetivo, aléjate al menos un metro y reduce el ancho del texto: tus ojos se mueven menos."],
+      ["¿Puedo usar un control remoto?", "Sí, si funciona como un teclado, igual que los controles para presentaciones: página siguiente y página anterior mueven el texto tres líneas."],
+      ["¿Este teleprompter puede grabarme?", "No, solo muestra el texto. Para leer y grabar con el mismo dispositivo hace falta una app. En iPhone, Scrollcast pasa tu texto justo debajo de la cámara frontal."]
+    ]
+  },
+  "pt": {
+    "tool_path": "/pt/teleprompter-online/",
+    "code": "pt",
+    "lang": "pt-BR", "og_locale": "pt_BR", "home": "https://johnmaibwe.com/en/", "path": "/",
+    "skip": "Ir para o conteúdo", "brand_label": "Página inicial da Applications John Maibwe (em inglês)",
+    "btn_small": "Baixar na", "btn_big": "App Store", "og_image": "og-scrollcast-en.jpg",
+    "made": "O Scrollcast é feito em Quebec, Canadá, por", "support": "Suporte (em inglês)", "privacy": "Privacidade (em francês)", "contact": "Contato",
+    "support_href": "https://johnmaibwe.com/promptcam/support.html#english", "privacy_href": "https://johnmaibwe.com/promptcam/confidentialite.html",
+    "trademark": "Apple, iPhone e App Store são marcas da Apple Inc.",
+    "title": "Teleprompter online grátis: tela cheia e espelho | Scrollcast",
+    "description": "Cole seu texto e leia em tela cheia. Velocidade em palavras por minuto, letra grande, modo espelho. Grátis e sem cadastro: seu texto fica no seu navegador.",
+    "h1": "Teleprompter online grátis",
+    "lead": "Cole seu texto, escolha a velocidade e leia em tela cheia. Sem cadastro: seu texto fica neste navegador.",
+    "sample": "Olá e boas-vindas. Este texto é um exemplo: cole o seu no lugar.\n\nFale como se fosse com um amigo, sem pressa. Se o texto passar rápido demais, deixe mais lento com a seta para baixo. Toque na tela para pausar e toque de novo para continuar.\n\nColoque a tela logo abaixo da câmera e se afaste um pouco: seus olhos vão ficar perto da lente.\n\nÉ isso. Agora é com você!",
+    "ui": {
+      "text": "Seu texto", "count": "{words} palavras, cerca de {time}", "speed": "Velocidade", "unit": "palavras/min", "size": "Tamanho do texto", "width": "Largura do texto",
+      "mirror": "Modo espelho, para teleprompter de vidro", "countdown": "Contagem de 3 segundos", "start": "Iniciar o teleprompter",
+      "keys": "No teclado: Espaço para pausar, ↑ ↓ para a velocidade, ← → para voltar ou avançar, + − para o tamanho, M para o espelho, Esc para sair.",
+      "stage": "Teleprompter", "play": "Ler", "pause": "Pausar", "slower": "Mais lento", "faster": "Mais rápido", "smaller": "Texto menor", "larger": "Texto maior",
+      "flip": "Espelho", "restart": "Voltar ao início", "close": "Sair", "left": "Faltam {time}"
+    },
+    "next": "Grave enquanto você lê, no iPhone",
+    "next_text": "Com o app Scrollcast, o texto passa logo abaixo da câmera frontal enquanto você grava e pode seguir sua voz (beta). Teste grátis de 7 dias no plano anual.",
+    "how_h2": "Como usar",
+    "steps": [
+      ["Cole seu texto", "Frases curtas são mais fáceis de ler. O número de palavras e a duração aparecem na hora."],
+      ["Ajuste a velocidade e o tamanho", "140 palavras por minuto combinam com uma voz calma. Afaste-se um metro: as letras devem continuar fáceis de ler."],
+      ["Inicie e fale", "O texto sobe até a linha de leitura. Um toque ou a barra de espaço pausa o texto."]
+    ],
+    "faq_h2": "Perguntas",
+    "faq": [
+      ["Qual velocidade escolher?", "Entre 130 e 150 palavras por minuto para um vídeo ou um discurso. Leia o primeiro parágrafo em voz alta e ajuste com as teclas ↑ e ↓ até o texto acompanhar você."],
+      ["Para que serve o modo espelho?", "Para um teleprompter de vidro: a tela fica deitada sob o vidro, que reflete o texto invertido. O modo espelho deixa o texto do lado certo."],
+      ["Meu texto é salvo ou enviado?", "Ele não é enviado a lugar nenhum. Fica neste navegador para você encontrá-lo na próxima visita. Para apagar, esvazie a caixa de texto."],
+      ["Como manter os olhos na câmera?", "Coloque a tela logo abaixo da lente, afaste-se pelo menos um metro e deixe o texto mais estreito: seus olhos se movem menos."],
+      ["Posso usar um controle remoto?", "Sim, se ele funcionar como um teclado, como os controles de apresentação: próxima página e página anterior movem o texto três linhas."],
+      ["Este teleprompter pode me filmar?", "Não, ele só mostra o texto. Para ler e filmar com o mesmo aparelho, é preciso um app. No iPhone, o Scrollcast passa seu texto logo abaixo da câmera frontal."]
+    ]
+  }
+}
