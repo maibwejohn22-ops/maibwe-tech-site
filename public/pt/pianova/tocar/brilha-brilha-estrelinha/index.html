@@ -98,7 +98,7 @@
         <p class="lead">Seis linhas curtas, e as duas últimas repetem as duas primeiras. Siga a tecla acesa: ela espera por você.</p>
         <div class="jeu piano">
           <div class="reglages">
-            <label>Música <select id="morceau"><option value="">Tocar livremente</option><option value="birthday">Parabéns pra Você</option><option value="twinkle">Brilha, Brilha, Estrelinha</option><option value="ode">Ode à Alegria</option><option value="mary">Maria Tinha um Carneirinho</option><option value="jacques">Frère Jacques</option></select></label>
+            <label>Música <select id="morceau"><option value="">Tocar livremente</option><option value="birthday">Parabéns pra Você</option><option value="twinkle">Brilha, Brilha, Estrelinha</option><option value="elise">Pour Elise (Für Elise)</option><option value="ode">Ode à Alegria</option><option value="mary">Maria Tinha um Carneirinho</option><option value="jacques">Frère Jacques</option></select></label>
             <label>Notas <select id="noms"><option value="solfege">Dó Ré Mi</option><option value="letters">C D E</option><option value="none">Sem nomes</option></select></label>
             <span class="octaves"><button type="button" id="grave" aria-label="Para as notas graves">←</button><button type="button" id="aigu" aria-label="Para as notas agudas">→</button></span>
           </div>
@@ -120,27 +120,33 @@
     </section>
 
     <section aria-labelledby="notes">
-      <div class="wrap">
-        <h2 id="notes">As notas, linha por linha</h2>
-        <ol class="partition">
+      <div class="wrap morceau">
+        <div>
+          <h2 id="notes">As notas, linha por linha</h2>
+          <ol class="partition">
           <li><b>Dó Dó Sol Sol Lá Lá Sol –</b></li>
           <li><b>Fá Fá Mi Mi Ré Ré Dó –</b></li>
           <li><b>Sol Sol Fá Fá Mi Mi Ré –</b></li>
           <li><b>Sol Sol Fá Fá Mi Mi Ré –</b></li>
           <li><b>Dó Dó Sol Sol Lá Lá Sol –</b></li>
           <li><b>Fá Fá Mi Mi Ré Ré Dó –</b></li>
-        </ol>
-        <p class="note">O traço indica uma nota sustentada.</p>
+          </ol>
+          <p class="note">O traço indica uma nota sustentada.</p>
+        </div>
+        <figure>
+          <img src="/assets/outils/notes/pt-twinkle.jpg" width="1000" height="1500" alt="Notas fáceis de Brilha, Brilha, Estrelinha no piano, em dó ré mi: o teclado em cores e todas as notas, linha por linha" loading="lazy" decoding="async">
+          <figcaption><a href="/assets/outils/notes/pt-twinkle.jpg" download>Salvar esta folha</a>, para guardar no celular ou imprimir</figcaption>
+        </figure>
       </div>
     </section>
 
     <section aria-labelledby="autres">
       <div class="wrap">
         <h2 id="autres">Mais músicas para aprender</h2>
-        <ul class="liens" role="list"><li><a href="/pt/pianova/tocar/parabens-pra-voce/">Parabéns pra Você</a></li><li><a href="/pt/pianova/tocar/ode-a-alegria/">Ode à Alegria</a></li><li><a href="/pt/pianova/tocar/maria-tinha-um-carneirinho/">Maria Tinha um Carneirinho</a></li><li><a href="/pt/pianova/tocar/frere-jacques/">Frère Jacques</a></li></ul>
+        <ul class="liens" role="list"><li><a href="/pt/pianova/tocar/parabens-pra-voce/">Parabéns pra Você</a></li><li><a href="/pt/pianova/tocar/pour-elise/">Pour Elise (Für Elise)</a></li><li><a href="/pt/pianova/tocar/ode-a-alegria/">Ode à Alegria</a></li><li><a href="/pt/pianova/tocar/maria-tinha-um-carneirinho/">Maria Tinha um Carneirinho</a></li><li><a href="/pt/pianova/tocar/frere-jacques/">Frère Jacques</a></li></ul>
       </div>
     </section>
-    <script type="application/json" id="textes">{"notes": "solfege", "ecouter": "Ouvir", "arreter": "Parar", "parfait": "Perfeito, nenhuma nota errada!", "erreur": "Muito bem! Só uma nota errada.", "erreurs": "Muito bem! {n} notas erradas.", "solfege": "Dó Ré Mi Fá Sol Lá Si", "morceau": "twinkle", "morceaux": {"birthday": {"bpm": 96, "notes": "G4:0.75 G4:0.25 A4 G4 C5 B4:2 | G4:0.75 G4:0.25 A4 G4 D5 C5:2 | G4:0.75 G4:0.25 G5 E5 C5 B4 A4 | F5:0.75 F5:0.25 E5 C5 D5 C5:3", "adresse": "/pt/pianova/tocar/parabens-pra-voce/"}, "twinkle": {"bpm": 100, "notes": "C4 C4 G4 G4 A4 A4 G4:2 | F4 F4 E4 E4 D4 D4 C4:2 | G4 G4 F4 F4 E4 E4 D4:2 | G4 G4 F4 F4 E4 E4 D4:2 | C4 C4 G4 G4 A4 A4 G4:2 | F4 F4 E4 E4 D4 D4 C4:2", "adresse": "/pt/pianova/tocar/brilha-brilha-estrelinha/"}, "ode": {"bpm": 108, "notes": "E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 E4:1.5 D4:0.5 D4:2 | E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 D4:1.5 C4:0.5 C4:2 | D4 D4 E4 C4 D4 E4:0.5 F4:0.5 E4 C4 D4 E4:0.5 F4:0.5 E4 D4 C4 D4 G3:2 | E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 D4:1.5 C4:0.5 C4:2", "adresse": "/pt/pianova/tocar/ode-a-alegria/"}, "mary": {"bpm": 110, "notes": "E4 D4 C4 D4 E4 E4 E4:2 | D4 D4 D4:2 | E4 G4 G4:2 | E4 D4 C4 D4 E4 E4 E4 | E4 D4 D4 E4 D4 C4:4", "adresse": "/pt/pianova/tocar/maria-tinha-um-carneirinho/"}, "jacques": {"bpm": 112, "notes": "C4 D4 E4 C4 | C4 D4 E4 C4 | E4 F4 G4:2 | E4 F4 G4:2 | G4:0.5 A4:0.5 G4:0.5 F4:0.5 E4 C4 | G4:0.5 A4:0.5 G4:0.5 F4:0.5 E4 C4 | C4 G3 C4:2 | C4 G3 C4:2", "adresse": "/pt/pianova/tocar/frere-jacques/"}}}</script>
+    <script type="application/json" id="textes">{"notes": "solfege", "ecouter": "Ouvir", "arreter": "Parar", "parfait": "Perfeito, nenhuma nota errada!", "erreur": "Muito bem! Só uma nota errada.", "erreurs": "Muito bem! {n} notas erradas.", "solfege": "Dó Ré Mi Fá Sol Lá Si", "morceau": "twinkle", "morceaux": {"birthday": {"bpm": 96, "notes": "G4:0.75 G4:0.25 A4 G4 C5 B4:2 | G4:0.75 G4:0.25 A4 G4 D5 C5:2 | G4:0.75 G4:0.25 G5 E5 C5 B4 A4 | F5:0.75 F5:0.25 E5 C5 D5 C5:3", "adresse": "/pt/pianova/tocar/parabens-pra-voce/"}, "twinkle": {"bpm": 100, "notes": "C4 C4 G4 G4 A4 A4 G4:2 | F4 F4 E4 E4 D4 D4 C4:2 | G4 G4 F4 F4 E4 E4 D4:2 | G4 G4 F4 F4 E4 E4 D4:2 | C4 C4 G4 G4 A4 A4 G4:2 | F4 F4 E4 E4 D4 D4 C4:2", "adresse": "/pt/pianova/tocar/brilha-brilha-estrelinha/"}, "elise": {"bpm": 144, "graves": ["C4", "E4"], "notes": "E5 Ds5 E5 Ds5 E5 B4 D5 C5 A4:3 | C4 E4 A4 B4:3 | E4 Gs4 B4 C5:3 | E4 E5 Ds5 E5 Ds5 E5 B4 D5 C5 A4:3 | C4 E4 A4 B4:3 | E4 C5 B4 A4:4", "adresse": "/pt/pianova/tocar/pour-elise/"}, "ode": {"bpm": 108, "notes": "E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 E4:1.5 D4:0.5 D4:2 | E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 D4:1.5 C4:0.5 C4:2 | D4 D4 E4 C4 D4 E4:0.5 F4:0.5 E4 C4 D4 E4:0.5 F4:0.5 E4 D4 C4 D4 G3:2 | E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 D4:1.5 C4:0.5 C4:2", "adresse": "/pt/pianova/tocar/ode-a-alegria/"}, "mary": {"bpm": 110, "notes": "E4 D4 C4 D4 E4 E4 E4:2 | D4 D4 D4:2 | E4 G4 G4:2 | E4 D4 C4 D4 E4 E4 E4 | E4 D4 D4 E4 D4 C4:4", "adresse": "/pt/pianova/tocar/maria-tinha-um-carneirinho/"}, "jacques": {"bpm": 112, "notes": "C4 D4 E4 C4 | C4 D4 E4 C4 | E4 F4 G4:2 | E4 F4 G4:2 | G4:0.5 A4:0.5 G4:0.5 F4:0.5 E4 C4 | G4:0.5 A4:0.5 G4:0.5 F4:0.5 E4 C4 | C4 G3 C4:2 | C4 G3 C4:2", "adresse": "/pt/pianova/tocar/frere-jacques/"}}}</script>
   </main>
 
   <footer>

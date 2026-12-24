@@ -7,6 +7,7 @@
     python3 tools/applications/build.py --sounds   # also (re)create the sounds of the online tools
                                                    # (needs numpy, ffmpeg and the same repositories)
     python3 tools/applications/build.py --pdf      # also (re)create the printable keyboard: see imprimer.py
+    python3 tools/applications/build.py --notes    # also (re)create the picture of each song: see feuilles.py
 
 Outputs (never edit them by hand, they are overwritten):
     public/<app>/index.html       https://johnmaibwe.com/<app>/      (fr-CA)
@@ -17,7 +18,7 @@ Outputs (never edit them by hand, they are overwritten):
     public/pianova/<keyboard>/    a piano keyboard to print; its PDF files (--pdf only)
     public/assets/applications/   icons, manifests; screenshots, share images (--images only)
     public/assets/outils/         sounds of the online tools (--sounds only), pictures of the
-                                  printable keyboard (--pdf only)
+                                  printable keyboard (--pdf only) and of the songs (--notes only)
     public/sitemap.xml            the block between the « applications » markers
 
 Texts come from apps.json (apps), outils.json (online tools) and guides.json (guides) for French and
@@ -35,9 +36,11 @@ import re
 import shutil
 import subprocess
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import quote
 
+import feuilles
 import imprimer
 
 HERE = Path(__file__).resolve().parent
@@ -100,28 +103,28 @@ TOOL_UI = {
                written="Les notes, ligne par ligne", low="grave", high="aigu", help_hold="Le tiret indique une note que l’on tient.",
                help_low="« Sol (grave) » est le sol à gauche du do du milieu.",
                help_high="« Sol (aigu) » est le deuxième sol à droite du do du milieu.", volume="Volume :", timer="Minuterie",
-               timer_off="Désactivée", stop_all="Tout arrêter", share="Partager", copied="Lien copié", trail="Vous êtes ici"),
+               timer_off="Désactivée", stop_all="Tout arrêter", save="Enregistrer cette feuille", save_help="à garder sur le téléphone ou à imprimer", share="Partager", copied="Lien copié", trail="Vous êtes ici"),
     "en": dict(song="Song", free_play="Free play", names="Notes", names_first="C D E", names_other="Do Re Mi",
                names_other_id="solfege", names_none="No names", lower="To the lower notes", higher="To the higher notes",
                restart="Restart", progress="Progress in the song", keyboard="Piano keyboard", again="Play again",
                written="The notes, line by line", low="low", high="high", help_hold="A dash means you hold the note.",
                help_low="“G (low)” is the G to the left of middle C.",
                help_high="“G (high)” is the second G to the right of middle C.", volume="Volume:", timer="Timer",
-               timer_off="Off", stop_all="Stop all", share="Share", copied="Link copied", trail="You are here"),
+               timer_off="Off", stop_all="Stop all", save="Save this sheet", save_help="to keep on your phone or to print", share="Share", copied="Link copied", trail="You are here"),
     "es": dict(song="Canción", free_play="Tocar libremente", names="Notas", names_first="Do Re Mi", names_other="C D E",
                names_other_id="letters", names_none="Sin nombres", lower="Hacia las notas graves", higher="Hacia las notas agudas",
                restart="Volver a empezar", progress="Avance de la canción", keyboard="Teclado de piano", again="Tocar otra vez",
                written="Las notas, línea por línea", low="grave", high="agudo", help_hold="El guion indica una nota que se mantiene.",
                help_low="«Sol (grave)» es el sol a la izquierda del do central.",
                help_high="«Sol (agudo)» es el segundo sol a la derecha del do central.", volume="Volumen:", timer="Temporizador",
-               timer_off="Apagado", stop_all="Detener todo", share="Compartir", copied="Enlace copiado", trail="Estás aquí"),
+               timer_off="Apagado", stop_all="Detener todo", save="Guardar esta hoja", save_help="para tenerla en el teléfono o imprimirla", share="Compartir", copied="Enlace copiado", trail="Estás aquí"),
     "pt": dict(song="Música", free_play="Tocar livremente", names="Notas", names_first="Dó Ré Mi", names_other="C D E",
                names_other_id="letters", names_none="Sem nomes", lower="Para as notas graves", higher="Para as notas agudas",
                restart="Recomeçar", progress="Andamento da música", keyboard="Teclado de piano", again="Tocar de novo",
                written="As notas, linha por linha", low="grave", high="agudo", help_hold="O traço indica uma nota sustentada.",
                help_low="“Sol (grave)” é o sol à esquerda do dó central.",
                help_high="“Sol (agudo)” é o segundo sol à direita do dó central.", volume="Volume:", timer="Timer",
-               timer_off="Desligado", stop_all="Parar tudo", share="Compartilhar", copied="Link copiado", trail="Você está aqui"),
+               timer_off="Desligado", stop_all="Parar tudo", save="Salvar esta folha", save_help="para guardar no celular ou imprimir", share="Compartilhar", copied="Link copiado", trail="Você está aqui"),
 }
 CREDIT = {
     "fr": 'Son du piano : <a href="https://sfzinstruments.github.io/pianos/salamander" rel="noopener">Salamander Grand Piano</a> '
@@ -409,8 +412,9 @@ def front(lg: str) -> str:
 SOLFEGE = {"fr": "Do Ré Mi Fa Sol La Si", "en": "Do Re Mi Fa Sol La Si", "es": "Do Re Mi Fa Sol La Si", "pt": "Dó Ré Mi Fá Sol Lá Si"}
 
 
-def written(notes: str, names: str, lg: str) -> list[str]:
-    """One text per line of a song: « Do Do Sol Sol La La Sol – » (a dash: hold the note)."""
+def written(notes: str, names: str, lg: str, low: list[str] | tuple = ()) -> list[str]:
+    """One text per line of a song: « Do Do Sol Sol La La Sol – » (a dash: hold the note).
+    low: the notes to mark « (low) », when the song also has the same note one octave higher."""
     text = dict(zip("CDEFGAB", SOLFEGE[lg].split() if names == "solfege" else "CDEFGAB"))
     u = TOOL_UI[lg]
     lines = []
@@ -418,10 +422,31 @@ def written(notes: str, names: str, lg: str) -> list[str]:
         words = []
         for token in line.split():
             note, _, beats = token.partition(":")
-            mark = f" ({u['low']})" if note[1] == "3" else f" ({u['high']})" if note == "G5" else ""
-            words.append(text[note[0]] + mark + (" –" if float(beats or 1) >= 2 else ""))
+            sharp = "♯" if note[1] == "s" else ""
+            mark = f" ({u['low']})" if note[-1] == "3" or note in low else f" ({u['high']})" if note == "G5" else ""
+            words.append(text[note[0]] + sharp + mark + (" –" if float(beats or 1) >= 2 else ""))
         lines.append(" ".join(words))
     return lines
+
+
+def song_picture(lg: str, song: str) -> str:
+    """The address of the picture with every note of a song, drawn by feuilles.py."""
+    return f"{TOOL}/notes/{lg}-{song}.jpg"
+
+
+def song_pictures() -> None:
+    tool, app = TOOLS["pianova"], APPS["pianova"]
+    icon = (PUBLIC / IMG.strip("/") / "pianova-icon.webp").as_uri()
+
+    def draw(lg: str, p: dict) -> None:
+        song, notes = tool["morceaux"][p["id"]], tool[lg]["textes"]["notes"]
+        feuilles.picture(feuilles.sheet(
+            UI[lg]["lang"], feuilles.TEXTS[lg], p["nom"], song["notes"], p.get("paroles") or [""] * len(song["notes"].split(" | ")),
+            SOLFEGE[lg].split() if notes == "solfege" else list("CDEFGAB"), song.get("graves", []), app["accent"], icon,
+            (SITE + path("pianova", lg)).split("//")[1].rstrip("/")), PUBLIC / song_picture(lg, p["id"]).strip("/"))
+
+    with ThreadPoolExecutor(4) as pool:
+        list(pool.map(lambda job: draw(*job), [(lg, p) for lg in UI for p in tool[lg]["pages"] if "id" in p]))
 
 
 def piano(slug: str, lg: str, p: dict) -> tuple[str, str, dict]:
@@ -445,22 +470,31 @@ def piano(slug: str, lg: str, p: dict) -> tuple[str, str, dict]:
         i: {**tool["morceaux"][i], "adresse": tool_path(slug, lg, i)} for i in songs}}
     if "id" not in p:
         return player, "", data
-    notes = tool["morceaux"][p["id"]]["notes"]
-    lines = written(notes, t["textes"]["notes"], lg)
+    song = tool["morceaux"][p["id"]]
+    notes = song["notes"]
+    lines = written(notes, t["textes"]["notes"], lg, song.get("graves", ()))
     words = p.get("paroles", [""] * len(lines))
     if len(words) != len(lines):
         raise SystemExit(f"{p['adresse']}: {len(words)} lines of words for {len(lines)} lines of notes")
     lang = f' lang="{p["paroles_langue"]}"' if "paroles_langue" in p else ""
     rows = "".join("\n          <li>" + (f"<span{lang}>{esc(w)}</span>" if w else "") + f"<b>{esc(x)}</b></li>"
                    for w, x in zip(words, lines))
-    help_octave = f" {u['help_low']}" if re.search("[A-G]3", notes) else f" {u['help_high']}" if "G5" in notes else ""
+    help_octave = f" {esc(p['aide'])}" if "aide" in p else (
+        f" {u['help_low']}" if re.search("[A-G]3", notes) else f" {u['help_high']}" if "G5" in notes else "")
+    picture = song_picture(lg, p["id"])
     return player, f"""
     <section aria-labelledby="notes">
-      <div class="wrap">
-        <h2 id="notes">{u['written']}</h2>
-        <ol class="partition">{rows}
-        </ol>
-        <p class="note">{u['help_hold']}{help_octave}</p>
+      <div class="wrap morceau">
+        <div>
+          <h2 id="notes">{u['written']}</h2>
+          <ol class="partition">{rows}
+          </ol>
+          <p class="note">{u['help_hold']}{help_octave}</p>
+        </div>
+        <figure>
+          <img src="{picture}" width="{feuilles.W}" height="{feuilles.H}" alt="{esc(feuilles.TEXTS[lg]['alt'].format(p['nom']))}" loading="lazy" decoding="async">
+          <figcaption><a href="{picture}" download>{u['save']}</a>, {u['save_help']}</figcaption>
+        </figure>
       </div>
     </section>
 """, data
@@ -677,7 +711,8 @@ def keyboard_files() -> None:
             files.append(PUBLIC / keyboard_path(lg).strip("/") / name)
             imprimer.print_pdf(imprimer.sheets(
                 UI[lg]["lang"], t, paper, names, APPS["pianova"]["accent"], [p for p in tool[lg]["pages"] if "id" in p],
-                lambda song: written(tool["morceaux"][song]["notes"], notes, lg), f"{u['help_hold']} {u['help_low']}",
+                lambda song: written(tool["morceaux"][song]["notes"], notes, lg, tool["morceaux"][song].get("graves", ())),
+                f"{u['help_hold']} {u['help_low']}",
                 SITE + path("pianova", lg), SITE + tool_path("pianova", lg)), files[-1])
         for n, _ in t["vues"]:
             imprimer.picture(files[0], n, PUBLIC / TOOL.strip("/") / f"clavier/{lg}-{n}.webp")
@@ -703,9 +738,11 @@ def sitemap() -> None:
     pages += [{lg: path(f"{s}/{GUIDES[s][lg]['pages'][i]['adresse']}", lg) for lg in UI}
               for s in GUIDES for i in range(len(GUIDES[s]["fr"]["pages"]))]
     pages.append({lg: keyboard_path(lg) for lg in UI})
+    pictures = {tool_path("pianova", lg, p["id"]): SITE + song_picture(lg, p["id"]) for lg in UI for p in TOOLS["pianova"][lg]["pages"] if "id" in p}
     rows = "".join(
         f"  <url><loc>{SITE + to}</loc><lastmod>{UPDATED}</lastmod><priority>0.8</priority>"
         + "".join(f'<xhtml:link rel="alternate" hreflang="{code}" href="{link}"/>' for code, link in alternates(paths).items())
+        + (f'<image:image xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"><image:loc>{pictures[to]}</image:loc></image:image>' if to in pictures else "")
         + "</url>\n" for paths in pages for to in paths.values())
     block = f"  <!-- applications: start -->\n{rows}  <!-- applications: end -->\n"
     x = re.sub(r"  <!-- applications: start -->.*?<!-- applications: end -->\n", "", f.read_text(encoding="utf-8"), flags=re.S)
@@ -769,6 +806,8 @@ def main() -> None:
         sounds()
     if "--pdf" in sys.argv:
         keyboard_files()
+    if "--notes" in sys.argv:
+        song_pictures()
     for lg in FRONT:
         write(UI[lg]["home"], front(lg))
     for slug in APPS:

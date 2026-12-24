@@ -156,6 +156,30 @@
           "intro": "Seis líneas cortas, y las dos últimas repiten las dos primeras. Sigue la tecla iluminada: te espera."
         },
         {
+          "adresse": "tocar/para-elisa",
+          "id": "elise",
+          "nom": "Para Elisa",
+          "titre": "Para Elisa en piano: notas fáciles Do Re Mi | Pianova",
+          "description": "Notas fáciles del tema de Para Elisa de Beethoven en Do Re Mi, solo para la mano derecha, con un piano en línea que ilumina la siguiente tecla.",
+          "h1": "Para Elisa en piano",
+          "intro": "Uno de los temas más conocidos del piano, para la mano derecha y con solo dos teclas negras. Sigue la tecla iluminada: te espera.",
+          "aide": "«Do (grave)» es el do central y «mi (grave)» es el primer mi a su derecha. El signo ♯ indica la tecla negra justo a la derecha de la nota.",
+          "faq": [
+            [
+              "¿Dónde pongo la mano derecha?",
+              "El primer mi es el segundo a la derecha del do central. Después la mano baja hasta el do central, al principio de la segunda línea."
+            ],
+            [
+              "¿Qué significa el signo ♯?",
+              "Es un sostenido: toca la tecla negra justo a la derecha de la nota. Re♯ está a la derecha del re y sol♯ a la derecha del sol."
+            ],
+            [
+              "¿Es la pieza completa?",
+              "No. Es el tema del principio, sin la mano izquierda: 35 notas, suficientes para reconocer la melodía. La pieza completa de Beethoven dura unos tres minutos."
+            ]
+          ]
+        },
+        {
           "adresse": "tocar/himno-a-la-alegria",
           "id": "ode",
           "nom": "Himno a la alegría",

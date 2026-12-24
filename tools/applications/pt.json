@@ -156,6 +156,30 @@
           "intro": "Seis linhas curtas, e as duas últimas repetem as duas primeiras. Siga a tecla acesa: ela espera por você."
         },
         {
+          "adresse": "tocar/pour-elise",
+          "id": "elise",
+          "nom": "Pour Elise (Für Elise)",
+          "titre": "Pour Elise (Für Elise) no piano: notas fáceis Dó Ré Mi | Pianova",
+          "description": "Notas fáceis do tema de Pour Elise de Beethoven em Dó Ré Mi, só para a mão direita, com um piano online que acende a próxima tecla.",
+          "h1": "Pour Elise no piano",
+          "intro": "Um dos temas mais conhecidos do piano, para a mão direita e com só duas teclas pretas. Siga a tecla acesa: ela espera por você.",
+          "aide": "“Dó (grave)” é o dó central e “mi (grave)” é o primeiro mi à direita dele. O sinal ♯ indica a tecla preta logo à direita da nota.",
+          "faq": [
+            [
+              "Onde coloco a mão direita?",
+              "O primeiro mi é o segundo à direita do dó central. Depois a mão desce até o dó central, no começo da segunda linha."
+            ],
+            [
+              "O que significa o sinal ♯?",
+              "É um sustenido: toque a tecla preta logo à direita da nota. Ré♯ fica à direita do ré, e sol♯ à direita do sol."
+            ],
+            [
+              "É a peça inteira?",
+              "Não. É o tema do começo, sem a mão esquerda: 35 notas, o bastante para reconhecer a melodia. A peça inteira de Beethoven dura cerca de três minutos."
+            ]
+          ]
+        },
+        {
           "adresse": "tocar/ode-a-alegria",
           "id": "ode",
           "nom": "Ode à Alegria",

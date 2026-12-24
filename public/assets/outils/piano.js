@@ -17,10 +17,11 @@
   const LOWEST = midiToWhite(48); // do 3
   const HIGHEST = midiToWhite(84); // do 6
 
-  /* « C4 D4:2 | … » : note, puis durée en temps (1 si elle n'est pas écrite) ; « | » finit une ligne. */
+  /* « C4 Ds4 D4:2 | … » : note (s : dièse), puis durée en temps (1 si elle n'est pas écrite) ; « | » finit une ligne. */
   const parse = (src) => src.replaceAll('| ', '').split(' ').map((token) => {
     const [name, beats = '1'] = token.split(':');
-    return { midi: 12 * (Number(name[1]) + 1) + NAMES.letters.indexOf(name[0]), beats: Number(beats) };
+    const sharp = name[1] === 's' ? 1 : 0;
+    return { midi: 12 * (Number(name.at(-1)) + 1) + NAMES.letters.indexOf(name[0]) + sharp, beats: Number(beats) };
   });
   const SONGS = Object.fromEntries(Object.entries(T.morceaux).map(([id, song]) => [id, { ...song, notes: parse(song.notes) }]));
 
