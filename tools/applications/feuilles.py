@@ -223,16 +223,17 @@ def poster(lang: str, t: dict, pictures: list[str], accent: str, icon: str, foot
             f'<div class="foot"><img src="{icon}" alt=""><span>{esc(foot)}<strong>{esc(site)}</strong></span></div></body></html>')
 
 
-def picture(page: str, target: Path) -> None:
+def picture(page: str, target: Path, size: tuple[int, int] = (W, H)) -> None:
     """Photograph the page with Chrome, twice as large, then reduce it."""
     from PIL import Image
+    w, h = size
     target.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as folder:
         source, shot = Path(folder) / "feuille.html", Path(folder) / "feuille.png"
         source.write_text(page, encoding="utf-8")
         # The window is taller than the page: Chrome keeps a strip of it for itself.
         subprocess.run([chrome(), "--headless", "--no-sandbox", "--disable-gpu", "--hide-scrollbars", f"--user-data-dir={folder}/profil",
-                        f"--window-size={W},{H + 200}", "--force-device-scale-factor=2", f"--screenshot={shot}", source.as_uri()],
+                        f"--window-size={w},{h + 200}", "--force-device-scale-factor=2", f"--screenshot={shot}", source.as_uri()],
                        check=True, capture_output=True, timeout=60)
-        im = Image.open(shot).convert("RGB").crop((0, 0, 2 * W, 2 * H)).resize((W, H), Image.LANCZOS)
+        im = Image.open(shot).convert("RGB").crop((0, 0, 2 * w, 2 * h)).resize(size, Image.LANCZOS)
         im.save(target, quality=86, optimize=True, progressive=True)
