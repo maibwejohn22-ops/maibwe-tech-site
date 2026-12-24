@@ -137,8 +137,9 @@ def path(slug: str, lg: str) -> str:
 
 
 def alternates(paths: dict) -> dict:
-    """The address of the page for each language code, and for visitors of any other language."""
-    codes = {UI[lg]["lang"]: SITE + to for lg, to in paths.items()}
+    """The address of the page for each language, and for visitors of any other one. Languages alone:
+    announced as « fr-CA », a French page is not the one Google shows in France or in Kinshasa."""
+    codes = {lg: SITE + to for lg, to in paths.items()}
     return {**codes, "x-default": SITE + paths["en"]} if "en" in paths else codes
 
 
