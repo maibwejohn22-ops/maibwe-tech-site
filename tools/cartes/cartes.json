@@ -34,7 +34,8 @@
      "Que cette année vous apporte la santé, la joie et la paix.",
      "Que Dieu bénisse votre famille tout au long de cette année."
     ],
-    "musique": "« Ce n’est qu’un au revoir » (Auld Lang Syne), un air écossais du domaine public que l’on chante au Nouvel An. Le son est celui d’un vrai piano à queue."
+    "musique": "« Ce n’est qu’un au revoir » (Auld Lang Syne), un air écossais du domaine public que l’on chante au Nouvel An. Le son est celui d’un vrai piano à queue.",
+    "morceau": ["jouer/ce-n-est-qu-un-au-revoir", "Apprendre « Ce n’est qu’un au revoir » note par note"]
    },
    "en": {
     "adresse": "new-year-card",
@@ -55,7 +56,8 @@
      "So lucky to have you in my life.",
      "Wishing your whole family health, joy and peace."
     ],
-    "musique": "“Auld Lang Syne”, a Scottish tune in the public domain that people sing at New Year. The sound is that of a real grand piano."
+    "musique": "“Auld Lang Syne”, a Scottish tune in the public domain that people sing at New Year. The sound is that of a real grand piano.",
+    "morceau": ["play/auld-lang-syne", "Learn “Auld Lang Syne” note by note"]
    },
    "es": {
     "adresse": "tarjeta-ano-nuevo",
@@ -77,7 +79,8 @@
      "Que este año les traiga salud, alegría y paz.",
      "Que Dios bendiga a toda tu familia este año."
     ],
-    "musique": "«Auld Lang Syne», una melodía escocesa de dominio público que se canta en Año Nuevo. El sonido es el de un piano de cola de verdad."
+    "musique": "«Auld Lang Syne», una melodía escocesa de dominio público que se canta en Año Nuevo. El sonido es el de un piano de cola de verdad.",
+    "morceau": ["tocar/vals-de-las-velas", "Aprender «Auld Lang Syne» nota a nota"]
    },
    "pt": {
     "adresse": "cartao-ano-novo",
@@ -99,7 +102,8 @@
      "Que este ano traga saúde, alegria e paz para vocês.",
      "Que Deus abençoe toda a sua família este ano."
     ],
-    "musique": "“Auld Lang Syne”, uma melodia escocesa em domínio público, cantada no Ano Novo. O som é o de um piano de cauda de verdade."
+    "musique": "“Auld Lang Syne”, uma melodia escocesa em domínio público, cantada no Ano Novo. O som é o de um piano de cauda de verdade.",
+    "morceau": ["tocar/valsa-da-despedida", "Aprender “Auld Lang Syne” nota por nota"]
    }
   },
   "anniversaire": {
