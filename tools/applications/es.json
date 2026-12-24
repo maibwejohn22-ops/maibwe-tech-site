@@ -121,14 +121,14 @@
         {
           "adresse": "tocar",
           "titre": "Piano virtual en línea gratis, con notas Do Re Mi | Pianova",
-          "description": "Toca el piano en tu navegador con los dedos, el ratón o el teclado de la computadora. Nombre de las notas y 6 canciones para aprender, sin registro.",
+          "description": "Toca el piano en tu navegador con los dedos, el ratón o el teclado de la computadora. Nombre de las notas y 7 canciones para aprender, sin registro.",
           "h1": "Piano virtual en línea",
           "intro": "Toca las teclas y listo. Elige una canción: la siguiente tecla se ilumina y te espera.",
           "faq": [
             ["¿Cómo toco con el teclado de la computadora?", "La fila del medio (A S D F…) toca las teclas blancas desde el do central. La fila de arriba toca las teclas negras."],
             ["¿Este piano es gratis?", "Sí, sin cuenta y sin anuncios. Funciona en el navegador del teléfono, la tablet o la computadora."],
             ["¿Puedo cambiar el nombre de las notas?", "Sí. El menú Notas muestra Do Re Mi, C D E o las teclas sin nombre."],
-            ["¿En qué se diferencia la app Pianova?", "La app tiene 88 teclas en lugar de 37, 24 canciones en lugar de 6, seis instrumentos, metrónomo y grabadora. Funciona sin internet."]
+            ["¿En qué se diferencia la app Pianova?", "La app tiene 88 teclas en lugar de 37, 24 canciones en lugar de 7, seis instrumentos, metrónomo y grabadora. Funciona sin internet."]
           ]
         },
         {
@@ -144,6 +144,24 @@
             ["¿Dónde pongo la mano derecha?", "El primer sol es el que está a la derecha del do central. El do, el re, el mi y el fa son los siguientes, más a la derecha."],
             ["¿Es fácil de tocar?", "Sí. Tiene 25 notas y se toca con una sola mano. El único salto grande está en la tercera línea, de un sol al sol más agudo."],
             ["¿Quién compuso esta melodía?", "Mildred J. Hill, una pianista estadounidense. Se publicó en 1893 como «Good Morning to All» y hoy es de dominio público."]
+          ]
+        },
+        {
+          "adresse": "tocar/vals-de-las-velas",
+          "id": "auld",
+          "nom": "Vals de las velas (Auld Lang Syne)",
+          "titre": "Vals de las velas (Auld Lang Syne): notas de piano | Pianova",
+          "description": "Notas fáciles de Auld Lang Syne, el Vals de las velas o Canción del adiós, en Do Re Mi, con un piano en línea que ilumina la siguiente tecla. Sin teclas negras.",
+          "h1": "Vals de las velas (Auld Lang Syne) en piano",
+          "intro": "La canción de la medianoche de Año Nuevo, también llamada Canción del adiós. Solo siete teclas blancas, con la mano derecha. Sigue la tecla iluminada: te espera.",
+          "paroles_langue": "en",
+          "paroles": ["Should auld acquaintance be forgot,", "And never brought to mind?", "Should auld acquaintance be forgot,", "And days of auld lang syne?", "For auld lang syne, my dear,", "For auld lang syne,", "We’ll take a cup o’ kindness yet,", "For auld lang syne."],
+          "aide": "«Sol (grave)» y «la (grave)» están a la izquierda del do central.",
+          "carte": "nouvel-an",
+          "faq": [
+            ["¿Dónde pongo la mano derecha?", "La primera nota es el sol a la izquierda del do central. Después la mano se queda cerca del do central y sube como máximo hasta el la."],
+            ["¿Es fácil de tocar?", "Sí. Tiene 56 notas, pero las líneas 3, 5 y 7 son iguales, y las líneas 4 y 8 también. No hay teclas negras."],
+            ["¿De dónde viene esta canción?", "De Escocia. Robert Burns escribió la letra en 1788, a partir de una canción antigua. La melodía es de dominio público."]
           ]
         },
         {

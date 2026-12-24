@@ -6,6 +6,10 @@
         "bpm": 96,
         "notes": "G4:0.75 G4:0.25 A4 G4 C5 B4:2 | G4:0.75 G4:0.25 A4 G4 D5 C5:2 | G4:0.75 G4:0.25 G5 E5 C5 B4 A4 | F5:0.75 F5:0.25 E5 C5 D5 C5:3"
       },
+      "auld": {
+        "bpm": 88,
+        "notes": "G3 C4:1.5 C4:0.5 C4 E4 D4:1.5 C4:0.5 D4 | E4 C4:1.5 C4:0.5 E4 G4 A4:3 | A4 G4:1.5 E4:0.5 E4 C4 D4:1.5 C4:0.5 D4 | E4 C4:1.5 A3:0.5 A3 G3 C4:3 | A4 G4:1.5 E4:0.5 E4 C4 D4:1.5 C4:0.5 D4 | A4 G4:1.5 E4:0.5 E4 G4 A4:3 | A4 G4:1.5 E4:0.5 E4 C4 D4:1.5 C4:0.5 D4 | E4 C4:1.5 A3:0.5 A3 G3 C4:3"
+      },
       "twinkle": {
         "bpm": 100,
         "notes": "C4 C4 G4 G4 A4 A4 G4:2 | F4 F4 E4 E4 D4 D4 C4:2 | G4 G4 F4 F4 E4 E4 D4:2 | G4 G4 F4 F4 E4 E4 D4:2 | C4 C4 G4 G4 A4 A4 G4:2 | F4 F4 E4 E4 D4 D4 C4:2"
@@ -47,14 +51,14 @@
         {
           "adresse": "jouer",
           "titre": "Piano en ligne gratuit, avec les notes en do ré mi | Pianova",
-          "description": "Jouez du piano dans votre navigateur, au doigt, à la souris ou au clavier. Notes en do ré mi et 6 morceaux à apprendre, sans inscription.",
+          "description": "Jouez du piano dans votre navigateur, au doigt, à la souris ou au clavier. Notes en do ré mi et 7 morceaux à apprendre, sans inscription.",
           "h1": "Piano en ligne",
           "intro": "Touchez le clavier et jouez. Choisissez un morceau : la touche à jouer s’allume et vous attend.",
           "faq": [
             ["Comment jouer avec le clavier de l’ordinateur ?", "La rangée du milieu (A S D F… ou Q S D F… selon votre clavier) joue les touches blanches à partir du do du milieu. La rangée du dessus joue les touches noires."],
             ["Ce piano est-il gratuit ?", "Oui, sans compte ni publicité. Il fonctionne dans le navigateur, sur téléphone, tablette et ordinateur."],
             ["Peut-on changer le nom des notes ?", "Oui. Le menu « Notes » affiche do ré mi, C D E, ou aucun nom sur les touches."],
-            ["Quelle différence avec l’application Pianova ?", "L’application a 88 touches au lieu de 37, 24 morceaux au lieu de 6, six instruments, un métronome et un enregistreur. Elle fonctionne sans Internet."]
+            ["Quelle différence avec l’application Pianova ?", "L’application a 88 touches au lieu de 37, 24 morceaux au lieu de 7, six instruments, un métronome et un enregistreur. Elle fonctionne sans Internet."]
           ]
         },
         {
@@ -71,6 +75,24 @@
             ["Où placer la main droite ?", "Le premier sol est celui qui se trouve à droite du do du milieu. Les do, ré, mi et fa sont ceux d’après, vers la droite."],
             ["Ce morceau est-il facile ?", "Oui. Il compte 25 notes et se joue d’une seule main. Le seul grand saut est dans la troisième phrase, d’un sol au sol plus aigu."],
             ["Qui a composé cet air ?", "Mildred J. Hill, une pianiste américaine. Il est paru en 1893 sous le titre « Good Morning to All » et il est aujourd’hui dans le domaine public."]
+          ]
+        },
+        {
+          "adresse": "jouer/ce-n-est-qu-un-au-revoir",
+          "id": "auld",
+          "nom": "Ce n’est qu’un au revoir",
+          "titre": "Ce n’est qu’un au revoir au piano : notes faciles | Pianova",
+          "description": "Les notes de « Ce n’est qu’un au revoir » (Auld Lang Syne) en do ré mi, ligne par ligne, avec un piano en ligne qui allume la touche à jouer. Sans touche noire.",
+          "h1": "« Ce n’est qu’un au revoir » au piano",
+          "intro": "L’air que l’on chante à minuit, le 31 décembre. Sept touches blanches suffisent, à la main droite. Suivez la touche allumée : elle vous attend.",
+          "paroles_langue": "en",
+          "paroles": ["Should auld acquaintance be forgot,", "And never brought to mind?", "Should auld acquaintance be forgot,", "And days of auld lang syne?", "For auld lang syne, my dear,", "For auld lang syne,", "We’ll take a cup o’ kindness yet,", "For auld lang syne."],
+          "aide": "« Sol (grave) » et « la (grave) » sont à gauche du do du milieu.",
+          "carte": "nouvel-an",
+          "faq": [
+            ["Où placer la main droite ?", "La première note est le sol à gauche du do du milieu. La main reste ensuite près du do du milieu et monte au plus haut jusqu’au la."],
+            ["Ce morceau est-il facile ?", "Oui. Il compte 56 notes, mais les lignes 3, 5 et 7 sont pareilles, et les lignes 4 et 8 aussi. Il n’y a aucune touche noire."],
+            ["D’où vient cette chanson ?", "D’Écosse. Robert Burns en a écrit les paroles en 1788, à partir d’une vieille chanson. Jacques Sevin l’a traduite en français en 1920. La mélodie est dans le domaine public."]
           ]
         },
         {
@@ -158,14 +180,14 @@
         {
           "adresse": "play",
           "titre": "Free Online Piano with Note Names and Songs | Pianova",
-          "description": "Play piano in your browser with your fingers, your mouse or your computer keyboard. Note names and 6 songs to learn, with no sign-up.",
+          "description": "Play piano in your browser with your fingers, your mouse or your computer keyboard. Note names and 7 songs to learn, with no sign-up.",
           "h1": "Online piano",
           "intro": "Tap the keys and play. Pick a song: the next key lights up and waits for you.",
           "faq": [
             ["How do I play with my computer keyboard?", "The middle row (A S D F…) plays the white keys from middle C. The row above plays the black keys."],
             ["Is this piano free?", "Yes, with no account and no ads. It runs in the browser on phones, tablets and computers."],
             ["Can I change the note names?", "Yes. The Notes menu shows C D E, Do Re Mi, or no name on the keys."],
-            ["How is the Pianova app different?", "The app has 88 keys instead of 37, 24 songs instead of 6, six instruments, a metronome and a recorder. It works offline."]
+            ["How is the Pianova app different?", "The app has 88 keys instead of 37, 24 songs instead of 7, six instruments, a metronome and a recorder. It works offline."]
           ]
         },
         {
@@ -182,6 +204,23 @@
             ["Where do I put my right hand?", "The first G is the one to the right of middle C. The C, D, E and F you need are the next ones up, further to the right."],
             ["Is Happy Birthday easy to play?", "Yes. It has 25 notes and you play it with one hand. The only big jump is in the third line, from G up to the higher G."],
             ["Who wrote this tune?", "Mildred J. Hill, an American pianist. It came out in 1893 as “Good Morning to All” and it is now in the public domain."]
+          ]
+        },
+        {
+          "adresse": "play/auld-lang-syne",
+          "id": "auld",
+          "nom": "Auld Lang Syne",
+          "titre": "Auld Lang Syne: Easy Piano Notes with Letters | Pianova",
+          "description": "Easy letter notes for Auld Lang Syne, line by line, with an online piano that lights up the next key to play. One hand, no black keys.",
+          "h1": "Auld Lang Syne on piano",
+          "intro": "The song for midnight on New Year’s Eve. You only need seven white keys and your right hand. Follow the lit key: it waits for you.",
+          "paroles": ["Should auld acquaintance be forgot,", "And never brought to mind?", "Should auld acquaintance be forgot,", "And days of auld lang syne?", "For auld lang syne, my dear,", "For auld lang syne,", "We’ll take a cup o’ kindness yet,", "For auld lang syne."],
+          "aide": "“G (low)” and “A (low)” are to the left of middle C.",
+          "carte": "nouvel-an",
+          "faq": [
+            ["Where do I put my right hand?", "The first note is the G to the left of middle C. After that, your hand stays around middle C and goes no higher than A."],
+            ["Is Auld Lang Syne easy to play?", "Yes. It has 56 notes, but lines 3, 5 and 7 are the same, and so are lines 4 and 8. There are no black keys."],
+            ["What does “auld lang syne” mean?", "It is Scots for “old long since”, or “times long past”. Robert Burns wrote the words in 1788, from an old song. The tune is in the public domain."]
           ]
         },
         {

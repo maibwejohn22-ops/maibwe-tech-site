@@ -121,14 +121,14 @@
         {
           "adresse": "tocar",
           "titre": "Piano virtual online grátis, com notas Dó Ré Mi | Pianova",
-          "description": "Toque piano no navegador com os dedos, o mouse ou o teclado do computador. Nome das notas e 6 músicas para aprender, sem cadastro.",
+          "description": "Toque piano no navegador com os dedos, o mouse ou o teclado do computador. Nome das notas e 7 músicas para aprender, sem cadastro.",
           "h1": "Piano virtual online",
           "intro": "Toque nas teclas e pronto. Escolha uma música: a próxima tecla acende e espera por você.",
           "faq": [
             ["Como tocar com o teclado do computador?", "A fileira do meio (A S D F…) toca as teclas brancas a partir do dó central. A fileira de cima toca as teclas pretas."],
             ["Este piano é grátis?", "Sim, sem conta e sem anúncios. Funciona no navegador do celular, do tablet ou do computador."],
             ["Posso mudar o nome das notas?", "Sim. O menu Notas mostra Dó Ré Mi, C D E ou as teclas sem nome."],
-            ["Qual é a diferença para o app Pianova?", "O app tem 88 teclas em vez de 37, 24 músicas em vez de 6, seis instrumentos, metrônomo e gravador. Funciona sem internet."]
+            ["Qual é a diferença para o app Pianova?", "O app tem 88 teclas em vez de 37, 24 músicas em vez de 7, seis instrumentos, metrônomo e gravador. Funciona sem internet."]
           ]
         },
         {
@@ -144,6 +144,24 @@
             ["Onde coloco a mão direita?", "O primeiro sol é o que fica à direita do dó central. O dó, o ré, o mi e o fá são os seguintes, mais à direita."],
             ["É fácil de tocar?", "Sim. São 25 notas, tocadas com uma só mão. O único salto grande está na terceira linha, de um sol para o sol mais agudo."],
             ["Quem compôs esta melodia?", "Mildred J. Hill, uma pianista americana. Ela foi publicada em 1893 como “Good Morning to All” e hoje está em domínio público."]
+          ]
+        },
+        {
+          "adresse": "tocar/valsa-da-despedida",
+          "id": "auld",
+          "nom": "Valsa da Despedida (Auld Lang Syne)",
+          "titre": "Valsa da Despedida (Auld Lang Syne): notas no piano | Pianova",
+          "description": "Notas fáceis da Valsa da Despedida (Auld Lang Syne) em Dó Ré Mi, linha por linha, com um piano online que acende a próxima tecla. Sem teclas pretas.",
+          "h1": "Valsa da Despedida (Auld Lang Syne) no piano",
+          "intro": "A melodia da meia-noite do Ano Novo, conhecida no Brasil como Valsa da Despedida. Só sete teclas brancas, com a mão direita. Siga a tecla acesa: ela espera por você.",
+          "paroles_langue": "en",
+          "paroles": ["Should auld acquaintance be forgot,", "And never brought to mind?", "Should auld acquaintance be forgot,", "And days of auld lang syne?", "For auld lang syne, my dear,", "For auld lang syne,", "We’ll take a cup o’ kindness yet,", "For auld lang syne."],
+          "aide": "“Sol (grave)” e “lá (grave)” ficam à esquerda do dó central.",
+          "carte": "nouvel-an",
+          "faq": [
+            ["Onde coloco a mão direita?", "A primeira nota é o sol à esquerda do dó central. Depois a mão fica perto do dó central e sobe no máximo até o lá."],
+            ["É fácil de tocar?", "Sim. São 56 notas, mas as linhas 3, 5 e 7 são iguais, e as linhas 4 e 8 também. Não há teclas pretas."],
+            ["De onde vem esta música?", "Da Escócia. Robert Burns escreveu a letra em 1788, a partir de uma canção antiga. A melodia está em domínio público."]
           ]
         },
         {
