@@ -23,6 +23,7 @@ Ce dépôt contient le **site vitrine officiel** (anciennement « Maibwe Tech »
 ## ✨ Fonctionnalités
 
 - **Bilingue** : français (`/`) et anglais (`/en/`), avec `hreflang` et sélecteur FR / EN
+- **Applications Android** : aussi en espagnol (`/es/`) et en portugais du Brésil (`/pt/`)
 - **Mode clair / sombre** — clair par défaut, choix mémorisé dans le navigateur
 - **100 % responsive** — ordinateur, tablette et téléphone
 - Sections : Solutions, À propos, Services, Approche, Pour qui, Produits (état vérifié), En vedette,
@@ -50,8 +51,12 @@ maibwe-tech-site/
 │   ├── adprotectx/          # Confidentialité + assistance AdProtectX
 │   ├── promptcam/           # Confidentialité + assistance Scrollcast (ex-PromptCam ; URL données à l'App Store)
 │   └── llms.txt             # Résumé du site pour les assistants IA
+├── tools/cartes/            # Cartes jouées au piano (/pianova/carte-bonne-annee/…) : cartes.json + build.py
 ├── tools/applications/      # Pages des applications Android (/kleara/, /zapio/…) : apps.json + build.py ;
-│                            # piano en ligne (/pianova/jouer/) et sons pour dormir (/lunavo/ecouter/) : outils.json
+│                            # piano en ligne (/pianova/jouer/) et sons pour dormir (/lunavo/ecouter/) : outils.json ;
+│                            # guides « télécommande perdue » par marque de télé (/zapio/tv-samsung/…) : guides.json ;
+│                            # clavier de piano à imprimer (/pianova/clavier-a-imprimer/) : clavier.json + imprimer.py ;
+│                            # espagnol et portugais, mêmes textes dans la même forme : es.json, pt.json
 ├── deploy/nginx.conf        # Config nginx (sécurité, cache, gzip, 404)
 ├── Dockerfile               # Image nginx non-root, port 8080
 └── CREDITS.md               # Sources et licences des images et des sons
@@ -73,7 +78,8 @@ docker build -t ajm-site . && docker run --rm -p 8080:8080 ajm-site
 - **Déploiement** : `git push` sur `main` → l'application GitHub de Coolify reçoit le webhook et
   reconstruit l'image sur le VPS. **Aucune GitHub Action, aucune minute GitHub consommée.**
 - **Scrollcast** : `scrollcast.johnmaibwe.com`, même conteneur ; sa racine est `public-scrollcast/`
-  (pages générées par `tools/scrollcast/build.py`). Les anciennes adresses `/scrollcast/` et
+  (pages générées par `tools/scrollcast/build.py`, dont le prompteur en ligne gratuit en 4 langues ;
+  ses textes sont dans `tools/scrollcast/prompteur.json`). Les anciennes adresses `/scrollcast/` et
   `/en/scrollcast/` y redirigent en 301.
 - **Domaine** : `johnmaibwe.com` (canonique) ; `www.johnmaibwe.com` redirige vers lui.
   DNS chez Hostinger : seuls les enregistrements du site (A `@`) pointent vers le VPS ;

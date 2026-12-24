@@ -2,16 +2,52 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://scrollcast.johnmaibwe.com/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://scrollcast.johnmaibwe.com/"/>
-    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://scrollcast.johnmaibwe.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scrollcast.johnmaibwe.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scrollcast.johnmaibwe.com/"/>
   </url>
   <url>
     <loc>https://scrollcast.johnmaibwe.com/fr/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://scrollcast.johnmaibwe.com/"/>
-    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://scrollcast.johnmaibwe.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scrollcast.johnmaibwe.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scrollcast.johnmaibwe.com/"/>
+  </url>
+  <url>
+    <loc>https://scrollcast.johnmaibwe.com/online-teleprompter/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scrollcast.johnmaibwe.com/online-teleprompter/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scrollcast.johnmaibwe.com/fr/prompteur-en-ligne/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scrollcast.johnmaibwe.com/es/teleprompter-online/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://scrollcast.johnmaibwe.com/pt/teleprompter-online/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scrollcast.johnmaibwe.com/online-teleprompter/"/>
+  </url>
+  <url>
+    <loc>https://scrollcast.johnmaibwe.com/fr/prompteur-en-ligne/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scrollcast.johnmaibwe.com/online-teleprompter/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scrollcast.johnmaibwe.com/fr/prompteur-en-ligne/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scrollcast.johnmaibwe.com/es/teleprompter-online/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://scrollcast.johnmaibwe.com/pt/teleprompter-online/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scrollcast.johnmaibwe.com/online-teleprompter/"/>
+  </url>
+  <url>
+    <loc>https://scrollcast.johnmaibwe.com/es/teleprompter-online/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scrollcast.johnmaibwe.com/online-teleprompter/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scrollcast.johnmaibwe.com/fr/prompteur-en-ligne/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scrollcast.johnmaibwe.com/es/teleprompter-online/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://scrollcast.johnmaibwe.com/pt/teleprompter-online/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scrollcast.johnmaibwe.com/online-teleprompter/"/>
+  </url>
+  <url>
+    <loc>https://scrollcast.johnmaibwe.com/pt/teleprompter-online/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scrollcast.johnmaibwe.com/online-teleprompter/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scrollcast.johnmaibwe.com/fr/prompteur-en-ligne/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scrollcast.johnmaibwe.com/es/teleprompter-online/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://scrollcast.johnmaibwe.com/pt/teleprompter-online/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scrollcast.johnmaibwe.com/online-teleprompter/"/>
   </url>
 </urlset>

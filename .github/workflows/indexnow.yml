@@ -1,0 +1,30 @@
+name: Signaler les pages aux moteurs de recherche
+
+# Après une mise en ligne, prévient Bing et les autres moteurs qui utilisent
+# IndexNow des pages nouvelles ou modifiées. Aucun secret. Coolify met le site en
+# ligne de son côté : le script attend que ce soit fait.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - public/sitemap.xml
+      - public/087b68d48bd1bc5c48e72230e1756a20.txt
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: true
+
+jobs:
+  signaler:
+    name: Signaler les pages
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: python3 tools/indexnow.py ${{ github.event.before }}

@@ -19,6 +19,7 @@ desktop.ini
 
 # === Dépendances (au cas où des outils seraient ajoutés plus tard) ===
 node_modules/
+__pycache__/
 .npm/
 .pnpm-store/
 
