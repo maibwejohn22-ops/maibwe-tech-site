@@ -802,7 +802,7 @@ Test on the mobile preset: no horizontal scroll (`document.documentElement.scrol
 
 | File | Role |
 |---|---|
-| `page.fr.html` | French shell: full production `<head>` (title, description, robots `index, follow`, canonical `https://johnmaibwe.com/`, hreflang fr-CA / en-CA / x-default, Open Graph + Twitter with `og-ajm-fr.png`, icons, manifest, fonts, JSON-LD Organization + WebSite), header, footer, `<!-- @section id -->` markers |
+| `page.fr.html` | French shell: full production `<head>` (title, description, robots `index, follow`, canonical `https://johnmaibwe.com/`, hreflang fr / en / x-default, Open Graph + Twitter with `og-ajm-fr.png`, icons, manifest, fonts, JSON-LD Organization + WebSite), header, footer, `<!-- @section id -->` markers |
 | `page.en.html` | English shell: same structure; `<head>` = the previous live `/en/` metadata (canonical `/en/`, `og-ajm-en.png`, JSON-LD Organization + WebPage); body in Canadian English (translated 2026-10-23, no TODO-EN left) |
 | `sections/<id>.html` | French fragments |
 | `sections/en/<id>.html` | English fragments (translated 2026-10-23; same structure as the French ones) |
