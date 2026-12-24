@@ -7,11 +7,10 @@
   const keyboard = $('clavier');
 
   /* ---------- Notes ---------- */
-  const NAMES = {
-    solfege: ['Do', 'Do♯', 'Ré', 'Ré♯', 'Mi', 'Fa', 'Fa♯', 'Sol', 'Sol♯', 'La', 'La♯', 'Si'],
-    letters: ['C', 'C♯', 'D', 'D♯', 'E', 'F', 'F♯', 'G', 'G♯', 'A', 'A♯', 'B'],
-  };
   const WHITES = [0, 2, 4, 5, 7, 9, 11];
+  /* Sept noms, puis la touche noire de droite : « Do », « Do♯ »… pas après mi ni si. */
+  const twelve = (seven) => seven.split(' ').flatMap((name, i) => (i === 2 || i === 6 ? [name] : [name, `${name}♯`]));
+  const NAMES = { solfege: twelve(T.solfege), letters: twelve('C D E F G A B') };
   /* Une touche blanche est comptée depuis le do 0 : do 4 (do du milieu) = 28. */
   const whiteToMidi = (w) => 12 * (Math.floor(w / 7) + 1) + WHITES[w % 7];
   const midiToWhite = (m) => 7 * (Math.floor(m / 12) - 1) + WHITES.findLastIndex((s) => s <= m % 12);

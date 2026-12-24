@@ -23,6 +23,7 @@ Ce dépôt contient le **site vitrine officiel** (anciennement « Maibwe Tech »
 ## ✨ Fonctionnalités
 
 - **Bilingue** : français (`/`) et anglais (`/en/`), avec `hreflang` et sélecteur FR / EN
+- **Applications Android** : aussi en espagnol (`/es/`) et en portugais du Brésil (`/pt/`)
 - **Mode clair / sombre** — clair par défaut, choix mémorisé dans le navigateur
 - **100 % responsive** — ordinateur, tablette et téléphone
 - Sections : Solutions, À propos, Services, Approche, Pour qui, Produits (état vérifié), En vedette,
@@ -52,7 +53,8 @@ maibwe-tech-site/
 │   └── llms.txt             # Résumé du site pour les assistants IA
 ├── tools/applications/      # Pages des applications Android (/kleara/, /zapio/…) : apps.json + build.py ;
 │                            # piano en ligne (/pianova/jouer/) et sons pour dormir (/lunavo/ecouter/) : outils.json ;
-│                            # guides « télécommande perdue » par marque de télé (/zapio/tv-samsung/…) : guides.json
+│                            # guides « télécommande perdue » par marque de télé (/zapio/tv-samsung/…) : guides.json ;
+│                            # espagnol et portugais, mêmes textes dans la même forme : es.json, pt.json
 ├── deploy/nginx.conf        # Config nginx (sécurité, cache, gzip, 404)
 ├── Dockerfile               # Image nginx non-root, port 8080
 └── CREDITS.md               # Sources et licences des images et des sons

@@ -25,4 +25,5 @@ Key facts (December 2026, app version 2.0.3):
 ## Company
 
 - [Home (French)](https://johnmaibwe.com/) · [Home (English)](https://johnmaibwe.com/en/)
+- Android apps (Kleara, Zapio, Pagelo, Lunavo, Pianova): [in Spanish](https://johnmaibwe.com/es/) · [in Portuguese](https://johnmaibwe.com/pt/)
 - Contact: john@johnmaibwe.com

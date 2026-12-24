@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the pages of the Android apps (French and English).
+"""Build the pages of the Android apps (French, English, Spanish and Portuguese).
 
     python3 tools/applications/build.py            # pages + sitemap entries
     python3 tools/applications/build.py --images   # also (re)create the images (needs Pillow
@@ -9,14 +9,16 @@
 
 Outputs (never edit them by hand, they are overwritten):
     public/<app>/index.html       https://johnmaibwe.com/<app>/      (fr-CA)
-    public/en/<app>/index.html    https://johnmaibwe.com/en/<app>/   (en)
+    public/en/<app>/index.html    https://johnmaibwe.com/en/<app>/   (en), the same in es/ and pt/
+    public/es/index.html, pt/…    the front page of the languages that the home page does not speak
     public/<app>/<tool>/…         the online piano (pianova) and sleep sounds (lunavo)
     public/<app>/<guide>/…        how to do without a lost remote, one page per kind of TV (zapio)
     public/assets/applications/   icons, manifests; screenshots, share images (--images only)
     public/assets/outils/         sounds of the online tools (--sounds only)
     public/sitemap.xml            the block between the « applications » markers
 
-Texts come from apps.json (apps), outils.json (online tools) and guides.json (guides). Only state
+Texts come from apps.json (apps), outils.json (online tools) and guides.json (guides) for French and
+English, and from one file per added language (es.json, pt.json) with the same shape. Only state
 what the published app does. The visible FAQ and the FAQPage structured data share the same text,
 so they cannot drift apart. Styles: public/assets/applications/applications.css (every page) and
 public/assets/outils/outils.css (online tools).
@@ -43,18 +45,46 @@ UPDATED = "2026-12-24"
 APPS = json.loads((HERE / "apps.json").read_text(encoding="utf-8"))
 TOOLS = json.loads((HERE / "outils.json").read_text(encoding="utf-8"))
 GUIDES = json.loads((HERE / "guides.json").read_text(encoding="utf-8"))
+for added in ("es", "pt"):
+    texts = json.loads((HERE / f"{added}.json").read_text(encoding="utf-8"))
+    for group, name in ((APPS, "apps"), (TOOLS, "outils"), (GUIDES, "guides")):
+        for app_slug, translation in texts[name].items():
+            group[app_slug][added] = translation
 
 UI = {
-    "fr": dict(lang="fr-CA", skip="Aller au contenu", home="/", other="English", get="Disponible sur", feat="Ce que fait l’app",
+    "fr": dict(lang="fr-CA", skip="Aller au contenu", home="/", name="Français", get="Disponible sur", feat="Ce que fait l’app",
                shots="L’app en images", faq="Questions", more="Nos autres applications Android", privacy="Confidentialité",
                contact="Contact", brand="Retour à l’accueil d’Applications John Maibwe", made="est conçue au Québec par",
                marks="Google Play et Android sont des marques de Google LLC. Les autres marques appartiennent à leurs propriétaires.",
                og="fr_CA", nav="Pages de l’application"),
-    "en": dict(lang="en", skip="Skip to content", home="/en/", other="Français", get="Get it on", feat="What the app does",
+    "en": dict(lang="en", skip="Skip to content", home="/en/", name="English", get="Get it on", feat="What the app does",
                shots="See the app", faq="Questions", more="Our other Android apps", privacy="Privacy",
                contact="Contact", brand="Back to the Applications John Maibwe home page", made="is made in Québec by",
                marks="Google Play and Android are trademarks of Google LLC. Other trademarks belong to their owners.",
                og="en_CA", nav="App pages"),
+    "es": dict(lang="es", skip="Ir al contenido", home="/es/", name="Español", get="Disponible en", feat="Qué hace la app",
+               shots="La app en imágenes", faq="Preguntas", more="Nuestras otras apps para Android", privacy="Privacidad",
+               contact="Contacto", brand="Volver a la portada de Applications John Maibwe", made="es una app creada en Quebec por",
+               marks="Google Play y Android son marcas de Google LLC. Las demás marcas pertenecen a sus propietarios.",
+               og="es_LA", nav="Páginas de la app"),
+    "pt": dict(lang="pt-BR", skip="Ir para o conteúdo", home="/pt/", name="Português", get="Disponível no", feat="O que o app faz",
+               shots="O app em imagens", faq="Perguntas", more="Nossos outros apps para Android", privacy="Privacidade",
+               contact="Contato", brand="Voltar à página inicial da Applications John Maibwe", made="é um app criado no Quebec por",
+               marks="Google Play e Android são marcas da Google LLC. As outras marcas pertencem aos seus donos.",
+               og="pt_BR", nav="Páginas do app"),
+}
+# Front pages: only the languages that the home page of the site does not speak.
+FRONT = {
+    "es": dict(title="Cinco apps para Android sin cuenta ni suscripción | AJM",
+               description="Piano, sonidos para dormir, control remoto de TV, escáner PDF y limpiador de fotos para Android. Sin cuenta, sin anuncios y sin suscripción.",
+               h1="Cinco apps para Android, sin cuenta ni suscripción",
+               lead="Un piano, sonidos para dormir, un control remoto para la TV, un escáner PDF y un limpiador de fotos. Se descargan gratis, no tienen anuncios y las versiones Pro se pagan una sola vez.",
+               apps="Las apps", tools="Prueba en línea, sin instalar nada"),
+    "pt": dict(title="Cinco apps para Android sem conta e sem assinatura | AJM",
+               description="Piano, sons para dormir, controle remoto de TV, scanner PDF e limpador de fotos para Android. Sem conta, sem anúncios e sem assinatura.",
+               h1="Cinco apps para Android, sem conta e sem assinatura",
+               lead="Um piano, sons para dormir, um controle remoto para a TV, um scanner PDF e um limpador de fotos. O download é grátis, não há anúncios e as versões Pro são pagas uma única vez.",
+               apps="Os apps", tools="Teste online, sem instalar nada"),
 }
 TOOL_UI = {
     "fr": dict(song="Morceau", free_play="Jeu libre", names="Notes", names_first="Do Ré Mi", names_other="C D E",
@@ -69,12 +99,28 @@ TOOL_UI = {
                written="The notes, line by line", low="low", help_hold="A dash means you hold the note.",
                help_low="“G (low)” is the G to the left of middle C.", volume="Volume:", timer="Timer",
                timer_off="Off", stop_all="Stop all", share="Share", copied="Link copied", trail="You are here"),
+    "es": dict(song="Canción", free_play="Tocar libremente", names="Notas", names_first="Do Re Mi", names_other="C D E",
+               names_other_id="letters", names_none="Sin nombres", lower="Hacia las notas graves", higher="Hacia las notas agudas",
+               restart="Volver a empezar", progress="Avance de la canción", keyboard="Teclado de piano", again="Tocar otra vez",
+               written="Las notas, línea por línea", low="grave", help_hold="El guion indica una nota que se mantiene.",
+               help_low="«Sol (grave)» es el sol a la izquierda del do central.", volume="Volumen:", timer="Temporizador",
+               timer_off="Apagado", stop_all="Detener todo", share="Compartir", copied="Enlace copiado", trail="Estás aquí"),
+    "pt": dict(song="Música", free_play="Tocar livremente", names="Notas", names_first="Dó Ré Mi", names_other="C D E",
+               names_other_id="letters", names_none="Sem nomes", lower="Para as notas graves", higher="Para as notas agudas",
+               restart="Recomeçar", progress="Andamento da música", keyboard="Teclado de piano", again="Tocar de novo",
+               written="As notas, linha por linha", low="grave", help_hold="O traço indica uma nota sustentada.",
+               help_low="“Sol (grave)” é o sol à esquerda do dó central.", volume="Volume:", timer="Timer",
+               timer_off="Desligado", stop_all="Parar tudo", share="Compartilhar", copied="Link copiado", trail="Você está aqui"),
 }
 CREDIT = {
     "fr": 'Son du piano : <a href="https://sfzinstruments.github.io/pianos/salamander" rel="noopener">Salamander Grand Piano</a> '
           'd’Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/deed.fr" rel="license noopener">CC BY 3.0</a>, notes raccourcies.',
     "en": 'Piano sound: <a href="https://sfzinstruments.github.io/pianos/salamander" rel="noopener">Salamander Grand Piano</a> '
           'by Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/" rel="license noopener">CC BY 3.0</a>, notes shortened.',
+    "es": 'Sonido del piano: <a href="https://sfzinstruments.github.io/pianos/salamander" rel="noopener">Salamander Grand Piano</a> '
+          'de Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/deed.es" rel="license noopener">CC BY 3.0</a>, notas acortadas.',
+    "pt": 'Som do piano: <a href="https://sfzinstruments.github.io/pianos/salamander" rel="noopener">Salamander Grand Piano</a> '
+          'de Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/deed.pt-br" rel="license noopener">CC BY 3.0</a>, notas encurtadas.',
 }
 PUBLISHER = {"@type": "Organization", "@id": SITE + "/#organization", "name": "Applications John Maibwe", "url": SITE + "/"}
 PLAY_SVG = ('<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">'
@@ -87,7 +133,13 @@ def esc(s: str) -> str:
 
 
 def path(slug: str, lg: str) -> str:
-    return f"/{slug}/" if lg == "fr" else f"/en/{slug}/"
+    return f"/{slug}/" if lg == "fr" else f"/{lg}/{slug}/"
+
+
+def alternates(paths: dict) -> dict:
+    """The address of the page for each language code, and for visitors of any other language."""
+    codes = {UI[lg]["lang"]: SITE + to for lg, to in paths.items()}
+    return {**codes, "x-default": SITE + paths["en"]} if "en" in paths else codes
 
 
 def tool_path(slug: str, lg: str, ident: str | None = None) -> str:
@@ -129,12 +181,20 @@ def faq_ld(url: str, lg: str, faq: list) -> dict:
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
 
 
-def shell(slug: str, lg: str, paths: dict, title: str, description: str, ld: list, main: str,
+def shell(slug: str | None, lg: str, paths: dict, title: str, description: str, ld: list, main: str,
           tool: str = "", credit: str = "") -> str:
-    """Everything around <main>. paths: address of the page in each language."""
-    app, u = APPS[slug], UI[lg]
-    ot = "en" if lg == "fr" else "fr"
-    og = f"{SITE}{IMG}/{slug}-og-{lg}.jpg"
+    """Everything around <main>. paths: address of the page in each language. No slug: a front page."""
+    app, u = APPS.get(slug), UI[lg]
+    og = f"{SITE}{IMG}/{slug}-og-{lg}.jpg" if app else f"{SITE}{IMG}/apps-og.jpg"
+    links = "\n".join(f'  <link rel="alternate" hreflang="{code}" href="{to}">' for code, to in alternates(paths).items())
+    homes = {x: UI[x]["home"] for x in UI}
+    nav = "".join(
+        f'<a href="{to}" hreflang="{UI[x]["lang"]}" lang="{x}" aria-label="{UI[x]["name"]} ({x.upper()})">{x.upper()}</a>'
+        for x, to in (paths if app else homes).items() if x != lg)
+    installs = f'\n  <link rel="manifest" href="{IMG}/{slug}-manifest.json">' if app else ""
+    colors = f' style="--accent:{app["accent"]};--glow:{app["glow"]}"' if app else ""
+    about = f"{esc(app['name'])} {u['made']} " if app else ""
+    privacy = f'\n        <a href="/{slug}/confidentialite.html">{u["privacy"]}</a>' if app else ""
     graph = json.dumps({"@context": "https://schema.org", "@graph": ld}, ensure_ascii=False, indent=1)
     styles = f'\n  <link rel="stylesheet" href="{TOOL}/outils.css">' if tool else ""
     script = f'\n  <script src="{TOOL}/{tool}.js" defer></script>' if tool else ""
@@ -149,11 +209,8 @@ def shell(slug: str, lg: str, paths: dict, title: str, description: str, ld: lis
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#05070d">
   <link rel="canonical" href="{SITE + paths[lg]}">
-  <link rel="alternate" hreflang="fr-CA" href="{SITE + paths['fr']}">
-  <link rel="alternate" hreflang="en" href="{SITE + paths['en']}">
-  <link rel="alternate" hreflang="x-default" href="{SITE + paths['en']}">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="manifest" href="{IMG}/{slug}-manifest.json">
+{links}
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">{installs}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Applications John Maibwe">
   <meta property="og:locale" content="{u['og']}">
@@ -170,7 +227,7 @@ def shell(slug: str, lg: str, paths: dict, title: str, description: str, ld: lis
 {graph.replace('</', '<' + chr(92) + '/')}
   </script>
 </head>
-<body style="--accent:{app['accent']};--glow:{app['glow']}">
+<body{colors}>
   <a class="sr-only" href="#main">{u['skip']}</a>
   <header class="top">
     <div class="wrap">
@@ -178,7 +235,7 @@ def shell(slug: str, lg: str, paths: dict, title: str, description: str, ld: lis
         <img src="/assets/ajm-icon.svg" alt="" width="34" height="34">
         <span><small>APPLICATIONS</small><b>JOHN MAIBWE</b></span>
       </a>
-      <nav aria-label="{u['nav']}"><a href="{paths[ot]}" hreflang="{UI[ot]['lang']}" lang="{ot}">{u['other']}</a></nav>
+      <nav aria-label="{u['nav']}">{nav}</nav>
     </div>
   </header>
 
@@ -188,9 +245,8 @@ def shell(slug: str, lg: str, paths: dict, title: str, description: str, ld: lis
 
   <footer>
     <div class="wrap">
-      <p>{esc(app['name'])} {u['made']} <a href="{u['home']}">Applications John Maibwe (AJM)</a>.</p>
-      <nav aria-label="{esc(app['name'])}">
-        <a href="/{slug}/confidentialite.html">{u['privacy']}</a>
+      <p>{about}<a href="{u['home']}">Applications John Maibwe (AJM)</a>.</p>
+      <nav aria-label="{esc(app['name'] if app else u['contact'])}">{privacy}
         <a href="mailto:john@johnmaibwe.com">{u['contact']}</a>
       </nav>{credit}
       <p>{u['marks']}</p>
@@ -199,6 +255,14 @@ def shell(slug: str, lg: str, paths: dict, title: str, description: str, ld: lis
 </body>
 </html>
 """
+
+
+def app_list(lg: str, here: str = "") -> str:
+    """One link per app, except the one we are on."""
+    return "".join(
+        f'\n          <li><a href="{path(s, lg)}"><img src="{IMG}/{s}-icon.webp" width="48" height="48" alt="">'
+        f'<span><strong>{esc(a["name"])}</strong>{esc(a[lg]["kind"])}</span></a></li>'
+        for s, a in APPS.items() if s != here)
 
 
 def page(slug: str, lg: str) -> str:
@@ -235,10 +299,6 @@ def page(slug: str, lg: str) -> str:
     shots = "".join(
         f'\n          <figure><img src="{IMG}/{slug}-{lg}-{i}.webp" width="{w}" height="{h}" alt="{esc(a)}" '
         f'loading="lazy" decoding="async"></figure>' for i, a in enumerate(t["shots"][1:], 2))
-    more = "".join(
-        f'\n          <li><a href="{path(s, lg)}"><img src="{IMG}/{s}-icon.webp" width="48" height="48" alt="">'
-        f'<span><strong>{esc(a["name"])}</strong>{esc(a[lg]["kind"])}</span></a></li>'
-        for s, a in APPS.items() if s != slug)
     wide = " wide" if w > h else ""
     main = f"""    <section class="hero{wide}" aria-labelledby="h1">
       <div class="wrap">
@@ -284,27 +344,62 @@ def page(slug: str, lg: str) -> str:
     <section aria-labelledby="more">
       <div class="wrap">
         <h2 id="more">{u['more']}</h2>
-        <ul class="more" role="list">{more}
+        <ul class="more" role="list">{app_list(lg, slug)}
         </ul>
       </div>
     </section>"""
     return shell(slug, lg, paths, t["title"], t["description"], ld, main)
 
 
+def front(lg: str) -> str:
+    """Front page of a language that the home page does not speak: every app, tool and guide."""
+    t = FRONT[lg]
+    tools = "".join(f'<li><a href="{tool_path(s, lg, p.get("id"))}">{esc(p.get("nom", p["h1"]))}</a></li>'
+                    for s in TOOLS for p in TOOLS[s][lg]["pages"])
+    guides = "".join(f"""
+
+    <section aria-labelledby="guides-{s}">
+      <div class="wrap">
+        <h2 id="guides-{s}">{esc(GUIDES[s][lg]['titre_liens'])}</h2>
+        <ul class="liens" role="list">{guide_links(s, lg)}</ul>
+      </div>
+    </section>""" for s in GUIDES)
+    main = f"""    <section class="outil" aria-labelledby="h1">
+      <div class="wrap">
+        <h1 id="h1">{esc(t['h1'])}</h1>
+        <p class="lead">{esc(t['lead'])}</p>
+        <h2>{esc(t['apps'])}</h2>
+        <ul class="more" role="list">{app_list(lg)}
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="tools">
+      <div class="wrap">
+        <h2 id="tools">{esc(t['tools'])}</h2>
+        <ul class="liens" role="list">{tools}</ul>
+      </div>
+    </section>{guides}"""
+    ld = [{"@type": "ItemList", "@id": SITE + UI[lg]["home"] + "#apps", "itemListElement": [
+        {"@type": "ListItem", "position": i, "name": a["name"], "url": SITE + path(s, lg)} for i, (s, a) in enumerate(APPS.items(), 1)]}]
+    return shell(None, lg, {x: UI[x]["home"] for x in FRONT}, t["title"], t["description"], ld, main)
+
+
 # ---------- Online tools: a piano (Pianova) and sleep sounds (Lunavo) ----------
 
-NOTES = {"solfege": dict(zip("CDEFGAB", ("Do", "Ré", "Mi", "Fa", "Sol", "La", "Si"))),
-         "letters": dict(zip("CDEFGAB", "CDEFGAB"))}
+SOLFEGE = {"fr": "Do Ré Mi Fa Sol La Si", "en": "Do Re Mi Fa Sol La Si", "es": "Do Re Mi Fa Sol La Si", "pt": "Dó Ré Mi Fá Sol Lá Si"}
 
 
-def written(notes: str, names: str, low: str) -> list[str]:
+def written(notes: str, names: str, lg: str) -> list[str]:
     """One text per line of a song: « Do Do Sol Sol La La Sol – » (a dash: hold the note)."""
+    text = dict(zip("CDEFGAB", SOLFEGE[lg].split() if names == "solfege" else "CDEFGAB"))
+    low = TOOL_UI[lg]["low"]
     lines = []
     for line in notes.split(" | "):
         words = []
         for token in line.split():
             note, _, beats = token.partition(":")
-            words.append(NOTES[names][note[0]] + (f" ({low})" if note[1] == "3" else "")
+            words.append(text[note[0]] + (f" ({low})" if note[1] == "3" else "")
                          + (" –" if float(beats or 1) >= 2 else ""))
         lines.append(" ".join(words))
     return lines
@@ -327,12 +422,12 @@ def piano(slug: str, lg: str, p: dict) -> tuple[str, str, dict]:
           </div>
           <div id="clavier" role="group" aria-label="{u['keyboard']}"></div>
           <p class="bravo" id="bravo" role="status" hidden><strong id="resultat"></strong> <button type="button" id="rejouer">{u['again']}</button></p>"""
-    data = {**t["textes"], "morceau": p.get("id", ""), "morceaux": {
+    data = {**t["textes"], "solfege": SOLFEGE[lg], "morceau": p.get("id", ""), "morceaux": {
         i: {**tool["morceaux"][i], "adresse": tool_path(slug, lg, i)} for i in songs}}
     if "id" not in p:
         return player, "", data
     notes = tool["morceaux"][p["id"]]["notes"]
-    lines = written(notes, t["textes"]["notes"], u["low"])
+    lines = written(notes, t["textes"]["notes"], lg)
     words = p.get("paroles", [""] * len(lines))
     if len(words) != len(lines):
         raise SystemExit(f"{p['adresse']}: {len(words)} lines of words for {len(lines)} lines of notes")
@@ -504,15 +599,15 @@ def manifest(slug: str) -> str:
 
 def sitemap() -> None:
     f = PUBLIC / "sitemap.xml"
-    pages = [{lg: path(s, lg) for lg in UI} for s in APPS]
+    pages = [{lg: UI[lg]["home"] for lg in FRONT}]
+    pages += [{lg: path(s, lg) for lg in UI} for s in APPS]
     pages += [{lg: tool_path(s, lg, p.get("id")) for lg in UI} for s in TOOLS for p in TOOLS[s]["fr"]["pages"]]
     pages += [{lg: path(f"{s}/{GUIDES[s][lg]['pages'][i]['adresse']}", lg) for lg in UI}
               for s in GUIDES for i in range(len(GUIDES[s]["fr"]["pages"]))]
     rows = "".join(
-        f"  <url><loc>{SITE + paths[lg]}</loc><lastmod>{UPDATED}</lastmod><priority>0.8</priority>"
-        f'<xhtml:link rel="alternate" hreflang="fr-CA" href="{SITE + paths["fr"]}"/>'
-        f'<xhtml:link rel="alternate" hreflang="en" href="{SITE + paths["en"]}"/></url>\n'
-        for paths in pages for lg in UI)
+        f"  <url><loc>{SITE + to}</loc><lastmod>{UPDATED}</lastmod><priority>0.8</priority>"
+        + "".join(f'<xhtml:link rel="alternate" hreflang="{code}" href="{link}"/>' for code, link in alternates(paths).items())
+        + "</url>\n" for paths in pages for to in paths.values())
     block = f"  <!-- applications: start -->\n{rows}  <!-- applications: end -->\n"
     x = re.sub(r"  <!-- applications: start -->.*?<!-- applications: end -->\n", "", f.read_text(encoding="utf-8"), flags=re.S)
     f.write_text(x.replace("</urlset>", block + "</urlset>"), encoding="utf-8")
@@ -522,13 +617,15 @@ def images() -> None:
     from PIL import Image
     out = PUBLIC / IMG.lstrip("/")
     out.mkdir(parents=True, exist_ok=True)
-    for slug, app in APPS.items():
+    every = Image.new("RGB", (1200, 630), "#0b1328")
+    for rank, (slug, app) in enumerate(APPS.items()):
         src = REPO.parent / app["repo"]
         icon = Image.open(src / "assets/icon.png").convert("RGB")
+        every.paste(icon.resize((190, 190), Image.LANCZOS), (65 + 220 * rank, 220))
         icon.resize((192, 192), Image.LANCZOS).save(out / f"{slug}-icon.webp", quality=88)
         for n in (192, 512):  # Manifest icons: Chrome wants PNG files.
             icon.resize((n, n), Image.LANCZOS).quantize(256, dither=Image.Dither.NONE).save(out / f"{slug}-icon-{n}.png", optimize=True)
-        for lg in ("fr", "en"):
+        for lg in UI:
             for i, name in enumerate(app["files"], 1):
                 im = Image.open(src / app["dir"] / lg / name).convert("RGB")
                 im.resize(tuple(app["shot"]), Image.LANCZOS).save(out / f"{slug}-{lg}-{i}.webp", quality=80)
@@ -538,6 +635,7 @@ def images() -> None:
             card.paste(icon.resize((300, 300), Image.LANCZOS), (110, 165))
             card.paste(first, (1150 - first.width, (630 - first.height) // 2))
             card.save(out / f"{slug}-og-{lg}.jpg", quality=85)
+    every.save(out / "apps-og.jpg", quality=85)
 
 
 def sounds() -> None:
@@ -570,6 +668,8 @@ def main() -> None:
         images()
     if "--sounds" in sys.argv:
         sounds()
+    for lg in FRONT:
+        write(UI[lg]["home"], front(lg))
     for slug in APPS:
         (PUBLIC / IMG.strip("/") / f"{slug}-manifest.json").write_text(manifest(slug), encoding="utf-8")
         for lg in UI:
@@ -581,7 +681,7 @@ def main() -> None:
     for slug, lg, p in guides:
         write(path(f"{slug}/{p['adresse']}", lg), guide_page(slug, lg, p))
     sitemap()
-    print(f"{len(APPS) * len(UI)} app pages, {len(tools)} tool pages, {len(guides)} guides")
+    print(f"{len(FRONT)} front pages, {len(APPS) * len(UI)} app pages, {len(tools)} tool pages, {len(guides)} guides")
 
 
 if __name__ == "__main__":
