@@ -82,8 +82,8 @@
           ],
           "sections": [
             ["L’appareil n’est plus sur le bon Wi-Fi ?", [
-              "Un Chromecast ou un boîtier retient son ancien réseau. Sur un autre téléphone, créez un partage de connexion avec exactement le même nom et le même mot de passe que l’ancien Wi-Fi : l’appareil s’y connecte tout seul.",
-              "Mettez ensuite votre téléphone sur ce partage, ouvrez Zapio, puis choisissez le nouveau Wi-Fi dans les réglages de la télé. Il faut deux téléphones, le temps de l’opération.",
+              "Un Chromecast ou un boîtier retient son ancien réseau. Sur votre téléphone, créez un partage de connexion avec exactement le même nom et le même mot de passe que l’ancien Wi-Fi : l’appareil s’y connecte tout seul.",
+              "Ouvrez ensuite Zapio sur ce même téléphone, puis choisissez le nouveau Wi-Fi dans les réglages de la télé. Un seul téléphone suffit.",
               "Si la télé a une prise réseau, un câble branché au routeur règle aussi le problème."
             ]],
             ["Votre marque n’est pas dans la liste ?", [
@@ -115,7 +115,7 @@
               "Avec « Limited », le choix de départ des Roku récents, les touches des autres applications de télécommande sont bloquées. Avec « Enabled », elles fonctionnent. Zapio n’a besoin de rien d’autre : inutile de choisir « Permissive »."
             ]],
             ["Le Roku est resté sur votre ancien Wi-Fi ?", [
-              "Sur un autre téléphone, créez un partage de connexion avec exactement le même nom et le même mot de passe que l’ancien Wi-Fi. Le Roku s’y connecte tout seul. Mettez votre téléphone sur ce partage, puis choisissez le nouveau Wi-Fi dans les paramètres du Roku."
+              "Sur votre téléphone, créez un partage de connexion avec exactement le même nom et le même mot de passe que l’ancien Wi-Fi. Le Roku s’y connecte tout seul. Si le réglage ci-dessus est déjà sur « Activé », ouvrez Zapio sur ce même téléphone, puis choisissez le nouveau Wi-Fi dans les paramètres du Roku. Sinon, faites-le avec l’application de Roku, sur un second téléphone relié à ce partage."
             ]]
           ],
           "faq": [
@@ -137,8 +137,8 @@
           ],
           "sections": [
             ["Le Wi-Fi a changé, ou la clé a voyagé ?", [
-              "Sans télécommande, une clé restée sur l’ancien Wi-Fi semble perdue. L’astuce : sur un premier téléphone, créez un partage de connexion avec exactement le même nom et le même mot de passe que l’ancien Wi-Fi. La clé s’y connecte toute seule.",
-              "Mettez un second téléphone, avec Zapio, sur ce même partage. Ouvrez alors les paramètres de la Fire TV et choisissez le nouveau Wi-Fi. Vous pouvez ensuite arrêter le partage."
+              "Sans télécommande, une clé restée sur l’ancien Wi-Fi semble perdue. L’astuce : sur votre téléphone, créez un partage de connexion avec exactement le même nom et le même mot de passe que l’ancien Wi-Fi. La clé s’y connecte toute seule.",
+              "Ouvrez Zapio sur ce même téléphone, puis les paramètres de la Fire TV, et choisissez le nouveau Wi-Fi. Vous pouvez ensuite arrêter le partage."
             ]],
             ["Zapio ne trouve pas la Fire TV ?", [
               "Vérifiez que le téléphone n’est ni sur un réseau invité, ni sur les données mobiles, et que la Fire TV est sortie de veille."
@@ -147,6 +147,41 @@
           "faq": [
             ["Quels appareils fonctionnent avec Zapio ?", "Les Fire TV Stick, les Fire TV Cube et les télés Fire TV."],
             ["Faut-il créer un compte ?", "Non. Zapio parle directement à la Fire TV, sur votre Wi-Fi, sans compte ni publicité."],
+            "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "wifi", "adresse": "tv-wifi-sans-telecommande", "nom": "Changer le Wi-Fi sans télécommande",
+          "titre": "Connecter sa télé au Wi-Fi sans télécommande | Zapio",
+          "description": "Nouvelle box et télécommande perdue ? Un seul téléphone Android suffit : il remplace l’ancien Wi-Fi, la télé s’y connecte, et vous la commandez.",
+          "h1": "Connecter sa télé au Wi-Fi sans télécommande, avec un seul téléphone",
+          "intro": "La télé cherche encore l’ancien Wi-Fi, et sans télécommande vous ne pouvez pas lui donner le nouveau. L’astuce : votre téléphone prend le nom de l’ancien Wi-Fi. La télé s’y connecte toute seule, et Zapio la commande.",
+          "etapes": [
+            ["Recréez l’ancien Wi-Fi", "Dans les réglages de votre téléphone Android, ouvrez le partage de connexion (point d’accès Wi-Fi). Donnez-lui exactement le nom et le mot de passe de l’ancien Wi-Fi, puis activez-le."],
+            ["Redémarrez la télé", "Débranchez-la, attendez une minute, puis rebranchez-la. Elle reconnaît le nom du réseau et s’y connecte toute seule."],
+            ["Ouvrez Zapio", "Sur le même téléphone, Zapio trouve la télé : touchez son nom. Avec les flèches, ouvrez les réglages réseau de la télé et choisissez le nouveau Wi-Fi."]
+          ],
+          "sections": [
+            ["Pourquoi un seul téléphone suffit", [
+              "On vous demande presque toujours deux téléphones : l’un partage sa connexion, l’autre commande. C’est que beaucoup d’applications, dont celle de Roku, ne voient pas la télé quand le téléphone fait lui-même le partage. Zapio la cherche aussi sur ce réseau.",
+              "Une fois la télé sur le nouveau Wi-Fi, arrêtez le partage et mettez votre téléphone sur ce même Wi-Fi. Zapio la retrouve."
+            ]],
+            ["Ce que votre télé va demander", [
+              "Android TV, Google TV et Fire TV : un code s’affiche à l’écran, vous le tapez sur le téléphone. Rien d’autre à faire.",
+              "Samsung et LG : si ce téléphone a déjà commandé la télé, elle le reconnaît. Sinon, il faut l’accepter une fois à l’écran, avec un clavier d’ordinateur branché à la prise USB.",
+              "Roku : les touches des autres applications sont bloquées tant que le réglage « Contrôle par applis mobiles » n’est pas sur « Activé ». S’il ne l’est pas, commencez avec l’application de Roku, sur un second téléphone."
+            ]],
+            ["La télé ne se connecte pas ?", [
+              "Vérifiez le nom et le mot de passe, lettre par lettre : une majuscule ou un espace suffit à tout bloquer. L’ancien mot de passe est souvent écrit sous l’ancienne box, ou gardé dans les réseaux enregistrés d’un téléphone.",
+              "Si les réglages du partage le proposent, choisissez la bande 2,4 GHz et la sécurité WPA2 : les télés et les clés plus anciennes ne connaissent souvent que celles-là."
+            ]],
+            ["Vous avez un câble réseau ?", [
+              "Reliez la télé à la box : elle est sur le réseau sans aucune astuce. Zapio la trouve, et vous choisissez le nouveau Wi-Fi dans ses réglages."
+            ]]
+          ],
+          "faq": [
+            ["Le partage de connexion utilise-t-il mes données mobiles ?", "Commander la télé n’en utilise pas : le téléphone et la télé se parlent directement. Mais une télé reliée à Internet peut se mettre à jour. Si votre forfait est limité, coupez les données mobiles le temps de l’opération."],
+            ["Faut-il connaître l’ancien mot de passe ?", "Oui. La télé ne se connecte toute seule que si le nom et le mot de passe sont les mêmes qu’avant."],
             "infrarouge", "prix"
           ]
         }
@@ -234,8 +269,8 @@
           ],
           "sections": [
             ["Is the device no longer on the right Wi-Fi?", [
-              "A Chromecast or a TV box remembers its old network. On another phone, create a hotspot with exactly the same name and password as the old Wi-Fi: the device connects to it by itself.",
-              "Then put your phone on that hotspot, open Zapio, and choose the new Wi-Fi in the TV settings. You need two phones while you do this.",
+              "A Chromecast or a TV box remembers its old network. On your phone, create a hotspot with exactly the same name and password as the old Wi-Fi: the device connects to it by itself.",
+              "Then open Zapio on that same phone, and choose the new Wi-Fi in the TV settings. One phone is enough.",
               "If the TV has a network port, a cable to the router also solves the problem."
             ]],
             ["Your brand is not in the list?", [
@@ -267,7 +302,7 @@
               "With “Limited”, the starting choice on recent Roku devices, the buttons of other remote apps are blocked. With “Enabled”, they work. That is all Zapio needs: no need to choose “Permissive”."
             ]],
             ["Is the Roku still on your old Wi-Fi?", [
-              "On another phone, create a hotspot with exactly the same name and password as the old Wi-Fi. The Roku connects to it by itself. Put your phone on that hotspot, then choose the new Wi-Fi in the Roku settings."
+              "On your phone, create a hotspot with exactly the same name and password as the old Wi-Fi. The Roku connects to it by itself. If the setting above is already on “Enabled”, open Zapio on that same phone, then choose the new Wi-Fi in the Roku settings. If not, do it with Roku’s own app, on a second phone connected to that hotspot."
             ]]
           ],
           "faq": [
@@ -289,8 +324,8 @@
           ],
           "sections": [
             ["New Wi-Fi, or a stick that travelled?", [
-              "Without a remote, a stick still set to the old Wi-Fi looks lost. The trick: on a first phone, create a hotspot with exactly the same name and password as the old Wi-Fi. The stick connects to it by itself.",
-              "Put a second phone, with Zapio, on that same hotspot. Then open the Fire TV settings and choose the new Wi-Fi. You can now turn the hotspot off."
+              "Without a remote, a stick still set to the old Wi-Fi looks lost. The trick: on your phone, create a hotspot with exactly the same name and password as the old Wi-Fi. The stick connects to it by itself.",
+              "Open Zapio on that same phone, then the Fire TV settings, and choose the new Wi-Fi. You can now turn the hotspot off."
             ]],
             ["Zapio can’t find the Fire TV?", [
               "Check that the phone is not on a guest network or on mobile data, and that the Fire TV is awake."
@@ -299,6 +334,41 @@
           "faq": [
             ["Which devices work with Zapio?", "Fire TV Stick, Fire TV Cube and Fire TV sets."],
             ["Do I need to create an account?", "No. Zapio talks directly to the Fire TV, on your Wi-Fi, with no account and no ads."],
+            "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "wifi", "adresse": "connect-tv-to-wifi-without-remote", "nom": "Change the Wi-Fi without a remote",
+          "titre": "Connect a TV to Wi-Fi Without a Remote | Zapio",
+          "description": "New router and a lost remote? One Android phone is enough: it stands in for your old Wi-Fi, the TV joins it, and you take control.",
+          "h1": "Connect a TV to Wi-Fi without a remote, with just one phone",
+          "intro": "Your TV is still looking for the old Wi-Fi, and without a remote you can’t give it the new one. The trick: your phone takes the name of the old Wi-Fi. The TV joins it by itself, and Zapio controls it.",
+          "etapes": [
+            ["Recreate the old Wi-Fi", "In your Android phone’s settings, open the Wi-Fi hotspot. Give it exactly the name and password of the old Wi-Fi, then turn it on."],
+            ["Restart the TV", "Unplug it, wait a minute, then plug it back in. It recognizes the network name and connects by itself."],
+            ["Open Zapio", "On the same phone, Zapio finds the TV: tap its name. With the arrows, open the TV’s network settings and choose the new Wi-Fi."]
+          ],
+          "sections": [
+            ["Why one phone is enough", [
+              "You are almost always asked for two phones: one shares its connection, the other controls the TV. That is because many apps, including Roku’s own, can’t see the TV when the phone itself is the hotspot. Zapio looks on that network too.",
+              "Once the TV is on the new Wi-Fi, turn the hotspot off and put your phone on that same Wi-Fi. Zapio finds the TV again."
+            ]],
+            ["What your TV will ask", [
+              "Android TV, Google TV and Fire TV: a code appears on the screen, and you type it on the phone. That’s all.",
+              "Samsung and LG: if this phone has already controlled the TV, the TV recognizes it. If not, you have to accept it once on the screen, with a computer keyboard plugged into the USB port.",
+              "Roku: the buttons of other apps are blocked until the “Control by mobile apps” setting is on “Enabled”. If it isn’t, start with Roku’s own app, on a second phone."
+            ]],
+            ["The TV won’t connect?", [
+              "Check the name and the password, letter by letter: one capital or one space is enough to block everything. The old password is often printed under the old router, or kept in a phone’s saved networks.",
+              "If the hotspot settings offer it, choose the 2.4 GHz band and WPA2 security: older TVs and sticks often know nothing else."
+            ]],
+            ["Do you have a network cable?", [
+              "Connect the TV to the router: it is on the network without any trick. Zapio finds it, and you choose the new Wi-Fi in its settings."
+            ]]
+          ],
+          "faq": [
+            ["Does the hotspot use my mobile data?", "Controlling the TV doesn’t use any: the phone and the TV talk to each other directly. But a TV with internet access may download updates. If your plan is limited, turn mobile data off while you do this."],
+            ["Do I need the old password?", "Yes. The TV only connects by itself if the name and the password are the same as before."],
             "infrarouge", "prix"
           ]
         }

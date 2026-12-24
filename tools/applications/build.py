@@ -544,13 +544,14 @@ def guide_page(slug: str, lg: str, p: dict) -> str:
     url, btn = SITE + paths[lg], button(slug, lg, f"{slug}-{p['id']}")
     faq = [t["faq_commune"][x] if isinstance(x, str) else x for x in p["faq"]]
     ld = [breadcrumbs([(app["name"], path(slug, lg)), (p["h1"], paths[lg])]), faq_ld(url, lg, faq)]
+    h1 = esc(p["h1"]).replace("Wi-Fi", '<span class="uni">Wi-Fi</span>')  # never cut after the hyphen
     steps = "".join(f'\n          <li class="card"><h2>{esc(a)}</h2><p>{esc(b)}</p></li>' for a, b in p["etapes"])
     text = "".join(f"\n        <h2>{esc(title)}</h2>" + "".join(f"\n        <p>{esc(x)}</p>" for x in body)
                    for title, body in p["sections"])
     main = f"""    <section class="outil" aria-labelledby="h1">
       <div class="wrap">
         <nav class="fil" aria-label="{TOOL_UI[lg]['trail']}"><a href="{path(slug, lg)}">{esc(app['name'])}</a></nav>
-        <h1 id="h1">{esc(p['h1'])}</h1>
+        <h1 id="h1">{h1}</h1>
         <p class="lead">{esc(p['intro'])}</p>
         <ol class="steps" role="list">{steps}
         </ol>

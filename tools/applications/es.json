@@ -357,8 +357,8 @@
           ],
           "sections": [
             ["¿El aparato ya no está en el Wi-Fi correcto?", [
-              "Un Chromecast o un TV Box recuerda su red anterior. En otro teléfono, crea una zona Wi-Fi (hotspot) con exactamente el mismo nombre y la misma contraseña que el Wi-Fi anterior: el aparato se conecta solo.",
-              "Luego conecta tu teléfono a esa zona Wi-Fi, abre Zapio y elige el Wi-Fi nuevo en los ajustes de la TV. Necesitas dos teléfonos mientras lo haces.",
+              "Un Chromecast o un TV Box recuerda su red anterior. En tu teléfono, crea una zona Wi-Fi (hotspot) con exactamente el mismo nombre y la misma contraseña que el Wi-Fi anterior: el aparato se conecta solo.",
+              "Luego abre Zapio en ese mismo teléfono y elige el Wi-Fi nuevo en los ajustes de la TV. Basta un solo teléfono.",
               "Si la TV tiene un puerto de red, un cable hasta el router también resuelve el problema."
             ]],
             ["¿Tu marca no está en la lista?", [
@@ -393,7 +393,7 @@
               "Con «Limitado» (Limited), la opción inicial en los Roku recientes, los botones de las otras apps de control están bloqueados. Con «Activado» (Enabled), funcionan. Zapio no necesita más: no hace falta elegir «Permisivo» (Permissive)."
             ]],
             ["¿El Roku sigue en tu Wi-Fi anterior?", [
-              "En otro teléfono, crea una zona Wi-Fi (hotspot) con exactamente el mismo nombre y la misma contraseña que el Wi-Fi anterior. El Roku se conecta solo. Conecta tu teléfono a esa zona Wi-Fi y elige el Wi-Fi nuevo en la configuración del Roku."
+              "En tu teléfono, crea una zona Wi-Fi (hotspot) con exactamente el mismo nombre y la misma contraseña que el Wi-Fi anterior. El Roku se conecta solo. Si el ajuste de arriba ya está en «Activado», abre Zapio en ese mismo teléfono y elige el Wi-Fi nuevo en la configuración del Roku. Si no, hazlo con la app de Roku, en un segundo teléfono conectado a esa zona Wi-Fi."
             ]]
           ],
           "faq": [
@@ -418,8 +418,8 @@
           ],
           "sections": [
             ["¿Wi-Fi nuevo, o un stick que viajó?", [
-              "Sin control remoto, un stick que sigue en el Wi-Fi anterior parece perdido. El truco: en un primer teléfono, crea una zona Wi-Fi (hotspot) con exactamente el mismo nombre y la misma contraseña que el Wi-Fi anterior. El stick se conecta solo.",
-              "Conecta un segundo teléfono, con Zapio, a esa misma zona Wi-Fi. Luego abre la configuración del Fire TV y elige el Wi-Fi nuevo. Ya puedes apagar la zona Wi-Fi."
+              "Sin control remoto, un stick que sigue en el Wi-Fi anterior parece perdido. El truco: en tu teléfono, crea una zona Wi-Fi (hotspot) con exactamente el mismo nombre y la misma contraseña que el Wi-Fi anterior. El stick se conecta solo.",
+              "Abre Zapio en ese mismo teléfono, luego la configuración del Fire TV, y elige el Wi-Fi nuevo. Ya puedes apagar la zona Wi-Fi."
             ]],
             ["¿Zapio no encuentra el Fire TV?", [
               "Revisa que el teléfono no esté en una red de invitados ni usando datos móviles, y que el Fire TV no esté en reposo."
@@ -428,6 +428,44 @@
           "faq": [
             ["¿Qué aparatos funcionan con Zapio?", "Fire TV Stick, Fire TV Cube y los televisores Fire TV."],
             ["¿Tengo que crear una cuenta?", "No. Zapio habla directamente con el Fire TV, en tu Wi-Fi, sin cuenta y sin anuncios."],
+            "infrarouge",
+            "prix"
+          ]
+        },
+        {
+          "id": "wifi",
+          "adresse": "conectar-tv-wifi-sin-control",
+          "nom": "Cambiar el Wi-Fi sin control remoto",
+          "titre": "Conectar la TV al Wi-Fi sin control remoto | Zapio",
+          "description": "¿Router nuevo y control perdido? Basta un teléfono Android: ocupa el lugar del Wi-Fi anterior, la TV se conecta y tú la controlas.",
+          "h1": "Conecta la TV al Wi-Fi sin control remoto, con un solo teléfono",
+          "intro": "La TV sigue buscando el Wi-Fi anterior y, sin control remoto, no puedes darle el nuevo. El truco: tu teléfono toma el nombre del Wi-Fi anterior. La TV se conecta sola y Zapio la controla.",
+          "etapes": [
+            ["Recrea el Wi-Fi anterior", "En los ajustes de tu teléfono Android, abre la zona Wi-Fi (hotspot). Ponle exactamente el nombre y la contraseña del Wi-Fi anterior y actívala."],
+            ["Reinicia la TV", "Desenchúfala, espera un minuto y vuelve a enchufarla. Reconoce el nombre de la red y se conecta sola."],
+            ["Abre Zapio", "En el mismo teléfono, Zapio encuentra la TV: toca su nombre. Con las flechas, abre los ajustes de red de la TV y elige el Wi-Fi nuevo."]
+          ],
+          "sections": [
+            ["Por qué basta un solo teléfono", [
+              "Casi siempre te piden dos teléfonos: uno comparte su conexión y el otro controla la TV. Es que muchas apps, incluida la de Roku, no ven la TV cuando el propio teléfono es la zona Wi-Fi. Zapio también la busca en esa red.",
+              "Cuando la TV ya esté en el Wi-Fi nuevo, apaga la zona Wi-Fi y conecta tu teléfono a ese mismo Wi-Fi. Zapio vuelve a encontrarla."
+            ]],
+            ["Lo que te va a pedir la TV", [
+              "Android TV, Google TV y Fire TV: aparece un código en la pantalla y lo escribes en el teléfono. Nada más.",
+              "Samsung y LG: si este teléfono ya controló la TV, ella lo reconoce. Si no, hay que aceptarlo una vez en la pantalla, con un teclado de computadora conectado al puerto USB.",
+              "Roku: los botones de las otras apps están bloqueados mientras el ajuste «Control mediante apps móviles» no esté en «Activado». Si no lo está, empieza con la app de Roku, en un segundo teléfono."
+            ]],
+            ["¿La TV no se conecta?", [
+              "Revisa el nombre y la contraseña, letra por letra: una mayúscula o un espacio basta para bloquearlo todo. La contraseña anterior suele estar escrita debajo del router anterior, o guardada en las redes de un teléfono.",
+              "Si los ajustes de la zona Wi-Fi lo permiten, elige la banda de 2,4 GHz y la seguridad WPA2: las TV y los sticks más antiguos a menudo solo conocen esas."
+            ]],
+            ["¿Tienes un cable de red?", [
+              "Conecta la TV al router: ya está en la red, sin ningún truco. Zapio la encuentra y eliges el Wi-Fi nuevo en sus ajustes."
+            ]]
+          ],
+          "faq": [
+            ["¿La zona Wi-Fi gasta mis datos móviles?", "Controlar la TV no gasta nada: el teléfono y la TV se comunican directamente. Pero una TV con internet puede descargar actualizaciones. Si tu plan es limitado, desactiva los datos móviles mientras lo haces."],
+            ["¿Necesito la contraseña anterior?", "Sí. La TV solo se conecta sola si el nombre y la contraseña son los mismos que antes."],
             "infrarouge",
             "prix"
           ]
