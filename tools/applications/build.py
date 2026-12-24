@@ -62,22 +62,22 @@ for added in ("es", "pt"):
             group[app_slug][added] = translation
 
 UI = {
-    "fr": dict(lang="fr-CA", skip="Aller au contenu", home="/", name="Français", get="Disponible sur", feat="Ce que fait l’app",
+    "fr": dict(lang="fr-CA", skip="Aller au contenu", home="/", name="Français", get="Disponible sur", brief="{}, en bref", feat="Ce que fait l’app",
                shots="L’app en images", faq="Questions", more="Nos autres applications Android", privacy="Confidentialité",
                contact="Contact", brand="Retour à l’accueil d’Applications John Maibwe", made="est conçue au Québec par",
                marks="Google Play et Android sont des marques de Google LLC. Les autres marques appartiennent à leurs propriétaires.",
                og="fr_CA", nav="Pages de l’application"),
-    "en": dict(lang="en", skip="Skip to content", home="/en/", name="English", get="Get it on", feat="What the app does",
+    "en": dict(lang="en", skip="Skip to content", home="/en/", name="English", get="Get it on", brief="{} in short", feat="What the app does",
                shots="See the app", faq="Questions", more="Our other Android apps", privacy="Privacy",
                contact="Contact", brand="Back to the Applications John Maibwe home page", made="is made in Québec by",
                marks="Google Play and Android are trademarks of Google LLC. Other trademarks belong to their owners.",
                og="en_CA", nav="App pages"),
-    "es": dict(lang="es", skip="Ir al contenido", home="/es/", name="Español", get="Disponible en", feat="Qué hace la app",
+    "es": dict(lang="es", skip="Ir al contenido", home="/es/", name="Español", get="Disponible en", brief="{}, en resumen", feat="Qué hace la app",
                shots="La app en imágenes", faq="Preguntas", more="Nuestras otras apps para Android", privacy="Privacidad",
                contact="Contacto", brand="Volver a la portada de Applications John Maibwe", made="es una app creada en Quebec por",
                marks="Google Play y Android son marcas de Google LLC. Las demás marcas pertenecen a sus propietarios.",
                og="es_LA", nav="Páginas de la app"),
-    "pt": dict(lang="pt-BR", skip="Ir para o conteúdo", home="/pt/", name="Português", get="Disponível no", feat="O que o app faz",
+    "pt": dict(lang="pt-BR", skip="Ir para o conteúdo", home="/pt/", name="Português", get="Disponível no", brief="{}, em resumo", feat="O que o app faz",
                shots="O app em imagens", faq="Perguntas", more="Nossos outros apps para Android", privacy="Privacidade",
                contact="Contato", brand="Voltar à página inicial da Applications John Maibwe", made="é um app criado no Quebec por",
                marks="Google Play e Android são marcas da Google LLC. As outras marcas pertencem aos seus donos.",
@@ -315,6 +315,18 @@ def page(slug: str, lg: str) -> str:
       </div>
     </section>
 """
+    # One paragraph that says what the app is, for whom and what is free: search engines and assistants
+    # such as ChatGPT quote passages, not whole pages.
+    brief = ""
+    if "bref" in t:
+        brief = f"""
+    <section aria-labelledby="bref">
+      <div class="wrap">
+        <h2 id="bref">{esc(u['brief'].format(app['name']))}</h2>
+        <p class="lead">{esc(t['bref'])}</p>
+      </div>
+    </section>
+"""
     cards = "".join(
         f'\n          <article class="card"><h3>{esc(c[0])}</h3><ul>'
         + "".join(f"<li>{esc(x)}</li>" for x in c[1:]) + "</ul></article>" for c in t["features"])
@@ -337,7 +349,7 @@ def page(slug: str, lg: str) -> str:
         <figure class="hero-shot"><img src="{IMG}/{slug}-{lg}-1.webp" width="{w}" height="{h}" alt="{esc(t['shots'][0])}" fetchpriority="high"></figure>
       </div>
     </section>
-
+{brief}
     <section aria-labelledby="features">
       <div class="wrap">
         <h2 id="features">{u['feat']}</h2>

@@ -6,6 +6,7 @@
       "description": "O Kleara ajuda a organizar a galeria do Android: deslize para manter ou apagar e encontre prints antigos, fotos parecidas e vídeos pesados.",
       "h1": "Limpe suas fotos deslizando o dedo",
       "lead": "Para a esquerda, apagar; para a direita, manter. O Kleara também encontra prints esquecidos, fotos parecidas e os vídeos pesados que enchem o celular.",
+      "bref": "O Kleara é um aplicativo para Android que ajuda a limpar as fotos do celular e a liberar espaço. Você desliza para a esquerda para apagar e para a direita para manter, mês a mês. Ele também reúne os prints, as fotos tiradas em sequência e os vídeos pesados. Nada é apagado antes da sua revisão, e suas fotos não saem do celular. Sem anúncios, sem conta e sem assinatura: as primeiras 500 fotos são grátis e depois uma compra única desbloqueia o resto.",
       "facts": ["Android", "33 idiomas", "Sem conta e sem anúncios", "Primeiras 500 fotos grátis"],
       "features": [
         ["Encontra o que sobra", "Prints de tela esquecidos", "Fotos parecidas e sequências, com a melhor já escolhida", "Vídeos pesados", "Limpeza mês a mês"],
@@ -26,6 +27,7 @@
       "description": "Perdeu o controle remoto? O Zapio controla sua Smart TV por Wi-Fi: Samsung, LG, Android TV, Google TV, Roku e Fire TV.",
       "h1": "Perdeu o controle remoto? Use o celular",
       "lead": "O Zapio encontra sua Smart TV no Wi-Fi de casa. Aceite uma única vez na tela da TV e o controle é seu.",
+      "bref": "O Zapio é um aplicativo para Android que substitui o controle remoto de uma Smart TV pelo Wi-Fi. Ele ajuda quando o controle sumiu, quebrou ou está sem pilhas, mesmo que o celular não tenha infravermelho. Funciona com TVs Samsung (2016 em diante), LG, Android TV, Google TV e Roku, e com o Amazon Fire TV. Sem anúncios, sem conta e sem assinatura: o controle básico é grátis para uma TV e uma compra única desbloqueia o resto.",
       "facts": ["Android", "33 idiomas", "Não precisa de infravermelho", "Controle básico grátis para uma TV"],
       "features": [
         ["TVs compatíveis", "Samsung (Tizen, 2016 em diante)", "LG (webOS)", "Android TV e Google TV", "Roku e Amazon Fire TV"],
@@ -66,6 +68,7 @@
       "description": "O Lunavo mistura chuva, ondas, ruído marrom e ventilador para dormir. Sem internet, com a tela apagada e com timer, no Android.",
       "h1": "Sons para dormir, sem anúncio para te acordar",
       "lead": "Misture chuva, ondas, uma fogueira ou ruído marrom. O Lunavo toca sem internet e com a tela apagada, e o timer abaixa o volume aos poucos.",
+      "bref": "O Lunavo é um aplicativo para Android com sons para dormir, relaxar ou se concentrar: ruído branco, rosa e marrom, chuva, ondas, vento, fogueira, ventilador. Você mistura vários sons e define um timer de 15 minutos a 4 horas que abaixa o volume aos poucos. Funciona sem internet e com a tela apagada. Sem anúncios, sem conta e sem assinatura: oito sons, incluindo o ruído marrom, e as misturas de 3 sons são grátis. Uma compra única desbloqueia os 24 sons.",
       "facts": ["Android", "33 idiomas", "Funciona sem internet", "8 sons grátis"],
       "features": [
         ["24 sons", "Chuva, ondas, vento, grilos, fogueira", "Ruído branco, rosa e marrom", "Ventilador, avião, trem noturno"],
@@ -86,6 +89,7 @@
       "description": "O Pianova é um piano de 88 teclas para Android: teclas iluminadas para aprender músicas, nome dos acordes, notas em Dó Ré Mi e gravador.",
       "h1": "Um piano de 88 teclas no seu bolso",
       "lead": "Siga as teclas iluminadas para aprender uma música: elas esperam por você. O Pianova mostra o nome de cada acorde e as notas em Dó Ré Mi.",
+      "bref": "O Pianova é um aplicativo para Android que transforma o celular ou o tablet em um piano de 88 teclas, com o som gravado de um piano de concerto real. É bom para quem está começando: as teclas acendem e a música espera a nota certa. As notas aparecem em Dó Ré Mi ou em C D E, com o nome de cada acorde. Funciona sem internet. Sem anúncios, sem conta e sem assinatura: o piano de cauda e 5 músicas são grátis, e uma compra única desbloqueia as 24 músicas e os 6 instrumentos.",
       "facts": ["Celulares e tablets Android", "33 idiomas", "Funciona sem internet", "5 músicas grátis"],
       "features": [
         ["Aprender", "24 músicas, entre elas Para Elisa", "Teclas iluminadas que esperam por você", "Até 3 estrelas por música"],
