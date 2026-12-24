@@ -124,7 +124,8 @@
      "Que cette journée vous apporte beaucoup de joie.",
      "Que Dieu vous bénisse et vous garde en bonne santé."
     ],
-    "musique": "L’air de « Joyeux anniversaire », publié en 1893 et entré dans le domaine public. Le son est celui d’un vrai piano à queue."
+    "musique": "L’air de « Joyeux anniversaire », publié en 1893 et entré dans le domaine public. Le son est celui d’un vrai piano à queue.",
+    "morceau": ["jouer/joyeux-anniversaire", "Apprendre « Joyeux anniversaire » note par note"]
    },
    "en": {
     "adresse": "birthday-card",
@@ -144,7 +145,8 @@
      "Thinking of you, even from far away.",
      "So lucky to have you in my life."
     ],
-    "musique": "The tune of “Happy Birthday to You”, published in 1893 and now in the public domain. The sound is that of a real grand piano."
+    "musique": "The tune of “Happy Birthday to You”, published in 1893 and now in the public domain. The sound is that of a real grand piano.",
+    "morceau": ["play/happy-birthday", "Learn “Happy Birthday” note by note"]
    },
    "es": {
     "adresse": "tarjeta-cumpleanos",
@@ -165,7 +167,8 @@
      "Qué suerte tenerte en mi vida.",
      "Que este día le traiga mucha alegría."
     ],
-    "musique": "La melodía de «Cumpleaños feliz», publicada en 1893 y hoy de dominio público. El sonido es el de un piano de cola de verdad."
+    "musique": "La melodía de «Cumpleaños feliz», publicada en 1893 y hoy de dominio público. El sonido es el de un piano de cola de verdad.",
+    "morceau": ["tocar/cumpleanos-feliz", "Aprender «Cumpleaños feliz» nota a nota"]
    },
    "pt": {
     "adresse": "cartao-aniversario",
@@ -185,7 +188,8 @@
      "Penso muito em você, mesmo de longe.",
      "Que sorte ter você na minha vida."
     ],
-    "musique": "A melodia de “Parabéns pra você”, publicada em 1893 e hoje em domínio público. O som é o de um piano de cauda de verdade."
+    "musique": "A melodia de “Parabéns pra você”, publicada em 1893 e hoje em domínio público. O som é o de um piano de cauda de verdade.",
+    "morceau": ["tocar/parabens-pra-voce", "Aprender “Parabéns pra Você” nota por nota"]
    }
   }
  },

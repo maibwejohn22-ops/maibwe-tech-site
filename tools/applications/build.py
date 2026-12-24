@@ -58,14 +58,16 @@ TOOL_UI = {
     "fr": dict(song="Morceau", free_play="Jeu libre", names="Notes", names_first="Do Ré Mi", names_other="C D E",
                names_other_id="letters", names_none="Sans nom", lower="Vers les notes graves", higher="Vers les notes aiguës",
                restart="Recommencer", progress="Avancement du morceau", keyboard="Clavier de piano", again="Rejouer",
-               written="Les notes, ligne par ligne", low="grave", help_hold="Le tiret indique une note que l’on tient.",
-               help_low="« Sol (grave) » est le sol à gauche du do du milieu.", volume="Volume :", timer="Minuterie",
+               written="Les notes, ligne par ligne", low="grave", high="aigu", help_hold="Le tiret indique une note que l’on tient.",
+               help_low="« Sol (grave) » est le sol à gauche du do du milieu.",
+               help_high="« Sol (aigu) » est le deuxième sol à droite du do du milieu.", volume="Volume :", timer="Minuterie",
                timer_off="Désactivée", stop_all="Tout arrêter", share="Partager", copied="Lien copié", trail="Vous êtes ici"),
     "en": dict(song="Song", free_play="Free play", names="Notes", names_first="C D E", names_other="Do Re Mi",
                names_other_id="solfege", names_none="No names", lower="To the lower notes", higher="To the higher notes",
                restart="Restart", progress="Progress in the song", keyboard="Piano keyboard", again="Play again",
-               written="The notes, line by line", low="low", help_hold="A dash means you hold the note.",
-               help_low="“G (low)” is the G to the left of middle C.", volume="Volume:", timer="Timer",
+               written="The notes, line by line", low="low", high="high", help_hold="A dash means you hold the note.",
+               help_low="“G (low)” is the G to the left of middle C.",
+               help_high="“G (high)” is the second G to the right of middle C.", volume="Volume:", timer="Timer",
                timer_off="Off", stop_all="Stop all", share="Share", copied="Link copied", trail="You are here"),
 }
 CREDIT = {
@@ -275,15 +277,15 @@ NOTES = {"solfege": dict(zip("CDEFGAB", ("Do", "Ré", "Mi", "Fa", "Sol", "La", "
          "letters": dict(zip("CDEFGAB", "CDEFGAB"))}
 
 
-def written(notes: str, names: str, low: str) -> list[str]:
+def written(notes: str, names: str, u: dict) -> list[str]:
     """One text per line of a song: « Do Do Sol Sol La La Sol – » (a dash: hold the note)."""
     lines = []
     for line in notes.split(" | "):
         words = []
         for token in line.split():
             note, _, beats = token.partition(":")
-            words.append(NOTES[names][note[0]] + (f" ({low})" if note[1] == "3" else "")
-                         + (" –" if float(beats or 1) >= 2 else ""))
+            mark = f" ({u['low']})" if note[1] == "3" else f" ({u['high']})" if note == "G5" else ""
+            words.append(NOTES[names][note[0]] + mark + (" –" if float(beats or 1) >= 2 else ""))
         lines.append(" ".join(words))
     return lines
 
@@ -310,21 +312,21 @@ def piano(slug: str, lg: str, p: dict) -> tuple[str, str, dict]:
     if "id" not in p:
         return player, "", data
     notes = tool["morceaux"][p["id"]]["notes"]
-    lines = written(notes, t["textes"]["notes"], u["low"])
+    lines = written(notes, t["textes"]["notes"], u)
     words = p.get("paroles", [""] * len(lines))
     if len(words) != len(lines):
         raise SystemExit(f"{p['adresse']}: {len(words)} lines of words for {len(lines)} lines of notes")
     lang = f' lang="{p["paroles_langue"]}"' if "paroles_langue" in p else ""
     rows = "".join("\n          <li>" + (f"<span{lang}>{esc(w)}</span>" if w else "") + f"<b>{esc(x)}</b></li>"
                    for w, x in zip(words, lines))
-    help_low = f" {u['help_low']}" if "3" in notes else ""
+    help_octave = f" {u['help_low']}" if re.search("[A-G]3", notes) else f" {u['help_high']}" if "G5" in notes else ""
     return player, f"""
     <section aria-labelledby="notes">
       <div class="wrap">
         <h2 id="notes">{u['written']}</h2>
         <ol class="partition">{rows}
         </ol>
-        <p class="note">{u['help_hold']}{help_low}</p>
+        <p class="note">{u['help_hold']}{help_octave}</p>
       </div>
     </section>
 """, data
@@ -393,6 +395,8 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
       </div>
     </section>
 """ if "faq" in p else ""
+    card = CARDS[p["carte"]][lg] if "carte" in p else None  # The song page that has a card leads to it.
+    send = f'\n        <p class="trial"><a href="{path(slug, lg)}{card["adresse"]}/">{esc(card["nom"])}</a></p>' if card else ""
     main = f"""    <section class="outil" aria-labelledby="h1">
       <div class="wrap">
         <nav class="fil" aria-label="{u['trail']}">{crumbs}</nav>
@@ -401,7 +405,7 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
         <div class="jeu {TOOLS[slug]['outil']}">
           {player}
         </div>
-        <p class="partage"><button type="button" data-partager="{esc(t['partage'])}" data-copie="{u['copied']}">{u['share']}</button></p>
+        <p class="partage"><button type="button" data-partager="{esc(t['partage'])}" data-copie="{u['copied']}">{u['share']}</button></p>{send}
         <div class="suite">
           <img src="{IMG}/{slug}-icon.webp" width="64" height="64" alt="">
           <p><strong>{esc(t['suite'])}</strong>{esc(t['suite_texte'])}</p>

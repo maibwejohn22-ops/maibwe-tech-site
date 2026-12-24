@@ -110,6 +110,10 @@ def page(card: str, lg: str) -> str:
     paths = {x: path(card, x) for x in UI}
     url, app_page = SITE + paths[lg], or_english("pianova/", lg)
     online = f"{app_page}{UI['en' if app_page.startswith('/en/') else lg]['play']}/"
+    learn, lesson_text = c.get("morceau", ("", ""))
+    lesson = f"{root(lg)}pianova/{learn}/"
+    if not learn or not (PUBLIC / lesson.strip("/") / "index.html").exists():  # No page for this song in this language.
+        lesson, lesson_text = online, t["essayer"]
     faq = [*t["questions"], [t["question_musique"], c["musique"]]]
     ld = script({"@context": "https://schema.org", "@graph": [
         {"@type": "WebApplication", "@id": url + "#outil", "name": c["h1"], "url": url, "description": c["description"],
@@ -252,7 +256,7 @@ def page(card: str, lg: str) -> str:
           <button type="button" class="autre" id="revoir">{esc(t['revoir'])}</button>
         </div>
         {app_strip(card, lg)}
-        <a href="{online}">{esc(t['essayer'])}</a>
+        <a href="{lesson}">{esc(lesson_text)}</a>
       </div>
     </div>
     <button type="button" class="fermer" id="fermer" aria-label="{esc(t['fermer'])}">×</button>
