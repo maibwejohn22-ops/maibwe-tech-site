@@ -94,8 +94,10 @@ def tool_path(slug: str, lg: str, ident: str | None = None) -> str:
 
 
 def play(app: dict, place: str) -> str:
-    return (f"https://play.google.com/store/apps/details?id={app['package']}"
-            f"&utm_source=johnmaibwe.com&utm_medium=site&utm_campaign={place}")
+    """Store link that says where the visit comes from: Play Console reads the utm_* parameters,
+    and the app can read « referrer » after the install."""
+    origin = f"utm_source=johnmaibwe.com&utm_medium=site&utm_campaign={place}"
+    return f"https://play.google.com/store/apps/details?id={app['package']}&{origin}&referrer={quote(origin)}"
 
 
 def button(slug: str, lg: str, place: str) -> str:
@@ -419,15 +421,12 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
 def manifest(slug: str) -> str:
     """Lets Chrome (Android) open Google Play's install window on top of the page."""
     app = APPS[slug]
-    referrer = f"utm_source=johnmaibwe.com&utm_medium=site&utm_campaign={slug}-fenetre"
     return json.dumps({
         "name": app["name"], "short_name": app["name"], "start_url": path(slug, "fr"), "display": "browser",
         "background_color": "#05070d", "theme_color": "#05070d",
         "icons": [{"src": f"{IMG}/{slug}-icon-{n}.png", "sizes": f"{n}x{n}", "type": "image/png"} for n in (192, 512)],
         "prefer_related_applications": True,
-        "related_applications": [{
-            "platform": "play", "id": app["package"],
-            "url": f"https://play.google.com/store/apps/details?id={app['package']}&referrer={quote(referrer)}"}],
+        "related_applications": [{"platform": "play", "id": app["package"], "url": play(app, slug + "-fenetre")}],
     }, ensure_ascii=False, indent=2) + "\n"
 
 
