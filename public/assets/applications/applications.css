@@ -1,5 +1,5 @@
 /* Product pages of the Android apps (tools/applications/build.py). Same base as the Scrollcast
-   pages; --accent and --glow are set per app on <body>. No JavaScript. */
+   pages; --accent and --glow are set per app on <body>. */
 :root {
   color-scheme: dark;
   --bg: #05070d;
@@ -144,3 +144,5 @@ footer nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 12px 0; }
 .more img { border-radius: 11px; }
 .more span { display: grid; font-size: 15px; }
 .more strong { color: var(--text); font-size: 17px; }
+.trial { margin: 14px 0 0; }
+.trial a { display: inline-block; padding: 8px 0; font-weight: 600; }

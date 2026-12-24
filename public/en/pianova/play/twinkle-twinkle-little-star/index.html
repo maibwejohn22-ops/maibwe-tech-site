@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Twinkle Twinkle Little Star: Easy Piano Notes | Pianova</title>
+  <meta name="description" content="Easy letter notes for Twinkle, Twinkle, Little Star, with an online piano that lights up the next key to play.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#05070d">
+  <link rel="canonical" href="https://johnmaibwe.com/en/pianova/play/twinkle-twinkle-little-star/">
+  <link rel="alternate" hreflang="fr-CA" href="https://johnmaibwe.com/pianova/jouer/ah-vous-dirai-je-maman/">
+  <link rel="alternate" hreflang="en" href="https://johnmaibwe.com/en/pianova/play/twinkle-twinkle-little-star/">
+  <link rel="alternate" hreflang="x-default" href="https://johnmaibwe.com/en/pianova/play/twinkle-twinkle-little-star/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/assets/applications/pianova-manifest.json">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Applications John Maibwe">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:title" content="Twinkle Twinkle Little Star: Easy Piano Notes | Pianova">
+  <meta property="og:description" content="Easy letter notes for Twinkle, Twinkle, Little Star, with an online piano that lights up the next key to play.">
+  <meta property="og:url" content="https://johnmaibwe.com/en/pianova/play/twinkle-twinkle-little-star/">
+  <meta property="og:image" content="https://johnmaibwe.com/assets/applications/pianova-og-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/applications/applications.css">
+  <link rel="stylesheet" href="/assets/outils/outils.css">
+  <script src="/assets/applications/page.js" defer></script>
+  <script src="/assets/outils/piano.js" defer></script>
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "@id": "https://johnmaibwe.com/en/pianova/play/twinkle-twinkle-little-star/#outil",
+   "name": "Twinkle, Twinkle, Little Star on piano",
+   "url": "https://johnmaibwe.com/en/pianova/play/twinkle-twinkle-little-star/",
+   "description": "Easy letter notes for Twinkle, Twinkle, Little Star, with an online piano that lights up the next key to play.",
+   "applicationCategory": "MultimediaApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "Requires JavaScript",
+   "isAccessibleForFree": true,
+   "inLanguage": "en",
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://johnmaibwe.com/#organization",
+    "name": "Applications John Maibwe",
+    "url": "https://johnmaibwe.com/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Pianova",
+     "item": "https://johnmaibwe.com/en/pianova/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Online piano",
+     "item": "https://johnmaibwe.com/en/pianova/play/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Twinkle, Twinkle, Little Star on piano",
+     "item": "https://johnmaibwe.com/en/pianova/play/twinkle-twinkle-little-star/"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+</head>
+<body style="--accent:#e0447c;--glow:#47163a">
+  <a class="sr-only" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="/en/" aria-label="Back to the Applications John Maibwe home page">
+        <img src="/assets/ajm-icon.svg" alt="" width="34" height="34">
+        <span><small>APPLICATIONS</small><b>JOHN MAIBWE</b></span>
+      </a>
+      <nav aria-label="App pages"><a href="/pianova/jouer/ah-vous-dirai-je-maman/" hreflang="fr-CA" lang="fr">Français</a></nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="outil" aria-labelledby="h1">
+      <div class="wrap">
+        <nav class="fil" aria-label="You are here"><a href="/en/pianova/">Pianova</a> › <a href="/en/pianova/play/">Online piano</a></nav>
+        <h1 id="h1">Twinkle, Twinkle, Little Star on piano</h1>
+        <p class="lead">Six short lines, and the last two repeat the first two. Follow the lit key: it waits for you.</p>
+        <div class="jeu piano">
+          <div class="reglages">
+            <label>Song <select id="morceau"><option value="">Free play</option><option value="twinkle">Twinkle, Twinkle, Little Star</option><option value="ode">Ode to Joy</option><option value="mary">Mary Had a Little Lamb</option><option value="jacques">Frère Jacques</option></select></label>
+            <label>Notes <select id="noms"><option value="letters">C D E</option><option value="solfege">Do Re Mi</option><option value="none">No names</option></select></label>
+            <span class="octaves"><button type="button" id="grave" aria-label="To the lower notes">←</button><button type="button" id="aigu" aria-label="To the higher notes">→</button></span>
+          </div>
+          <div class="reglages" id="lecon" hidden>
+            <button type="button" id="ecouter">Listen</button>
+            <button type="button" id="recommencer">Restart</button>
+            <progress id="avance" max="1" value="0" aria-label="Progress in the song"></progress>
+          </div>
+          <div id="clavier" role="group" aria-label="Piano keyboard"></div>
+          <p class="bravo" id="bravo" role="status" hidden><strong id="resultat"></strong> <button type="button" id="rejouer">Play again</button></p>
+        </div>
+        <p class="partage"><button type="button" data-partager="Try this online piano, it teaches you a tune:" data-copie="Link copied">Share</button></p>
+        <div class="suite">
+          <img src="/assets/applications/pianova-icon.webp" width="64" height="64" alt="">
+          <p><strong>88 keys and 23 songs in the app</strong>Pianova works offline, on Android phones and tablets. The grand piano and 4 songs are free.</p>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.maibwetech.pianova&amp;utm_source=johnmaibwe.com&amp;utm_medium=site&amp;utm_campaign=pianova-en-ligne" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.2c0-.8.9-1.3 1.6-.9l13 8.8c.6.4.6 1.4 0 1.8l-13 8.8c-.7.4-1.6-.1-1.6-.9z"/></svg><span><small>Get it on</small>Google Play</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="notes">
+      <div class="wrap">
+        <h2 id="notes">The notes, line by line</h2>
+        <ol class="partition">
+          <li><span>Twinkle, twinkle, little star,</span><b>C C G G A A G –</b></li>
+          <li><span>How I wonder what you are!</span><b>F F E E D D C –</b></li>
+          <li><span>Up above the world so high,</span><b>G G F F E E D –</b></li>
+          <li><span>Like a diamond in the sky.</span><b>G G F F E E D –</b></li>
+          <li><span>Twinkle, twinkle, little star,</span><b>C C G G A A G –</b></li>
+          <li><span>How I wonder what you are!</span><b>F F E E D D C –</b></li>
+        </ol>
+        <p class="note">A dash means you hold the note.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="autres">
+      <div class="wrap">
+        <h2 id="autres">More songs to learn</h2>
+        <ul class="liens" role="list"><li><a href="/en/pianova/play/ode-to-joy/">Ode to Joy</a></li><li><a href="/en/pianova/play/mary-had-a-little-lamb/">Mary Had a Little Lamb</a></li><li><a href="/en/pianova/play/frere-jacques/">Frère Jacques</a></li></ul>
+      </div>
+    </section>
+    <script type="application/json" id="textes">{"notes": "letters", "ecouter": "Listen", "arreter": "Stop", "parfait": "Perfect, not a single wrong note!", "erreur": "Well done! Just one wrong note.", "erreurs": "Well done! {n} wrong notes.", "morceau": "twinkle", "morceaux": {"twinkle": {"bpm": 100, "notes": "C4 C4 G4 G4 A4 A4 G4:2 | F4 F4 E4 E4 D4 D4 C4:2 | G4 G4 F4 F4 E4 E4 D4:2 | G4 G4 F4 F4 E4 E4 D4:2 | C4 C4 G4 G4 A4 A4 G4:2 | F4 F4 E4 E4 D4 D4 C4:2", "adresse": "/en/pianova/play/twinkle-twinkle-little-star/"}, "ode": {"bpm": 108, "notes": "E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 E4:1.5 D4:0.5 D4:2 | E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 D4:1.5 C4:0.5 C4:2 | D4 D4 E4 C4 D4 E4:0.5 F4:0.5 E4 C4 D4 E4:0.5 F4:0.5 E4 D4 C4 D4 G3:2 | E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 D4:1.5 C4:0.5 C4:2", "adresse": "/en/pianova/play/ode-to-joy/"}, "mary": {"bpm": 110, "notes": "E4 D4 C4 D4 E4 E4 E4:2 | D4 D4 D4:2 | E4 G4 G4:2 | E4 D4 C4 D4 E4 E4 E4 | E4 D4 D4 E4 D4 C4:4", "adresse": "/en/pianova/play/mary-had-a-little-lamb/"}, "jacques": {"bpm": 112, "notes": "C4 D4 E4 C4 | C4 D4 E4 C4 | E4 F4 G4:2 | E4 F4 G4:2 | G4:0.5 A4:0.5 G4:0.5 F4:0.5 E4 C4 | G4:0.5 A4:0.5 G4:0.5 F4:0.5 E4 C4 | C4 G3 C4:2 | C4 G3 C4:2", "adresse": "/en/pianova/play/frere-jacques/"}}}</script>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Pianova is made in Québec by <a href="/en/">Applications John Maibwe (AJM)</a>.</p>
+      <nav aria-label="Pianova">
+        <a href="/pianova/confidentialite.html">Privacy</a>
+        <a href="mailto:john@johnmaibwe.com">Contact</a>
+      </nav>
+      <p>Piano sound: <a href="https://sfzinstruments.github.io/pianos/salamander" rel="noopener">Salamander Grand Piano</a> by Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/" rel="license noopener">CC BY 3.0</a>, notes shortened.</p>
+      <p>Google Play and Android are trademarks of Google LLC. Other trademarks belong to their owners.</p>
+    </div>
+  </footer>
+</body>
+</html>

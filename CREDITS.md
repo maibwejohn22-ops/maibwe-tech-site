@@ -1,4 +1,4 @@
-# Crédits et licences des images
+# Crédits et licences des images et des sons
 
 ## Logo et identité de marque
 
@@ -36,3 +36,13 @@ et sont utilisées sous la **[licence Pexels](https://www.pexels.com/license/)**
 
 **Montserrat** — chargée via Google Fonts, sous licence
 [SIL Open Font License 1.1](https://opensource.org/licenses/OFL-1.1).
+
+## Outils en ligne (piano et sons pour dormir)
+
+- `public/assets/outils/piano/` : notes du **[Salamander Grand Piano](https://sfzinstruments.github.io/pianos/salamander)**
+  d'Alexander Holm, sous licence [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), raccourcies et en mono.
+  L'attribution est **obligatoire** : elle est au bas des pages du piano, ne pas l'enlever.
+- `public/assets/outils/sons/` : sons créés par le générateur de l'application Lunavo
+  (`tools/synth_sounds.py` de son dépôt), sans enregistrement ni extrait extérieur.
+- Icônes des sons : [Material Design Icons](https://pictogrammers.com/library/mdi/), licence Apache 2.0.
+- Mélodies : airs du domaine public.
