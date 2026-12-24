@@ -1,5 +1,5 @@
-/* Online tools of the Android apps: the piano, the sleep sounds and the duplicate photos
-   (tools/applications/build.py). Comes on top of applications.css. */
+/* Online tools of the Android apps: the piano, the sleep sounds, the duplicate photos and the
+   31-day challenges (tools/applications/build.py). Comes on top of applications.css. */
 [hidden] { display: none !important; }
 
 /* The tool */
@@ -76,6 +76,30 @@ a.son small { font-size: 13px; font-weight: 400; color: var(--accent-ink); text-
 #groupes [aria-pressed="true"] { border-color: #ff9d94; }
 #groupes [aria-pressed="true"] strong { color: #ff9d94; }
 #groupes [aria-pressed="true"] canvas { opacity: 0.45; }
+
+/* 31-day challenges */
+.defi #etat { margin: 0 0 10px; font-size: 20px; font-weight: 700; color: var(--text); }
+.defi progress { display: block; width: 100%; height: 12px; margin: 0 0 16px; accent-color: var(--accent); }
+.defi .reglages { gap: 10px; }
+.defi .reglages a {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; font-size: 16px; font-weight: 600; line-height: 1.2;
+  color: var(--text); text-decoration: none; background: #171d30; border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 12px;
+}
+.defi .reglages a:hover { background: #222a43; }
+.defi .reglages #suite { background: var(--accent); border-color: var(--accent-ink); color: #fff; }
+.defi .aide { margin: 0; font-size: 15px; color: var(--muted); }
+.jours { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 236px), 1fr)); }
+.jours li { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px 16px; scroll-margin-top: 16px; }
+.jours label { display: flex; align-items: flex-start; gap: 12px; min-height: 44px; cursor: pointer; }
+.jours input { flex: none; width: 26px; height: 26px; margin: 2px 0 0; accent-color: var(--accent); cursor: pointer; }
+.jours input:focus-visible { outline: 3px solid var(--accent-ink); outline-offset: 2px; }
+.jours small { display: block; font-size: 14px; line-height: 1.2; color: var(--accent-ink); font-weight: 700; }
+.jours strong { font-size: 18px; line-height: 1.25; }
+.jours p { margin: 8px 0 0; font-size: 16px; line-height: 1.45; color: #d3daea; }
+.jours .aide a { display: inline-block; padding: 6px 0; font-weight: 600; }
+.jours li:has(input:checked) { background: none; }
+.jours li:has(input:checked) :is(strong, p) { opacity: 0.6; }
+.jours li:target { border-color: var(--accent-ink); }
 
 /* The notes of a song */
 .partition { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 14px; }
