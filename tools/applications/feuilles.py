@@ -139,7 +139,7 @@ def keyboard(used: set[str], names: dict, marks: dict, middle: str) -> str:
     first = min(0, *(white(n) for n in used))
     last = max(7, *(white(n) + ("s" in n) for n in used))
     count, width, height = last - first + 1, W - 2 * MARGIN, 250
-    key, short = width / count, height * 0.6
+    key, short = width / count, height * 0.54  # short enough to leave room for « low » above a dot
     r = min(key * 0.4, 34)
     keys, black, dots = [], [], []
 
@@ -202,7 +202,9 @@ def sheet(lang: str, t: dict, title: str, notes: str, words: list[str], names: l
 def poster(lang: str, t: dict, pictures: list[str], accent: str, icon: str, foot: str, site: str) -> str:
     """One picture as it is, or two sheets of paper lying one on the other. A tick or a number starts each point."""
     paper = len(pictures) > 1
-    points = "".join(f"<li><i>{'✓' if paper else n}</i><span>{esc(text)}</span></li>" for n, text in enumerate(t["points"], 1))
+    # French spaces: a line never starts with « : » or « » ».
+    texts = [re.sub(r"(?<=«) | (?=[»:])", "\u00a0", text) for text in t["points"]]
+    points = "".join(f"<li><i>{'✓' if paper else n}</i><span>{esc(text)}</span></li>" for n, text in enumerate(texts, 1))
     return (f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><title>{esc(t["title"])}</title><style>{STYLE.replace("ACCENT", accent)}</style></head><body>'
             f'<p class="top">{esc(t["top"])}</p><h1 style="font-size:88px">{esc(t["title"])}</h1><p class="sub">{esc(t["sub"])}</p>'
             f'<div class="photos{" papier" if paper else ""}">{"".join(f"""<img src="{src}" alt="">""" for src in pictures)}</div><ul class="points" style="list-style:none">{points}</ul>'
