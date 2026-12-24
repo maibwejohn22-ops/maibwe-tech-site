@@ -435,18 +435,25 @@ def song_picture(lg: str, song: str) -> str:
 
 
 def song_pictures() -> None:
+    """The sheet of each song, and the posters of the paper keyboard and of the cards."""
     tool, app = TOOLS["pianova"], APPS["pianova"]
-    icon = (PUBLIC / IMG.strip("/") / "pianova-icon.webp").as_uri()
-
-    def draw(lg: str, p: dict) -> None:
-        song, notes = tool["morceaux"][p["id"]], tool[lg]["textes"]["notes"]
-        feuilles.picture(feuilles.sheet(
-            UI[lg]["lang"], feuilles.TEXTS[lg], p["nom"], song["notes"], p.get("paroles") or [""] * len(song["notes"].split(" | ")),
-            SOLFEGE[lg].split() if notes == "solfege" else list("CDEFGAB"), song.get("graves", []), app["accent"], icon,
-            (SITE + path("pianova", lg)).split("//")[1].rstrip("/")), PUBLIC / song_picture(lg, p["id"]).strip("/"))
-
+    file = lambda address: (PUBLIC / address.strip("/")).as_uri()
+    icon = file(f"{IMG}/pianova-icon.webp")
+    jobs = []
+    for lg in UI:
+        site = (SITE + path("pianova", lg)).split("//")[1].rstrip("/")
+        names = SOLFEGE[lg].split() if tool[lg]["textes"]["notes"] == "solfege" else list("CDEFGAB")
+        for p in (p for p in tool[lg]["pages"] if "id" in p):
+            song = tool["morceaux"][p["id"]]
+            jobs.append((song_picture(lg, p["id"]), feuilles.sheet(
+                UI[lg]["lang"], feuilles.TEXTS[lg], p["nom"], song["notes"], p.get("paroles") or [""] * len(song["notes"].split(" | ")),
+                names, song.get("graves", []), app["accent"], icon, site)))
+        for subject, texts in feuilles.POSTERS.items():
+            sources = [f"{TOOL}/clavier/{lg}-3.webp", f"{TOOL}/clavier/{lg}-1.webp"] if subject == "clavier" else [f"/assets/cartes/{subject}-{lg}.jpg"]
+            jobs.append((f"{TOOL}/notes/{lg}-{subject}.jpg", feuilles.poster(
+                UI[lg]["lang"], texts[lg], [file(x) for x in sources], app["accent"], icon, feuilles.FREE[lg], site)))
     with ThreadPoolExecutor(4) as pool:
-        list(pool.map(lambda job: draw(*job), [(lg, p) for lg in UI for p in tool[lg]["pages"] if "id" in p]))
+        list(pool.map(lambda job: feuilles.picture(job[1], PUBLIC / job[0].strip("/")), jobs))
 
 
 def piano(slug: str, lg: str, p: dict) -> tuple[str, str, dict]:

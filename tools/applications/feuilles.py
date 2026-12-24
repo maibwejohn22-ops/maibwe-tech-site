@@ -1,9 +1,10 @@
-"""Vertical pictures (1000 × 1500) of the song pages: the keyboard and every note, one colour per note.
+"""Vertical pictures (1000 × 1500): one sheet per song, with every note in colour, and one poster for
+each thing to print or to send (the paper keyboard, the piano cards).
 
     python3 tools/applications/build.py --notes    # needs Chrome (or CHROME=/path/to/chrome) and Pillow
 
-Each song page shows its own picture, to save, print or pin. Google Images and Pinterest prefer this
-shape. The notes come from outils.json, the words around them from TEXTS below.
+Each song page shows its own sheet, to save, print or pin. Google Images and Pinterest prefer this
+shape. The notes come from outils.json, the words around them from TEXTS and POSTERS below.
 """
 from __future__ import annotations
 
@@ -32,6 +33,39 @@ TEXTS = {
                short="Forma pequena: mais rápido.", low="grave", high="agudo", twice="2 vezes", play="Online, a tecla da vez acende",
                alt="Notas fáceis de {} no piano, em dó ré mi: o teclado em cores e todas as notas, linha por linha"),
 }
+POSTERS = {
+    "clavier": {
+        "fr": dict(top="À imprimer", title="Clavier de piano à imprimer", sub="PDF gratuit, avec le nom des notes",
+                   points=["Trois octaves à la taille d’un vrai piano", "Quatre airs faciles à jouer", "Une feuille d’exercice pour la classe"]),
+        "en": dict(top="Printable", title="Printable piano keyboard", sub="Free PDF with note names",
+                   points=["Three octaves, the size of a real piano", "Four easy songs to play", "A worksheet for the classroom"]),
+        "es": dict(top="Para imprimir", title="Teclado de piano para imprimir", sub="PDF gratis, con el nombre de las notas",
+                   points=["Tres octavas del tamaño de un piano real", "Cuatro canciones fáciles", "Una hoja de ejercicios para la clase"]),
+        "pt": dict(top="Para imprimir", title="Teclado de piano para imprimir", sub="PDF grátis, com o nome das notas",
+                   points=["Três oitavas do tamanho de um piano real", "Quatro músicas fáceis", "Uma folha de exercícios para a aula"]),
+    },
+    "anniversaire": {
+        "fr": dict(top="Carte musicale gratuite", title="Carte d’anniversaire au piano", sub="Avec le prénom de la personne",
+                   points=["Écrire le prénom", "Choisir un message", "Envoyer le lien par WhatsApp : la carte joue « Joyeux anniversaire »"]),
+        "en": dict(top="Free musical card", title="Piano birthday card", sub="With their name on it",
+                   points=["Type the name", "Pick a message", "Send the link on WhatsApp: the card plays Happy Birthday"]),
+        "es": dict(top="Tarjeta musical gratis", title="Tarjeta de cumpleaños con piano", sub="Con el nombre de la persona",
+                   points=["Escribe el nombre", "Elige un mensaje", "Envía el enlace por WhatsApp: la tarjeta toca «Cumpleaños feliz»"]),
+        "pt": dict(top="Cartão musical grátis", title="Cartão de aniversário no piano", sub="Com o nome da pessoa",
+                   points=["Escreva o nome", "Escolha uma mensagem", "Envie o link pelo WhatsApp: o cartão toca “Parabéns pra você”"]),
+    },
+    "nouvel-an": {
+        "fr": dict(top="Carte musicale gratuite", title="Carte de bonne année au piano", sub="Avec le prénom de la personne",
+                   points=["Écrire le prénom", "Choisir un message", "Envoyer le lien par WhatsApp : la carte s’ouvre en musique"]),
+        "en": dict(top="Free musical card", title="Piano New Year card", sub="With their name on it",
+                   points=["Type the name", "Pick a message", "Send the link on WhatsApp: the card opens with music"]),
+        "es": dict(top="Tarjeta musical gratis", title="Tarjeta de Año Nuevo con piano", sub="Con el nombre de la persona",
+                   points=["Escribe el nombre", "Elige un mensaje", "Envía el enlace por WhatsApp: la tarjeta se abre con música"]),
+        "pt": dict(top="Cartão musical grátis", title="Cartão de Ano Novo no piano", sub="Com o nome da pessoa",
+                   points=["Escreva o nome", "Escolha uma mensagem", "Envie o link pelo WhatsApp: o cartão abre com música"]),
+    },
+}
+FREE = {"fr": "Gratuit, sans compte", "en": "Free, no account needed", "es": "Gratis y sin cuenta", "pt": "Grátis e sem conta"}
 STYLE = f"""
 * {{ box-sizing: border-box; margin: 0; padding: 0; }}
 body {{ width: {W}px; height: {H}px; overflow: hidden; padding: 58px {MARGIN}px 46px; display: flex; flex-direction: column; background: #fffdf8;
@@ -55,6 +89,15 @@ li p {{ font-size: 27px; line-height: 1.2; color: #4b5165; margin-bottom: 8px; }
 .foot img {{ width: 92px; height: 92px; border-radius: 21px; }}
 .foot span {{ font-size: 29px; line-height: 1.3; }}
 .foot strong {{ display: block; font-size: 35px; letter-spacing: -0.01em; }}
+.photos {{ flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; }}
+.photos img {{ display: block; width: 100%; border-radius: 26px; box-shadow: 0 18px 50px rgb(29 33 48 / .28); }}
+.photos.papier {{ position: relative; }}
+.photos.papier img {{ position: absolute; width: 720px; border-radius: 4px; }}
+.photos.papier img:first-child {{ transform: translate(66px, -64px) rotate(5deg); }}
+.photos.papier img:last-child {{ transform: translate(-46px, 40px) rotate(-4deg); }}
+.points {{ flex: none; display: grid; gap: 20px; font-size: 36px; line-height: 1.25; font-weight: 600; }}
+.points li {{ display: grid; grid-template-columns: 54px 1fr; gap: 20px; align-items: start; }}
+.points i {{ display: grid; place-items: center; height: 50px; width: 50px; margin-top: -2px; border-radius: 50%; background: ACCENT; color: #fff; font: 700 27px/1 Inter, Arial, sans-serif; }}
 """
 # The notes are as large as the page allows: their size is the font size of the list.
 FIT = """<script>
@@ -154,6 +197,16 @@ def sheet(lang: str, t: dict, title: str, notes: str, words: list[str], names: l
             f'<p class="top">{esc(t["top"])}</p><h1 style="font-size:{82 if len(title) <= 20 else 70}px">{esc(title)}</h1><p class="sub">{esc(t["sub"])}</p>'
             f'<div class="piano">{keyboard(used, letters, marks, t["middle"])}</div><ol>{"".join(out)}</ol><p class="key">{esc(legend)}</p>'
             f'<div class="foot"><img src="{icon}" alt=""><span>{esc(t["play"])}<strong>{esc(site)}</strong></span></div>{FIT}</body></html>')
+
+
+def poster(lang: str, t: dict, pictures: list[str], accent: str, icon: str, foot: str, site: str) -> str:
+    """One picture as it is, or two sheets of paper lying one on the other. A tick or a number starts each point."""
+    paper = len(pictures) > 1
+    points = "".join(f"<li><i>{'✓' if paper else n}</i><span>{esc(text)}</span></li>" for n, text in enumerate(t["points"], 1))
+    return (f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><title>{esc(t["title"])}</title><style>{STYLE.replace("ACCENT", accent)}</style></head><body>'
+            f'<p class="top">{esc(t["top"])}</p><h1 style="font-size:88px">{esc(t["title"])}</h1><p class="sub">{esc(t["sub"])}</p>'
+            f'<div class="photos{" papier" if paper else ""}">{"".join(f"""<img src="{src}" alt="">""" for src in pictures)}</div><ul class="points" style="list-style:none">{points}</ul>'
+            f'<div class="foot"><img src="{icon}" alt=""><span>{esc(foot)}<strong>{esc(site)}</strong></span></div></body></html>')
 
 
 def picture(page: str, target: Path) -> None:
