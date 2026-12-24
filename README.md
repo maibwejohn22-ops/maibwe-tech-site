@@ -51,7 +51,8 @@ maibwe-tech-site/
 │   ├── adprotectx/          # Confidentialité + assistance AdProtectX
 │   ├── promptcam/           # Confidentialité + assistance Scrollcast (ex-PromptCam ; URL données à l'App Store)
 │   └── llms.txt             # Résumé du site pour les assistants IA
-├── tools/cartes/            # Cartes jouées au piano (/pianova/carte-bonne-annee/…) : cartes.json + build.py
+├── tools/cartes/            # Cartes jouées au piano (/pianova/carte-bonne-annee/…) : cartes.json + build.py ;
+│                            # vœux du Nouvel An aussi en lingala, en swahili et en créole haïtien (/pianova/carte-bonana/…)
 ├── tools/applications/      # Pages des applications Android (/kleara/, /zapio/…) : apps.json + build.py ;
 │                            # piano en ligne (/pianova/jouer/) et sons pour dormir (/lunavo/ecouter/) : outils.json ;
 │                            # guides « télécommande perdue » par marque de télé (/zapio/tv-samsung/…) : guides.json ;
