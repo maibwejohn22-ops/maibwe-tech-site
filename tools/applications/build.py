@@ -40,6 +40,7 @@ TOOL = "/assets/outils"
 UPDATED = "2026-12-24"
 APPS = json.loads((HERE / "apps.json").read_text(encoding="utf-8"))
 TOOLS = json.loads((HERE / "outils.json").read_text(encoding="utf-8"))
+CARDS = json.loads((HERE.parent / "cartes/cartes.json").read_text(encoding="utf-8"))["cartes"]
 
 UI = {
     "fr": dict(lang="fr-CA", skip="Aller au contenu", home="/", other="English", get="Disponible sur", feat="Ce que fait l’app",
@@ -204,6 +205,9 @@ def page(slug: str, lg: str) -> str:
     trial = ""
     if slug in TOOLS:
         trial = f'\n          <p class="trial"><a href="{tool_path(slug, lg)}">{esc(TOOLS[slug][lg]["lien"])}</a></p>'
+    if slug == "pianova":
+        trial += "".join(f'\n          <p class="trial"><a href="{path(slug, lg)}{c[lg]["adresse"]}/">{esc(c[lg]["nom"])}</a></p>'
+                         for c in CARDS.values())
     cards = "".join(
         f'\n          <article class="card"><h3>{esc(c[0])}</h3><ul>'
         + "".join(f"<li>{esc(x)}</li>" for x in c[1:]) + "</ul></article>" for c in t["features"])

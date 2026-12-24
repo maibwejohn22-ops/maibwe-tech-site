@@ -37,6 +37,9 @@ et sont utilisées sous la **[licence Pexels](https://www.pexels.com/license/)**
 **Montserrat** — chargée via Google Fonts, sous licence
 [SIL Open Font License 1.1](https://opensource.org/licenses/OFL-1.1).
 
+**Playfair Display** (italique 700), pour les cartes jouées au piano : `public/assets/cartes/playfair-latin.woff2`
+et `playfair-latin-ext.woff2`, tirés de Google Fonts, sous la même licence.
+
 ## Outils en ligne (piano et sons pour dormir)
 
 - `public/assets/outils/piano/` : notes du **[Salamander Grand Piano](https://sfzinstruments.github.io/pianos/salamander)**
