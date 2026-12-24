@@ -169,3 +169,4 @@ footer nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 12px 0; }
 .steps h2 { font-size: 20px; line-height: 1.25; letter-spacing: 0; margin: 0 0 6px; }
 .guide h2 { font-size: clamp(22px, 2.6vw, 28px); margin: 36px 0 8px; }
 .guide h2:first-child { margin-top: 0; }
+.uni { white-space: nowrap; }
