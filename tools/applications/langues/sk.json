@@ -189,6 +189,52 @@
             ["Potrebujem staré heslo?", "Áno. Televízor sa sám pripojí iba vtedy, keď sú názov aj heslo rovnaké ako predtým."],
             "infrarouge", "prix"
           ]
+        },
+        {
+          "id": "hdmi",
+          "adresse": "prepnut-televizor-na-hdmi-bez-ovladaca",
+          "nom": "Prepnutie na HDMI bez ovládača",
+          "titre": "Ako prepnúť televízor na HDMI bez ovládača: 3 spôsoby | Zapio",
+          "description": "Set-top box, konzola alebo stick je pripojený, ale ovládač chýba? Vstup zmení samo zariadenie, tlačidlo na televízore alebo telefón s Androidom.",
+          "h1": "Ako prepnúť televízor na HDMI bez ovládača",
+          "intro": "Set-top box alebo konzola je už pripojená, ale televízor ukazuje niečo iné a ovládač zmizol. Tu sú tri spôsoby. Vyskúšajte ich v tomto poradí.",
+          "etapes": [
+            ["Vypnite a zapnite zariadenie", "Pri zapnutom televízore vypnite set-top box, konzolu alebo stick, potom zariadenie znova zapnite a pustite video alebo hru. Mnohé televízory sa samy prepnú na správny vstup."],
+            ["Vyskúšajte tlačidlo na televízore", "Krátke stlačenie často otvorí na obrazovke malú ponuku. Hľadajte „Zdroj“ alebo „Vstup“: krátkymi stlačeniami sa posúvate, dlhým vyberáte."],
+            ["Vezmite si telefón", "Otvorte Zapio na rovnakej Wi-Fi ako televízor. Ťuknite na Domov a na obrazovke nájdite vstup HDMI, šípkami a tlačidlom OK."]
+          ],
+          "sections": [
+            ["Kde na obrazovke nájdete HDMI", [
+              "Samsung: domovská obrazovka, šípka vľavo a potom zoznam pripojených zariadení. Pri modeloch z rokov 2016 až 2021: domovská obrazovka a potom „Zdroj“.",
+              "LG: z domovskej obrazovky otvorte „Home Hub“. Nájdete tam vstupy aj zariadenia. Pri o niečo starších modeloch hľadajte „Home Dashboard“.",
+              "Android TV (Sony, TCL, Philips, Xiaomi): ikona vstupov je na domovskej obrazovke vpravo hore. Pri Google TV otvorte nastavenia a nájdite vstupy.",
+              "Televízor so zabudovaným Fire TV: domovská obrazovka, potom nastavenia a vstupy.",
+              "Ku kanálom sa vrátite tak, že v tom istom zozname vyberiete „TV“."
+            ]],
+            ["Čo dokáže tlačidlo na televízore", [
+              "LG: jedno stlačenie otvorí ponuku, v ktorej je zmena vstupu. Ďalšími stlačeniami sa posúvate a podržaním dlhšie ako sekundu vyberáte.",
+              "Samsung: pri niektorých modeloch otvorí malý joystick ponuku, v ktorej je „Zdroj“. Pri najnovších dokáže tlačidlo často len vypnúť, meniť kanály a hlasitosť: použite telefón.",
+              "Sony: pri troch tlačidlách stlačte niekoľkokrát tlačidlo napájania, kým sa nedostanete k vstupom, a potom vyberajte tlačidlami + a −. Pri jednom tlačidle sa krátkymi stlačeniami posúvate a dlhým vyberáte.",
+              "Philips: ak je to joystick, jedno stlačenie otvorí ponuku, v ktorej sú zdroje.",
+              "TCL, Hisense, Xiaomi: ich stránky pomoci to neuvádzajú. Vyskúšajte krátke stlačenie pri zapnutom televízore."
+            ]],
+            ["Prvýkrát si televízor vypýta súhlas", [
+              "Android TV, Google TV a Fire TV: na obrazovke sa objaví kód, ktorý zadáte v telefóne.",
+              "Samsung a LG: správa sa objaví iba raz. Bez akéhokoľvek ovládača odpovedzte počítačovou klávesnicou zapojenou do portu USB."
+            ]],
+            ["Televízor sa neprepne sám?", [
+              "Táto funkcia sa volá HDMI-CEC a musí byť zapnutá v nastaveniach televízora. Každá značka ju volá inak: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips).",
+              "Môžete ju zapnúť pomocou Zapio. Televízor sa potom sám prepne na zariadenie, ktoré zapnete, aj bez ovládača."
+            ]],
+            ["Televízor nie je na vašej Wi-Fi?", [
+              "Zapio funguje cez Wi-Fi. Ak televízor stále hľadá starú sieť, stačí jeden telefón s Androidom a znova ho pripojíte."
+            ], "wifi"]
+          ],
+          "faq": [
+            ["HDMI 1 alebo HDMI 2: ako zistím, ktorý to je?", "Číslo je napísané vedľa portu, vzadu alebo z boku televízora. Mnohé televízory ukazujú na obrazovke aj názov zariadenia."],
+            ["A starší televízor bez Wi-Fi?", "Ten Zapio neovláda. Hľadajte z boku alebo vzadu tlačidlo „Source“, „Input“ alebo „AV“: takéto televízory ho často majú."],
+            "infrarouge", "prix"
+          ]
         }
       ]
     }

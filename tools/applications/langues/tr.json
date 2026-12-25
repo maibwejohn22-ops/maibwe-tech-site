@@ -189,6 +189,52 @@
             ["Eski şifre gerekli mi?", "Evet. TV yalnızca ad ve şifre eskisiyle aynıysa kendiliğinden bağlanır."],
             "infrarouge", "prix"
           ]
+        },
+        {
+          "id": "hdmi",
+          "adresse": "kumandasiz-tv-hdmi-girisi",
+          "nom": "Kumandasız HDMI girişine geçiş",
+          "titre": "Kumandasız TV’de HDMI girişine nasıl geçilir? 3 yol | Zapio",
+          "description": "Uydu alıcısı, konsol veya stick takılı ama kumanda yok mu? Girişi cihazın kendisi, TV’nin düğmesi ya da Android telefonunuz değiştirebilir.",
+          "h1": "Kumandasız TV’de HDMI girişine nasıl geçilir?",
+          "intro": "Uydu alıcısı ya da konsol takılı, ama TV başka bir şey gösteriyor ve kumanda ortada yok. İşte üç yol. Bu sırayla deneyin.",
+          "etapes": [
+            ["Cihazı kapatıp açın", "TV açıkken uydu alıcısını, konsolu veya stick’i kapatın, yeniden açın ve bir video ya da oyun başlatın. Birçok TV bu durumda doğru girişe kendiliğinden geçer."],
+            ["TV’nin düğmesini deneyin", "Kısa bir basış çoğu zaman ekranda küçük bir menü açar. \"Kaynak\" veya \"Giriş\" yazısını arayın: kısa basışlar ilerletir, uzun basış seçer."],
+            ["Telefonunuzu alın", "Zapio’yu TV ile aynı Wi-Fi ağında açın. Ana sayfa tuşuna dokunun, sonra oklar ve OK ile ekranda HDMI girişini bulun."]
+          ],
+          "sections": [
+            ["HDMI ekranda nerede?", [
+              "Samsung: ana ekran, sol ok, ardından bağlı cihazlar listesi. 2016–2021 modellerinde: ana ekran, ardından \"Kaynak\".",
+              "LG: ana ekrandan \"Home Hub\" bölümünü açın. Girişler ve cihazlar oradadır. Biraz daha eski modellerde \"Home Dashboard\" adını arayın.",
+              "Android TV (Sony, TCL, Philips, Xiaomi): girişler simgesi ana ekranın sağ üstündedir. Google TV’de ayarları açıp girişleri bulun.",
+              "Dahili Fire TV’li televizyon: ana ekran, ardından ayarlar ve girişler.",
+              "Kanallara dönmek için aynı listede \"TV\" seçeneğini seçin."
+            ]],
+            ["TV’nin üzerindeki düğme ne yapabilir?", [
+              "LG: bir kez basınca içinde giriş değiştirme de olan bir menü açılır. Tekrar bastıkça ilerlersiniz, bir saniyeden uzun basınca seçersiniz.",
+              "Samsung: bazı modellerde küçük joystick, içinde \"Kaynak\" olan bir menü açar. En yenilerinde düğme çoğu zaman yalnızca kapatma, kanal ve ses içindir: telefonu kullanın.",
+              "Sony: üç düğme varsa girişlere gelene kadar güç düğmesine birkaç kez basın, sonra + ve − ile seçin. Tek düğme varsa kısa basışlar ilerletir, uzun basış seçer.",
+              "Philips: joystick ise bir basış, içinde kaynaklar olan bir menü açar.",
+              "TCL, Hisense, Xiaomi: yardım sayfalarında bu yazmıyor. TV açıkken kısa bir basış deneyin."
+            ]],
+            ["TV ilk seferinde izin ister", [
+              "Android TV, Google TV ve Fire TV: ekranda bir kod çıkar, telefonunuza yazarsınız.",
+              "Samsung ve LG: mesaj yalnızca bir kez çıkar. Hiç kumanda yoksa USB girişine takılı bir bilgisayar klavyesiyle yanıt verin."
+            ]],
+            ["TV kendiliğinden geçmiyor mu?", [
+              "HDMI-CEC adlı bu özellik TV’nin ayarlarında açık olmalıdır. Her marka ona başka bir ad verir: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips).",
+              "Zapio ile açabilirsiniz. Ondan sonra TV, kumanda olmasa bile açtığınız cihaza kendiliğinden geçer."
+            ]],
+            ["TV, Wi-Fi ağınızda değil mi?", [
+              "Zapio Wi-Fi üzerinden çalışır. TV hâlâ eski ağı arıyorsa onu yeniden bağlamak için tek bir Android telefon yeter."
+            ], "wifi"]
+          ],
+          "faq": [
+            ["HDMI 1 mi, HDMI 2 mi: nasıl anlarım?", "Numara girişin yanında, TV’nin arkasında veya yanında yazar. Birçok TV ekranda cihazın adını da gösterir."],
+            ["Peki Wi-Fi olmayan daha eski bir TV?", "Zapio onu kontrol edemez. Yanında veya arkasında \"Source\", \"Input\" ya da \"AV\" yazan bir düğme arayın: bu TV’lerde çoğu zaman bulunur."],
+            "infrarouge", "prix"
+          ]
         }
       ]
     }

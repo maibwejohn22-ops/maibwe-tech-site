@@ -189,6 +189,52 @@
             ["Treba li mi stara zaporka?", "Da. Televizor se sam spaja samo ako su naziv i zaporka isti kao prije."],
             "infrarouge", "prix"
           ]
+        },
+        {
+          "id": "hdmi",
+          "adresse": "prebaciti-tv-na-hdmi-bez-daljinskog",
+          "nom": "Prebacivanje na HDMI bez daljinskog",
+          "titre": "Kako prebaciti TV na HDMI bez daljinskog: 3 načina | Zapio",
+          "description": "Prijamnik, konzola ili stick već je priključen, a daljinskog nema? Ulaz može promijeniti sam uređaj, gumb na televizoru ili Android mobitel.",
+          "h1": "Kako prebaciti TV na HDMI bez daljinskog",
+          "intro": "Prijamnik ili konzola već su priključeni, ali televizor prikazuje nešto drugo, a daljinski je nestao. Evo tri načina. Isprobajte ih ovim redom.",
+          "etapes": [
+            ["Isključite i uključite uređaj", "Dok je televizor uključen, isključite prijamnik, konzolu ili stick, ponovno ga uključite i pokrenite film ili igru. Mnogi se televizori tada sami prebace na pravi ulaz."],
+            ["Isprobajte gumb na televizoru", "Kratak pritisak često otvara mali izbornik na zaslonu. Potražite „Izvor” ili „Ulaz”: kratki pritisci pomiču, dug pritisak odabire."],
+            ["Uzmite mobitel", "Otvorite Zapio na istom Wi-Fiju kao i televizor. Dodirnite Početna, a zatim na zaslonu pronađite ulaz HDMI, strelicama i tipkom OK."]
+          ],
+          "sections": [
+            ["Gdje je HDMI na zaslonu", [
+              "Samsung: početni zaslon, strelica lijevo, a zatim popis povezanih uređaja. Na modelima od 2016. do 2021.: početni zaslon, a zatim „Izvor”.",
+              "LG: otvorite „Home Hub” s početnog zaslona. Ondje su ulazi i uređaji. Na nešto starijim modelima potražite „Home Dashboard”.",
+              "Android TV (Sony, TCL, Philips, Xiaomi): ikona ulaza nalazi se gore desno na početnom zaslonu. Na Google TV-u otvorite postavke i pronađite ulaze.",
+              "Televizor s ugrađenim Fire TV-om: početni zaslon, zatim postavke i ulazi.",
+              "Za povratak na kanale odaberite „TV” na istom popisu."
+            ]],
+            ["Što može gumb na televizoru", [
+              "LG: jedan pritisak otvara izbornik u kojem je i promjena ulaza. Sljedeći pritisci pomiču, a pritisak dulji od jedne sekunde odabire.",
+              "Samsung: na nekim modelima mali joystick otvara izbornik u kojem je „Izvor”. Na najnovijima gumb često upravlja samo isključivanjem, kanalima i glasnoćom: upotrijebite mobitel.",
+              "Sony: ako ima tri gumba, nekoliko puta pritisnite gumb za uključivanje dok ne dođete do ulaza, a zatim birajte gumbima + i −. Ako ima samo jedan gumb, kratki pritisci pomiču, a dug odabire.",
+              "Philips: ako je to joystick, jedan pritisak otvara izbornik u kojem su izvori.",
+              "TCL, Hisense, Xiaomi: njihove stranice pomoći to ne navode. Isprobajte kratak pritisak dok je televizor uključen."
+            ]],
+            ["Prvi put televizor traži vaše dopuštenje", [
+              "Android TV, Google TV i Fire TV: na zaslonu se pojavi kôd koji upišete na mobitelu.",
+              "Samsung i LG: poruka se pojavljuje samo jednom. Bez ikakvog daljinskog odgovorite računalnom tipkovnicom priključenom u USB priključak."
+            ]],
+            ["Televizor se ne prebacuje sam?", [
+              "Ta se funkcija zove HDMI-CEC i mora biti uključena u postavkama televizora. Svaka je marka zove drukčije: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips).",
+              "Možete je uključiti uz Zapio. Nakon toga televizor se sam prebacuje na uređaj koji uključite, čak i bez daljinskog."
+            ]],
+            ["Televizor nije na vašem Wi-Fiju?", [
+              "Zapio radi preko Wi-Fija. Ako televizor još traži staru mrežu, dovoljan je jedan Android mobitel da ga ponovno povežete."
+            ], "wifi"]
+          ],
+          "faq": [
+            ["HDMI 1 ili HDMI 2: kako znati koji je?", "Broj je napisan pokraj priključka, straga ili sa strane televizora. Mnogi televizori na zaslonu prikazuju i naziv uređaja."],
+            ["A stariji televizor bez Wi-Fija?", "Zapio njime ne može upravljati. Sa strane ili straga potražite gumb „Source”, „Input” ili „AV”: takvi televizori često ga imaju."],
+            "infrarouge", "prix"
+          ]
         }
       ]
     }

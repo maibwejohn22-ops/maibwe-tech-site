@@ -189,6 +189,52 @@
             ["Kell a régi jelszó?", "Igen. A tévé csak akkor csatlakozik magától, ha a név és a jelszó ugyanaz, mint korábban."],
             "infrarouge", "prix"
           ]
+        },
+        {
+          "id": "hdmi",
+          "adresse": "tv-hdmi-re-valtasa-taviranyito-nelkul",
+          "nom": "Váltás HDMI-re távirányító nélkül",
+          "titre": "Tévé átváltása HDMI-re távirányító nélkül: 3 módszer | Zapio",
+          "description": "A beltéri, a konzol vagy a stick már be van dugva, de nincs távirányító? A készülék, a tévé gombja vagy az androidos telefonod is átválthat.",
+          "h1": "Hogyan válts HDMI-re a tévén távirányító nélkül",
+          "intro": "A beltéri egység vagy a konzol már csatlakozik, de a tévé mást mutat, és a távirányító eltűnt. Íme három módszer. Ebben a sorrendben próbáld ki őket.",
+          "etapes": [
+            ["Kapcsold ki, majd be a készüléket", "Bekapcsolt tévé mellett kapcsold ki a beltérit, a konzolt vagy a sticket, kapcsold be újra, és indíts el egy videót vagy egy játékot. Sok tévé ilyenkor magától a megfelelő bemenetre vált."],
+            ["Próbáld ki a tévén lévő gombot", "Egy rövid nyomás gyakran kis menüt nyit a képernyőn. Keresd a „Forrás” vagy a „Bemenet” szót: rövid nyomásokkal lépkedsz, hosszú nyomással választasz."],
+            ["Vedd elő a telefonod", "Nyisd meg a Zapiót ugyanazon a Wi-Fin, amelyen a tévé van. Koppints a Kezdőlap gombra, majd keresd meg a HDMI bemenetet a képernyőn a nyilakkal és az OK gombbal."]
+          ],
+          "sections": [
+            ["Hol találod a HDMI-t a képernyőn", [
+              "Samsung: kezdőképernyő, balra nyíl, majd a csatlakoztatott eszközök listája. A 2016 és 2021 közötti modelleken: kezdőképernyő, majd „Forrás”.",
+              "LG: nyisd meg a „Home Hub” felületet a kezdőképernyőről. Ott vannak a bemenetek és az eszközök. A kicsit régebbi modelleken a „Home Dashboard” nevet keresd.",
+              "Android TV (Sony, TCL, Philips, Xiaomi): a bemenetek ikonja a kezdőképernyő jobb felső részén van. Google TV esetén nyisd meg a beállításokat, és keresd meg a bemeneteket.",
+              "Beépített Fire TV-s tévé: kezdőképernyő, majd a beállításokban a bemenetek.",
+              "Ha vissza akarsz térni a csatornákhoz, ugyanebben a listában válaszd a „TV” lehetőséget."
+            ]],
+            ["Mit tud a tévén lévő gomb", [
+              "LG: egy nyomásra megnyílik egy menü, amelyben a bemenet váltása is szerepel. További nyomásokkal lépkedsz, egy másodpercnél hosszabb nyomással választasz.",
+              "Samsung: egyes modelleken a kis joystick olyan menüt nyit, amelyben ott a „Forrás”. A legújabbakon a gomb gyakran csak a kikapcsolást, a csatornákat és a hangerőt kezeli: használd a telefont.",
+              "Sony: három gomb esetén nyomd meg többször a bekapcsológombot, amíg a bemenetekhez érsz, majd válassz a + és a − gombbal. Egyetlen gombnál rövid nyomásokkal lépkedsz, hosszú nyomással választasz.",
+              "Philips: ha joystick van rajta, egy nyomásra megnyílik egy menü, amelyben a források is ott vannak.",
+              "TCL, Hisense, Xiaomi: a súgóoldalaik nem írnak erről. Próbálj egy rövid nyomást bekapcsolt tévé mellett."
+            ]],
+            ["Első alkalommal a tévé engedélyt kér", [
+              "Android TV, Google TV és Fire TV: a képernyőn megjelenik egy kód, amelyet beírsz a telefonon.",
+              "Samsung és LG: az üzenet csak egyszer jelenik meg. Távirányító nélkül az USB-portba dugott számítógépes billentyűzettel válaszolj."
+            ]],
+            ["A tévé nem vált át magától?", [
+              "Ezt a funkciót HDMI-CEC-nek hívják, és be kell kapcsolni a tévé beállításaiban. Minden márka máshogy nevezi: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips).",
+              "A Zapióval bekapcsolhatod. Utána a tévé magától arra a készülékre vált, amelyet bekapcsolsz, távirányító nélkül is."
+            ]],
+            ["A tévé nincs a Wi-Fi hálózatodon?", [
+              "A Zapio Wi-Fin keresztül működik. Ha a tévé még a régi hálózatot keresi, egyetlen androidos telefonnal újra csatlakoztathatod."
+            ], "wifi"]
+          ],
+          "faq": [
+            ["HDMI 1 vagy HDMI 2: honnan tudom, melyik az?", "A szám az aljzat mellett olvasható, a tévé hátulján vagy oldalán. A képernyőn sok tévé az eszköz nevét is mutatja."],
+            ["És egy régebbi, Wi-Fi nélküli tévé?", "Azt a Zapio nem tudja irányítani. Keress az oldalán vagy a hátulján „Source”, „Input” vagy „AV” feliratú gombot: az ilyen tévéken gyakran van."],
+            "infrarouge", "prix"
+          ]
         }
       ]
     }

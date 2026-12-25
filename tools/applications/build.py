@@ -21,7 +21,7 @@ Outputs (never edit them by hand, they are overwritten):
     public/<app>/index.html       https://johnmaibwe.com/<app>/      (fr-CA)
     public/en/<app>/index.html    https://johnmaibwe.com/en/<app>/   (en), the same in es/ and pt/
     public/es/index.html, pt/…    the front page of the languages that the home page does not speak
-    public/<language>/zapio/      the page of Zapio and five of its guides, in each language of langues/
+    public/<language>/zapio/      the page of Zapio and six of its guides, in each language of langues/
     public/<app>/<tool>/…         the online piano (pianova), sleep sounds (lunavo) and duplicate photos (kleara)
     public/<app>/<guide>/…        how to do without a lost remote, one page per kind of TV, and where the button
                                   of a TV is, one page per brand (zapio); how to make room on a full phone (kleara)
@@ -46,6 +46,7 @@ Outputs (never edit them by hand, they are overwritten):
                                   the sign for guests (--affiche only) and of the freed space
                                   (--libere only)
     public/sitemap.xml            the block between the « applications » markers
+    public/llms.txt               the same: the apps in a few words, for the AI assistants that read this file
 
 Texts come from apps.json (apps), outils.json (online tools) and guides.json (guides) for French and
 English, and from one file per added language (es.json, pt.json) with the same shape. The printable
@@ -69,6 +70,7 @@ on the page that Kleara sends, and langue.js on all three.
 """
 from __future__ import annotations
 
+import datetime
 import html
 import json
 import re
@@ -904,6 +906,31 @@ def shared(t: dict, p: dict, name: str) -> list:
     return [t[f"{name}_commune"][x] if isinstance(x, str) else x for x in p[name]]
 
 
+def reading(slug: str, lg: str, sections: list) -> str:
+    """The text of a guide. A section can end with the name of the guide that goes on from there."""
+    text = ""
+    for title, body, *guide in sections:
+        text += f"\n        <h2>{one_piece(title)}</h2>" + "".join(f"\n        <p>{esc(x)}</p>" for x in body)
+        if guide:
+            name = next(q["h1"] for q in GUIDES[slug][lg]["pages"] if q["id"] == guide[0])
+            text += f'\n        <p class="trial"><a href="{guide_path(slug, lg, guide[0])}">{one_piece(name)}</a></p>'
+    return text
+
+
+def help_pages(lg: str, p: dict, english: list) -> str:
+    """The official help pages behind a guide, in small letters. The languages of langues/ point to the ones
+    of the English guide (english), except those of a TV that they have no guide for."""
+    links = p.get("sources", [])
+    if lg not in UI:
+        there = {q["id"] for q in GUIDES["zapio"][lg]["pages"]}
+        links = [x for q in english if q["id"] == p["id"] for x in q.get("sources", [])
+                 if SYSTEM_GUIDES.get(x[0].lower()) in there | {None}]
+    if not links:
+        return ""
+    names = ", ".join(f'<a href="{esc(to)}">{esc(name)}</a>' for name, to in links)
+    return f'\n        <p class="note">{esc(BUTTON[lg]["sources"])} {names}.</p>'
+
+
 def guide_page(slug: str, lg: str, p: dict) -> str:
     app, t = APPS[slug], GUIDES[slug][lg]
     paths = guide_paths(slug, p["id"])
@@ -911,9 +938,8 @@ def guide_page(slug: str, lg: str, p: dict) -> str:
     faq = shared(t, p, "faq")
     ld = [breadcrumbs([(app["name"], path(slug, lg)), (p["h1"], paths[lg])]), faq_ld(url, lg, faq)]
     h1 = one_piece(p["h1"])
-    steps = "".join(f'\n          <li class="card"><h2>{esc(a)}</h2><p>{esc(b)}</p></li>' for a, b in shared(t, p, "etapes"))
-    text = "".join(f"\n        <h2>{esc(title)}</h2>" + "".join(f"\n        <p>{esc(x)}</p>" for x in body)
-                   for title, body in p["sections"])
+    steps = "".join(f'\n          <li class="card"><h2>{one_piece(a)}</h2><p>{esc(b)}</p></li>' for a, b in shared(t, p, "etapes"))
+    text = reading(slug, lg, p["sections"])
     beyond = {"outil": lambda: (tool_path(slug, lg), TOOLS[slug][lg]["lien"]),
               "defi": lambda: (challenge_path(slug, lg), CHALLENGES[slug][lg]["nom"])}
     more = ""
@@ -925,6 +951,7 @@ def guide_page(slug: str, lg: str, p: dict) -> str:
         ident = f"allumer-{p['id']}" if f"allumer-{p['id']}" in there else "allumer"
         where = there[ident]
         more = f'\n        <p class="trial"><a href="{guide_path(slug, lg, ident)}">{esc(where["lien"])}</a></p>'
+    sources = help_pages(lg, p, GUIDES["zapio"]["en"]["pages"]) if slug == "zapio" else ""
     main = f"""    <section class="outil" aria-labelledby="h1">
       <div class="wrap">
         <nav class="fil" aria-label="{TOOL_UI[lg]['trail']}"><a href="{path(slug, lg)}">{esc(app['name'])}</a></nav>
@@ -950,7 +977,7 @@ def guide_page(slug: str, lg: str, p: dict) -> str:
         <div class="faq">
           <h2 id="faq">{WORDS[lg]['faq']}</h2>{questions(faq)}
         </div>
-        <p class="again">{btn}</p>
+        <p class="again">{btn}</p>{sources}
       </div>
     </section>
 
@@ -1028,14 +1055,7 @@ def button_page(lg: str, p: dict) -> str:
       </div>
     </section>
 """
-    text = ""
-    for title, body, *guide in p["sections"]:
-        text += f"\n        <h2>{esc(title)}</h2>" + "".join(f"\n        <p>{esc(x)}</p>" for x in body)
-        if guide:
-            name = next(q["h1"] for q in t["pages"] if q["id"] == guide[0])
-            text += f'\n        <p class="trial"><a href="{guide_path("zapio", lg, guide[0])}">{esc(name)}</a></p>'
-    links = p["sources"] if lg in UI else BUTTON["en"]["pages"][0]["sources"]
-    sources = ", ".join(f'<a href="{esc(to)}">{esc(name)}</a>' for name, to in links)
+    text, sources = reading("zapio", lg, p["sections"]), help_pages(lg, p, BUTTON["en"]["pages"])
     others = "" if p is hub else link_section("autres", b["autres"], guide_links("zapio", lg, p["id"], places=True)) + "\n"
     main = f"""    <section class="outil" aria-labelledby="h1">
       <div class="wrap">
@@ -1072,8 +1092,7 @@ def button_page(lg: str, p: dict) -> str:
         <div class="faq">
           <h2 id="faq">{WORDS[lg]['faq']}</h2>{questions(faq)}
         </div>
-        <p class="again">{btn}</p>
-        <p class="note">{esc(b['sources'])} {sources}.</p>
+        <p class="again">{btn}</p>{sources}
       </div>
     </section>
 {others}{link_section("apres", b["apres"], guide_links("zapio", lg))}"""
@@ -2320,8 +2339,8 @@ def manifest(slug: str) -> str:
     }, ensure_ascii=False, indent=2) + "\n"
 
 
-def sitemap() -> None:
-    f = PUBLIC / "sitemap.xml"
+def addresses() -> list[dict]:
+    """The addresses that search engines should know, one {language: address} per page."""
     pages = [{lg: UI[lg]["home"] for lg in FRONT}]
     pages += [app_paths(s) for s in APPS]
     pages += [{lg: tool_path(s, lg, p.get("id")) for lg in UI} for s in TOOLS for p in TOOLS[s]["fr"]["pages"]]
@@ -2331,6 +2350,18 @@ def sitemap() -> None:
     pages += [{lg: tune_path(lg) for lg in UI}, {lg: days_path(lg) for lg in UI}, {lg: workshop_path(lg) for lg in UI}]
     pages += [{lg: sleep_path(kind, lg) for lg in UI} for kind in ("coucher", "soirs")]
     pages += [{lg: sign_path(lg) for lg in UI}, {lg: home_path(lg) for lg in UI}]
+    return pages
+
+
+def between_markers(name: str, block: str, before: str) -> None:
+    """Replace the block of this builder in a file that also holds other things. The first time, put it before « before »."""
+    f = PUBLIC / name
+    x = re.sub(r" *<!-- applications: start -->.*?<!-- applications: end -->\n\n?", "", f.read_text(encoding="utf-8"), flags=re.S)
+    assert x.count(before) == 1, (name, before)
+    f.write_text(x.replace(before, block + before), encoding="utf-8")
+
+
+def sitemap() -> None:
     pictures = {tool_path("pianova", lg, p["id"]): SITE + song_picture(lg, p["id"]) for lg in UI for p in TOOLS["pianova"][lg]["pages"] if "id" in p}
     pictures |= {challenge_path(s, lg): SITE + challenge_picture(s, lg) for s in CHALLENGES for lg in UI}
     pictures |= {tune_path(lg): SITE + tune_picture(lg) for lg in UI} | {days_path(lg): SITE + days_picture(lg) for lg in UI} | {workshop_path(lg): SITE + workshop_picture(lg) for lg in UI}
@@ -2342,10 +2373,36 @@ def sitemap() -> None:
         f"  <url><loc>{SITE + to}</loc><lastmod>{UPDATED}</lastmod><priority>0.8</priority>"
         + "".join(f'<xhtml:link rel="alternate" hreflang="{code}" href="{link}"/>' for code, link in alternates(paths).items())
         + (f'<image:image xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"><image:loc>{pictures[to]}</image:loc></image:image>' if to in pictures else "")
-        + "</url>\n" for paths in pages for to in paths.values())
-    block = f"  <!-- applications: start -->\n{rows}  <!-- applications: end -->\n"
-    x = re.sub(r"  <!-- applications: start -->.*?<!-- applications: end -->\n", "", f.read_text(encoding="utf-8"), flags=re.S)
-    f.write_text(x.replace("</urlset>", block + "</urlset>"), encoding="utf-8")
+        + "</url>\n" for paths in addresses() for to in paths.values())
+    between_markers("sitemap.xml", f"  <!-- applications: start -->\n{rows}  <!-- applications: end -->\n", "</urlset>")
+
+
+def summary(address: str) -> str:
+    """A page that is already written, as a line of llms.txt: its title, its address and its description."""
+    x = (PUBLIC / address.strip("/") / "index.html").read_text(encoding="utf-8")
+    title = re.sub(r"<[^>]+>", "", re.search(r"<h1[^>]*>(.*?)</h1>", x, flags=re.S)[1])
+    description = re.search(r'<meta name="description" content="([^"]*)"', x)[1]
+    return f"- [{html.unescape(title)}]({SITE}{address}): {html.unescape(description)}\n"
+
+
+def assistants() -> None:
+    """The apps in llms.txt, with the words of their English pages, so that both always say the same thing.
+    An app is in it once it has its paragraph « bref »."""
+    month = datetime.date.fromisoformat(UPDATED).strftime("%B %Y")
+    english = [paths["en"] for paths in addresses() if "en" in paths and paths["en"] != home_path("en")]
+    block = ""
+    for slug, app in APPS.items():
+        t = app["en"]
+        if "bref" not in t:
+            continue
+        others = [f"[{WORDS[lg]['name']}]({SITE}{to})" for lg, to in app_paths(slug).items() if lg != "en"]
+        block += (f"## {app['name']}: {t['kind']} (Android)\n\n{t['bref']}\n\n"
+                  f"- [{app['name']} on Google Play](https://play.google.com/store/apps/details?id={app['package']})\n"
+                  + "".join(summary(to) for to in english if to.startswith(path(slug, "en")))
+                  + f"- {app['name']} in other languages: {', '.join(others)}\n\nKey facts ({month}):\n- {'; '.join(t['facts'])}.\n"
+                  + "".join(f"- {title}: {'; '.join(x)}.\n" for title, *x in t["features"])
+                  + "".join(f"- {q} {a}\n" for q, a in t["faq"]) + "\n")
+    between_markers("llms.txt", f"<!-- applications: start -->\n{block}<!-- applications: end -->\n\n", "## Company")
 
 
 def images() -> None:
@@ -2451,6 +2508,7 @@ def main() -> None:
         for slug in CHALLENGES:
             write(challenge_path(slug, lg), challenge_page(slug, lg))
     sitemap()
+    assistants()
     print(f"{len(FRONT)} front pages, {sum(len(app_paths(s)) for s in APPS)} app pages, {len(tools)} tool pages, {len(guides)} guides")
 
 
