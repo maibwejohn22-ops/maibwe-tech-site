@@ -1,5 +1,5 @@
-/* Online tools of the Android apps: the piano, the sleep sounds, the duplicate photos and the
-   31-day challenges (tools/applications/build.py). Comes on top of applications.css. */
+/* Online tools of the Android apps: the piano, the sleep sounds, the duplicate photos, the 31-day
+   challenges and the 88 days of piano (tools/applications/build.py). Comes on top of applications.css. */
 [hidden] { display: none !important; }
 
 /* The tool */
@@ -7,13 +7,13 @@
 .reglages { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 0 0 14px; }
 .reglages label { font-size: 14px; color: var(--muted); display: inline-flex; align-items: center; gap: 8px; min-width: 0; }
 .reglages select { max-width: 220px; min-width: 0; }
-.jeu button, .jeu select, .partage button {
+.jeu button, .jeu select, .partage button, .histoires button {
   font: inherit; font-size: 16px; font-weight: 600; color: var(--text); min-height: 44px; padding: 0 14px;
   background: #171d30; border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 12px; cursor: pointer;
 }
-.jeu button:hover:enabled, .partage button:hover { background: #222a43; }
+.jeu button:hover:enabled, .partage button:hover, .histoires button:hover { background: #222a43; }
 .jeu button:disabled { opacity: 0.4; cursor: default; }
-.jeu button:focus-visible, .jeu select:focus-visible, .jeu input:focus-visible, .partage button:focus-visible { outline: 3px solid var(--accent-ink); outline-offset: 2px; }
+.jeu button:focus-visible, .jeu select:focus-visible, .jeu input:focus-visible, .partage button:focus-visible, .histoires button:focus-visible { outline: 3px solid var(--accent-ink); outline-offset: 2px; }
 .partage { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin: 14px 0 0; }
 .partage a { padding: 8px 0; font-weight: 600; }
 
@@ -100,6 +100,48 @@ a.son small { font-size: 13px; font-weight: 400; color: var(--accent-ink); text-
 .jours li:has(input:checked) { background: none; }
 .jours li:has(input:checked) :is(strong, p) { opacity: 0.6; }
 .jours li:target { border-color: var(--accent-ink); }
+
+/* 88 days, 88 keys: a piano that grows */
+.pousse h2 { margin: 0 0 6px; font-size: clamp(22px, 3vw, 28px); line-height: 1.2; }
+.pousse [aria-live] p { margin: 0 0 16px; max-width: 68ch; }
+.pousse .date { justify-content: space-between; flex-wrap: nowrap; }
+.pousse .date p { margin: 0; text-align: center; line-height: 1.25; }
+.pousse .date strong { font-size: 18px; }
+.pousse .date span { display: block; color: var(--accent-ink); font-weight: 600; }
+.pousse .date button { width: 48px; padding: 0; font-size: 26px; line-height: 1; }
+.pousse #clavier { --t: min(100% / var(--n), 72px); justify-content: center; }
+.pousse #clavier :is(.blanche, .fermee) { flex: 0 1 var(--t); min-width: 0; }
+.pousse #clavier .fermee { border: 1px dashed rgba(255, 255, 255, 0.28); border-radius: 0 0 8px 8px; }
+.pousse #clavier .noire { left: calc(50% + var(--t) * (var(--i) - var(--n) / 2)); width: calc(var(--t) * 0.6); }
+.pousse #suivant { background: var(--accent); border-color: var(--accent-ink); color: #fff; }
+.pousse .aide { margin: 14px 0 0; color: var(--muted); font-size: 16px; }
+.plan { display: flex; align-items: center; gap: 10px; margin: 18px 0 12px; }
+.plan button { flex: none; width: 44px; padding: 0; }
+#plan { flex: 1; min-width: 0; height: 44px; cursor: pointer; }
+#plan rect { fill: #2a3250; vector-effect: non-scaling-stroke; }
+#plan .noire { fill: #11162a; }
+#plan .ouverte { fill: #eef0f6; }
+#plan .noire.ouverte { fill: #5b657f; }
+#plan .jouee { fill: var(--accent); }
+#plan .noire.jouee { fill: #a02352; }
+#plan :is(.courante, .noire.courante) { fill: #ffd27a; }
+#plan #fenetre { fill: none; stroke: var(--text); stroke-width: 2px; }
+.pousse .plan ~ .reglages { justify-content: space-between; margin: 0; }
+.pousse .plan ~ .reglages p { margin: 0; line-height: 1.4; color: var(--muted); font-size: 16px; }
+.pousse .plan ~ .reglages b { color: var(--text); }
+details:has(.histoires) { border-top: 1px solid var(--line); padding: 6px 0; }
+details:has(.histoires) summary { padding: 12px 0; font-size: 20px; font-weight: 700; cursor: pointer; }
+.histoires { list-style: none; margin: 8px 0 20px; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); grid-auto-flow: dense; }
+.histoires li { grid-column: span 2; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px 16px; }
+.histoires small { display: block; font-size: 14px; line-height: 1.3; color: var(--accent-ink); font-weight: 600; }
+.histoires h3 { margin: 2px 0 6px; font-size: 18px; line-height: 1.25; }
+.histoires p { margin: 0; font-size: 16px; line-height: 1.45; color: #d3daea; }
+.histoires button { margin-top: 12px; }
+.histoires .joue small::before { content: "✓ "; }
+.histoires .futur { grid-column: span 1; align-self: start; background: none; border-style: dashed; }
+.histoires .futur h3 { margin-bottom: 0; font-size: 16px; color: var(--muted); }
+.histoires .futur :is(p, span) { display: none; }
+.morceau .partage + .faq { margin-top: 48px; }
 
 /* The notes of a song */
 .partition { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 14px; }
