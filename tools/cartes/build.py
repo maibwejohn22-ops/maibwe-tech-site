@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Build the cards played on the piano: New Year and birthday, in four languages. The New Year wish
-also exists in Lingala, Swahili and Haitian Creole, on pages that otherwise speak French or English.
+"""Build the cards played on the piano: New Year, birthday and love, in four languages. The New Year
+wish and « I love you » also exist in Lingala, Swahili and Haitian Creole, on pages that otherwise
+speak French or English.
 
     python3 tools/cartes/build.py            # pages + sitemap entries
     python3 tools/cartes/build.py --images   # also (re)create the preview images
@@ -38,7 +39,7 @@ REPO = HERE.parent.parent
 PUBLIC = REPO / "public"
 SITE = "https://johnmaibwe.com"
 ASSETS = "/assets/cartes"
-UPDATED = "2026-12-24"
+UPDATED = "2026-12-25"
 DATA = json.loads((HERE / "cartes.json").read_text(encoding="utf-8"))
 APP = json.loads((REPO / "tools/applications/apps.json").read_text(encoding="utf-8"))["pianova"]
 WISHES = [{**DATA["cartes"][w["carte"]][w["interface"]], **w} for w in DATA["voeux"]]  # The card, with its own words.
@@ -66,6 +67,7 @@ UI = {
                credit="Som do piano: {name} de Alexander Holm, {licence}, notas encurtadas.", deed="deed.pt-br"),
 }
 PUBLISHER = {"@type": "Organization", "@id": SITE + "/#organization", "name": "Applications John Maibwe", "url": SITE + "/"}
+HEART = "M0 .95C-1.35 .1-1.05-.85-.5-.85-.22-.85 0-.68 0-.42 0-.68 .22-.85 .5-.85 1.05-.85 1.35 .1 0 .95z"  # As in carte.js.
 PLAY_SVG = ('<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">'
             '<path d="M5 3.2c0-.8.9-1.3 1.6-.9l13 8.8c.6.4.6 1.4 0 1.8l-13 8.8c-.7.4-1.6-.1-1.6-.9z"/></svg>')
 
@@ -128,7 +130,7 @@ def wish_links(card: str, lg: str, wish: dict | None) -> str:
     pages = [(None, UI[lg]["name"].lower() if lg == "fr" else UI[lg]["name"]), *((w, w["nom_langue"]) for w in words)]
     links = "".join(f'<li><a href="{path(card, lg, w)}">{esc(name)}</a></li>' for w, name in pages if w != wish)
     return f"""
-        <p class="voeux">{esc(DATA['textes'][lg]['voeux'])}</p>
+        <p class="voeux">{esc(DATA['cartes'][card][lg]['voeux'])}</p>
         <ul class="liens" role="list">{links}</ul>"""
 
 
@@ -158,7 +160,7 @@ def page(card: str, lg: str, wish: dict | None = None) -> str:
     texts = script({
         **{k: t[k] for k in ("carte_pour", "carte", "signe", "attente", "jouez", "bravo")},
         **{k: c.get(k) or t[k] for k in ("partage", "partage_nom")},
-        "formule": c["formule"], "formule_nom": c["formule_nom"], "messages": messages, "nom_air": c["air"], "air": DATA["airs"][card], "notes": u["notes"], "ballons": card == "anniversaire",
+        "formule": c["formule"], "formule_nom": c["formule_nom"], "messages": messages, "nom_air": c["air"], "air": DATA["airs"][card], "notes": u["notes"], "envol": DATA["cartes"][card]["envol"],
     })
     alternates = "".join(f'\n  <link rel="alternate" hreflang="{x}" href="{SITE + to}">'
                          for x, to in [*paths.items(), ("x-default", paths["en"])]) if len(paths) > 1 else ""
@@ -348,6 +350,15 @@ def balloons(dice: random.Random) -> str:
     return out
 
 
+def hearts(dice: random.Random) -> str:
+    out = ""
+    colors = ("#ff5f8f", "#ffc2d4", "#ff7a6b", "#ffd98a", "#ff8fb1")
+    for i, (x, y) in enumerate(((78, 175), (195, 82), (150, 300), (88, 400), (400, 66), (610, 52), (815, 66), (1015, 86), (1130, 185), (1050, 300), (1115, 402))):
+        out += (f'<path d="{HEART}" transform="translate({x} {y}) rotate({dice.uniform(-20, 20):.0f}) scale({dice.uniform(30, 48):.0f})" '
+                f'fill="{colors[i % 5]}" opacity="{dice.uniform(0.75, 1):.2f}"/>')
+    return out
+
+
 def keys() -> str:
     """Two octaves, with one lit key under the title."""
     width = 1200 / 14
@@ -360,8 +371,9 @@ def images() -> None:
     from PIL import Image
     font = (PUBLIC / ASSETS.strip("/") / "playfair-latin.woff2").as_uri()
     skies = {"nouvel-an": "radial-gradient(130% 90% at 50% 112%, #7b2457 0%, #2a1550 46%, #0a0a20 100%)",
-             "anniversaire": "radial-gradient(120% 95% at 50% 110%, #f0716b 0%, #a22d6b 42%, #35185f 100%)"}
-    for card, drawing in (("nouvel-an", fireworks), ("anniversaire", balloons)):
+             "anniversaire": "radial-gradient(120% 95% at 50% 110%, #f0716b 0%, #a22d6b 42%, #35185f 100%)",
+             "amour": "radial-gradient(120% 95% at 50% 110%, #d94a6a 0%, #7d1b45 44%, #260a26 100%)"}
+    for card, drawing in (("nouvel-an", fireworks), ("anniversaire", balloons), ("amour", hearts)):
         for lg, wish in [*((lg, None) for lg in UI), *((w["interface"], w) for w in WISHES if w["carte"] == card)]:
             title = (wish or DATA["cartes"][card][lg])["image"]
             with tempfile.TemporaryDirectory() as folder:
