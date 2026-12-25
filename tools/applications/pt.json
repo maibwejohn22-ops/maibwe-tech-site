@@ -725,6 +725,66 @@
             "infrarouge",
             "prix"
           ]
+        },
+        {
+          "id": "hdmi",
+          "adresse": "mudar-tv-para-hdmi-sem-controle",
+          "nom": "Mudar para HDMI sem controle remoto",
+          "titre": "Mudar a TV para HDMI sem controle remoto: 3 jeitos | Zapio",
+          "description": "Receptor, console ou stick conectado, mas sem controle? O próprio aparelho, o botão da TV ou o seu celular Android podem trocar a entrada.",
+          "h1": "Como mudar a TV para HDMI sem controle remoto",
+          "intro": "O receptor ou o console já está conectado, mas a TV mostra outra coisa e o controle remoto sumiu. Veja três jeitos de resolver. Tente nesta ordem.",
+          "etapes": [
+            ["Desligue e ligue o aparelho", "Com a TV ligada, desligue o receptor, o console ou o stick, ligue de novo e coloque um vídeo ou um jogo. Muitas TVs passam então sozinhas para a entrada certa."],
+            ["Tente o botão da TV", "Um toque curto costuma abrir um pequeno menu na tela. Procure “Fonte” ou “Entrada”: toques curtos avançam e um toque longo seleciona."],
+            ["Pegue o celular", "Abra o Zapio no mesmo Wi-Fi da TV. Toque em Início e procure a entrada HDMI na tela, com as setas e OK."]
+          ],
+          "sections": [
+            ["Onde está o HDMI na tela, TV por TV", [
+              "Samsung: Início, seta para a esquerda e “Dispositivos conectados”. Nos modelos de 2016 a 2021: Início e depois “Fonte”.",
+              "LG: abra o “Home Hub” na tela inicial. Ele reúne as entradas e os aparelhos. Nos modelos um pouco mais antigos, procure o painel inicial (“Home Dashboard”).",
+              "Android TV (Sony, TCL, Philips, Xiaomi): o ícone “Entradas” fica no alto, à direita, na tela inicial. Com Google TV, olhe em Configurações › Entradas.",
+              "Roku TV: cada entrada HDMI tem o seu bloco na tela inicial. Vá até ele e toque em OK.",
+              "TV com Fire TV integrado: Início e depois Configurações › Entradas.",
+              "Para voltar aos canais, escolha “TV” na mesma lista."
+            ]],
+            ["O que o botão faz, marca por marca", [
+              "LG: um toque abre um menu que inclui “Entrada”. Mais toques avançam e, segurando por mais de um segundo, você seleciona.",
+              "Roku TV: um toque curto abre a lista de entradas, e os seguintes avançam. Não segure: depois de dois segundos, a TV desliga.",
+              "Samsung: em alguns modelos, o pequeno joystick abre um menu que inclui “Fonte”. Nos mais recentes, o botão costuma servir só para desligar, para os canais e para o volume: use o celular.",
+              "Sony: com três botões, aperte várias vezes o de ligar até chegar às entradas e escolha com + e −. Com um só botão, cada toque avança e um toque longo seleciona.",
+              "Philips: se for um joystick, um toque abre um menu que inclui “Fontes”.",
+              "TCL, Hisense, Xiaomi: as páginas de ajuda não dizem. Tente um toque curto com a TV ligada."
+            ]],
+            ["Na primeira vez, a TV pede a sua permissão", [
+              "Android TV, Google TV e Fire TV: um código aparece na tela e você digita no celular.",
+              "Samsung e LG: a mensagem aparece uma única vez. Sem nenhum controle remoto, responda com um teclado de computador conectado à porta USB.",
+              "Roku: não há nada para aceitar, mas a opção “Controle por apps para dispositivos móveis” precisa estar em “Ativado”. O nosso guia do Roku mostra como."
+            ]],
+            ["A TV não acompanha o aparelho?", [
+              "Essa função se chama HDMI-CEC e precisa estar ativada nas configurações da TV. Cada marca dá um nome a ela: Anynet+ na Samsung, SimpLink na LG, BRAVIA Sync na Sony, EasyLink na Philips.",
+              "Você pode ativá-la com o Zapio. Depois disso, a TV passa sozinha para o aparelho que você liga, mesmo sem controle remoto."
+            ]],
+            ["A TV não está no seu Wi-Fi?", [
+              "O Zapio funciona por Wi-Fi. Se a TV ainda procura a rede antiga, basta um celular Android para reconectá-la."
+            ], "wifi"]
+          ],
+          "faq": [
+            ["HDMI 1 ou HDMI 2: como saber qual é?", "O número está escrito ao lado da porta, atrás da TV ou na lateral. Na tela, muitas TVs mostram também o nome do aparelho."],
+            ["E uma TV mais antiga, sem Wi-Fi?", "O Zapio não controla essa TV. Procure na lateral ou atrás um botão “Source”, “Input” ou “AV”: essas TVs costumam ter um."],
+            "infrarouge", "prix"
+          ],
+          "sources": [
+            ["Samsung Colômbia", "https://www.samsung.com/co/support/tv-audio-video/smart-tv-nu7100-how-to-change-the-source-or-origin-of-the-tv/"],
+            ["Samsung, Anynet+", "https://www.samsung.com/latin/support/tv-audio-video/use-anynetplus-hdmi-cec-on-your-samsung-smart-tv/"],
+            ["LG Brasil", "https://www.lg.com/br/suporte/suporte-ao-producto/solucionar-problemas/help-library/cs-CT20096005-20150131744227/"],
+            ["LG, o botão da TV", "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008333-20155122684838/"],
+            ["Sony", "https://www.sony.pt/electronics/support/articles/00252977"],
+            ["Philips", "https://tv-sound-monitors.philips.com/s/article/How-to-use-the-Philips-TV-without-the-remote-control-1702548082333?language=en_US"],
+            ["TCL", "https://support.tcl.com/en_US/how-to-change-inputs-gtv"],
+            ["Panasonic, sobre o Fire TV", "https://help.na.panasonic.com/answers/how-to-switch-inputs-on-my-amazon-tv/"],
+            ["Roku", "https://image.roku.com/c3VwcG9ydC1B/RokuTVUserGuide-15-0-CA.pdf"]
+          ]
         }
       ]
     },

@@ -189,6 +189,52 @@
             ["Apakah saya perlu sandi lama?", "Ya. TV hanya tersambung sendiri jika nama dan sandinya sama seperti sebelumnya."],
             "infrarouge", "prix"
           ]
+        },
+        {
+          "id": "hdmi",
+          "adresse": "pindah-tv-ke-hdmi-tanpa-remote",
+          "nom": "Pindah ke HDMI tanpa remote",
+          "titre": "Cara pindah ke HDMI di TV tanpa remote: 3 pilihan | Zapio",
+          "description": "Dekoder, konsol, atau stick sudah terpasang, tetapi remote hilang? Perangkatnya, tombol di TV, atau ponsel Android Anda bisa mengganti input.",
+          "h1": "Cara memindahkan TV ke HDMI tanpa remote",
+          "intro": "Dekoder atau konsol sudah terpasang, tetapi TV menampilkan yang lain dan remotenya hilang. Ini tiga cara mengatasinya. Coba sesuai urutan ini.",
+          "etapes": [
+            ["Matikan lalu nyalakan perangkatnya", "Dengan TV menyala, matikan dekoder, konsol, atau stick, nyalakan lagi, lalu putar video atau game. Banyak TV kemudian berpindah sendiri ke input yang tepat."],
+            ["Coba tombol di TV", "Tekanan singkat sering membuka menu kecil di layar. Cari \"Sumber\" atau \"Input\": tekanan singkat untuk berpindah, tekanan lama untuk memilih."],
+            ["Ambil ponsel Anda", "Buka Zapio di Wi-Fi yang sama dengan TV. Ketuk Beranda, lalu cari input HDMI di layar dengan tombol panah dan OK."]
+          ],
+          "sections": [
+            ["Di mana HDMI di layar", [
+              "Samsung: layar beranda, panah kiri, lalu daftar perangkat yang terhubung. Pada model 2016 sampai 2021: layar beranda, lalu \"Sumber\".",
+              "LG: buka \"Home Hub\" dari layar beranda. Di sana ada input dan perangkat. Pada model yang sedikit lebih lama, cari \"Home Dashboard\".",
+              "Android TV (Sony, TCL, Philips, Xiaomi): ikon input ada di kanan atas layar beranda. Di Google TV, buka pengaturan lalu cari input.",
+              "TV dengan Fire TV bawaan: layar beranda, lalu pengaturan dan input.",
+              "Untuk kembali ke saluran TV, pilih \"TV\" di daftar yang sama."
+            ]],
+            ["Apa yang bisa dilakukan tombol di TV", [
+              "LG: satu tekanan membuka menu yang berisi penggantian input. Tekanan berikutnya untuk berpindah, dan menekan lebih dari satu detik untuk memilih.",
+              "Samsung: pada beberapa model, joystick kecil membuka menu yang berisi \"Sumber\". Pada model terbaru, tombolnya sering hanya untuk mematikan, saluran, dan volume: gunakan ponsel.",
+              "Sony: jika ada tiga tombol, tekan tombol daya beberapa kali sampai ke input, lalu pilih dengan + dan −. Jika hanya satu tombol, tekanan singkat untuk berpindah dan tekanan lama untuk memilih.",
+              "Philips: jika berupa joystick, satu tekanan membuka menu yang berisi sumber.",
+              "TCL, Hisense, Xiaomi: halaman bantuannya tidak menjelaskan ini. Coba tekanan singkat saat TV menyala."
+            ]],
+            ["Pertama kali, TV meminta izin Anda", [
+              "Android TV, Google TV, dan Fire TV: sebuah kode muncul di layar, lalu Anda mengetiknya di ponsel.",
+              "Samsung dan LG: pesannya hanya muncul sekali. Tanpa remote apa pun, jawab dengan keyboard komputer di port USB."
+            ]],
+            ["TV tidak berpindah sendiri?", [
+              "Fitur ini bernama HDMI-CEC dan harus aktif di pengaturan TV. Setiap merek menamainya berbeda: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips).",
+              "Anda bisa mengaktifkannya dengan Zapio. Setelah itu, TV berpindah sendiri ke perangkat yang Anda nyalakan, bahkan tanpa remote."
+            ]],
+            ["TV tidak ada di Wi-Fi Anda?", [
+              "Zapio bekerja lewat Wi-Fi. Jika TV masih mencari jaringan lama, satu ponsel Android cukup untuk menyambungkannya lagi."
+            ], "wifi"]
+          ],
+          "faq": [
+            ["HDMI 1 atau HDMI 2: bagaimana mengetahuinya?", "Nomornya tertulis di samping port, di belakang atau di sisi TV. Di layar, banyak TV juga menampilkan nama perangkat."],
+            ["Bagaimana dengan TV lama tanpa Wi-Fi?", "Zapio tidak bisa mengendalikannya. Cari tombol \"Source\", \"Input\", atau \"AV\" di samping atau di belakang: TV seperti itu sering memilikinya."],
+            "infrarouge", "prix"
+          ]
         }
       ]
     }

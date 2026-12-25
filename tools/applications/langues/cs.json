@@ -189,6 +189,52 @@
             ["Potřebuji staré heslo?", "Ano. Televize se sama připojí jen tehdy, když jsou název i heslo stejné jako dřív."],
             "infrarouge", "prix"
           ]
+        },
+        {
+          "id": "hdmi",
+          "adresse": "prepnout-televizi-na-hdmi-bez-ovladace",
+          "nom": "Přepnutí na HDMI bez ovladače",
+          "titre": "Jak přepnout televizi na HDMI bez ovladače: 3 způsoby | Zapio",
+          "description": "Set-top box, konzole nebo stick je připojený, ale ovladač chybí? Vstup změní samo zařízení, tlačítko na televizi nebo telefon s Androidem.",
+          "h1": "Jak přepnout televizi na HDMI bez ovladače",
+          "intro": "Set-top box nebo konzole už je připojená, ale televize ukazuje něco jiného a ovladač zmizel. Tady jsou tři způsoby. Zkuste je v tomto pořadí.",
+          "etapes": [
+            ["Vypněte a zapněte zařízení", "Při zapnuté televizi vypněte set-top box, konzoli nebo stick, pak zařízení znovu zapněte a pusťte video nebo hru. Mnoho televizí se samo přepne na správný vstup."],
+            ["Zkuste tlačítko na televizi", "Krátké stisknutí často otevře na obrazovce malou nabídku. Hledejte „Zdroj“ nebo „Vstup“: krátkými stisky se posouváte, dlouhým vybíráte."],
+            ["Vezměte telefon", "Otevřete Zapio na stejné Wi-Fi jako televize. Klepněte na Domů a na obrazovce najděte vstup HDMI, šipkami a tlačítkem OK."]
+          ],
+          "sections": [
+            ["Kde na obrazovce najdete HDMI", [
+              "Samsung: domovská obrazovka, šipka vlevo a pak seznam připojených zařízení. U modelů z let 2016 až 2021: domovská obrazovka a pak „Zdroj“.",
+              "LG: z domovské obrazovky otevřete „Home Hub“. Najdete tam vstupy i zařízení. U o něco starších modelů hledejte „Home Dashboard“.",
+              "Android TV (Sony, TCL, Philips, Xiaomi): ikona vstupů je na domovské obrazovce vpravo nahoře. U Google TV otevřete nastavení a najděte vstupy.",
+              "Televize s vestavěným Fire TV: domovská obrazovka, pak nastavení a vstupy.",
+              "Ke kanálům se vrátíte tak, že ve stejném seznamu vyberete „TV“."
+            ]],
+            ["Co umí tlačítko na televizi", [
+              "LG: jedno stisknutí otevře nabídku, ve které je změna vstupu. Dalšími stisky se posouváte a podržením déle než sekundu vybíráte.",
+              "Samsung: u některých modelů otevře malý joystick nabídku, ve které je „Zdroj“. U nejnovějších umí tlačítko často jen vypnout, měnit kanály a hlasitost: použijte telefon.",
+              "Sony: se třemi tlačítky stiskněte několikrát tlačítko napájení, dokud se nedostanete ke vstupům, a pak vybírejte tlačítky + a −. S jediným tlačítkem se krátkými stisky posouváte a dlouhým vybíráte.",
+              "Philips: pokud je to joystick, jedno stisknutí otevře nabídku, ve které jsou zdroje.",
+              "TCL, Hisense, Xiaomi: jejich stránky nápovědy to neuvádějí. Zkuste krátké stisknutí při zapnuté televizi."
+            ]],
+            ["Poprvé televize požádá o svolení", [
+              "Android TV, Google TV a Fire TV: na obrazovce se objeví kód, který zadáte v telefonu.",
+              "Samsung a LG: zpráva se objeví jen jednou. Bez jakéhokoli ovladače odpovězte počítačovou klávesnicí zapojenou do portu USB."
+            ]],
+            ["Televize se nepřepne sama?", [
+              "Tato funkce se jmenuje HDMI-CEC a musí být zapnutá v nastavení televize. Každá značka jí říká jinak: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips).",
+              "Můžete ji zapnout pomocí Zapio. Televize se pak sama přepne na zařízení, které zapnete, i bez ovladače."
+            ]],
+            ["Televize není na vaší Wi-Fi?", [
+              "Zapio funguje přes Wi-Fi. Pokud televize stále hledá starou síť, stačí jeden telefon s Androidem a znovu ji připojíte."
+            ], "wifi"]
+          ],
+          "faq": [
+            ["HDMI 1 nebo HDMI 2: jak poznám, který to je?", "Číslo je napsané vedle portu, vzadu nebo z boku televize. Mnoho televizí ukazuje na obrazovce i název zařízení."],
+            ["A starší televize bez Wi-Fi?", "Tu Zapio neovládá. Hledejte z boku nebo vzadu tlačítko „Source“, „Input“ nebo „AV“: takové televize ho často mají."],
+            "infrarouge", "prix"
+          ]
         }
       ]
     }

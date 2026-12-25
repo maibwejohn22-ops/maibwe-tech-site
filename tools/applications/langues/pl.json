@@ -189,6 +189,52 @@
             ["Czy potrzebuję starego hasła?", "Tak. Telewizor połączy się sam tylko wtedy, gdy nazwa i hasło są takie same jak wcześniej."],
             "infrarouge", "prix"
           ]
+        },
+        {
+          "id": "hdmi",
+          "adresse": "zmiana-na-hdmi-bez-pilota",
+          "nom": "Zmiana na HDMI bez pilota",
+          "titre": "Jak zmienić źródło na HDMI bez pilota: 3 sposoby | Zapio",
+          "description": "Dekoder, konsola lub przystawka już podłączone, a pilota brak? Źródło zmieni samo urządzenie, przycisk na telewizorze albo telefon z Androidem.",
+          "h1": "Jak przełączyć telewizor na HDMI bez pilota",
+          "intro": "Dekoder albo konsola są już podłączone, ale telewizor pokazuje coś innego, a pilot zniknął. Oto trzy sposoby. Wypróbuj je w tej kolejności.",
+          "etapes": [
+            ["Wyłącz i włącz urządzenie", "Przy włączonym telewizorze wyłącz dekoder, konsolę lub przystawkę, włącz ponownie i uruchom film albo grę. Wiele telewizorów samo przełącza się wtedy na właściwe wejście."],
+            ["Spróbuj przycisku na telewizorze", "Krótkie naciśnięcie często otwiera na ekranie małe menu. Poszukaj słowa „Źródło” lub „Wejście”: krótkie naciśnięcia przesuwają, długie wybiera."],
+            ["Sięgnij po telefon", "Otwórz Zapio w tej samej sieci Wi-Fi co telewizor. Dotknij „Ekran główny”, a potem znajdź wejście HDMI na ekranie, strzałkami i przyciskiem OK."]
+          ],
+          "sections": [
+            ["Gdzie na ekranie jest HDMI", [
+              "Samsung: ekran główny, strzałka w lewo, a potem lista podłączonych urządzeń. W modelach z lat 2016–2021: ekran główny, a potem „Źródło”.",
+              "LG: otwórz „Home Hub” z ekranu głównego. Są tam wejścia i urządzenia. W nieco starszych modelach szukaj „Home Dashboard”.",
+              "Android TV (Sony, TCL, Philips, Xiaomi): ikona wejść jest w prawym górnym rogu ekranu głównego. W Google TV zajrzyj do ustawień i znajdź wejścia.",
+              "Telewizor z wbudowanym Fire TV: ekran główny, potem ustawienia i wejścia.",
+              "Aby wrócić do kanałów, wybierz „TV” na tej samej liście."
+            ]],
+            ["Co potrafi przycisk na telewizorze", [
+              "LG: jedno naciśnięcie otwiera menu, w którym jest zmiana wejścia. Kolejne naciśnięcia przesuwają, a przytrzymanie dłużej niż sekundę wybiera.",
+              "Samsung: w niektórych modelach mały dżojstik otwiera menu, w którym jest „Źródło”. W najnowszych przycisk często obsługuje tylko wyłączanie, kanały i głośność: użyj telefonu.",
+              "Sony: przy trzech przyciskach naciśnij kilka razy przycisk zasilania, aż dojdziesz do wejść, i wybierz przyciskami + i −. Przy jednym przycisku krótkie naciśnięcia przesuwają, a długie wybiera.",
+              "Philips: jeśli to dżojstik, jedno naciśnięcie otwiera menu, w którym są źródła.",
+              "TCL, Hisense, Xiaomi: ich strony pomocy tego nie wyjaśniają. Spróbuj krótkiego naciśnięcia przy włączonym telewizorze."
+            ]],
+            ["Za pierwszym razem telewizor prosi o zgodę", [
+              "Android TV, Google TV i Fire TV: na ekranie pojawia się kod, który wpisujesz w telefonie.",
+              "Samsung i LG: komunikat pojawia się tylko raz. Bez żadnego pilota odpowiedz klawiaturą komputerową podłączoną do portu USB."
+            ]],
+            ["Telewizor nie przełącza się sam?", [
+              "Ta funkcja nazywa się HDMI-CEC i musi być włączona w ustawieniach telewizora. Każda marka nazywa ją inaczej: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips).",
+              "Możesz ją włączyć przez Zapio. Potem telewizor sam przełączy się na urządzenie, które włączysz, nawet bez pilota."
+            ]],
+            ["Telewizor nie jest w Twojej sieci Wi-Fi?", [
+              "Zapio działa przez Wi-Fi. Jeśli telewizor wciąż szuka starej sieci, wystarczy jeden telefon z Androidem, aby połączyć go znowu."
+            ], "wifi"]
+          ],
+          "faq": [
+            ["HDMI 1 czy HDMI 2: skąd wiedzieć, które wybrać?", "Numer jest napisany obok gniazda, z tyłu lub z boku telewizora. Wiele telewizorów pokazuje na ekranie także nazwę urządzenia."],
+            ["A starszy telewizor bez Wi-Fi?", "Zapio nim nie steruje. Poszukaj z boku lub z tyłu przycisku „Source”, „Input” albo „AV”: takie telewizory często go mają."],
+            "infrarouge", "prix"
+          ]
         }
       ]
     }

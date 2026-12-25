@@ -189,6 +189,52 @@
             ["Tarvitsenko vanhan salasanan?", "Kyllä. Televisio yhdistää itse vain, jos nimi ja salasana ovat samat kuin ennen."],
             "infrarouge", "prix"
           ]
+        },
+        {
+          "id": "hdmi",
+          "adresse": "tv-hdmi-ilman-kaukosaadinta",
+          "nom": "HDMI ilman kaukosäädintä",
+          "titre": "Television vaihtaminen HDMI:lle ilman kaukosäädintä | Zapio",
+          "description": "Digiboksi, konsoli tai tikku on kiinni, mutta kaukosäädin puuttuu? Lähteen voi vaihtaa laite itse, television painike tai Android-puhelin.",
+          "h1": "Näin vaihdat television HDMI:lle ilman kaukosäädintä",
+          "intro": "Digiboksi tai konsoli on jo kytketty, mutta televisio näyttää jotain muuta ja kaukosäädin on kadonnut. Tässä kolme tapaa. Kokeile niitä tässä järjestyksessä.",
+          "etapes": [
+            ["Sammuta laite ja käynnistä se uudelleen", "Pidä televisio päällä. Sammuta digiboksi, konsoli tai tikku, käynnistä se uudelleen ja avaa video tai peli. Moni televisio vaihtaa silloin itse oikeaan tuloon."],
+            ["Kokeile television painiketta", "Lyhyt painallus avaa usein ruudulle pienen valikon. Etsi ”Lähde” tai ”Tulo”: lyhyillä painalluksilla siirryt, pitkä valitsee."],
+            ["Ota puhelin esiin", "Avaa Zapio samassa wifissä kuin televisio. Napauta Koti ja etsi ruudulta HDMI-tulo nuolilla ja OK-painikkeella."]
+          ],
+          "sections": [
+            ["Missä HDMI on ruudulla", [
+              "Samsung: aloitusnäyttö, nuoli vasemmalle ja sitten yhdistettyjen laitteiden luettelo. Vuosien 2016–2021 malleissa: aloitusnäyttö ja sitten ”Lähde”.",
+              "LG: avaa aloitusnäytöstä ”Home Hub”. Siellä ovat tulot ja laitteet. Etsi hieman vanhemmissa malleissa ”Home Dashboard”.",
+              "Android TV (Sony, TCL, Philips, Xiaomi): tulojen kuvake on aloitusnäytön oikeassa yläkulmassa. Avaa Google TV:ssä asetukset ja etsi tulot.",
+              "Televisio, jossa on sisäänrakennettu Fire TV: aloitusnäyttö, sitten asetukset ja tulot.",
+              "Takaisin kanaville pääset valitsemalla samasta luettelosta ”TV”."
+            ]],
+            ["Mitä television painikkeella voi tehdä", [
+              "LG: yksi painallus avaa valikon, jossa on tulon vaihto. Seuraavilla painalluksilla siirryt, ja yli sekunnin painallus valitsee.",
+              "Samsung: joissakin malleissa pieni ohjaussauva avaa valikon, jossa on ”Lähde”. Uusimmissa painike hoitaa usein vain sammutuksen, kanavat ja äänenvoimakkuuden: käytä puhelinta.",
+              "Sony: jos painikkeita on kolme, paina virtapainiketta useita kertoja, kunnes pääset tuloihin, ja valitse sitten painikkeilla + ja −. Jos painikkeita on yksi, lyhyillä painalluksilla siirryt ja pitkä valitsee.",
+              "Philips: jos painike on ohjaussauva, yksi painallus avaa valikon, jossa ovat lähteet.",
+              "TCL, Hisense, Xiaomi: niiden ohjesivut eivät kerro tästä. Kokeile lyhyttä painallusta, kun televisio on päällä."
+            ]],
+            ["Ensimmäisellä kerralla televisio pyytää luvan", [
+              "Android TV, Google TV ja Fire TV: ruudulle tulee koodi, jonka kirjoitat puhelimeen.",
+              "Samsung ja LG: viesti näkyy vain kerran. Jos sinulla ei ole mitään kaukosäädintä, vastaa USB-porttiin kytketyllä tietokoneen näppäimistöllä."
+            ]],
+            ["Eikö televisio vaihda itse?", [
+              "Toiminnon nimi on HDMI-CEC, ja sen on oltava käytössä television asetuksissa. Jokainen merkki kutsuu sitä eri nimellä: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips).",
+              "Voit ottaa sen käyttöön Zapiolla. Sen jälkeen televisio vaihtaa itse laitteeseen, jonka käynnistät, myös ilman kaukosäädintä."
+            ]],
+            ["Eikö televisio ole wifissäsi?", [
+              "Zapio toimii wifin kautta. Jos televisio etsii yhä vanhaa verkkoa, yksi Android-puhelin riittää sen yhdistämiseen uudelleen."
+            ], "wifi"]
+          ],
+          "faq": [
+            ["HDMI 1 vai HDMI 2: mistä tiedän, kumpi se on?", "Numero lukee liitännän vieressä, television takana tai sivussa. Moni televisio näyttää ruudulla myös laitteen nimen."],
+            ["Entä vanhempi televisio ilman wifiä?", "Sitä Zapio ei voi ohjata. Etsi sivulta tai takaa painike ”Source”, ”Input” tai ”AV”: tällaisissa televisioissa on usein sellainen."],
+            "infrarouge", "prix"
+          ]
         }
       ]
     }

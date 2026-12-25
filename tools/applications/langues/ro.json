@@ -189,6 +189,52 @@
             ["Am nevoie de vechea parolă?", "Da. Televizorul se conectează singur doar dacă numele și parola sunt aceleași ca înainte."],
             "infrarouge", "prix"
           ]
+        },
+        {
+          "id": "hdmi",
+          "adresse": "televizor-pe-hdmi-fara-telecomanda",
+          "nom": "Trecerea pe HDMI fără telecomandă",
+          "titre": "Cum treci televizorul pe HDMI fără telecomandă: 3 metode | Zapio",
+          "description": "Decodorul, consola sau stickul e conectat, dar nu ai telecomandă? Sursa se schimbă din aparat, din butonul televizorului sau din telefonul Android.",
+          "h1": "Cum treci televizorul pe HDMI fără telecomandă",
+          "intro": "Decodorul sau consola e deja conectată, dar televizorul arată altceva, iar telecomanda a dispărut. Iată trei metode. Încearcă-le în această ordine.",
+          "etapes": [
+            ["Oprește și pornește aparatul", "Cu televizorul pornit, oprește decodorul, consola sau stickul, pornește-l din nou și lansează un film sau un joc. Multe televizoare trec atunci singure pe intrarea potrivită."],
+            ["Încearcă butonul de pe televizor", "O apăsare scurtă deschide adesea un mic meniu pe ecran. Caută „Sursă” sau „Intrare”: apăsările scurte te mută, una lungă alege."],
+            ["Ia telefonul", "Deschide Zapio pe același Wi-Fi ca televizorul. Atinge Acasă, apoi caută intrarea HDMI pe ecran, cu săgețile și OK."]
+          ],
+          "sections": [
+            ["Unde găsești HDMI pe ecran", [
+              "Samsung: ecranul principal, săgeata stânga, apoi lista dispozitivelor conectate. La modelele din 2016 până în 2021: ecranul principal, apoi „Sursă”.",
+              "LG: deschide „Home Hub” din ecranul principal. Acolo sunt intrările și dispozitivele. La modelele puțin mai vechi, caută „Home Dashboard”.",
+              "Android TV (Sony, TCL, Philips, Xiaomi): pictograma intrărilor este în dreapta sus pe ecranul principal. La Google TV, deschide setările și caută intrările.",
+              "Televizor cu Fire TV încorporat: ecranul principal, apoi setările și intrările.",
+              "Ca să revii la canale, alege „TV” în aceeași listă."
+            ]],
+            ["Ce poate butonul de pe televizor", [
+              "LG: o apăsare deschide un meniu în care se află schimbarea sursei. Următoarele apăsări te mută, iar una mai lungă de o secundă alege.",
+              "Samsung: la unele modele, micul joystick deschide un meniu în care se află „Sursă”. La cele mai noi, butonul controlează adesea doar oprirea, canalele și volumul: folosește telefonul.",
+              "Sony: cu trei butoane, apasă de mai multe ori butonul de pornire până ajungi la intrări, apoi alege cu + și −. Cu un singur buton, apăsările scurte te mută, iar una lungă alege.",
+              "Philips: dacă e un joystick, o apăsare deschide un meniu în care se află sursele.",
+              "TCL, Hisense, Xiaomi: paginile lor de ajutor nu precizează. Încearcă o apăsare scurtă cu televizorul pornit."
+            ]],
+            ["Prima dată, televizorul îți cere permisiunea", [
+              "Android TV, Google TV și Fire TV: pe ecran apare un cod, pe care îl scrii pe telefon.",
+              "Samsung și LG: mesajul apare o singură dată. Fără nicio telecomandă, răspunde cu o tastatură de calculator conectată la portul USB."
+            ]],
+            ["Televizorul nu trece singur pe aparat?", [
+              "Funcția se numește HDMI-CEC și trebuie activată în setările televizorului. Fiecare marcă o numește altfel: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips).",
+              "O poți activa cu Zapio. Apoi televizorul trece singur pe aparatul pe care îl pornești, chiar și fără telecomandă."
+            ]],
+            ["Televizorul nu e pe Wi-Fi-ul tău?", [
+              "Zapio funcționează prin Wi-Fi. Dacă televizorul încă mai caută rețeaua veche, un singur telefon Android e de ajuns ca să îl reconectezi."
+            ], "wifi"]
+          ],
+          "faq": [
+            ["HDMI 1 sau HDMI 2: cum știu care e?", "Numărul e scris lângă port, în spatele televizorului sau pe lateral. Multe televizoare arată pe ecran și numele aparatului."],
+            ["Dar un televizor mai vechi, fără Wi-Fi?", "Zapio nu îl poate controla. Caută pe lateral sau în spate un buton „Source”, „Input” sau „AV”: astfel de televizoare au adesea unul."],
+            "infrarouge", "prix"
+          ]
         }
       ]
     }

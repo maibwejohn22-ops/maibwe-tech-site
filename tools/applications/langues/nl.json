@@ -189,6 +189,52 @@
             ["Heb ik het oude wachtwoord nodig?", "Ja. De tv maakt alleen vanzelf verbinding als de naam en het wachtwoord hetzelfde zijn als eerst."],
             "infrarouge", "prix"
           ]
+        },
+        {
+          "id": "hdmi",
+          "adresse": "tv-op-hdmi-zetten-zonder-afstandsbediening",
+          "nom": "Naar HDMI zonder afstandsbediening",
+          "titre": "Tv op HDMI zetten zonder afstandsbediening: 3 manieren | Zapio",
+          "description": "Decoder, console of stick aangesloten, maar geen afstandsbediening? Het apparaat zelf, de knop op de tv of je Android-telefoon kan de bron wijzigen.",
+          "h1": "Tv op HDMI zetten zonder afstandsbediening",
+          "intro": "De decoder of console is al aangesloten, maar de tv toont iets anders en de afstandsbediening is weg. Dit zijn drie manieren. Probeer ze in deze volgorde.",
+          "etapes": [
+            ["Zet het apparaat uit en weer aan", "Laat de tv aan staan. Zet de decoder, console of stick uit en weer aan, en start een video of game. Veel tv’s gaan dan vanzelf naar de juiste ingang."],
+            ["Probeer de knop op de tv", "Een korte druk opent vaak een klein menu op het scherm. Zoek „Bron” of „Ingang”: met korte drukken ga je verder, lang drukken kiest."],
+            ["Pak je telefoon", "Open Zapio op dezelfde wifi als de tv. Tik op Home en zoek de HDMI-ingang op het scherm, met de pijlen en OK."]
+          ],
+          "sections": [
+            ["Waar vind je HDMI op het scherm", [
+              "Samsung: startscherm, pijl naar links en dan de lijst met verbonden apparaten. Op modellen van 2016 tot en met 2021: startscherm en dan „Bron”.",
+              "LG: open „Home Hub” vanaf het startscherm. Daar staan de ingangen en de apparaten. Zoek op iets oudere modellen naar „Home Dashboard”.",
+              "Android TV (Sony, TCL, Philips, Xiaomi): het pictogram van de ingangen staat rechtsboven op het startscherm. Open bij Google TV de instellingen en zoek de ingangen.",
+              "Tv met ingebouwde Fire TV: startscherm, dan instellingen en ingangen.",
+              "Terug naar de zenders? Kies „TV” in dezelfde lijst."
+            ]],
+            ["Wat de knop op de tv kan", [
+              "LG: één druk opent een menu waarin je de ingang kunt wijzigen. Met meer drukken ga je verder, en langer dan een seconde drukken kiest.",
+              "Samsung: op sommige modellen opent de kleine joystick een menu met „Bron”. Op de nieuwste doet de knop vaak alleen uitzetten, zenders en volume: gebruik dan je telefoon.",
+              "Sony: met drie knoppen druk je een paar keer op de aan-uitknop tot je bij de ingangen bent, en kies je met + en −. Met één knop ga je met korte drukken verder, en lang drukken kiest.",
+              "Philips: is het een joystick, dan opent één druk een menu met de bronnen.",
+              "TCL, Hisense, Xiaomi: hun hulppagina’s zeggen er niets over. Probeer een korte druk terwijl de tv aan staat."
+            ]],
+            ["De eerste keer vraagt de tv om toestemming", [
+              "Android TV, Google TV en Fire TV: er verschijnt een code op het scherm, die je op je telefoon typt.",
+              "Samsung en LG: de melding verschijnt maar één keer. Heb je geen enkele afstandsbediening, antwoord dan met een computertoetsenbord in de usb-poort."
+            ]],
+            ["Gaat de tv niet vanzelf mee?", [
+              "Deze functie heet HDMI-CEC en moet aan staan in de instellingen van de tv. Elk merk noemt het anders: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips).",
+              "Je zet het aan met Zapio. Daarna gaat de tv vanzelf naar het apparaat dat je aanzet, ook zonder afstandsbediening."
+            ]],
+            ["Zit de tv niet op je wifi?", [
+              "Zapio werkt via wifi. Zoekt de tv nog naar het oude netwerk, dan is één Android-telefoon genoeg om hem weer te verbinden."
+            ], "wifi"]
+          ],
+          "faq": [
+            ["HDMI 1 of HDMI 2: hoe weet ik welke?", "Het nummer staat naast de aansluiting, achter op of aan de zijkant van de tv. Op het scherm tonen veel tv’s ook de naam van het apparaat."],
+            ["En een oudere tv zonder wifi?", "Die kan Zapio niet bedienen. Zoek aan de zijkant of achterop een knop „Source”, „Input” of „AV”: zulke tv’s hebben er vaak een."],
+            "infrarouge", "prix"
+          ]
         }
       ]
     }
