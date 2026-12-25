@@ -176,3 +176,31 @@ footer nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 12px 0; }
 .guide h2 { font-size: clamp(22px, 2.6vw, 28px); margin: 36px 0 8px; }
 .guide h2:first-child { margin-top: 0; }
 .uni { white-space: nowrap; }
+.partage { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin: 14px 0 0; }
+.partage a { padding: 8px 0; font-weight: 600; }
+.partage button {
+  font: inherit; font-size: 16px; font-weight: 600; color: var(--text); min-height: 44px; padding: 0 14px;
+  background: #171d30; border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 12px; cursor: pointer;
+}
+.partage button:hover { background: #222a43; }
+.partage button:focus-visible { outline: 3px solid var(--accent-ink); outline-offset: 2px; }
+
+/* Guides: where the button of a TV is. The numbers are the ones of the drawing. */
+.bouton { display: grid; gap: 18px 28px; }
+.bouton figure { margin: 0; min-width: 0; }
+.bouton img, .marques > img { border: 1px solid var(--line); border-radius: var(--radius); }
+.bouton figcaption { margin-top: 8px; font-size: 14px; color: var(--muted); }
+.bouton ol { list-style: none; margin: 0; padding: 0; display: grid; align-content: center; gap: 14px; counter-reset: endroit; }
+.bouton li { counter-increment: endroit; display: grid; grid-template-columns: 34px 1fr; gap: 12px; }
+.bouton li::before {
+  content: counter(endroit); display: grid; place-items: center; width: 34px; height: 34px; margin-top: -3px;
+  border-radius: 50%; background: #ffd23d; color: #2a0f12; font-weight: 800;
+}
+.marques { display: grid; gap: 20px 28px; margin: 18px 0 0; }
+@media (min-width: 900px) {
+  .bouton { grid-template-columns: 3fr 2fr; }
+  .marques { grid-template-columns: 1fr 380px; align-items: center; }
+  .marques .more { grid-template-columns: 1fr; }
+}
+.bouton ~ h2 { margin-top: 44px; }
+.systemes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 12px; }

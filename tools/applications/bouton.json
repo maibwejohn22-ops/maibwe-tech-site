@@ -1,0 +1,1442 @@
+{
+  "fr": {
+    "titre_liens": "Télé éteinte, télécommande perdue ? Trouvez le bouton",
+    "dessin": "Dessin d’{tele} vue de devant et de derrière : les numéros montrent où chercher le bouton",
+    "legende": "La télé de devant, puis de derrière. La place exacte change selon le modèle.",
+    "aide": "Vous aidez quelqu’un à distance ?",
+    "inviter": "Envoyer cette page",
+    "partage": "Où est le bouton d’{tele} ? C’est ici :",
+    "ensuite": "Bouton trouvé ? Votre téléphone prend le relais",
+    "ecran": "Quel nom s’affiche sur l’écran ?",
+    "systemes": {
+      "google": ["Google TV ou Android TV", "Zapio la commande. Un code de 6 caractères s’affiche : tapez-le sur le téléphone."],
+      "roku": ["Roku", "Zapio la commande, une fois les applications de télécommande autorisées dans ses paramètres. Le guide explique comment, sans télécommande."],
+      "firetv": ["Fire TV", "Zapio la commande. Un code de 4 chiffres s’affiche : tapez-le sur le téléphone."],
+      "vidaa": ["VIDAA", "Zapio ne la commande pas. Prenez plutôt l’application mobile VIDAA, faite pour ces télés."],
+      "titan": ["Titan OS", "Zapio ne la commande pas. Prenez plutôt l’application Philips Smart TV, faite pour ces télés."]
+    },
+    "guide": "Voir le guide",
+    "sources": "D’après les pages d’aide officielles :",
+    "marque": "Trouvez votre marque",
+    "autres": "Une autre marque ?",
+    "apres": "Télé allumée ? Le guide de votre système",
+    "affiche": ["Télécommande perdue ? Le bouton est sur la télé", "Passez la main à ces endroits, selon la marque."],
+    "pages": [
+      {
+        "id": "allumer", "adresse": "allumer-tv-sans-telecommande", "nom": "Toutes les marques", "tele": "une télé",
+        "lien": "Où est le bouton de la télé, marque par marque",
+        "titre": "Allumer une télé sans télécommande : où est le bouton ? | Zapio",
+        "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Xiaomi : un dessin montre où se cache le bouton. Ensuite, votre téléphone Android remplace la télécommande.",
+        "h1": "Allumer une télé sans télécommande : où est le bouton ?",
+        "intro": "Presque toutes les télés ont un bouton, mais il est bien caché. Voici où passer la main selon la marque. Une fois la télé allumée, votre téléphone Android remplace la télécommande.",
+        "places": ["Sous l’écran, au centre, derrière le logo.", "Sous l’écran, à droite.", "Derrière la télé : le long des côtés, puis en bas."],
+        "marques": {
+          "allumer-samsung": "Sous l’écran, au centre ou à droite",
+          "allumer-lg": "Sous le logo, ou derrière",
+          "allumer-sony": "Sous l’écran, à droite du logo",
+          "allumer-tcl": "Derrière le logo, tourné vers le bas",
+          "allumer-hisense": "Derrière l’écran, sinon dessous",
+          "allumer-philips": "Un petit joystick, dessous ou derrière",
+          "allumer-xiaomi": "Le logo lui-même, ou derrière"
+        },
+        "etapes": [
+          ["Appuyez une fois", "Attendez quelques secondes. Rien ? Appuyez de nouveau et gardez le doigt trois secondes : certaines télés le demandent."],
+          ["Ouvrez Zapio", "Gardez le téléphone sur le même Wi-Fi que la télé. Zapio la trouve toute seule : touchez son nom."],
+          ["Acceptez une fois", "Selon la télé, c’est un code à taper sur le téléphone ou un message à accepter sur l’écran."]
+        ],
+        "sections": [
+          ["Vraiment aucun bouton ?", [
+            "Un appareil relié en HDMI peut allumer la télé à votre place. Lancez une vidéo vers un Chromecast, ou posez une console Nintendo Switch allumée sur son socle : certaines télés s’allument alors toutes seules.",
+            "Il faut que la fonction HDMI-CEC soit activée sur la télé. Chaque marque lui donne un nom : Anynet+ chez Samsung, SimpLink chez LG, BRAVIA Sync chez Sony, EasyLink chez Philips."
+          ]],
+          ["La télé reste noire ?", [
+            "Cherchez le petit voyant, souvent en bas de l’écran. S’il est éteint, enfoncez bien le câble aux deux bouts, puis essayez une autre prise, sans multiprise.",
+            "Laissez aussi la télé débranchée une minute entière avant d’essayer encore."
+          ]],
+          ["La télé cherche encore l’ancien Wi-Fi ?", [
+            "Après un déménagement ou un changement de box, un seul téléphone Android suffit pour la reconnecter, sans télécommande."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["Puis-je allumer la télé avec mon téléphone ?", "Oui, si elle connaît déjà votre téléphone et garde son réseau actif en veille : touchez Marche/Arrêt dans Zapio. La première fois, servez-vous de son bouton."],
+          ["Quelles télés Zapio commande-t-elle ?", "Les Samsung à partir de 2016, les LG sous webOS à partir de 2014, et les télés sous Google TV, Android TV, Roku ou Fire TV. Les Vizio, les Panasonic, les Hisense sous VIDAA et les Philips sous Titan OS ne sont pas prises en charge."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["Samsung", "https://www.samsung.com/fr/support/tv-audio-video/allumer-eteindre-smart-tv-samsung-2025-avec-bouton-de-commande-du-televiseur/"],
+          ["LG", "https://www.lg.com/us/support/help-library/if-your-lg-tv-wont-turn-on--20155409990559"],
+          ["Sony", "https://www.sony.fr/electronics/support/articles/00252977"],
+          ["TCL", "https://support.tcl.com/common-questions-TVs/how-to-troubleshoot-a-tv-that-will-not-power-on"],
+          ["Hisense", "https://files.hisense-usa.com/download/f2567eacbd352dfc"],
+          ["Philips", "https://tv-sound-monitors.philips.com/s/article/Comment-utiliser-le-t%C3%A9l%C3%A9viseur-Philips-sans-la-t%C3%A9l%C3%A9commande?language=fr"],
+          ["Xiaomi", "https://www.mi.com/global/support/article/KA-12968/"],
+          ["Google", "https://support.google.com/chromecast/answer/7199917?hl=fr"],
+          ["Nintendo", "https://www.nintendo.com/my/support/qa/detail/34225"]
+        ]
+      },
+      {
+        "id": "allumer-samsung", "adresse": "allumer-tv-samsung-sans-telecommande", "nom": "Samsung", "tele": "une TV Samsung",
+        "lien": "Où est le bouton d’une TV Samsung ?",
+        "titre": "Allumer une TV Samsung sans télécommande : où est le bouton ? | Zapio",
+        "description": "Le bouton d’une TV Samsung est sous l’écran, au centre ou à droite, ou derrière. Un dessin montre où, puis votre téléphone remplace la télécommande.",
+        "h1": "Allumer une TV Samsung sans télécommande : où est le bouton ?",
+        "intro": "Le bouton d’une TV Samsung est sous le cadre ou derrière : on le trouve avec les doigts plus qu’avec les yeux. Voici où passer la main, puis comment continuer avec votre téléphone Android.",
+        "places": [
+          "Sous l’écran, au centre, près du voyant rouge. C’est là sur la plupart des modèles récents.",
+          "Sous l’écran, à droite.",
+          "Derrière, dans un coin du bas : sur plusieurs modèles, un petit joystick."
+        ],
+        "etapes": [
+          ["Appuyez une fois", "Rien ne se passe ? Gardez le doigt sur le bouton quelques secondes."],
+          ["Ouvrez Zapio", "Gardez le téléphone sur le même Wi-Fi que la TV. Zapio la trouve toute seule : touchez son nom."],
+          ["Choisissez « Autoriser » sur la TV", "Le message ne s’affiche qu’une fois. Sans aucune télécommande, répondez avec un clavier d’ordinateur branché à la prise USB."]
+        ],
+        "sections": [
+          ["Ce que sait faire ce bouton", [
+            "TV allumée, un appui ouvre un petit menu en bas de l’écran, avec les chaînes et le volume. Chaque appui avance d’un choix, et un appui long valide.",
+            "Pour éteindre la TV, avancez jusqu’à « Éteindre », puis gardez le doigt sur le bouton."
+          ]],
+          ["La TV Samsung reste noire ?", [
+            "Regardez le voyant de veille. S’il est éteint, vérifiez que le câble est bien enfoncé, laissez la TV débranchée 30 secondes, puis branchez-la directement à une prise murale, sans multiprise.",
+            "S’il clignote sans que la TV démarre, Samsung conseille de joindre son assistance."
+          ]],
+          ["Allumer la TV avec le téléphone, la prochaine fois", [
+            "Dans les paramètres de la TV, ouvrez Connexion › Réseau › Paramètres avancés, puis activez « Mise sous tension depuis un appareil mobile ». Sur des modèles plus anciens, cherchez dans Général › Réseau. Le nom change un peu d’un pays à l’autre.",
+            "La touche Marche/Arrêt de Zapio peut ensuite allumer la TV."
+          ], "samsung"],
+          ["La TV cherche encore l’ancien Wi-Fi ?", [
+            "Après un déménagement ou un changement de box, un seul téléphone Android suffit pour la reconnecter."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["Je ne trouve aucun bouton. Que faire ?", "Passez la main lentement sous le cadre, puis derrière : le bouton est souvent de la même couleur que la TV. Un Chromecast ou une console Nintendo Switch reliés en HDMI peuvent aussi l’allumer, si la fonction Anynet+ (HDMI-CEC) est activée : lancez une vidéo vers le Chromecast, ou posez la console allumée sur son socle."],
+          ["Quelles TV Samsung fonctionnent avec Zapio ?", "Les Smart TV Samsung à partir de 2016, celles qui utilisent Tizen. Les modèles plus anciens ne sont pas pris en charge."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["Samsung France", "https://www.samsung.com/fr/support/tv-audio-video/allumer-eteindre-smart-tv-samsung-2025-avec-bouton-de-commande-du-televiseur/"],
+          ["Samsung Canada", "https://www.samsung.com/ca_fr/support/tv-audio-video/samsung-tv-is-offline-in-the-smartthings-app/"],
+          ["Samsung Colombie", "https://www.samsung.com/co/support/tv-audio-video/turn-on-samsung-tv-without-remote/"],
+          ["Samsung Australie", "https://www.samsung.com/au/support/tv-audio-video/troubleshoot-tv-that-will-not-turn-on/"]
+        ]
+      },
+      {
+        "id": "allumer-lg", "adresse": "allumer-tv-lg-sans-telecommande", "nom": "LG", "tele": "une TV LG",
+        "lien": "Où est le bouton d’une TV LG ?",
+        "titre": "Allumer une TV LG sans télécommande : où est le bouton ? | Zapio",
+        "description": "Le bouton d’une TV LG est sous le logo ou derrière la TV. Un dessin montre où passer la main, puis votre téléphone Android remplace la télécommande.",
+        "h1": "Allumer une TV LG sans télécommande : où est le bouton ?",
+        "intro": "Sur une TV LG, un seul bouton sait allumer, éteindre et changer de source. Il est petit et bien caché. Voici où passer la main, puis comment continuer avec votre téléphone Android.",
+        "places": ["Sous l’écran, au centre, sous le logo LG.", "Derrière la TV, ou sur un côté."],
+        "etapes": [
+          ["Appuyez une fois", "Un appui court suffit. Une fois la TV allumée, un appui de plus d’une seconde l’éteint."],
+          ["Ouvrez Zapio", "Gardez le téléphone sur le même Wi-Fi que la TV. Zapio la trouve toute seule : touchez son nom."],
+          ["Choisissez « Accepter » sur la TV", "La demande ne s’affiche qu’une fois. Sans aucune télécommande, répondez avec une souris ou un clavier d’ordinateur branché à la prise USB."]
+        ],
+        "sections": [
+          ["Deux sortes de boutons LG", [
+            "Le bouton bouge dans tous les sens ? À gauche et à droite, il règle le volume. Vers l’avant et vers l’arrière, il change de chaîne.",
+            "Il ne fait que s’enfoncer ? Un appui ouvre un petit menu : éteindre, changer de source, réglages. Chaque appui avance d’une icône, et un appui long choisit."
+          ]],
+          ["La TV LG reste noire ?", [
+            "En veille, un voyant doit être allumé en bas de la TV. S’il est éteint, débranchez le câble aux deux bouts, rebranchez-le bien, puis essayez la prise avec un autre appareil.",
+            "LG conseille aussi de débrancher la TV, de garder le doigt sur son bouton une dizaine de secondes, puis de la rebrancher."
+          ]],
+          ["Allumer la TV avec le téléphone, la prochaine fois", [
+            "Dans les réglages de la TV, activez « Allumer via Wi-Fi ». La touche Marche/Arrêt de Zapio peut ensuite allumer la TV."
+          ], "lg"],
+          ["La TV cherche encore l’ancien Wi-Fi ?", [
+            "Après un déménagement ou un changement de box, un seul téléphone Android suffit pour la reconnecter."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["Je ne trouve aucun bouton. Que faire ?", "Passez la main lentement sous le cadre, puis derrière et sur les côtés : le bouton est souvent de la même couleur que la TV. Un Chromecast ou une console Nintendo Switch reliés en HDMI peuvent aussi l’allumer, si la fonction SimpLink (HDMI-CEC) est activée : lancez une vidéo vers le Chromecast, ou posez la console allumée sur son socle."],
+          ["Quelles TV LG fonctionnent avec Zapio ?", "Les Smart TV LG sous webOS, à partir de 2014. Les modèles plus anciens ne sont pas pris en charge."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["LG France", "https://www.lg.com/fr/support/support-produit/troubleshoot/help-library/cs-CT52000141-20153409060706/"],
+          ["LG États-Unis", "https://www.lg.com/us/support/help-library/if-your-lg-tv-wont-turn-on--20155409990559"],
+          ["LG Brésil", "https://www.lg.com/br/suporte/suporte-ao-producto/solucionar-problemas/help-library/cs-CT20096005-20150131744227/"]
+        ]
+      },
+      {
+        "id": "allumer-sony", "adresse": "allumer-tv-sony-sans-telecommande", "nom": "Sony", "tele": "une TV Sony",
+        "lien": "Où est le bouton d’une TV Sony ?",
+        "titre": "Allumer une TV Sony sans télécommande : où est le bouton ? | Zapio",
+        "description": "Toutes les TV Sony ont un bouton, souvent sous l’écran, à droite du logo. Un dessin montre où, puis votre téléphone Android remplace la télécommande.",
+        "h1": "Allumer une TV Sony sans télécommande : où est le bouton ?",
+        "intro": "Sony l’écrit : toutes ses TV ont un bouton marche/arrêt. Encore faut-il le trouver. Voici où passer la main, puis comment continuer avec votre téléphone Android.",
+        "places": ["Sous l’écran, juste à droite du logo Sony.", "Ailleurs sur le cadre : derrière, sur un côté ou en bas. Cherchez le symbole marche/arrêt."],
+        "etapes": [
+          ["Appuyez sur le bouton", "Si un appui court ne suffit pas, gardez le doigt trois secondes."],
+          ["Ouvrez Zapio", "Gardez le téléphone sur le même Wi-Fi que la TV. Zapio la trouve toute seule : touchez son nom."],
+          ["Tapez le code de 6 caractères", "Il s’affiche sur la TV, une seule fois. Vous n’avez pas besoin de la télécommande."]
+        ],
+        "sections": [
+          ["Un bouton ou trois ?", [
+            "La plupart des TV Sony ont trois boutons : marche/arrêt, + et –. Appuyez plusieurs fois sur marche/arrêt pour passer du volume aux chaînes, puis aux sources, et réglez avec + et –.",
+            "D’autres n’en ont qu’un, comme les séries XH80, XH90 et XH95. Un appui affiche le menu, chaque appui avance, et un appui long choisit."
+          ]],
+          ["Quelles TV Sony obéissent au téléphone ?", [
+            "Celles sous Android TV, que Sony vend depuis 2015, et celles sous Google TV, depuis 2021. Zapio ne commande pas les TV Sony qui n’ont ni l’un ni l’autre."
+          ], "android"],
+          ["La TV Sony reste noire ?", [
+            "Débranchez-la du mur au moins 30 secondes, rebranchez-la, puis appuyez sur son bouton. Vérifiez aussi la prise avec un autre appareil.",
+            "Certains modèles ont un interrupteur d’économie d’énergie : il doit être sur marche."
+          ]],
+          ["La TV cherche encore l’ancien Wi-Fi ?", [
+            "Après un déménagement ou un changement de box, un seul téléphone Android suffit pour la reconnecter."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["Je ne trouve aucun bouton. Que faire ?", "Éclairez le cadre de côté avec une lampe : le symbole marche/arrêt est petit et de la même couleur que la TV. Un Chromecast ou une console Nintendo Switch reliés en HDMI peuvent aussi l’allumer, si la fonction BRAVIA Sync (HDMI-CEC) est activée : lancez une vidéo vers le Chromecast, ou posez la console allumée sur son socle."],
+          ["Puis-je allumer la TV avec mon téléphone ?", "Oui, si elle connaît déjà votre téléphone et garde son réseau actif en veille : touchez Marche/Arrêt dans Zapio. La première fois, servez-vous de son bouton."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["Sony France", "https://www.sony.fr/electronics/support/articles/00252977"],
+          ["Sony États-Unis", "https://www.sony.com/electronics/support/articles/00146208"],
+          ["Sony, si la TV ne s’allume pas", "https://www.sony.com/electronics/support/articles/00023331"]
+        ]
+      },
+      {
+        "id": "allumer-tcl", "adresse": "allumer-tv-tcl-sans-telecommande", "nom": "TCL", "tele": "une télé TCL",
+        "lien": "Où est le bouton d’une télé TCL ?",
+        "titre": "Allumer une télé TCL sans télécommande : où est le bouton ? | Zapio",
+        "description": "Le bouton d’une télé TCL est souvent sous l’écran, tourné vers le bas. Un dessin montre où, puis votre téléphone Android remplace la télécommande.",
+        "h1": "Allumer une télé TCL sans télécommande : où est le bouton ?",
+        "intro": "Sur une télé TCL, le bouton est presque invisible : souvent sous l’écran, tourné vers le bas. Voici où passer la main, puis comment continuer avec votre téléphone Android.",
+        "places": ["Sous l’écran, au centre, derrière le logo TCL.", "Sous l’écran, ailleurs le long du bord.", "Derrière la télé, ou sur un côté."],
+        "etapes": [
+          ["Appuyez une fois", "Un appui court suffit à allumer la télé."],
+          ["Ouvrez Zapio", "Gardez le téléphone sur le même Wi-Fi que la télé. Zapio la trouve toute seule : touchez son nom."],
+          ["Suivez ce que montre la télé", "Google TV, Android TV et Fire TV affichent un code à taper sur le téléphone. Sur un Roku, il y a un réglage à changer, une seule fois."]
+        ],
+        "systemes": ["google", "roku", "firetv"],
+        "sections": [
+          ["Se servir du bouton en attendant", [
+            "Sur une TCL sous Android TV, un appui ouvre un petit menu quand la télé est allumée. Chaque appui avance d’un choix, et un appui de plus de deux secondes valide."
+          ]],
+          ["La télé TCL reste noire ?", [
+            "TCL conseille de débrancher la télé du mur pendant une minute entière et, pendant ce temps, de garder le doigt sur son bouton une quinzaine de secondes. Rebranchez-la ensuite directement au mur, sans multiprise.",
+            "Débranchez aussi ce qui est relié en HDMI et en USB. Si la télé démarre, remettez les appareils un par un."
+          ]],
+          ["La télé cherche encore l’ancien Wi-Fi ?", [
+            "Après un déménagement ou un changement de box, un seul téléphone Android suffit pour la reconnecter."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["Je ne trouve aucun bouton. Que faire ?", "Passez la main lentement tout le long du cadre : le bouton est souvent de la même couleur que la télé. Un Chromecast ou une console Nintendo Switch reliés en HDMI peuvent aussi l’allumer, si la fonction HDMI-CEC est activée : lancez une vidéo vers le Chromecast, ou posez la console allumée sur son socle."],
+          ["Débrancher puis rebrancher la télé suffit-il à l’allumer ?", "Selon TCL, seulement si elle était allumée au moment où vous l’avez débranchée."],
+          ["Toutes les télés TCL fonctionnent-elles avec Zapio ?", "Celles sous Google TV, Android TV, Roku ou Fire TV, oui. Les autres ne sont pas prises en charge."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["TCL Canada", "https://support.tcl.com/fr_CA/using-the-power-and-options-button-on-your-android-tv-852"],
+          ["TCL, si la télé ne s’allume pas", "https://support.tcl.com/common-questions-TVs/how-to-troubleshoot-a-tv-that-will-not-power-on"],
+          ["TCL, sans télécommande", "https://www.tcl.com/global/en/blog/tips/how-to-turn-on-your-tv-without-a-remote-control"]
+        ]
+      },
+      {
+        "id": "allumer-hisense", "adresse": "allumer-tv-hisense-sans-telecommande", "nom": "Hisense", "tele": "une télé Hisense",
+        "lien": "Où est le bouton d’une télé Hisense ?",
+        "titre": "Allumer une télé Hisense sans télécommande : où est le bouton ? | Zapio",
+        "description": "Cherchez le bouton d’une télé Hisense derrière l’écran, puis dessous. Un dessin montre où, et le système dit si votre téléphone peut la commander.",
+        "h1": "Allumer une télé Hisense sans télécommande : où est le bouton ?",
+        "intro": "Sur une télé Hisense, cherchez d’abord derrière l’écran, puis dessous. Une fois la télé allumée, tout dépend du nom qu’elle affiche : Google TV, Roku, Fire TV ou VIDAA.",
+        "places": ["Derrière l’écran : le long des côtés, puis en bas.", "Rien ? Sous l’écran, d’un bout à l’autre du bord."],
+        "etapes": [
+          ["Appuyez brièvement", "Un appui court allume la télé. Une fois allumée, un appui long l’éteint sur certains modèles."],
+          ["Ouvrez Zapio", "Gardez le téléphone sur le même Wi-Fi que la télé. Zapio la trouve toute seule : touchez son nom."],
+          ["Suivez ce que montre la télé", "Google TV et Fire TV affichent un code à taper sur le téléphone. Sur un Roku, il y a un réglage à changer, une seule fois."]
+        ],
+        "systemes": ["google", "roku", "firetv", "vidaa"],
+        "sections": [
+          ["Ce que fait le bouton, télé allumée", [
+            "Un appui court ouvre un menu et passe d’une source à l’autre. Un appui long valide votre choix ou éteint la télé, selon le modèle."
+          ]],
+          ["Votre Hisense est sous VIDAA ?", [
+            "Zapio ne la commande pas, autant le savoir avant. L’application mobile VIDAA, elle, sait le faire : sur la télé, les réglages d’assistance montrent comment l’installer."
+          ]],
+          ["La télé Hisense reste noire ?", [
+            "Vérifiez le câble aux deux bouts, puis la prise avec un autre appareil. Laissez la télé débranchée une minute, puis branchez-la directement au mur, sans multiprise."
+          ]],
+          ["La télé cherche encore l’ancien Wi-Fi ?", [
+            "Après un déménagement ou un changement de box, un seul téléphone Android suffit pour la reconnecter."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["Je ne trouve aucun bouton. Que faire ?", "Glissez la main derrière la télé, lentement, d’un côté puis de l’autre : le bouton est souvent de la même couleur que le boîtier. Un Chromecast ou une console Nintendo Switch reliés en HDMI peuvent aussi l’allumer, si la fonction HDMI-CEC est activée : lancez une vidéo vers le Chromecast, ou posez la console allumée sur son socle."],
+          ["Quelles télés Hisense fonctionnent avec Zapio ?", "Celles sous Google TV, Android TV, Roku ou Fire TV. Les Hisense sous VIDAA ne sont pas prises en charge."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["guide Hisense QD6 et QD65", "https://files.hisense-usa.com/download/f2567eacbd352dfc"],
+          ["manuel Hisense U7Q Pro", "https://www.richersounds.com/content/product_files/HISE_75U7QTUK_PRO.pdf"],
+          ["VIDAA", "https://www.vidaa.com/customer_support/what-is-the-vidaa-mobile-app/"]
+        ]
+      },
+      {
+        "id": "allumer-philips", "adresse": "allumer-tv-philips-sans-telecommande", "nom": "Philips", "tele": "une télé Philips",
+        "lien": "Où est le bouton d’une télé Philips ?",
+        "titre": "Allumer une télé Philips sans télécommande : où est le bouton ? | Zapio",
+        "description": "Un petit joystick sous l’écran ou derrière allume une télé Philips et règle le volume. Où le trouver, puis comment continuer avec un téléphone Android.",
+        "h1": "Allumer une télé Philips sans télécommande : où est le bouton ?",
+        "intro": "Sur beaucoup de télés Philips, le bouton est un petit joystick : on appuie dessus pour allumer, on le pousse pour le volume. Voici où le trouver, puis comment continuer avec votre téléphone Android.",
+        "places": ["Sous l’écran, le long du bord du bas.", "Derrière la télé, sur d’autres modèles."],
+        "etapes": [
+          ["Appuyez sur le joystick", "La télé s’allume. Certains modèles ont plutôt un interrupteur, en bas à droite."],
+          ["Ouvrez Zapio", "Gardez le téléphone sur le même Wi-Fi que la télé. Zapio la trouve toute seule : touchez son nom."],
+          ["Suivez ce que montre la télé", "Google TV et Android TV affichent un code à taper sur le téléphone. Sur un Roku, il y a un réglage à changer, une seule fois."]
+        ],
+        "systemes": ["google", "roku", "titan"],
+        "sections": [
+          ["Le joystick dépanne en attendant", [
+            "Télé allumée, appuyez dessus : un menu s’affiche. Poussez à gauche ou à droite pour choisir le volume, les chaînes ou les sources, puis en haut ou en bas pour régler.",
+            "Pour éteindre, choisissez l’icône de veille, puis appuyez. Sur certains modèles, le joystick ne sert qu’à allumer et à éteindre."
+          ]],
+          ["Une Philips Ambilight de 2026 ?", [
+            "Toutes les télés Philips Ambilight sorties en 2026 sont sous Titan OS, que Zapio ne commande pas. Celles sous Google TV, plus anciennes, fonctionnent avec Zapio."
+          ]],
+          ["La télé Philips reste noire ?", [
+            "Si votre modèle a un interrupteur en bas à droite, il doit être sur marche. Vérifiez aussi le câble aux deux bouts, puis la prise avec un autre appareil."
+          ]],
+          ["La télé cherche encore l’ancien Wi-Fi ?", [
+            "Après un déménagement ou un changement de box, un seul téléphone Android suffit pour la reconnecter."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["Je ne trouve aucun bouton. Que faire ?", "Sentez le bord du bas avec les doigts, puis l’arrière : le joystick dépasse à peine. Un Chromecast ou une console Nintendo Switch reliés en HDMI peuvent aussi allumer la télé, si la fonction EasyLink (HDMI-CEC) est activée : lancez une vidéo vers le Chromecast, ou posez la console allumée sur son socle."],
+          ["Quelles télés Philips fonctionnent avec Zapio ?", "Celles sous Google TV, Android TV ou Roku. Les Philips sous Titan OS, ou sans l’un de ces systèmes, ne sont pas prises en charge."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["Philips, sans télécommande", "https://tv-sound-monitors.philips.com/s/article/Comment-utiliser-le-t%C3%A9l%C3%A9viseur-Philips-sans-la-t%C3%A9l%C3%A9commande?language=fr"],
+          ["manuel Philips 8209", "https://www.documents.philips.com/assets/20240628/6cbf69fa52f645c3a430b19d006bc7cb.pdf"],
+          ["manuel Philips OLED911", "https://www.documents.philips.com/assets/20260622/bd82c86693d948f8bf58b4710088f2b1.pdf"],
+          ["heise, sur Titan OS", "https://heise.de/-11223309"]
+        ]
+      },
+      {
+        "id": "allumer-xiaomi", "adresse": "allumer-tv-xiaomi-sans-telecommande", "nom": "Xiaomi", "tele": "une télé Xiaomi",
+        "lien": "Où est le bouton d’une télé Xiaomi ?",
+        "titre": "Allumer une télé Xiaomi sans télécommande : où est le bouton ? | Zapio",
+        "description": "Touchez le logo sous l’écran, ou cherchez le bouton derrière la télé. Un dessin montre où, puis votre téléphone Android remplace la télécommande.",
+        "h1": "Allumer une télé Xiaomi sans télécommande : où est le bouton ?",
+        "intro": "Sur une télé Xiaomi, le logo sous l’écran peut servir de bouton. Sinon, il y en a un vrai derrière. Voici où poser le doigt, puis comment continuer avec votre téléphone Android.",
+        "places": ["Devant : touchez le logo, sous l’écran.", "Derrière : un bouton qui s’enfonce."],
+        "etapes": [
+          ["Touchez le logo, ou appuyez derrière", "Après une coupure de courant, une télé Xiaomi reste éteinte : il faut ce geste pour la rallumer."],
+          ["Ouvrez Zapio", "Gardez le téléphone sur le même Wi-Fi que la télé. Zapio la trouve toute seule : touchez son nom."],
+          ["Tapez le code affiché", "Six caractères sous Google TV ou Android TV, quatre chiffres sous Fire TV. Vous n’avez pas besoin de la télécommande."]
+        ],
+        "systemes": ["google", "firetv"],
+        "sections": [
+          ["Google TV ou Fire TV ?", [
+            "Les télés Xiaomi de la série F, comme la F2, sont sous Fire TV. Celles de la série A Pro sont sous Google TV. Zapio commande les deux."
+          ]],
+          ["Une box ou une clé Xiaomi ?", [
+            "Elle n’a pas besoin de bouton : elle démarre dès qu’elle est branchée. Avec le bouton de la télé, choisissez ensuite la bonne entrée HDMI."
+          ]],
+          ["La télé Xiaomi reste noire ?", [
+            "Vérifiez le câble aux deux bouts, puis la prise avec un autre appareil. Laissez la télé débranchée une minute, rebranchez-la, puis touchez de nouveau le logo."
+          ]],
+          ["La télé cherche encore l’ancien Wi-Fi ?", [
+            "Après un déménagement ou un changement de box, un seul téléphone Android suffit pour la reconnecter."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["Le logo ne réagit pas. Que faire ?", "Sur votre modèle, il n’est peut-être pas tactile : cherchez le bouton derrière la télé. Un Chromecast ou une console Nintendo Switch reliés en HDMI peuvent aussi l’allumer, si la fonction HDMI-CEC est activée : lancez une vidéo vers le Chromecast, ou posez la console allumée sur son socle."],
+          ["Quelles télés Xiaomi fonctionnent avec Zapio ?", "Celles sous Google TV, Android TV ou Fire TV."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["Xiaomi", "https://www.mi.com/global/support/article/KA-12968/"],
+          ["fiche de la F2", "https://www.mi.com/global/product/xiaomi-tv-f2-43-fire-tv/specs/"],
+          ["fiche de la A Pro 2026", "https://www.mi.com/global/product/xiaomi-tv-a-pro-32-2026/specs/"]
+        ]
+      }
+    ]
+  },
+  "en": {
+    "titre_liens": "TV off and no remote? Find the button",
+    "dessin": "Drawing of {tele} from the front and from behind: the numbers show where to look for the button",
+    "legende": "The TV from the front, then from behind. The exact place depends on the model.",
+    "aide": "Helping someone from afar?",
+    "inviter": "Send this page",
+    "partage": "Where is the power button on {tele}? Right here:",
+    "ensuite": "Found it? Your phone takes over from there",
+    "ecran": "Which name shows on the screen?",
+    "systemes": {
+      "google": ["Google TV or Android TV", "Zapio controls it. A 6-character code appears: type it on the phone."],
+      "roku": ["Roku", "Zapio controls it, once remote apps are allowed in its settings. The guide shows how, without a remote."],
+      "firetv": ["Fire TV", "Zapio controls it. A 4-digit code appears: type it on the phone."],
+      "vidaa": ["VIDAA", "Zapio does not control it. Use the VIDAA mobile app instead, made for these TVs."],
+      "titan": ["Titan OS", "Zapio does not control it. Use the Philips Smart TV app instead, made for these TVs."]
+    },
+    "guide": "See the guide",
+    "sources": "Based on the official help pages:",
+    "marque": "Find your brand",
+    "autres": "Another brand?",
+    "apres": "TV on? The guide for your system",
+    "affiche": ["Lost the remote? The button is on the TV", "Feel for it here, brand by brand."],
+    "pages": [
+      {
+        "id": "allumer", "adresse": "turn-on-tv-without-remote", "nom": "Every brand", "tele": "a TV",
+        "lien": "Where the button is, brand by brand",
+        "titre": "Turn On a TV Without a Remote: Where Is the Button? | Zapio",
+        "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Xiaomi: a drawing shows where the power button hides. Then your Android phone replaces the remote.",
+        "h1": "Turn on a TV without a remote: where is the button?",
+        "intro": "Almost every TV has a button, but it is well hidden. Here is where to feel for it, brand by brand. Once the TV is on, your Android phone replaces the remote.",
+        "places": ["Under the screen, in the middle, behind the logo.", "Under the screen, on the right.", "Behind the TV: along the sides, then the bottom."],
+        "marques": {
+          "allumer-samsung": "Under the screen, middle or right",
+          "allumer-lg": "Under the logo, or behind",
+          "allumer-sony": "Under the screen, right of the logo",
+          "allumer-tcl": "Behind the logo, facing down",
+          "allumer-hisense": "Behind the screen, or else under it",
+          "allumer-philips": "A tiny joystick, under or behind",
+          "allumer-xiaomi": "The logo itself, or behind"
+        },
+        "etapes": [
+          ["Press it once", "Wait a few seconds. Nothing? Press again and hold for three seconds: some TVs ask for it."],
+          ["Open Zapio", "Keep the phone on the same Wi-Fi as the TV. Zapio finds it by itself: tap its name."],
+          ["Accept once", "Depending on the TV, type a code on the phone or accept a message on the screen."]
+        ],
+        "sections": [
+          ["No button at all?", [
+            "A device plugged into HDMI can turn the TV on for you. Cast a video to a Chromecast, or put a Nintendo Switch that is on into its dock: some TVs then turn on by themselves.",
+            "This needs HDMI-CEC to be on in the TV’s settings. Each brand has its own name for it: Anynet+ for Samsung, SimpLink for LG, BRAVIA Sync for Sony, EasyLink for Philips."
+          ]],
+          ["The TV stays black?", [
+            "Look for the small light, often at the bottom of the screen. If it is off, push the power cord in firmly at both ends, then try another outlet, without a power strip.",
+            "Also leave the TV unplugged for a full minute before you try again."
+          ]],
+          ["Is the TV still looking for your old Wi-Fi?", [
+            "After a move or a new router, one Android phone is enough to reconnect it, without a remote."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["Can I turn the TV on from my phone?", "Yes, if it already knows your phone and keeps its network on in standby: tap Power in Zapio. The first time, use the button on the TV."],
+          ["Which TVs does Zapio control?", "Samsung TVs from 2016 onwards, LG webOS TVs from 2014 onwards, and TVs with Google TV, Android TV, Roku or Fire TV. Vizio, Panasonic, Hisense with VIDAA and Philips with Titan OS are not supported."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["Samsung", "https://www.samsung.com/au/support/tv-audio-video/control-tv-without-remote/"],
+          ["LG", "https://www.lg.com/us/support/help-library/if-your-lg-tv-wont-turn-on--20155409990559"],
+          ["Sony", "https://www.sony.com/electronics/support/articles/00146208"],
+          ["TCL", "https://support.tcl.com/common-questions-TVs/how-to-troubleshoot-a-tv-that-will-not-power-on"],
+          ["Hisense", "https://files.hisense-usa.com/download/f2567eacbd352dfc"],
+          ["Philips", "https://tv-sound-monitors.philips.com/s/article/How-to-use-the-Philips-TV-without-the-remote-control-1702548082333?language=en_US"],
+          ["Xiaomi", "https://www.mi.com/global/support/article/KA-12968/"],
+          ["Google", "https://support.google.com/chromecast/answer/7199917?hl=en"],
+          ["Nintendo", "https://www.nintendo.com/my/support/qa/detail/34225"]
+        ]
+      },
+      {
+        "id": "allumer-samsung", "adresse": "turn-on-samsung-tv-without-remote", "nom": "Samsung", "tele": "a Samsung TV",
+        "lien": "Where is the button on a Samsung TV?",
+        "titre": "Turn On a Samsung TV Without a Remote: Where Is the Button? | Zapio",
+        "description": "The button of a Samsung TV is under the screen, in the middle or on the right, or behind it. A drawing shows where, then your phone replaces the remote.",
+        "h1": "Turn on a Samsung TV without a remote: where is the button?",
+        "intro": "The button of a Samsung TV is under the frame or behind it: your fingers find it better than your eyes. Here is where to feel for it, and how to carry on with your Android phone.",
+        "places": [
+          "Under the screen, in the middle, near the red light. That is where it is on most recent models.",
+          "Under the screen, on the right.",
+          "Behind, in a bottom corner: on several models, a tiny joystick."
+        ],
+        "etapes": [
+          ["Press it once", "Nothing happens? Hold the button for a few seconds."],
+          ["Open Zapio", "Keep the phone on the same Wi-Fi as the TV. Zapio finds it by itself: tap its name."],
+          ["Choose “Allow” on the TV", "The message appears only once. With no remote at all, answer it with a computer keyboard plugged into the USB port."]
+        ],
+        "sections": [
+          ["What this button can do", [
+            "With the TV on, one press opens a small menu at the bottom of the screen, with channels and volume. Each press moves to the next choice, and holding the button selects it.",
+            "To turn the TV off, move to the power icon, then hold the button."
+          ]],
+          ["Your Samsung TV stays black?", [
+            "Look at the standby light. If it is off, check that the cable is firmly in, leave the TV unplugged for 30 seconds, then plug it straight into a wall outlet, without a power strip.",
+            "If it flashes and the TV still won’t start, Samsung says to contact its support."
+          ]],
+          ["Turn the TV on from your phone next time", [
+            "In the TV’s settings, open Connection › Network › Expert Settings, then turn on “Power On with Mobile”. On older models, look under General › Network. The name changes a little from one country to another.",
+            "The Power button in Zapio can then turn the TV on."
+          ], "samsung"],
+          ["Is the TV still looking for your old Wi-Fi?", [
+            "After a move or a new router, one Android phone is enough to reconnect it."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["I can’t find any button. What now?", "Slide your hand slowly under the frame, then behind it: the button is often the same color as the TV. A Chromecast or a Nintendo Switch on HDMI can also turn it on, if Anynet+ (HDMI-CEC) is on: cast a video to the Chromecast, or put the console, already on, into its dock."],
+          ["Which Samsung TVs work with Zapio?", "Samsung smart TVs from 2016 onwards, the ones that run Tizen. Older models are not supported."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["Samsung Australia", "https://www.samsung.com/au/support/tv-audio-video/control-tv-without-remote/"],
+          ["Samsung Philippines", "https://www.samsung.com/ph/support/tv-audio-video/how-to-control-a-samsung-tv-without-a-remote/"],
+          ["Samsung Colombia", "https://www.samsung.com/co/support/tv-audio-video/turn-on-samsung-tv-without-remote/"],
+          ["Samsung, if the TV won’t turn on", "https://www.samsung.com/au/support/tv-audio-video/troubleshoot-tv-that-will-not-turn-on/"]
+        ]
+      },
+      {
+        "id": "allumer-lg", "adresse": "turn-on-lg-tv-without-remote", "nom": "LG", "tele": "an LG TV",
+        "lien": "Where is the button on an LG TV?",
+        "titre": "Turn On an LG TV Without a Remote: Where Is the Button? | Zapio",
+        "description": "The button of an LG TV is under the logo or behind the TV. A drawing shows where to feel for it, then your Android phone replaces the remote.",
+        "h1": "Turn on an LG TV without a remote: where is the button?",
+        "intro": "On an LG TV, a single button turns the TV on, turns it off and changes the input. It is small and well hidden. Here is where to feel for it, and how to carry on with your Android phone.",
+        "places": ["Under the screen, in the middle, under the LG logo.", "Behind the TV, or on a side."],
+        "etapes": [
+          ["Press it once", "A short press is enough. Once the TV is on, holding it for over a second turns the TV off."],
+          ["Open Zapio", "Keep the phone on the same Wi-Fi as the TV. Zapio finds it by itself: tap its name."],
+          ["Choose “Accept” on the TV", "The request appears only once. With no remote at all, answer it with a computer mouse or keyboard plugged into the USB port."]
+        ],
+        "sections": [
+          ["Two kinds of LG buttons", [
+            "Does the button move in every direction? Left and right change the volume. Forward and backward change the channel.",
+            "Does it only press in? One press opens a small menu: turn off, change input, settings. Each press moves to the next icon, and holding the button selects it."
+          ]],
+          ["Your LG TV stays black?", [
+            "In standby, a light should be on at the bottom of the TV. If it is off, unplug the cord at both ends, plug it back in firmly, then try the outlet with another device.",
+            "LG also suggests unplugging the TV, holding its button for about ten seconds, then plugging it back in."
+          ]],
+          ["Turn the TV on from your phone next time", [
+            "In the TV’s settings, turn on “Turn on via Wi-Fi”. The Power button in Zapio can then turn the TV on."
+          ], "lg"],
+          ["Is the TV still looking for your old Wi-Fi?", [
+            "After a move or a new router, one Android phone is enough to reconnect it."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["I can’t find any button. What now?", "Slide your hand slowly under the frame, then behind it and along the sides: the button is often the same color as the TV. A Chromecast or a Nintendo Switch on HDMI can also turn it on, if SimpLink (HDMI-CEC) is on: cast a video to the Chromecast, or put the console, already on, into its dock."],
+          ["Which LG TVs work with Zapio?", "LG smart TVs with webOS, from 2014 onwards. Older models are not supported."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["LG USA", "https://www.lg.com/us/support/help-library/if-your-lg-tv-wont-turn-on--20155409990559"],
+          ["LG UK", "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008333-20155122684838/"],
+          ["LG Brazil", "https://www.lg.com/br/suporte/suporte-ao-producto/solucionar-problemas/help-library/cs-CT20096005-20150131744227/"]
+        ]
+      },
+      {
+        "id": "allumer-sony", "adresse": "turn-on-sony-tv-without-remote", "nom": "Sony", "tele": "a Sony TV",
+        "lien": "Where is the button on a Sony TV?",
+        "titre": "Turn On a Sony TV Without a Remote: Where Is the Button? | Zapio",
+        "description": "Every Sony TV has a power button, often under the screen, right of the logo. A drawing shows where, then your Android phone replaces the remote.",
+        "h1": "Turn on a Sony TV without a remote: where is the button?",
+        "intro": "Sony says it in writing: all its TVs have a power button. Finding it is another story. Here is where to feel for it, and how to carry on with your Android phone.",
+        "places": ["Under the screen, just right of the Sony logo.", "Elsewhere on the frame: behind, on a side or at the bottom. Look for the power symbol."],
+        "etapes": [
+          ["Press the button", "If a short press isn’t enough, hold it for three seconds."],
+          ["Open Zapio", "Keep the phone on the same Wi-Fi as the TV. Zapio finds it by itself: tap its name."],
+          ["Type the 6-character code", "It appears on the TV, only once. You don’t need the remote."]
+        ],
+        "sections": [
+          ["One button or three?", [
+            "Most Sony TVs have three buttons: power, + and –. Press power several times to go from volume to channels, then to inputs, and adjust with + and –.",
+            "Others have only one, like the XH80, XH90 and XH95 series. One press shows the menu, each press moves on, and holding it selects."
+          ]],
+          ["Which Sony TVs obey a phone?", [
+            "The ones with Android TV, sold by Sony since 2015, and the ones with Google TV, since 2021. Zapio does not control Sony TVs that have neither."
+          ], "android"],
+          ["Your Sony TV stays black?", [
+            "Unplug it from the wall for at least 30 seconds, plug it back in, then press its button. Also check the outlet with another device.",
+            "Some models have an energy saving switch: it must be on."
+          ]],
+          ["Is the TV still looking for your old Wi-Fi?", [
+            "After a move or a new router, one Android phone is enough to reconnect it."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["I can’t find any button. What now?", "Shine a light along the frame: the power symbol is small and the same color as the TV. A Chromecast or a Nintendo Switch on HDMI can also turn it on, if BRAVIA Sync (HDMI-CEC) is on: cast a video to the Chromecast, or put the console, already on, into its dock."],
+          ["Can I turn the TV on from my phone?", "Yes, if it already knows your phone and keeps its network on in standby: tap Power in Zapio. The first time, use the button on the TV."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["Sony, where the button is", "https://www.sony.com/electronics/support/articles/00146208"],
+          ["Sony UK, models from 2018 to 2026", "https://www.sony.co.uk/electronics/support/articles/00232437"],
+          ["Sony France, without the remote", "https://www.sony.fr/electronics/support/articles/00252977"],
+          ["Sony, if the TV won’t turn on", "https://www.sony.com/electronics/support/articles/00023331"]
+        ]
+      },
+      {
+        "id": "allumer-tcl", "adresse": "turn-on-tcl-tv-without-remote", "nom": "TCL", "tele": "a TCL TV",
+        "lien": "Where is the button on a TCL TV?",
+        "titre": "Turn On a TCL TV Without a Remote: Where Is the Button? | Zapio",
+        "description": "The button of a TCL TV is often under the screen, facing down. A drawing shows where, then your Android phone replaces the remote: Google TV, Roku, Fire TV.",
+        "h1": "Turn on a TCL TV without a remote: where is the button?",
+        "intro": "On a TCL TV, the button is almost invisible: often under the screen, facing down. Here is where to feel for it, and how to carry on with your Android phone.",
+        "places": ["Under the screen, in the middle, behind the TCL logo.", "Under the screen, elsewhere along the edge.", "Behind the TV, or on a side."],
+        "etapes": [
+          ["Press it once", "A short press is enough to turn the TV on."],
+          ["Open Zapio", "Keep the phone on the same Wi-Fi as the TV. Zapio finds it by itself: tap its name."],
+          ["Follow what the TV shows", "Google TV, Android TV and Fire TV show a code to type on the phone. On a Roku TV, there is one setting to change, only once."]
+        ],
+        "systemes": ["google", "roku", "firetv"],
+        "sections": [
+          ["Using the button in the meantime", [
+            "On a TCL with Android TV, one press opens a small menu when the TV is on. Each press moves to the next choice, and holding it for over two seconds selects."
+          ]],
+          ["Your TCL TV stays black?", [
+            "TCL says to unplug the TV from the wall for a full minute and, while it is unplugged, to hold its button for about 15 seconds. Then plug it straight into the wall, without a power strip.",
+            "Also unplug everything on HDMI and USB. If the TV starts, plug the devices back in one at a time."
+          ]],
+          ["Is the TV still looking for your old Wi-Fi?", [
+            "After a move or a new router, one Android phone is enough to reconnect it."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["I can’t find any button. What now?", "Slide your hand slowly along the whole frame: the button is often the same color as the TV. A Chromecast or a Nintendo Switch on HDMI can also turn it on, if HDMI-CEC is on: cast a video to the Chromecast, or put the console, already on, into its dock."],
+          ["Does unplugging the TV and plugging it back in turn it on?", "According to TCL, only if it was on when you unplugged it."],
+          ["Do all TCL TVs work with Zapio?", "The ones with Google TV, Android TV, Roku or Fire TV do. The others are not supported."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["TCL, if the TV won’t power on", "https://support.tcl.com/common-questions-TVs/how-to-troubleshoot-a-tv-that-will-not-power-on"],
+          ["TCL, the button on Android TV", "https://support.tcl.com/us-androidtv-common-questions/using-the-power-and-options-button-on-your-android-tv-852"],
+          ["TCL, without a remote", "https://www.tcl.com/global/en/blog/tips/how-to-turn-on-your-tv-without-a-remote-control"]
+        ]
+      },
+      {
+        "id": "allumer-hisense", "adresse": "turn-on-hisense-tv-without-remote", "nom": "Hisense", "tele": "a Hisense TV",
+        "lien": "Where is the button on a Hisense TV?",
+        "titre": "Turn On a Hisense TV Without a Remote: Where Is the Button? | Zapio",
+        "description": "Look for the button of a Hisense TV behind the screen, then under it. A drawing shows where, and the TV’s system tells if your phone can control it.",
+        "h1": "Turn on a Hisense TV without a remote: where is the button?",
+        "intro": "On a Hisense TV, look behind the screen first, then under it. Once the TV is on, everything depends on the name it shows: Google TV, Roku, Fire TV or VIDAA.",
+        "places": ["Behind the screen: along the sides, then the bottom.", "Nothing? Under the screen, from one end of the edge to the other."],
+        "etapes": [
+          ["Press it briefly", "A short press turns the TV on. Once it is on, holding the button turns it off on some models."],
+          ["Open Zapio", "Keep the phone on the same Wi-Fi as the TV. Zapio finds it by itself: tap its name."],
+          ["Follow what the TV shows", "Google TV and Fire TV show a code to type on the phone. On a Roku TV, there is one setting to change, only once."]
+        ],
+        "systemes": ["google", "roku", "firetv", "vidaa"],
+        "sections": [
+          ["What the button does when the TV is on", [
+            "A short press opens a menu and moves from one input to the next. Holding the button selects your choice or turns the TV off, depending on the model."
+          ]],
+          ["Your Hisense runs VIDAA?", [
+            "Zapio does not control it, and we would rather tell you first. The VIDAA mobile app does: on the TV, the support settings show how to install it."
+          ]],
+          ["Your Hisense TV stays black?", [
+            "Check the power cord at both ends, then the outlet with another device. Leave the TV unplugged for a minute, then plug it straight into the wall, without a power strip."
+          ]],
+          ["Is the TV still looking for your old Wi-Fi?", [
+            "After a move or a new router, one Android phone is enough to reconnect it."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["I can’t find any button. What now?", "Slide your hand behind the TV, slowly, on one side and then the other: the button is often the same color as the case. A Chromecast or a Nintendo Switch on HDMI can also turn the TV on, if HDMI-CEC is on: cast a video to the Chromecast, or put the console, already on, into its dock."],
+          ["Which Hisense TVs work with Zapio?", "The ones with Google TV, Android TV, Roku or Fire TV. Hisense TVs with VIDAA are not supported."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["Hisense QD6 and QD65 guide", "https://files.hisense-usa.com/download/f2567eacbd352dfc"],
+          ["Hisense U7Q Pro manual", "https://www.richersounds.com/content/product_files/HISE_75U7QTUK_PRO.pdf"],
+          ["VIDAA", "https://www.vidaa.com/customer_support/what-is-the-vidaa-mobile-app/"]
+        ]
+      },
+      {
+        "id": "allumer-philips", "adresse": "turn-on-philips-tv-without-remote", "nom": "Philips", "tele": "a Philips TV",
+        "lien": "Where is the button on a Philips TV?",
+        "titre": "Turn On a Philips TV Without a Remote: Where Is the Button? | Zapio",
+        "description": "A tiny joystick under the screen or behind it turns a Philips TV on and changes the volume. Where to find it, then how to carry on with an Android phone.",
+        "h1": "Turn on a Philips TV without a remote: where is the button?",
+        "intro": "On many Philips TVs, the button is a tiny joystick: press it to turn the TV on, push it to change the volume. Here is where to find it, and how to carry on with your Android phone.",
+        "places": ["Under the screen, along the bottom edge.", "Behind the TV, on other models."],
+        "etapes": [
+          ["Press the joystick", "The TV turns on. Some models have a power switch instead, at the bottom right."],
+          ["Open Zapio", "Keep the phone on the same Wi-Fi as the TV. Zapio finds it by itself: tap its name."],
+          ["Follow what the TV shows", "Google TV and Android TV show a code to type on the phone. On a Roku TV, there is one setting to change, only once."]
+        ],
+        "systemes": ["google", "roku", "titan"],
+        "sections": [
+          ["The joystick helps in the meantime", [
+            "With the TV on, press it: a menu appears. Push left or right to choose volume, channels or sources, then up or down to adjust.",
+            "To turn the TV off, choose the standby icon, then press. On some models, the joystick only turns the TV on and off."
+          ]],
+          ["A Philips Ambilight from 2026?", [
+            "All the Philips Ambilight TVs released in 2026 run Titan OS, which Zapio does not control. Older ones with Google TV work with Zapio."
+          ]],
+          ["Your Philips TV stays black?", [
+            "If your model has a power switch at the bottom right, it must be on. Also check the power cord at both ends, then the outlet with another device."
+          ]],
+          ["Is the TV still looking for your old Wi-Fi?", [
+            "After a move or a new router, one Android phone is enough to reconnect it."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["I can’t find any button. What now?", "Feel along the bottom edge with your fingers, then behind: the joystick barely sticks out. A Chromecast or a Nintendo Switch on HDMI can also turn the TV on, if EasyLink (HDMI-CEC) is on: cast a video to the Chromecast, or put the console, already on, into its dock."],
+          ["Which Philips TVs work with Zapio?", "The ones with Google TV, Android TV or Roku. Philips TVs with Titan OS, or without any of these systems, are not supported."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["Philips, without the remote", "https://tv-sound-monitors.philips.com/s/article/How-to-use-the-Philips-TV-without-the-remote-control-1702548082333?language=en_US"],
+          ["Philips 8209 manual", "https://www.documents.philips.com/assets/20240628/6cbf69fa52f645c3a430b19d006bc7cb.pdf"],
+          ["Philips OLED911 manual", "https://www.documents.philips.com/assets/20260622/bd82c86693d948f8bf58b4710088f2b1.pdf"],
+          ["Philips USA", "https://www.usa.philips.com/c-f/XC000009760/my-philips-tv-does-not-switch-on-with-the-remote-control-or-the-keys-on-the-tv"],
+          ["heise, about Titan OS", "https://heise.de/-11223309"]
+        ]
+      },
+      {
+        "id": "allumer-xiaomi", "adresse": "turn-on-xiaomi-tv-without-remote", "nom": "Xiaomi", "tele": "a Xiaomi TV",
+        "lien": "Where is the button on a Xiaomi TV?",
+        "titre": "Turn On a Xiaomi TV Without a Remote: Where Is the Button? | Zapio",
+        "description": "Touch the logo under the screen, or look for the button behind the TV. A drawing shows where, then your Android phone replaces the remote.",
+        "h1": "Turn on a Xiaomi TV without a remote: where is the button?",
+        "intro": "On a Xiaomi TV, the logo under the screen can be the button. If not, there is a real one behind. Here is where to put your finger, and how to carry on with your Android phone.",
+        "places": ["In front: touch the logo, under the screen.", "Behind: a button that presses in."],
+        "etapes": [
+          ["Touch the logo, or press behind", "After a power cut, a Xiaomi TV stays off: this is how you wake it up."],
+          ["Open Zapio", "Keep the phone on the same Wi-Fi as the TV. Zapio finds it by itself: tap its name."],
+          ["Type the code on the screen", "Six characters on Google TV or Android TV, four digits on Fire TV. You don’t need the remote."]
+        ],
+        "systemes": ["google", "firetv"],
+        "sections": [
+          ["Google TV or Fire TV?", [
+            "Xiaomi’s F series, like the F2, runs Fire TV. The A Pro series runs Google TV. Zapio controls both."
+          ]],
+          ["A Xiaomi box or stick?", [
+            "It needs no button: it starts as soon as it is plugged in. Then choose the right HDMI input with the button on the TV."
+          ]],
+          ["Your Xiaomi TV stays black?", [
+            "Check the power cord at both ends, then the outlet with another device. Leave the TV unplugged for a minute, plug it back in, then touch the logo again."
+          ]],
+          ["Is the TV still looking for your old Wi-Fi?", [
+            "After a move or a new router, one Android phone is enough to reconnect it."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["The logo does nothing. What now?", "It may not be a touch button on your model: look for the button behind the TV. A Chromecast or a Nintendo Switch on HDMI can also turn the TV on, if HDMI-CEC is on: cast a video to the Chromecast, or put the console, already on, into its dock."],
+          ["Which Xiaomi TVs work with Zapio?", "The ones with Google TV, Android TV or Fire TV."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["Xiaomi", "https://www.mi.com/global/support/article/KA-12968/"],
+          ["F2 specifications", "https://www.mi.com/global/product/xiaomi-tv-f2-43-fire-tv/specs/"],
+          ["A Pro 2026 specifications", "https://www.mi.com/global/product/xiaomi-tv-a-pro-32-2026/specs/"]
+        ]
+      }
+    ]
+  },
+  "es": {
+    "titre_liens": "¿TV apagada y sin control remoto? Encuentra el botón",
+    "dessin": "Dibujo de {tele} de frente y por detrás: los números muestran dónde buscar el botón",
+    "legende": "La TV de frente y luego por detrás. El lugar exacto cambia según el modelo.",
+    "aide": "¿Ayudas a alguien a distancia?",
+    "inviter": "Enviar esta página",
+    "partage": "¿Dónde está el botón de {tele}? Aquí:",
+    "ensuite": "¿Lo encontraste? Tu teléfono toma el relevo",
+    "ecran": "¿Qué nombre aparece en la pantalla?",
+    "systemes": {
+      "google": ["Google TV o Android TV", "Zapio la controla. Aparece un código de 6 caracteres: escríbelo en el teléfono."],
+      "roku": ["Roku", "Zapio la controla, cuando las apps de control remoto están permitidas en sus ajustes. La guía explica cómo hacerlo sin control remoto."],
+      "firetv": ["Fire TV", "Zapio la controla. Aparece un código de 4 dígitos: escríbelo en el teléfono."],
+      "vidaa": ["VIDAA", "Zapio no la controla. Usa la app móvil VIDAA, hecha para estas TV."],
+      "titan": ["Titan OS", "Zapio no la controla. Usa la app Philips Smart TV, hecha para estas TV."]
+    },
+    "guide": "Ver la guía",
+    "sources": "Según las páginas oficiales de ayuda:",
+    "marque": "Busca tu marca",
+    "autres": "¿Otra marca?",
+    "apres": "¿TV encendida? La guía de tu sistema",
+    "affiche": ["¿Sin control remoto? El botón está en la TV", "Pasa la mano por estos lugares, según la marca."],
+    "pages": [
+      {
+        "id": "allumer", "adresse": "encender-tv-sin-control-remoto", "nom": "Todas las marcas", "tele": "una TV",
+        "lien": "Dónde está el botón de la TV, marca por marca",
+        "titre": "Encender la TV sin control remoto: ¿dónde está el botón? | Zapio",
+        "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Xiaomi: un dibujo muestra dónde se esconde el botón. Después, tu teléfono Android reemplaza el control remoto.",
+        "h1": "Encender la TV sin control remoto: ¿dónde está el botón?",
+        "intro": "Casi todas las TV tienen un botón, pero está bien escondido. Aquí verás dónde pasar la mano según la marca. Con la TV encendida, tu teléfono Android reemplaza el control remoto.",
+        "places": ["Debajo de la pantalla, en el centro, detrás del logo.", "Debajo de la pantalla, a la derecha.", "Detrás de la TV: a los lados y luego abajo."],
+        "marques": {
+          "allumer-samsung": "Debajo de la pantalla, centro o derecha",
+          "allumer-lg": "Debajo del logo, o detrás",
+          "allumer-sony": "Debajo, a la derecha del logo",
+          "allumer-tcl": "Detrás del logo, mirando hacia abajo",
+          "allumer-hisense": "Detrás de la pantalla, o si no debajo",
+          "allumer-philips": "Un pequeño joystick, debajo o detrás",
+          "allumer-xiaomi": "El propio logo, o detrás"
+        },
+        "etapes": [
+          ["Pulsa una vez", "Espera unos segundos. ¿Nada? Pulsa otra vez y mantén tres segundos: algunas TV lo piden."],
+          ["Abre Zapio", "Deja el teléfono en el mismo Wi-Fi que la TV. Zapio la encuentra solo: toca su nombre."],
+          ["Acepta una sola vez", "Según la TV, escribes un código en el teléfono o aceptas un mensaje en la pantalla."]
+        ],
+        "sections": [
+          ["¿De verdad no hay botón?", [
+            "Un aparato conectado por HDMI puede encender la TV por ti. Envía un video a un Chromecast, o pon una Nintendo Switch encendida en su base: algunas TV se encienden solas.",
+            "Para eso, la función HDMI-CEC tiene que estar activada en la TV. Cada marca le da un nombre: Anynet+ en Samsung, SimpLink en LG, BRAVIA Sync en Sony, EasyLink en Philips."
+          ]],
+          ["¿La TV sigue en negro?", [
+            "Busca la lucecita, que suele estar abajo de la pantalla. Si está apagada, conecta bien el cable en los dos extremos y prueba otro tomacorriente, sin regleta.",
+            "Deja también la TV desenchufada un minuto entero antes de volver a intentarlo."
+          ]],
+          ["¿La TV todavía busca el Wi-Fi anterior?", [
+            "Después de una mudanza o de cambiar de router, basta un solo teléfono Android para volver a conectarla, sin control remoto."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["¿Puedo prender la TV con el teléfono?", "Sí, si la TV ya conoce tu teléfono y mantiene su red activa en reposo: toca Encendido en Zapio. La primera vez, usa el botón de la TV."],
+          ["¿Qué TV controla Zapio?", "Las Samsung desde 2016, las LG con webOS desde 2014 y las TV con Google TV, Android TV, Roku o Fire TV. No son compatibles Vizio, Panasonic, Hisense con VIDAA ni Philips con Titan OS."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["Samsung", "https://www.samsung.com/co/support/tv-audio-video/turn-on-samsung-tv-without-remote/"],
+          ["LG", "https://www.lg.com/mx/soporte/soporte-de-producto/solucion-de-problemas/help-library/cs-CT52001178-20155409996597/"],
+          ["Sony", "https://www.sony.es/electronics/support/articles/00252977"],
+          ["TCL", "https://support.tcl.com/common-questions-TVs/how-to-troubleshoot-a-tv-that-will-not-power-on"],
+          ["Hisense", "https://files.hisense-usa.com/download/f2567eacbd352dfc"],
+          ["Philips", "https://tv-sound-monitors.philips.com/s/article/C%C3%B3mo-utilizar-el-televisor-Philips-sin-el-mando-a-distancia?language=es"],
+          ["Xiaomi", "https://www.mi.com/global/support/article/KA-12968/"],
+          ["Google", "https://support.google.com/chromecast/answer/7199917?hl=es-419"],
+          ["Nintendo", "https://www.nintendo.com/my/support/qa/detail/34225"]
+        ]
+      },
+      {
+        "id": "allumer-samsung", "adresse": "encender-tv-samsung-sin-control-remoto", "nom": "Samsung", "tele": "una TV Samsung",
+        "lien": "¿Dónde está el botón de una TV Samsung?",
+        "titre": "Encender una TV Samsung sin control: ¿dónde está el botón? | Zapio",
+        "description": "El botón de una TV Samsung está debajo de la pantalla, en el centro o a la derecha, o detrás. Un dibujo muestra dónde, y luego sigues con tu teléfono.",
+        "h1": "Encender una TV Samsung sin control remoto: ¿dónde está el botón?",
+        "intro": "El botón de una TV Samsung está debajo del marco o detrás: se encuentra mejor con los dedos que con los ojos. Aquí verás dónde pasar la mano y cómo seguir con tu teléfono Android.",
+        "places": [
+          "Debajo de la pantalla, en el centro, cerca de la luz roja. Es lo más común en los modelos recientes.",
+          "Debajo de la pantalla, a la derecha.",
+          "Detrás, en una esquina de abajo: en varios modelos, un pequeño joystick."
+        ],
+        "etapes": [
+          ["Pulsa una vez", "¿No pasa nada? Mantén el dedo en el botón unos segundos."],
+          ["Abre Zapio", "Deja el teléfono en el mismo Wi-Fi que la TV. Zapio la encuentra solo: toca su nombre."],
+          ["Elige «Permitir» en la TV", "El mensaje aparece una sola vez. Si no tienes ningún control remoto, responde con un teclado de computadora conectado al puerto USB."]
+        ],
+        "sections": [
+          ["Qué sabe hacer este botón", [
+            "Con la TV encendida, una pulsación abre un pequeño menú abajo de la pantalla, con canales y volumen. Cada pulsación pasa a la opción siguiente y, si mantienes el botón, la eliges.",
+            "Para apagar la TV, ve a «Apagar» y mantén el botón."
+          ]],
+          ["¿Tu TV Samsung sigue en negro?", [
+            "Mira la luz de espera. Si está apagada, revisa que el cable esté bien conectado, deja la TV desenchufada 30 segundos y conéctala directo a la pared, sin regleta.",
+            "Si la luz parpadea y la TV no enciende, Samsung recomienda contactar a su soporte."
+          ]],
+          ["La próxima vez, enciende la TV con el teléfono", [
+            "En la TV, abre Configuración › Todos los ajustes › Conexiones › Red › Configuración experta y activa «Encender con el móvil». En modelos de 2017 a 2021, está en Configuración › General › Red.",
+            "Después, el botón de encendido de Zapio puede encender la TV."
+          ], "samsung"],
+          ["¿La TV todavía busca el Wi-Fi anterior?", [
+            "Después de una mudanza o de cambiar de router, basta un solo teléfono Android para volver a conectarla."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["No encuentro ningún botón. ¿Qué hago?", "Pasa la mano despacio debajo del marco y luego por detrás: el botón suele ser del mismo color que la TV. Un Chromecast o una Nintendo Switch conectados por HDMI también pueden prenderla, si Anynet+ (HDMI-CEC) está activado: envía un video al Chromecast, o pon la consola encendida en su base."],
+          ["¿Qué TV Samsung funcionan con Zapio?", "Las Smart TV Samsung desde 2016, las que usan Tizen. Los modelos anteriores no son compatibles."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["Samsung Colombia", "https://www.samsung.com/co/support/tv-audio-video/turn-on-samsung-tv-without-remote/"],
+          ["Samsung México", "https://www.samsung.com/mx/support/tv-audio-video/turn-your-2025-samsung-smart-tv-on-or-off-using-the-tv-controller-buttons/"],
+          ["Samsung Australia", "https://www.samsung.com/au/support/tv-audio-video/troubleshoot-tv-that-will-not-turn-on/"]
+        ]
+      },
+      {
+        "id": "allumer-lg", "adresse": "encender-tv-lg-sin-control-remoto", "nom": "LG", "tele": "una TV LG",
+        "lien": "¿Dónde está el botón de una TV LG?",
+        "titre": "Encender una TV LG sin control: ¿dónde está el botón? | Zapio",
+        "description": "El botón de una TV LG está debajo del logo o detrás de la TV. Un dibujo muestra dónde pasar la mano, y luego tu teléfono reemplaza el control remoto.",
+        "h1": "Encender una TV LG sin control remoto: ¿dónde está el botón?",
+        "intro": "En una TV LG, un solo botón enciende, apaga y cambia de entrada. Es pequeño y está bien escondido. Aquí verás dónde pasar la mano y cómo seguir con tu teléfono Android.",
+        "places": ["Debajo de la pantalla, en el centro, bajo el logo de LG.", "Detrás de la TV, o en un lado."],
+        "etapes": [
+          ["Pulsa una vez", "Basta una pulsación corta. Con la TV encendida, si lo mantienes más de un segundo, se apaga."],
+          ["Abre Zapio", "Deja el teléfono en el mismo Wi-Fi que la TV. Zapio la encuentra solo: toca su nombre."],
+          ["Elige «Aceptar» en la TV", "La solicitud aparece una sola vez. Si no tienes ningún control remoto, responde con un mouse o un teclado de computadora conectado al puerto USB."]
+        ],
+        "sections": [
+          ["Dos tipos de botón en las LG", [
+            "¿El botón se mueve hacia todos lados? A izquierda y derecha cambia el volumen. Hacia adelante y hacia atrás cambia de canal.",
+            "¿Solo se hunde? Una pulsación abre un pequeño menú: apagar, cambiar de entrada, ajustes. Cada pulsación pasa al icono siguiente y, si lo mantienes, lo eliges."
+          ]],
+          ["¿Tu TV LG sigue en negro?", [
+            "En reposo, debe haber una luz encendida abajo de la TV. Si está apagada, desconecta el cable en los dos extremos, conéctalo bien y prueba el tomacorriente con otro aparato.",
+            "LG también aconseja desenchufar la TV, mantener su botón unos diez segundos y volver a enchufarla."
+          ]],
+          ["La próxima vez, enciende la TV con el teléfono", [
+            "En los ajustes de la TV, activa «Encender vía Wi-Fi». Después, el botón de encendido de Zapio puede encender la TV."
+          ], "lg"],
+          ["¿La TV todavía busca el Wi-Fi anterior?", [
+            "Después de una mudanza o de cambiar de router, basta un solo teléfono Android para volver a conectarla."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["No encuentro ningún botón. ¿Qué hago?", "Pasa la mano despacio debajo del marco, luego por detrás y por los lados: el botón suele ser del mismo color que la TV. Un Chromecast o una Nintendo Switch conectados por HDMI también pueden prenderla, si SimpLink (HDMI-CEC) está activado: envía un video al Chromecast, o pon la consola encendida en su base."],
+          ["¿Qué TV LG funcionan con Zapio?", "Las Smart TV LG con webOS, desde 2014. Los modelos anteriores no son compatibles."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["LG México", "https://www.lg.com/mx/soporte/soporte-de-producto/solucion-de-problemas/help-library/cs-CT52001178-20155409996597/"],
+          ["LG Reino Unido", "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008333-20155122684838/"],
+          ["LG Brasil", "https://www.lg.com/br/suporte/suporte-ao-producto/solucionar-problemas/help-library/cs-CT20096005-20150131744227/"]
+        ]
+      },
+      {
+        "id": "allumer-sony", "adresse": "encender-tv-sony-sin-control-remoto", "nom": "Sony", "tele": "una TV Sony",
+        "lien": "¿Dónde está el botón de una TV Sony?",
+        "titre": "Encender una TV Sony sin control: ¿dónde está el botón? | Zapio",
+        "description": "Todas las TV Sony tienen un botón, muchas veces debajo de la pantalla, a la derecha del logo. Un dibujo muestra dónde, y luego sigues con tu teléfono.",
+        "h1": "Encender una TV Sony sin control remoto: ¿dónde está el botón?",
+        "intro": "Sony lo dice por escrito: todas sus TV tienen un botón de encendido. Otra cosa es encontrarlo. Aquí verás dónde pasar la mano y cómo seguir con tu teléfono Android.",
+        "places": ["Debajo de la pantalla, justo a la derecha del logo de Sony.", "En otra parte del marco: detrás, en un lado o abajo. Busca el símbolo de encendido."],
+        "etapes": [
+          ["Pulsa el botón", "Si una pulsación corta no basta, mantenlo tres segundos."],
+          ["Abre Zapio", "Deja el teléfono en el mismo Wi-Fi que la TV. Zapio la encuentra solo: toca su nombre."],
+          ["Escribe el código de 6 caracteres", "Aparece en la TV una sola vez. No necesitas el control remoto."]
+        ],
+        "sections": [
+          ["¿Un botón o tres?", [
+            "La mayoría de las TV Sony tiene tres botones: encendido, + y –. Pulsa varias veces el de encendido para pasar del volumen a los canales y luego a las entradas, y ajusta con + y –.",
+            "Otras tienen uno solo, como las series XH80, XH90 y XH95. Una pulsación muestra el menú, cada pulsación avanza y, si lo mantienes, eliges."
+          ]],
+          ["¿Qué TV Sony obedecen al teléfono?", [
+            "Las que usan Android TV, que Sony vende desde 2015, y las que usan Google TV, desde 2021. Zapio no controla las TV Sony que no tienen ninguno de los dos."
+          ], "android"],
+          ["¿Tu TV Sony sigue en negro?", [
+            "Desenchúfala de la pared al menos 30 segundos, vuelve a enchufarla y pulsa su botón. Prueba también el tomacorriente con otro aparato.",
+            "Algunos modelos tienen un interruptor de ahorro de energía: debe estar encendido."
+          ]],
+          ["¿La TV todavía busca el Wi-Fi anterior?", [
+            "Después de una mudanza o de cambiar de router, basta un solo teléfono Android para volver a conectarla."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["No encuentro ningún botón. ¿Qué hago?", "Ilumina el marco de lado con una linterna: el símbolo de encendido es pequeño y del mismo color que la TV. Un Chromecast o una Nintendo Switch conectados por HDMI también pueden prenderla, si BRAVIA Sync (HDMI-CEC) está activado: envía un video al Chromecast, o pon la consola encendida en su base."],
+          ["¿Puedo prender la TV con el teléfono?", "Sí, si la TV ya conoce tu teléfono y mantiene su red activa en reposo: toca Encendido en Zapio. La primera vez, usa el botón de la TV."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["Sony España", "https://www.sony.es/electronics/support/articles/00252977"],
+          ["Sony Estados Unidos", "https://www.sony.com/electronics/support/articles/00146208"],
+          ["Sony, si la TV no enciende", "https://www.sony.com/electronics/support/articles/00023331"]
+        ]
+      },
+      {
+        "id": "allumer-tcl", "adresse": "encender-tv-tcl-sin-control-remoto", "nom": "TCL", "tele": "una TV TCL",
+        "lien": "¿Dónde está el botón de una TV TCL?",
+        "titre": "Encender una TV TCL sin control: ¿dónde está el botón? | Zapio",
+        "description": "El botón de una TV TCL suele estar debajo de la pantalla, mirando hacia abajo. Un dibujo muestra dónde, y luego tu teléfono reemplaza el control remoto.",
+        "h1": "Encender una TV TCL sin control remoto: ¿dónde está el botón?",
+        "intro": "En una TV TCL, el botón es casi invisible: suele estar debajo de la pantalla, mirando hacia abajo. Aquí verás dónde pasar la mano y cómo seguir con tu teléfono Android.",
+        "places": ["Debajo de la pantalla, en el centro, detrás del logo de TCL.", "Debajo de la pantalla, en otro punto del borde.", "Detrás de la TV, o en un lado."],
+        "etapes": [
+          ["Pulsa una vez", "Basta una pulsación corta para encender la TV."],
+          ["Abre Zapio", "Deja el teléfono en el mismo Wi-Fi que la TV. Zapio la encuentra solo: toca su nombre."],
+          ["Sigue lo que muestra la TV", "Google TV, Android TV y Fire TV muestran un código para escribir en el teléfono. En una Roku TV hay que cambiar un ajuste, una sola vez."]
+        ],
+        "systemes": ["google", "roku", "firetv"],
+        "sections": [
+          ["Usa el botón mientras tanto", [
+            "En una TCL con Android TV, una pulsación abre un pequeño menú cuando la TV está encendida. Cada pulsación pasa a la opción siguiente y, si lo mantienes más de dos segundos, la eliges."
+          ]],
+          ["¿Tu TV TCL sigue en negro?", [
+            "TCL aconseja desenchufar la TV de la pared un minuto entero y, mientras tanto, mantener su botón unos 15 segundos. Después, conéctala directo a la pared, sin regleta.",
+            "Desconecta también lo que esté en HDMI y USB. Si la TV enciende, vuelve a conectar los aparatos uno por uno."
+          ]],
+          ["¿La TV todavía busca el Wi-Fi anterior?", [
+            "Después de una mudanza o de cambiar de router, basta un solo teléfono Android para volver a conectarla."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["No encuentro ningún botón. ¿Qué hago?", "Pasa la mano despacio por todo el marco: el botón suele ser del mismo color que la TV. Un Chromecast o una Nintendo Switch conectados por HDMI también pueden prenderla, si HDMI-CEC está activado: envía un video al Chromecast, o pon la consola encendida en su base."],
+          ["Si desenchufo la TV y la vuelvo a enchufar, ¿se enciende?", "Según TCL, solo si estaba encendida cuando la desenchufaste."],
+          ["¿Todas las TV TCL funcionan con Zapio?", "Las que usan Google TV, Android TV, Roku o Fire TV, sí. Las demás no son compatibles."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["TCL, si la TV no enciende", "https://support.tcl.com/common-questions-TVs/how-to-troubleshoot-a-tv-that-will-not-power-on"],
+          ["TCL, el botón en Android TV", "https://support.tcl.com/us-androidtv-common-questions/using-the-power-and-options-button-on-your-android-tv-852"],
+          ["TCL, sin control remoto", "https://www.tcl.com/global/en/blog/tips/how-to-turn-on-your-tv-without-a-remote-control"]
+        ]
+      },
+      {
+        "id": "allumer-hisense", "adresse": "encender-tv-hisense-sin-control-remoto", "nom": "Hisense", "tele": "una TV Hisense",
+        "lien": "¿Dónde está el botón de una TV Hisense?",
+        "titre": "Encender una TV Hisense sin control: ¿dónde está el botón? | Zapio",
+        "description": "Busca el botón de una TV Hisense detrás de la pantalla y luego debajo. Un dibujo muestra dónde, y el sistema dice si tu teléfono puede controlarla.",
+        "h1": "Encender una TV Hisense sin control remoto: ¿dónde está el botón?",
+        "intro": "En una TV Hisense, busca primero detrás de la pantalla y luego debajo. Con la TV encendida, todo depende del nombre que aparece: Google TV, Roku, Fire TV o VIDAA.",
+        "places": ["Detrás de la pantalla: a los lados y luego abajo.", "¿Nada? Debajo de la pantalla, de una punta a otra del borde."],
+        "etapes": [
+          ["Pulsa brevemente", "Una pulsación corta enciende la TV. Ya encendida, una pulsación larga la apaga en algunos modelos."],
+          ["Abre Zapio", "Deja el teléfono en el mismo Wi-Fi que la TV. Zapio la encuentra solo: toca su nombre."],
+          ["Sigue lo que muestra la TV", "Google TV y Fire TV muestran un código para escribir en el teléfono. En una Roku TV hay que cambiar un ajuste, una sola vez."]
+        ],
+        "systemes": ["google", "roku", "firetv", "vidaa"],
+        "sections": [
+          ["Qué hace el botón con la TV encendida", [
+            "Una pulsación corta abre un menú y pasa de una entrada a otra. Una pulsación larga confirma tu elección o apaga la TV, según el modelo."
+          ]],
+          ["¿Tu Hisense usa VIDAA?", [
+            "Zapio no la controla, y es mejor saberlo antes. La app móvil VIDAA sí: en la TV, los ajustes de soporte muestran cómo instalarla."
+          ]],
+          ["¿Tu TV Hisense sigue en negro?", [
+            "Revisa el cable en los dos extremos y prueba el tomacorriente con otro aparato. Deja la TV desenchufada un minuto y conéctala directo a la pared, sin regleta."
+          ]],
+          ["¿La TV todavía busca el Wi-Fi anterior?", [
+            "Después de una mudanza o de cambiar de router, basta un solo teléfono Android para volver a conectarla."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["No encuentro ningún botón. ¿Qué hago?", "Desliza la mano detrás de la TV, despacio, de un lado y del otro: el botón suele ser del mismo color que la carcasa. Un Chromecast o una Nintendo Switch conectados por HDMI también pueden prender la TV, si HDMI-CEC está activado: envía un video al Chromecast, o pon la consola encendida en su base."],
+          ["¿Qué TV Hisense funcionan con Zapio?", "Las que usan Google TV, Android TV, Roku o Fire TV. Las Hisense con VIDAA no son compatibles."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["guía Hisense QD6 y QD65", "https://files.hisense-usa.com/download/f2567eacbd352dfc"],
+          ["manual Hisense U7Q Pro", "https://www.richersounds.com/content/product_files/HISE_75U7QTUK_PRO.pdf"],
+          ["VIDAA", "https://www.vidaa.com/customer_support/what-is-the-vidaa-mobile-app/"]
+        ]
+      },
+      {
+        "id": "allumer-philips", "adresse": "encender-tv-philips-sin-control-remoto", "nom": "Philips", "tele": "una TV Philips",
+        "lien": "¿Dónde está el botón de una TV Philips?",
+        "titre": "Encender una TV Philips sin control: ¿dónde está el botón? | Zapio",
+        "description": "Un pequeño joystick debajo de la pantalla o detrás enciende una TV Philips y cambia el volumen. Dónde encontrarlo y cómo seguir con un teléfono Android.",
+        "h1": "Encender una TV Philips sin control remoto: ¿dónde está el botón?",
+        "intro": "En muchas TV Philips, el botón es un pequeño joystick: lo pulsas para encender y lo empujas para cambiar el volumen. Aquí verás dónde está y cómo seguir con tu teléfono Android.",
+        "places": ["Debajo de la pantalla, a lo largo del borde.", "Detrás de la TV, en otros modelos."],
+        "etapes": [
+          ["Pulsa el joystick", "La TV se enciende. Algunos modelos tienen un interruptor, abajo a la derecha."],
+          ["Abre Zapio", "Deja el teléfono en el mismo Wi-Fi que la TV. Zapio la encuentra solo: toca su nombre."],
+          ["Sigue lo que muestra la TV", "Google TV y Android TV muestran un código para escribir en el teléfono. En una Roku TV hay que cambiar un ajuste, una sola vez."]
+        ],
+        "systemes": ["google", "roku", "titan"],
+        "sections": [
+          ["El joystick ayuda mientras tanto", [
+            "Con la TV encendida, púlsalo: aparece un menú. Empuja a izquierda o derecha para elegir volumen, canales o fuentes, y arriba o abajo para ajustar.",
+            "Para apagar, elige el icono de reposo y pulsa. En algunos modelos, el joystick solo sirve para encender y apagar."
+          ]],
+          ["¿Una Philips Ambilight de 2026?", [
+            "Todas las TV Philips Ambilight lanzadas en 2026 usan Titan OS, que Zapio no controla. Las anteriores con Google TV sí funcionan con Zapio."
+          ]],
+          ["¿Tu TV Philips sigue en negro?", [
+            "Si tu modelo tiene un interruptor abajo a la derecha, debe estar encendido. Revisa también el cable en los dos extremos y prueba el tomacorriente con otro aparato."
+          ]],
+          ["¿La TV todavía busca el Wi-Fi anterior?", [
+            "Después de una mudanza o de cambiar de router, basta un solo teléfono Android para volver a conectarla."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["No encuentro ningún botón. ¿Qué hago?", "Recorre el borde de abajo con los dedos y luego la parte de atrás: el joystick casi no sobresale. Un Chromecast o una Nintendo Switch conectados por HDMI también pueden prender la TV, si EasyLink (HDMI-CEC) está activado: envía un video al Chromecast, o pon la consola encendida en su base."],
+          ["¿Qué TV Philips funcionan con Zapio?", "Las que usan Google TV, Android TV o Roku. Las Philips con Titan OS, o sin ninguno de estos sistemas, no son compatibles."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["Philips, sin control remoto", "https://tv-sound-monitors.philips.com/s/article/C%C3%B3mo-utilizar-el-televisor-Philips-sin-el-mando-a-distancia?language=es"],
+          ["manual Philips 8209", "https://www.documents.philips.com/assets/20240628/6cbf69fa52f645c3a430b19d006bc7cb.pdf"],
+          ["manual Philips OLED911", "https://www.documents.philips.com/assets/20260622/bd82c86693d948f8bf58b4710088f2b1.pdf"],
+          ["heise, sobre Titan OS", "https://heise.de/-11223309"]
+        ]
+      },
+      {
+        "id": "allumer-xiaomi", "adresse": "encender-tv-xiaomi-sin-control-remoto", "nom": "Xiaomi", "tele": "una TV Xiaomi",
+        "lien": "¿Dónde está el botón de una TV Xiaomi?",
+        "titre": "Encender una TV Xiaomi sin control: ¿dónde está el botón? | Zapio",
+        "description": "Toca el logo debajo de la pantalla, o busca el botón detrás de la TV. Un dibujo muestra dónde, y luego tu teléfono Android reemplaza el control remoto.",
+        "h1": "Encender una TV Xiaomi sin control remoto: ¿dónde está el botón?",
+        "intro": "En una TV Xiaomi, el logo debajo de la pantalla puede ser el botón. Si no, hay uno de verdad detrás. Aquí verás dónde poner el dedo y cómo seguir con tu teléfono Android.",
+        "places": ["Delante: toca el logo, debajo de la pantalla.", "Detrás: un botón que se hunde."],
+        "etapes": [
+          ["Toca el logo, o pulsa detrás", "Después de un corte de luz, una TV Xiaomi queda apagada: así la vuelves a encender."],
+          ["Abre Zapio", "Deja el teléfono en el mismo Wi-Fi que la TV. Zapio la encuentra solo: toca su nombre."],
+          ["Escribe el código que aparece", "Seis caracteres con Google TV o Android TV, cuatro dígitos con Fire TV. No necesitas el control remoto."]
+        ],
+        "systemes": ["google", "firetv"],
+        "sections": [
+          ["¿Google TV o Fire TV?", [
+            "Las TV Xiaomi de la serie F, como la F2, usan Fire TV. Las de la serie A Pro usan Google TV. Zapio controla las dos."
+          ]],
+          ["¿Un TV Box o un TV Stick de Xiaomi?", [
+            "No necesita botón: arranca en cuanto lo enchufas. Después, elige la entrada HDMI correcta con el botón de la TV."
+          ]],
+          ["¿Tu TV Xiaomi sigue en negro?", [
+            "Revisa el cable en los dos extremos y prueba el tomacorriente con otro aparato. Deja la TV desenchufada un minuto, vuelve a enchufarla y toca otra vez el logo."
+          ]],
+          ["¿La TV todavía busca el Wi-Fi anterior?", [
+            "Después de una mudanza o de cambiar de router, basta un solo teléfono Android para volver a conectarla."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["El logo no responde. ¿Qué hago?", "Quizás no sea táctil en tu modelo: busca el botón detrás de la TV. Un Chromecast o una Nintendo Switch conectados por HDMI también pueden prenderla, si HDMI-CEC está activado: envía un video al Chromecast, o pon la consola encendida en su base."],
+          ["¿Qué TV Xiaomi funcionan con Zapio?", "Las que usan Google TV, Android TV o Fire TV."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["Xiaomi", "https://www.mi.com/global/support/article/KA-12968/"],
+          ["ficha de la F2", "https://www.mi.com/global/product/xiaomi-tv-f2-43-fire-tv/specs/"],
+          ["ficha de la A Pro 2026", "https://www.mi.com/global/product/xiaomi-tv-a-pro-32-2026/specs/"]
+        ]
+      }
+    ]
+  },
+  "pt": {
+    "titre_liens": "TV desligada e sem controle? Encontre o botão",
+    "dessin": "Desenho de {tele} de frente e por trás: os números mostram onde procurar o botão",
+    "legende": "A TV de frente e depois por trás. O lugar exato muda conforme o modelo.",
+    "aide": "Está ajudando alguém à distância?",
+    "inviter": "Enviar esta página",
+    "partage": "Onde fica o botão de {tele}? Aqui:",
+    "ensuite": "Achou? Agora continue com o celular",
+    "ecran": "Que nome aparece na tela?",
+    "systemes": {
+      "google": ["Google TV ou Android TV", "O Zapio controla. Aparece um código de 6 caracteres: digite no celular."],
+      "roku": ["Roku", "O Zapio controla, depois que os apps de controle remoto são permitidos nas configurações. O guia explica como fazer isso sem controle."],
+      "firetv": ["Fire TV", "O Zapio controla. Aparece um código de 4 dígitos: digite no celular."],
+      "vidaa": ["VIDAA", "O Zapio não controla. Use o app VIDAA, feito para essas TVs."],
+      "titan": ["Titan OS", "O Zapio não controla. Use o app Philips Smart TV, feito para essas TVs."]
+    },
+    "guide": "Ver o guia",
+    "sources": "Com base nas páginas oficiais de ajuda:",
+    "marque": "Encontre a sua marca",
+    "autres": "Outra marca?",
+    "apres": "TV ligada? O guia do seu sistema",
+    "affiche": ["Perdeu o controle remoto? O botão está na TV", "Passe a mão nestes lugares, conforme a marca."],
+    "pages": [
+      {
+        "id": "allumer", "adresse": "ligar-tv-sem-controle-remoto", "nom": "Todas as marcas", "tele": "uma TV",
+        "lien": "Onde fica o botão da TV, marca por marca",
+        "titre": "Ligar a TV sem controle remoto: onde fica o botão? | Zapio",
+        "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Xiaomi: um desenho mostra onde o botão se esconde. Depois, seu celular Android substitui o controle remoto.",
+        "h1": "Ligar a TV sem controle remoto: onde fica o botão?",
+        "intro": "Quase toda TV tem um botão, mas ele fica bem escondido. Veja onde passar a mão, conforme a marca. Com a TV ligada, seu celular Android substitui o controle remoto.",
+        "places": ["Embaixo da tela, no centro, atrás do logotipo.", "Embaixo da tela, à direita.", "Atrás da TV: nas laterais e depois embaixo."],
+        "marques": {
+          "allumer-samsung": "Embaixo da tela, no centro ou à direita",
+          "allumer-lg": "Embaixo do logotipo, ou atrás",
+          "allumer-sony": "Embaixo, à direita do logotipo",
+          "allumer-tcl": "Atrás do logotipo, virado para baixo",
+          "allumer-hisense": "Atrás da tela, ou então embaixo",
+          "allumer-philips": "Um pequeno joystick, embaixo ou atrás",
+          "allumer-xiaomi": "O próprio logotipo, ou atrás"
+        },
+        "etapes": [
+          ["Aperte uma vez", "Espere alguns segundos. Nada? Aperte de novo e segure por três segundos: algumas TVs pedem isso."],
+          ["Abra o Zapio", "Deixe o celular no mesmo Wi-Fi da TV. O Zapio encontra a TV sozinho: toque no nome dela."],
+          ["Aceite uma única vez", "Conforme a TV, você digita um código no celular ou aceita uma mensagem na tela."]
+        ],
+        "sections": [
+          ["Não tem botão mesmo?", [
+            "Um aparelho ligado por HDMI pode ligar a TV por você. Transmita um vídeo para um Chromecast, ou coloque um Nintendo Switch já ligado na base: algumas TVs ligam sozinhas.",
+            "Para isso, a função HDMI-CEC precisa estar ativada na TV. Cada marca dá um nome a ela: Anynet+ na Samsung, SimpLink na LG, BRAVIA Sync na Sony, EasyLink na Philips."
+          ]],
+          ["A TV continua preta?", [
+            "Procure a luzinha, que costuma ficar embaixo da tela. Se estiver apagada, encaixe bem o cabo nas duas pontas e teste outra tomada, sem filtro de linha.",
+            "Deixe também a TV fora da tomada por um minuto inteiro antes de tentar de novo."
+          ]],
+          ["A TV ainda procura o Wi-Fi antigo?", [
+            "Depois de uma mudança ou da troca do roteador, um único celular Android basta para reconectar a TV, sem controle remoto."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["Posso ligar a TV pelo celular?", "Sim, se a TV já conhece o seu celular e mantém a rede ativa em espera: toque em Ligar/Desligar no Zapio. Na primeira vez, use o botão da TV."],
+          ["Quais TVs o Zapio controla?", "As Samsung de 2016 em diante, as LG com webOS de 2014 em diante e as TVs com Google TV, Android TV, Roku ou Fire TV. Vizio, Panasonic, Hisense com VIDAA e Philips com Titan OS não são compatíveis."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["Samsung", "https://www.samsung.com/br/support/tv-audio-video/como-ligar-ou-desligar-sua-tv-samsung-2025-sem-controle-remoto/"],
+          ["LG", "https://www.lg.com/br/suporte/suporte-ao-producto/solucionar-problemas/help-library/cs-CT20096005-20150131744227/"],
+          ["Sony", "https://www.sony.pt/electronics/support/articles/00252977"],
+          ["TCL", "https://support.tcl.com/common-questions-TVs/how-to-troubleshoot-a-tv-that-will-not-power-on"],
+          ["Hisense", "https://files.hisense-usa.com/download/f2567eacbd352dfc"],
+          ["Philips", "https://tv-sound-monitors.philips.com/s/article/How-to-use-the-Philips-TV-without-the-remote-control-1702548082333?language=en_US"],
+          ["Xiaomi", "https://www.mi.com/global/support/article/KA-12968/"],
+          ["Google", "https://support.google.com/chromecast/answer/7199917?hl=pt-BR"],
+          ["Nintendo", "https://www.nintendo.com/my/support/qa/detail/34225"]
+        ]
+      },
+      {
+        "id": "allumer-samsung", "adresse": "ligar-tv-samsung-sem-controle-remoto", "nom": "Samsung", "tele": "uma TV Samsung",
+        "lien": "Onde fica o botão de uma TV Samsung?",
+        "titre": "Ligar a TV Samsung sem controle remoto: onde fica o botão? | Zapio",
+        "description": "O botão da TV Samsung fica embaixo da tela, no centro ou à direita, ou atrás. Um desenho mostra onde, e depois você continua com o celular Android.",
+        "h1": "Ligar a TV Samsung sem controle remoto: onde fica o botão?",
+        "intro": "O botão da TV Samsung fica embaixo da moldura ou atrás: os dedos acham melhor do que os olhos. Veja onde passar a mão e como continuar com o seu celular Android.",
+        "places": [
+          "Embaixo da tela, no centro, perto da luz vermelha. É o mais comum nos modelos recentes.",
+          "Embaixo da tela, à direita.",
+          "Atrás, em um canto de baixo: em vários modelos, um pequeno joystick."
+        ],
+        "etapes": [
+          ["Aperte uma vez", "Nada acontece? Segure o botão por alguns segundos."],
+          ["Abra o Zapio", "Deixe o celular no mesmo Wi-Fi da TV. O Zapio encontra a TV sozinho: toque no nome dela."],
+          ["Escolha “Permitir” na TV", "A mensagem aparece uma única vez. Sem nenhum controle remoto, responda com um teclado de computador conectado à porta USB."]
+        ],
+        "sections": [
+          ["O que esse botão sabe fazer", [
+            "Com a TV ligada, um toque abre um pequeno menu embaixo da tela, com canais e volume. Cada toque passa para a opção seguinte e, segurando, você escolhe.",
+            "Para desligar a TV, vá até “Desligar” e segure o botão."
+          ]],
+          ["Sua TV Samsung continua preta?", [
+            "Olhe a luz de espera. Se estiver apagada, veja se o cabo está bem encaixado, deixe a TV fora da tomada por 30 segundos e ligue direto na parede, sem filtro de linha.",
+            "Se a luz piscar e a TV não ligar, a Samsung recomenda falar com o suporte."
+          ]],
+          ["Na próxima vez, ligue a TV pelo celular", [
+            "Nas configurações de rede da TV, procure a opção que permite ligar a TV pelo celular e ative. O nome e o lugar mudam conforme o ano da TV.",
+            "Depois disso, o botão Ligar/Desligar do Zapio pode ligar a TV."
+          ], "samsung"],
+          ["A TV ainda procura o Wi-Fi antigo?", [
+            "Depois de uma mudança ou da troca do roteador, um único celular Android basta para reconectar a TV."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["Não acho nenhum botão. E agora?", "Passe a mão devagar embaixo da moldura e depois atrás: o botão costuma ser da mesma cor da TV. Um Chromecast ou um Nintendo Switch ligados por HDMI também podem ligar a TV, se o Anynet+ (HDMI-CEC) estiver ativado: transmita um vídeo para o Chromecast, ou coloque o console já ligado na base."],
+          ["Quais TVs Samsung funcionam com o Zapio?", "As Smart TVs Samsung de 2016 em diante, que usam o Tizen. Os modelos mais antigos não são compatíveis."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["Samsung Brasil", "https://www.samsung.com/br/support/tv-audio-video/como-ligar-ou-desligar-sua-tv-samsung-2025-sem-controle-remoto/"],
+          ["Samsung Colômbia", "https://www.samsung.com/co/support/tv-audio-video/turn-on-samsung-tv-without-remote/"],
+          ["Samsung, se a TV não liga", "https://www.samsung.com/au/support/tv-audio-video/troubleshoot-tv-that-will-not-turn-on/"]
+        ]
+      },
+      {
+        "id": "allumer-lg", "adresse": "ligar-tv-lg-sem-controle-remoto", "nom": "LG", "tele": "uma TV LG",
+        "lien": "Onde fica o botão de uma TV LG?",
+        "titre": "Ligar a TV LG sem controle remoto: onde fica o botão? | Zapio",
+        "description": "O botão da TV LG fica embaixo do logotipo ou atrás da TV. Um desenho mostra onde passar a mão, e depois seu celular substitui o controle remoto.",
+        "h1": "Ligar a TV LG sem controle remoto: onde fica o botão?",
+        "intro": "Na TV LG, um único botão liga, desliga e troca de entrada. Ele é pequeno e fica bem escondido. Veja onde passar a mão e como continuar com o seu celular Android.",
+        "places": ["Embaixo da tela, no centro, sob o logotipo da LG.", "Atrás da TV, ou em uma lateral."],
+        "etapes": [
+          ["Aperte uma vez", "Um toque curto basta. Com a TV ligada, segurar por mais de um segundo desliga a TV."],
+          ["Abra o Zapio", "Deixe o celular no mesmo Wi-Fi da TV. O Zapio encontra a TV sozinho: toque no nome dela."],
+          ["Escolha “Aceitar” na TV", "O pedido aparece uma única vez. Sem nenhum controle remoto, responda com um mouse ou um teclado de computador conectado à porta USB."]
+        ],
+        "sections": [
+          ["Dois tipos de botão nas TVs LG", [
+            "O botão se mexe para todos os lados? Para a esquerda e a direita, muda o volume. Para a frente e para trás, muda o canal.",
+            "Ele só afunda? Um toque abre um pequeno menu: desligar, trocar de entrada, configurações. Cada toque passa para o ícone seguinte e, segurando, você escolhe."
+          ]],
+          ["Sua TV LG continua preta?", [
+            "Em espera, uma luz deve ficar acesa embaixo da TV. Se estiver apagada, solte o cabo nas duas pontas, encaixe bem de novo e teste a tomada com outro aparelho.",
+            "A LG também orienta tirar a TV da tomada, segurar o botão dela por uns dez segundos e ligar na tomada de novo."
+          ]],
+          ["Na próxima vez, ligue a TV pelo celular", [
+            "Nas configurações da TV, ative “Ligar via Wi-Fi”. Depois disso, o botão Ligar/Desligar do Zapio pode ligar a TV."
+          ], "lg"],
+          ["A TV ainda procura o Wi-Fi antigo?", [
+            "Depois de uma mudança ou da troca do roteador, um único celular Android basta para reconectar a TV."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["Não acho nenhum botão. E agora?", "Passe a mão devagar embaixo da moldura, depois atrás e nas laterais: o botão costuma ser da mesma cor da TV. Um Chromecast ou um Nintendo Switch ligados por HDMI também podem ligar a TV, se o SimpLink (HDMI-CEC) estiver ativado: transmita um vídeo para o Chromecast, ou coloque o console já ligado na base."],
+          ["Quais TVs LG funcionam com o Zapio?", "As Smart TVs LG com webOS, de 2014 em diante. Os modelos mais antigos não são compatíveis."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["LG Brasil", "https://www.lg.com/br/suporte/suporte-ao-producto/solucionar-problemas/help-library/cs-CT20096005-20150131744227/"],
+          ["LG México", "https://www.lg.com/mx/soporte/soporte-de-producto/solucion-de-problemas/help-library/cs-CT52001178-20155409996597/"],
+          ["LG Reino Unido", "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008333-20155122684838/"]
+        ]
+      },
+      {
+        "id": "allumer-sony", "adresse": "ligar-tv-sony-sem-controle-remoto", "nom": "Sony", "tele": "uma TV Sony",
+        "lien": "Onde fica o botão de uma TV Sony?",
+        "titre": "Ligar a TV Sony sem controle remoto: onde fica o botão? | Zapio",
+        "description": "Toda TV Sony tem um botão, muitas vezes embaixo da tela, à direita do logotipo. Um desenho mostra onde, e depois você continua com o celular Android.",
+        "h1": "Ligar a TV Sony sem controle remoto: onde fica o botão?",
+        "intro": "A Sony diz por escrito: todas as TVs dela têm um botão de ligar. Difícil é achar. Veja onde passar a mão e como continuar com o seu celular Android.",
+        "places": ["Embaixo da tela, logo à direita do logotipo da Sony.", "Em outro ponto da moldura: atrás, em uma lateral ou embaixo. Procure o símbolo de ligar."],
+        "etapes": [
+          ["Aperte o botão", "Se um toque curto não bastar, segure por três segundos."],
+          ["Abra o Zapio", "Deixe o celular no mesmo Wi-Fi da TV. O Zapio encontra a TV sozinho: toque no nome dela."],
+          ["Digite o código de 6 caracteres", "Ele aparece na TV uma única vez. Você não precisa do controle remoto."]
+        ],
+        "sections": [
+          ["Um botão ou três?", [
+            "A maioria das TVs Sony tem três botões: ligar, + e –. Aperte várias vezes o de ligar para passar do volume aos canais e depois às entradas, e ajuste com + e –.",
+            "Outras têm um só, como as séries XH80, XH90 e XH95. Um toque mostra o menu, cada toque avança e, segurando, você escolhe."
+          ]],
+          ["Quais TVs Sony obedecem ao celular?", [
+            "As que usam Android TV, vendidas pela Sony desde 2015, e as que usam Google TV, desde 2021. O Zapio não controla as TVs Sony que não têm nenhum dos dois."
+          ], "android"],
+          ["Sua TV Sony continua preta?", [
+            "Deixe a TV fora da tomada por pelo menos 30 segundos, ligue de novo na tomada e aperte o botão. Teste também a tomada com outro aparelho.",
+            "Alguns modelos têm uma chave de economia de energia: ela precisa estar ligada."
+          ]],
+          ["A TV ainda procura o Wi-Fi antigo?", [
+            "Depois de uma mudança ou da troca do roteador, um único celular Android basta para reconectar a TV."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["Não acho nenhum botão. E agora?", "Ilumine a moldura de lado com uma lanterna: o símbolo de ligar é pequeno e da mesma cor da TV. Um Chromecast ou um Nintendo Switch ligados por HDMI também podem ligar a TV, se o BRAVIA Sync (HDMI-CEC) estiver ativado: transmita um vídeo para o Chromecast, ou coloque o console já ligado na base."],
+          ["Posso ligar a TV pelo celular?", "Sim, se a TV já conhece o seu celular e mantém a rede ativa em espera: toque em Ligar/Desligar no Zapio. Na primeira vez, use o botão da TV."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["Sony Portugal", "https://www.sony.pt/electronics/support/articles/00252977"],
+          ["Sony Estados Unidos", "https://www.sony.com/electronics/support/articles/00146208"],
+          ["Sony Brasil, se a TV não liga", "https://www.sony.com.br/electronics/support/articles/00023331"]
+        ]
+      },
+      {
+        "id": "allumer-tcl", "adresse": "ligar-tv-tcl-sem-controle-remoto", "nom": "TCL", "tele": "uma TV TCL",
+        "lien": "Onde fica o botão de uma TV TCL?",
+        "titre": "Ligar a TV TCL sem controle remoto: onde fica o botão? | Zapio",
+        "description": "O botão da TV TCL costuma ficar embaixo da tela, virado para baixo. Um desenho mostra onde, e depois seu celular Android substitui o controle remoto.",
+        "h1": "Ligar a TV TCL sem controle remoto: onde fica o botão?",
+        "intro": "Na TV TCL, o botão é quase invisível: costuma ficar embaixo da tela, virado para baixo. Veja onde passar a mão e como continuar com o seu celular Android.",
+        "places": ["Embaixo da tela, no centro, atrás do logotipo da TCL.", "Embaixo da tela, em outro ponto da borda.", "Atrás da TV, ou em uma lateral."],
+        "etapes": [
+          ["Aperte uma vez", "Um toque curto basta para ligar a TV."],
+          ["Abra o Zapio", "Deixe o celular no mesmo Wi-Fi da TV. O Zapio encontra a TV sozinho: toque no nome dela."],
+          ["Siga o que a TV mostra", "Google TV, Android TV e Fire TV mostram um código para digitar no celular. Em uma Roku TV, é preciso mudar uma configuração, uma única vez."]
+        ],
+        "systemes": ["google", "roku", "firetv"],
+        "sections": [
+          ["Use o botão enquanto isso", [
+            "Em uma TCL com Android TV, um toque abre um pequeno menu quando a TV está ligada. Cada toque passa para a opção seguinte e, segurando por mais de dois segundos, você escolhe."
+          ]],
+          ["Sua TV TCL continua preta?", [
+            "A TCL orienta deixar a TV fora da tomada por um minuto inteiro e, enquanto isso, segurar o botão dela por uns 15 segundos. Depois, ligue direto na parede, sem filtro de linha.",
+            "Desconecte também o que estiver em HDMI e USB. Se a TV ligar, reconecte os aparelhos um por um."
+          ]],
+          ["A TV ainda procura o Wi-Fi antigo?", [
+            "Depois de uma mudança ou da troca do roteador, um único celular Android basta para reconectar a TV."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["Não acho nenhum botão. E agora?", "Passe a mão devagar por toda a moldura: o botão costuma ser da mesma cor da TV. Um Chromecast ou um Nintendo Switch ligados por HDMI também podem ligar a TV, se o HDMI-CEC estiver ativado: transmita um vídeo para o Chromecast, ou coloque o console já ligado na base."],
+          ["Tirar a TV da tomada e colocar de novo faz ela ligar?", "Segundo a TCL, só se ela estava ligada quando você tirou da tomada."],
+          ["Todas as TVs TCL funcionam com o Zapio?", "As que usam Google TV, Android TV, Roku ou Fire TV, sim. As outras não são compatíveis."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["TCL, se a TV não liga", "https://support.tcl.com/common-questions-TVs/how-to-troubleshoot-a-tv-that-will-not-power-on"],
+          ["TCL, o botão no Android TV", "https://support.tcl.com/us-androidtv-common-questions/using-the-power-and-options-button-on-your-android-tv-852"],
+          ["TCL, sem controle remoto", "https://www.tcl.com/global/en/blog/tips/how-to-turn-on-your-tv-without-a-remote-control"]
+        ]
+      },
+      {
+        "id": "allumer-hisense", "adresse": "ligar-tv-hisense-sem-controle-remoto", "nom": "Hisense", "tele": "uma TV Hisense",
+        "lien": "Onde fica o botão de uma TV Hisense?",
+        "titre": "Ligar a TV Hisense sem controle remoto: onde fica o botão? | Zapio",
+        "description": "Procure o botão da TV Hisense atrás da tela e depois embaixo. Um desenho mostra onde, e o sistema da TV diz se o celular consegue controlar.",
+        "h1": "Ligar a TV Hisense sem controle remoto: onde fica o botão?",
+        "intro": "Na TV Hisense, procure primeiro atrás da tela e depois embaixo. Com a TV ligada, tudo depende do nome que aparece: Google TV, Roku, Fire TV ou VIDAA.",
+        "places": ["Atrás da tela: nas laterais e depois embaixo.", "Nada? Embaixo da tela, de uma ponta à outra da borda."],
+        "etapes": [
+          ["Aperte rapidamente", "Um toque curto liga a TV. Depois de ligada, segurar o botão desliga a TV em alguns modelos."],
+          ["Abra o Zapio", "Deixe o celular no mesmo Wi-Fi da TV. O Zapio encontra a TV sozinho: toque no nome dela."],
+          ["Siga o que a TV mostra", "Google TV e Fire TV mostram um código para digitar no celular. Em uma Roku TV, é preciso mudar uma configuração, uma única vez."]
+        ],
+        "systemes": ["google", "roku", "firetv", "vidaa"],
+        "sections": [
+          ["O que o botão faz com a TV ligada", [
+            "Um toque curto abre um menu e passa de uma entrada para outra. Segurar o botão confirma a escolha ou desliga a TV, conforme o modelo."
+          ]],
+          ["Sua Hisense usa VIDAA?", [
+            "O Zapio não controla essa TV, e é melhor saber antes. O app VIDAA controla: na TV, as configurações de suporte mostram como instalar."
+          ]],
+          ["Sua TV Hisense continua preta?", [
+            "Confira o cabo nas duas pontas e teste a tomada com outro aparelho. Deixe a TV fora da tomada por um minuto e ligue direto na parede, sem filtro de linha."
+          ]],
+          ["A TV ainda procura o Wi-Fi antigo?", [
+            "Depois de uma mudança ou da troca do roteador, um único celular Android basta para reconectar a TV."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["Não acho nenhum botão. E agora?", "Deslize a mão atrás da TV, devagar, de um lado e do outro: o botão costuma ser da mesma cor da parte de trás. Um Chromecast ou um Nintendo Switch ligados por HDMI também podem ligar a TV, se o HDMI-CEC estiver ativado: transmita um vídeo para o Chromecast, ou coloque o console já ligado na base."],
+          ["Quais TVs Hisense funcionam com o Zapio?", "As que usam Google TV, Android TV, Roku ou Fire TV. As Hisense com VIDAA não são compatíveis."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["guia Hisense QD6 e QD65", "https://files.hisense-usa.com/download/f2567eacbd352dfc"],
+          ["manual Hisense U7Q Pro", "https://www.richersounds.com/content/product_files/HISE_75U7QTUK_PRO.pdf"],
+          ["VIDAA", "https://www.vidaa.com/customer_support/what-is-the-vidaa-mobile-app/"]
+        ]
+      },
+      {
+        "id": "allumer-philips", "adresse": "ligar-tv-philips-sem-controle-remoto", "nom": "Philips", "tele": "uma TV Philips",
+        "lien": "Onde fica o botão de uma TV Philips?",
+        "titre": "Ligar a TV Philips sem controle remoto: onde fica o botão? | Zapio",
+        "description": "Um pequeno joystick embaixo da tela ou atrás liga a TV Philips e muda o volume. Veja onde encontrar e como continuar com um celular Android.",
+        "h1": "Ligar a TV Philips sem controle remoto: onde fica o botão?",
+        "intro": "Em muitas TVs Philips, o botão é um pequeno joystick: você aperta para ligar e empurra para mudar o volume. Veja onde ele fica e como continuar com o seu celular Android.",
+        "places": ["Embaixo da tela, ao longo da borda.", "Atrás da TV, em outros modelos."],
+        "etapes": [
+          ["Aperte o joystick", "A TV liga. Alguns modelos têm uma chave, embaixo, à direita."],
+          ["Abra o Zapio", "Deixe o celular no mesmo Wi-Fi da TV. O Zapio encontra a TV sozinho: toque no nome dela."],
+          ["Siga o que a TV mostra", "Google TV e Android TV mostram um código para digitar no celular. Em uma Roku TV, é preciso mudar uma configuração, uma única vez."]
+        ],
+        "systemes": ["google", "roku", "titan"],
+        "sections": [
+          ["O joystick ajuda enquanto isso", [
+            "Com a TV ligada, aperte: aparece um menu. Empurre para a esquerda ou a direita para escolher volume, canais ou fontes, e para cima ou para baixo para ajustar.",
+            "Para desligar, escolha o ícone de espera e aperte. Em alguns modelos, o joystick só serve para ligar e desligar."
+          ]],
+          ["Uma Philips Ambilight de 2026?", [
+            "Todas as TVs Philips Ambilight lançadas em 2026 usam o Titan OS, que o Zapio não controla. As anteriores com Google TV funcionam com o Zapio."
+          ]],
+          ["Sua TV Philips continua preta?", [
+            "Se o seu modelo tem uma chave embaixo, à direita, ela precisa estar ligada. Confira também o cabo nas duas pontas e teste a tomada com outro aparelho."
+          ]],
+          ["A TV ainda procura o Wi-Fi antigo?", [
+            "Depois de uma mudança ou da troca do roteador, um único celular Android basta para reconectar a TV."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["Não acho nenhum botão. E agora?", "Passe os dedos pela borda de baixo e depois por trás: o joystick quase não aparece. Um Chromecast ou um Nintendo Switch ligados por HDMI também podem ligar a TV, se o EasyLink (HDMI-CEC) estiver ativado: transmita um vídeo para o Chromecast, ou coloque o console já ligado na base."],
+          ["Quais TVs Philips funcionam com o Zapio?", "As que usam Google TV, Android TV ou Roku. As Philips com Titan OS, ou sem nenhum desses sistemas, não são compatíveis."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["Philips, sem controle remoto", "https://tv-sound-monitors.philips.com/s/article/How-to-use-the-Philips-TV-without-the-remote-control-1702548082333?language=en_US"],
+          ["manual Philips 8209", "https://www.documents.philips.com/assets/20240628/6cbf69fa52f645c3a430b19d006bc7cb.pdf"],
+          ["manual Philips OLED911", "https://www.documents.philips.com/assets/20260622/bd82c86693d948f8bf58b4710088f2b1.pdf"],
+          ["heise, sobre o Titan OS", "https://heise.de/-11223309"]
+        ]
+      },
+      {
+        "id": "allumer-xiaomi", "adresse": "ligar-tv-xiaomi-sem-controle-remoto", "nom": "Xiaomi", "tele": "uma TV Xiaomi",
+        "lien": "Onde fica o botão de uma TV Xiaomi?",
+        "titre": "Ligar a TV Xiaomi sem controle remoto: onde fica o botão? | Zapio",
+        "description": "Toque no logotipo embaixo da tela, ou procure o botão atrás da TV. Um desenho mostra onde, e depois seu celular Android substitui o controle remoto.",
+        "h1": "Ligar a TV Xiaomi sem controle remoto: onde fica o botão?",
+        "intro": "Na TV Xiaomi, o logotipo embaixo da tela pode ser o botão. Se não for, há um de verdade atrás. Veja onde colocar o dedo e como continuar com o seu celular Android.",
+        "places": ["Na frente: toque no logotipo, embaixo da tela.", "Atrás: um botão que afunda."],
+        "etapes": [
+          ["Toque no logotipo, ou aperte atrás", "Depois de uma queda de energia, a TV Xiaomi fica desligada: é assim que você liga de novo."],
+          ["Abra o Zapio", "Deixe o celular no mesmo Wi-Fi da TV. O Zapio encontra a TV sozinho: toque no nome dela."],
+          ["Digite o código que aparece", "Seis caracteres no Google TV ou Android TV, quatro dígitos no Fire TV. Você não precisa do controle remoto."]
+        ],
+        "systemes": ["google", "firetv"],
+        "sections": [
+          ["Google TV ou Fire TV?", [
+            "As TVs Xiaomi da série F, como a F2, usam Fire TV. As da série A Pro usam Google TV. O Zapio controla as duas."
+          ]],
+          ["Um TV Box ou um TV Stick da Xiaomi?", [
+            "Não precisa de botão: liga assim que você coloca na tomada. Depois, escolha a entrada HDMI certa com o botão da TV."
+          ]],
+          ["Sua TV Xiaomi continua preta?", [
+            "Confira o cabo nas duas pontas e teste a tomada com outro aparelho. Deixe a TV fora da tomada por um minuto, ligue de novo na tomada e toque outra vez no logotipo."
+          ]],
+          ["A TV ainda procura o Wi-Fi antigo?", [
+            "Depois de uma mudança ou da troca do roteador, um único celular Android basta para reconectar a TV."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["O logotipo não reage. E agora?", "Talvez ele não seja sensível ao toque no seu modelo: procure o botão atrás da TV. Um Chromecast ou um Nintendo Switch ligados por HDMI também podem ligar a TV, se o HDMI-CEC estiver ativado: transmita um vídeo para o Chromecast, ou coloque o console já ligado na base."],
+          ["Quais TVs Xiaomi funcionam com o Zapio?", "As que usam Google TV, Android TV ou Fire TV."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["Xiaomi", "https://www.mi.com/global/support/article/KA-12968/"],
+          ["ficha da F2", "https://www.mi.com/global/product/xiaomi-tv-f2-43-fire-tv/specs/"],
+          ["ficha da A Pro 2026", "https://www.mi.com/global/product/xiaomi-tv-a-pro-32-2026/specs/"]
+        ]
+      }
+    ]
+  }
+}
