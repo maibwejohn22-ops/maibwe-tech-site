@@ -1,6 +1,7 @@
 /* Piano en ligne (pages créées par tools/applications/build.py). Sans dépendance ni suivi.
    Les textes et les morceaux viennent du bloc JSON #textes de la page. Sur la page des 88 jours,
-   88.js donne les touches ouvertes et l'air du jour (événement « jour »). */
+   jours.js donne les touches ouvertes et l'air du jour (événement « jour »). Les touches que la personne
+   joue sont annoncées à airs.js, qui peut les enregistrer (événement « note »). */
 (() => {
   'use strict';
   const $ = (id) => document.getElementById(id);
@@ -202,8 +203,12 @@
     held.set(id, midi);
     noteOn(midi);
     keyOf(midi)?.classList.add('appui');
+    tell(midi, true);
     played(midi);
   }
+
+  /* step : combien de notes du morceau étaient déjà jouées. Sans morceau : undefined. */
+  const tell = (midi, on) => keyboard.dispatchEvent(new CustomEvent('note', { detail: { midi, on, step: lesson?.at } }));
 
   function release(id) {
     const midi = held.get(id);
@@ -211,6 +216,7 @@
     held.delete(id);
     if ([...held.values()].includes(midi)) return;
     noteOff(midi);
+    tell(midi, false);
     keyOf(midi)?.classList.remove('appui');
     if (advanced && held.size === 0) {
       advanced = false;
@@ -266,7 +272,7 @@
   addEventListener('blur', () => [...held.keys()].forEach(release));
 
   /* ---------- Apprendre un morceau : la touche à jouer s'allume et attend ---------- */
-  const share = document.querySelector('[data-partager]');
+  const share = document.querySelector('.partage [data-partager]');
   let lesson = null;
   let demo = null;
 
@@ -281,7 +287,7 @@
     lesson = SONGS[id] ? { id, song: SONGS[id], at: 0, errors: 0 } : null;
     if ($('morceau')) $('morceau').value = lesson ? id : '';
     $('lecon').hidden = !lesson;
-    share.dataset.adresse = lesson?.song.adresse ?? ''; // Partager la page du morceau choisi.
+    if (share) share.dataset.adresse = lesson?.song.adresse ?? ''; // Partager la page du morceau choisi.
     $('bravo').hidden = true;
     fit();
   }

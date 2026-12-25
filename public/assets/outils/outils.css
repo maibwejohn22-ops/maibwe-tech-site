@@ -1,6 +1,6 @@
 /* Online tools of the Android apps: the piano, the sleep sounds, the duplicate photos, the 31-day
-   challenges, the 88 days of piano, the 30-minute workshop, the bedtimes and the seven evenings
-   (tools/applications/build.py). Comes on top of applications.css. */
+   challenges, the 88 days of piano, the tune sent by a link, the 30-minute workshop, the bedtimes and
+   the seven evenings (tools/applications/build.py). Comes on top of applications.css. */
 [hidden] { display: none !important; }
 
 /* The tool */
@@ -143,6 +143,41 @@ details:has(.histoires) summary { padding: 12px 0; font-size: 20px; font-weight:
 .histoires .futur h3 { margin-bottom: 0; font-size: 16px; color: var(--muted); }
 .histoires .futur :is(p, span) { display: none; }
 .morceau .partage + :is(.faq, .guide) { margin-top: 48px; }
+
+/* A tune sent by a link: the recorder, then what the other person sees, on top of carte.css */
+.bravo a { padding: 10px 0; font-weight: 600; }
+.piano .bravo a {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; color: #fff; text-decoration: none;
+  background: var(--accent); border: 1px solid var(--accent-ink); border-radius: 12px;
+}
+.prise #enregistrer { min-height: 52px; padding: 0 20px; font-size: 18px; }
+.prise #enregistrer::before { content: ""; display: inline-block; width: 13px; height: 13px; margin-right: 10px; border-radius: 50%; background: #ff5a63; }
+.prise.marche #enregistrer { background: #c3273c; border-color: #ff9aa6; color: #fff; }
+.prise.marche #enregistrer::before { border-radius: 2px; background: #fff; }
+#temps { font-size: 18px; font-variant-numeric: tabular-nums; }
+.prise #etat { color: var(--text); }
+#envoi { margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--line); }
+#envoi #bilan { margin: 0; font-weight: 700; }
+.bravo:has(~ #envoi:not([hidden])) a { display: none; }
+.carte-ouverte .carte.air {
+  grid-template-rows: minmax(300px, 1fr) auto; gap: 0; padding: 0;
+  background: radial-gradient(120% 85% at 60% 105%, #33205f 0%, #161a44 45%, #070914 100%) #070914;
+}
+#toile { position: absolute; inset: 0; width: 100%; height: 100%; transition: opacity 0.5s; }
+.air[data-etat="fermee"] #toile { opacity: 0.4; }
+.air .couverture { position: relative; padding: 24px 18px; }
+.air .couverture .pour { font-size: clamp(20px, 5.6vw, 28px); font-weight: 600; line-height: 1.3; text-wrap: balance; color: #fff; }
+.air .couverture .grand { font-size: clamp(34px, min(13vw, 17vh), 88px); }
+.air .couverture .grand:not(:empty) { margin-bottom: 8px; }
+.air #duree { color: #d9d3ec; }
+#attente { position: absolute; top: 24px; left: 60px; right: 60px; color: #e8e3f6; }
+.fin { display: none; }
+.air[data-vue="recue"][data-etat="jeu"] .fin {
+  display: block; position: absolute; top: 33%; left: 0; right: 0; transform: translateY(-50%); padding: 0 18px; text-wrap: balance;
+  font: italic 700 clamp(30px, 8vw, 54px)/1.15 "Playfair Display", Georgia, serif; color: #ffe3a6; animation: arrive 0.8s;
+}
+.air .bas { gap: 0; }
+.air .bas > * { padding: 14px 14px max(18px, env(safe-area-inset-bottom)); }
 
 /* 30-minute workshop: the big screen, the counter of the group, the sheet of each person */
 .atelier { scroll-margin-top: 12px; }

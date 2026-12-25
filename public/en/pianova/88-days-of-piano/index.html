@@ -28,6 +28,7 @@
   <link rel="stylesheet" href="/assets/applications/applications.css">
   <link rel="stylesheet" href="/assets/outils/outils.css">
   <script src="/assets/applications/page.js" defer></script>
+  <script src="/assets/outils/airs.js" defer></script>
   <script src="/assets/outils/piano.js" defer></script>
   <script src="/assets/outils/jours.js" defer></script>
   <script type="application/ld+json">
@@ -161,7 +162,7 @@
             <progress id="avance" max="1" value="0" aria-label="Progress in the notes of the day"></progress>
           </div>
           <div id="clavier" role="group" aria-label="Piano keyboard"></div>
-          <p class="bravo" id="bravo" role="status" hidden><strong id="resultat"></strong> <button type="button" id="suivant" hidden>Next day</button> <button type="button" id="rejouer">Play again</button></p>
+          <p class="bravo" id="bravo" role="status" hidden><strong id="resultat"></strong> <button type="button" id="suivant" hidden>Next day</button> <button type="button" id="rejouer">Play again</button> <a id="envoyer" href="/en/pianova/record/">Send my version</a></p>
           <p class="aide" id="demain"></p>
           <div class="plan">
             <button type="button" id="grave" aria-label="To the lower notes">←</button>

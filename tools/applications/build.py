@@ -12,6 +12,7 @@
     python3 tools/applications/build.py --jours    # also (re)create the keyboard to colour in of the 88 days: see jours.py
     python3 tools/applications/build.py --atelier  # also (re)create the sheets to print of the workshop: see atelier.py
     python3 tools/applications/build.py --sommeil  # also (re)create the bedtime chart and the sleep diary: see sommeil.py
+    python3 tools/applications/build.py --air      # also (re)create the pictures of the tune sent by a link: see air.py
 
 Outputs (never edit them by hand, they are overwritten):
     public/<app>/index.html       https://johnmaibwe.com/<app>/      (fr-CA)
@@ -24,6 +25,8 @@ Outputs (never edit them by hand, they are overwritten):
     public/<app>/<challenge>/     31 small tasks to tick (pianova, kleara); the calendar to print (--defis only)
     public/pianova/<88 days>/     a piano that gains one key a day until Piano Day; the keyboard to colour
                                   in (--jours only)
+    public/pianova/<record>/      records a tune on the online piano and puts it in a link; the same page plays
+                                  the tune to the person who opens that link
     public/kleara/<workshop>/     a 30-minute session to run with a group; its sheets to print (--atelier only)
     public/lunavo/<bedtime>/      what time to go to bed, by age, and public/lunavo/<evenings>/, seven evenings to
                                   sleep better; the chart and the diary to print (--sommeil only)
@@ -31,18 +34,21 @@ Outputs (never edit them by hand, they are overwritten):
     public/assets/outils/         sounds of the online tools (--sounds only), pictures of the
                                   printable keyboard (--pdf only), of the songs (--notes only), of the
                                   challenges (--defis only), of the 88 days (--jours only), of the
-                                  workshop (--atelier only) and of the two sleep pages (--sommeil only)
+                                  workshop (--atelier only), of the two sleep pages (--sommeil only)
+                                  and of the tune sent by a link (--air only)
     public/sitemap.xml            the block between the « applications » markers
 
 Texts come from apps.json (apps), outils.json (online tools) and guides.json (guides) for French and
 English, and from one file per added language (es.json, pt.json) with the same shape. The printable
-keyboard, the challenges, the 88 days, the workshop and the sleep pages have their four languages in
-clavier.json, defis.json, jours.json, atelier.json and sommeil.json. Only state what the published app does. The visible FAQ and the FAQPage structured data share the same text,
-so they cannot drift apart. Styles: public/assets/applications/applications.css (every page) and
+keyboard, the challenges, the 88 days, the workshop, the sleep pages and the tune sent by a link have
+their four languages in clavier.json, defis.json, jours.json, atelier.json, sommeil.json and air.json.
+Only state what the published app does. The visible FAQ and the FAQPage structured data share the same
+text, so they cannot drift apart. Styles: public/assets/applications/applications.css (every page) and
 public/assets/outils/outils.css (online tools).
 Scripts: page.js (one-tap install, share) on every page, piano.js, sons.js or photos.js on the tools,
 defi.js on the challenges, piano.js and jours.js on the 88 days, atelier.js on the workshop,
-heures.js with coucher.js on the bedtimes, and with sons.js and soirs.js on the seven evenings.
+heures.js with coucher.js on the bedtimes, and with sons.js and soirs.js on the seven evenings,
+airs.js wherever the piano teaches a song (to send what was played), and with air.js on the page of the tune.
 """
 from __future__ import annotations
 
@@ -56,6 +62,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import quote
 
+import air
 import atelier
 import defis
 import feuilles
@@ -70,7 +77,8 @@ SITE = "https://johnmaibwe.com"
 IMG = "/assets/applications"
 TOOL = "/assets/outils"
 UPDATED = "2026-12-24"
-CARDS = json.loads((HERE.parent / "cartes/cartes.json").read_text(encoding="utf-8"))["cartes"]
+CARDS = json.loads((HERE.parent / "cartes/cartes.json").read_text(encoding="utf-8"))
+CARD_UI, CARDS = CARDS["textes"], CARDS["cartes"]
 APPS = json.loads((HERE / "apps.json").read_text(encoding="utf-8"))
 TOOLS = json.loads((HERE / "outils.json").read_text(encoding="utf-8"))
 GUIDES = json.loads((HERE / "guides.json").read_text(encoding="utf-8"))
@@ -83,6 +91,7 @@ WORKSHOP = json.loads((HERE / "atelier.json").read_text(encoding="utf-8"))
 STEP_MINUTES, LENGTHS = WORKSHOP.pop("minutes"), WORKSHOP.pop("durees")
 SLEEP = json.loads((HERE / "sommeil.json").read_text(encoding="utf-8"))
 AGES, NAPS, WAKES, EVENING_SOUNDS = (SLEEP.pop(x) for x in ("ages", "siestes", "levers", "sons"))
+TUNE = json.loads((HERE / "air.json").read_text(encoding="utf-8"))
 for added in ("es", "pt"):
     texts = json.loads((HERE / f"{added}.json").read_text(encoding="utf-8"))
     for group, name in ((APPS, "apps"), (TOOLS, "outils"), (GUIDES, "guides")):
@@ -206,6 +215,11 @@ def days_path(lg: str) -> str:
     return path(f"pianova/{DAYS[lg]['adresse']}", lg)
 
 
+def tune_path(lg: str) -> str:
+    """Address of the page that records a tune and sends it by a link."""
+    return path(f"pianova/{TUNE[lg]['adresse']}", lg)
+
+
 def workshop_path(lg: str) -> str:
     """Address of the 30-minute workshop, short enough to be typed from a screen."""
     return path(f"kleara/{WORKSHOP[lg]['adresse']}", lg)
@@ -266,9 +280,13 @@ def faq_ld(url: str, lg: str, faq: list) -> dict:
 
 
 def shell(slug: str | None, lg: str, paths: dict, title: str, description: str, ld: list, main: str,
-          tool: str = "", credit: str = "", share: str = "") -> str:
+          tool: str = "", credit: str = "", share: str = "", sent: dict | None = None) -> str:
     """Everything around <main>. paths: address of the page in each language. No slug: a front page.
-    tool: its scripts. share: the picture shown with the link, when it is not the one of the app."""
+    tool: its scripts. share: the picture shown with the link, when it is not the one of the app.
+    sent: a page that people send with something of their own after the « # » of the link. « titre » and
+    « texte » go with that link, « vue » covers the page of the person who opens it, « scripts » run
+    before the page is drawn. Such a page never gives its address: apps would send it instead of the
+    whole link."""
     app, u = APPS.get(slug), UI[lg]
     og = SITE + (share or (f"{IMG}/{slug}-og-{lg}.jpg" if app else f"{IMG}/apps-og.jpg"))
     links = "\n".join(f'  <link rel="alternate" hreflang="{code}" href="{to}">' for code, to in alternates(paths).items())
@@ -284,6 +302,14 @@ def shell(slug: str | None, lg: str, paths: dict, title: str, description: str, 
     styles = f'\n  <link rel="stylesheet" href="{TOOL}/outils.css">' if tool else ""
     script = "".join(f'\n  <script src="{TOOL}/{name}.js" defer></script>' for name in tool.split())
     credit = f"\n      <p>{credit}</p>" if credit else ""
+    canonical = f'\n  <link rel="canonical" href="{SITE + paths[lg]}">'
+    address = f'\n  <meta property="og:url" content="{SITE + paths[lg]}">'
+    shown, view = (title, description), ""
+    if sent:
+        canonical = address = ""
+        shown, view = (sent["titre"], sent["texte"]), "\n" + sent["vue"]
+        styles += '\n  <link rel="stylesheet" href="/assets/cartes/carte.css">'
+        styles += "".join(f'\n  <script src="{TOOL}/{name}.js"></script>' for name in sent["scripts"].split())
     return f"""<!doctype html>
 <html lang="{u['lang']}">
 <head>
@@ -292,16 +318,14 @@ def shell(slug: str | None, lg: str, paths: dict, title: str, description: str, 
   <title>{esc(title)}</title>
   <meta name="description" content="{esc(description)}">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="theme-color" content="#05070d">
-  <link rel="canonical" href="{SITE + paths[lg]}">
+  <meta name="theme-color" content="#05070d">{canonical}
 {links}
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">{installs}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Applications John Maibwe">
   <meta property="og:locale" content="{u['og']}">
-  <meta property="og:title" content="{esc(title)}">
-  <meta property="og:description" content="{esc(description)}">
-  <meta property="og:url" content="{SITE + paths[lg]}">
+  <meta property="og:title" content="{esc(shown[0])}">
+  <meta property="og:description" content="{esc(shown[1])}">{address}
   <meta property="og:image" content="{og}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -336,7 +360,7 @@ def shell(slug: str | None, lg: str, paths: dict, title: str, description: str, 
       </nav>{credit}
       <p>{u['marks']}</p>
     </div>
-  </footer>
+  </footer>{view}
 </body>
 </html>
 """
@@ -373,6 +397,7 @@ def page(slug: str, lg: str) -> str:
     if slug in CHALLENGES:
         trial += f'\n          <p class="trial"><a href="{challenge_path(slug, lg)}">{esc(CHALLENGES[slug][lg]["nom"])}</a></p>'
     if slug == "pianova":
+        trial += f'\n          <p class="trial"><a href="{tune_path(lg)}">{esc(TUNE[lg]["nom"])}</a></p>'
         trial += f'\n          <p class="trial"><a href="{days_path(lg)}">{esc(DAYS[lg]["nom"])}</a></p>'
     if slug == "kleara":
         trial += f'\n          <p class="trial"><a href="{workshop_path(lg)}">{esc(WORKSHOP[lg]["nom"])}</a></p>'
@@ -456,6 +481,7 @@ def front(lg: str) -> str:
     tools = "".join(f'<li><a href="{tool_path(s, lg, p.get("id"))}">{esc(p.get("nom", p["h1"]))}</a></li>'
                     for s in TOOLS for p in TOOLS[s][lg]["pages"])
     tools += "".join(f'<li><a href="{challenge_path(s, lg)}">{esc(CHALLENGES[s][lg]["nom"])}</a></li>' for s in CHALLENGES)
+    tools += f'<li><a href="{tune_path(lg)}">{esc(TUNE[lg]["nom"])}</a></li>'
     tools += f'<li><a href="{days_path(lg)}">{esc(DAYS[lg]["nom"])}</a></li><li><a href="{workshop_path(lg)}">{esc(WORKSHOP[lg]["nom"])}</a></li>'
     guides = "".join("\n" + guide_list(s, lg, f"guides-{s}") for s in GUIDES)
     main = f"""    <section class="outil" aria-labelledby="h1">
@@ -544,7 +570,7 @@ def piano(slug: str, lg: str, p: dict) -> tuple[str, str, dict]:
             <progress id="avance" max="1" value="0" aria-label="{u['progress']}"></progress>
           </div>
           <div id="clavier" role="group" aria-label="{u['keyboard']}"></div>
-          <p class="bravo" id="bravo" role="status" hidden><strong id="resultat"></strong> <button type="button" id="rejouer">{u['again']}</button></p>"""
+          <p class="bravo" id="bravo" role="status" hidden><strong id="resultat"></strong> <button type="button" id="rejouer">{u['again']}</button> <a id="envoyer" href="{tune_path(lg)}">{esc(TUNE[lg]['envoyer'])}</a></p>"""
     data = {**t["textes"], "solfege": SOLFEGE[lg], "morceau": p.get("id", ""), "morceaux": {
         i: {**tool["morceaux"][i], "adresse": tool_path(slug, lg, i)} for i in songs}}
     if "id" not in p:
@@ -653,7 +679,8 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
     player, reading, data = {"piano": piano, "sons": sleep, "photos": finder}[TOOLS[slug]["outil"]](slug, lg, p)
     credit = printable = ""
     if TOOLS[slug]["outil"] == "piano":
-        credit, printable = CREDIT[lg], f' <a href="{keyboard_path(lg)}">{esc(KEYBOARD[lg]["nom"])} (PDF)</a>'
+        credit = CREDIT[lg]
+        printable = f' <a href="{tune_path(lg)}">{esc(TUNE[lg]["nom"])}</a> <a href="{keyboard_path(lg)}">{esc(KEYBOARD[lg]["nom"])} (PDF)</a>'
     if slug in CHALLENGES:
         printable += f' <a href="{challenge_path(slug, lg)}">{esc(CHALLENGES[slug][lg]["nom"])}</a>'
     if slug == "pianova":
@@ -705,7 +732,8 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
     </section>
 {reading}{faq}{others}
     <script type="application/json" id="textes">{json.dumps(data, ensure_ascii=False).replace('</', '<' + chr(92) + '/')}</script>"""
-    return shell(slug, lg, paths, p["titre"], p["description"], ld, main, TOOLS[slug]["outil"], credit)
+    scripts = {"piano": "airs piano"}.get(TOOLS[slug]["outil"], TOOLS[slug]["outil"])
+    return shell(slug, lg, paths, p["titre"], p["description"], ld, main, scripts, credit)
 
 
 # ---------- Guides: the lost remote, one page per kind of TV (Zapio); the full phone (Kleara) ----------
@@ -1028,7 +1056,7 @@ def days_page(lg: str) -> str:
             <progress id="avance" max="1" value="0" aria-label="{esc(t['avance'])}"></progress>
           </div>
           <div id="clavier" role="group" aria-label="{u['keyboard']}"></div>
-          <p class="bravo" id="bravo" role="status" hidden><strong id="resultat"></strong> <button type="button" id="suivant" hidden>{esc(t['apres'])}</button> <button type="button" id="rejouer">{u['again']}</button></p>
+          <p class="bravo" id="bravo" role="status" hidden><strong id="resultat"></strong> <button type="button" id="suivant" hidden>{esc(t['apres'])}</button> <button type="button" id="rejouer">{u['again']}</button> <a id="envoyer" href="{tune_path(lg)}">{esc(TUNE[lg]['envoyer'])}</a></p>
           <p class="aide" id="demain"></p>
           <div class="plan">
             <button type="button" id="grave" aria-label="{u['lower']}">←</button>
@@ -1080,7 +1108,7 @@ def days_page(lg: str) -> str:
       </div>
     </section>
     <script type="application/json" id="textes">{json.dumps(data, ensure_ascii=False).replace('</', '<' + chr(92) + '/')}</script>"""
-    return shell("pianova", lg, paths, t["titre"], t["description"], ld, main, "piano jours", CREDIT[lg], days_picture(lg, "-og"))
+    return shell("pianova", lg, paths, t["titre"], t["description"], ld, main, "airs piano jours", CREDIT[lg], days_picture(lg, "-og"))
 
 
 def days_files() -> None:
@@ -1095,6 +1123,126 @@ def days_files() -> None:
         tasks.append((feuilles.picture, jours.wide(lang, t, DAY_LIST, icon, site), days_picture(lg, "-og"), defis.WIDE))
     with ThreadPoolExecutor(4) as pool:
         list(pool.map(lambda task: task[0](task[1], PUBLIC / task[2].strip("/"), *task[3:]), tasks))
+
+
+# ---------- A tune played on the online piano, sent by a link (Pianova) ----------
+
+def tune_picture(lg: str, shape: str = "") -> str:
+    """The poster of the page. shape: « -og » for the picture that goes with the link."""
+    return f"{TOOL}/airs/{lg}{shape}.jpg"
+
+
+def tune_page(lg: str) -> str:
+    """The page records a tune, then puts it in a link. The person who opens that link sees « vue »."""
+    app, t, u, c, tool = APPS["pianova"], TUNE[lg], TOOL_UI[lg], CARD_UI[lg], TOOLS["pianova"][lg]
+    paths = {x: tune_path(x) for x in UI}
+    url = SITE + paths[lg]
+    ld = [
+        {"@type": "WebApplication", "@id": url + "#outil", "name": t["h1"], "url": url, "description": t["description"],
+         "applicationCategory": app["category"], "operatingSystem": "Any", "browserRequirements": "Requires JavaScript",
+         "isAccessibleForFree": True, "inLanguage": UI[lg]["lang"], "publisher": PUBLISHER},
+        breadcrumbs([(app["name"], path("pianova", lg)), (tool["nom"], tool_path("pianova", lg)), (t["h1"], paths[lg])]),
+        faq_ld(url, lg, t["faq"])]
+    player, _, data = piano("pianova", lg, {})
+    data |= {k: t[k] for k in ("enregistrer", "terminer", "recommencer", "jouez", "rien", "bilan", "partage", "pour", "pour_nom", "duree", "ecouter_air", "abime", "jouer")}
+    data["touches"] = SOLFEGE[lg].split() if tool["textes"]["notes"] == "solfege" else list("CDEFGAB")
+    send = f"""<a class="btn whatsapp" href="https://wa.me/" target="_blank" rel="noopener">{esc(c['whatsapp'])}</a>
+            <button type="button" class="autre" data-partager="" data-copie="{u['copied']}">{esc(c['autrement'])}</button>"""
+    strip = f"""<div class="suite">
+          <img src="{IMG}/pianova-icon.webp" width="64" height="64" alt="">
+          <p><strong>{esc(tool['suite'])}</strong>{esc(tool['suite_texte'])}</p>
+          {button('pianova', lg, 'pianova-air')}
+        </div>"""
+    songs = "".join(f'<li><a href="{tool_path("pianova", lg, x["id"])}">{esc(x["nom"])}</a></li>' for x in tool["pages"] if "id" in x)
+    others = "".join(f'<li><a href="{to}">{esc(name)}</a></li>' for to, name in (
+        (tool_path("pianova", lg), tool["nom"]),
+        *((path("pianova", lg) + x[lg]["adresse"] + "/", x[lg]["nom"]) for x in CARDS.values()),
+        (days_path(lg), DAYS[lg]["nom"]), (challenge_path("pianova", lg), CHALLENGES["pianova"][lg]["nom"]), (keyboard_path(lg), KEYBOARD[lg]["nom"])))
+    main = f"""    <section class="outil" aria-labelledby="h1">
+      <div class="wrap">
+        <nav class="fil" aria-label="{u['trail']}"><a href="{path('pianova', lg)}">{esc(app['name'])}</a> › <a href="{tool_path('pianova', lg)}">{esc(tool['nom'])}</a></nav>
+        <h1 id="h1">{esc(t['h1'])}</h1>
+        <p class="lead">{esc(t['intro'])}</p>
+        <div class="jeu piano">
+          <div class="reglages prise" id="prise">
+            <button type="button" id="enregistrer">{esc(t['enregistrer'])}</button>
+            <b id="temps" role="timer"></b>
+            <span id="etat" role="status"></span>
+          </div>
+          {player}
+          <form class="creer" id="envoi" autocomplete="off" hidden>
+            <p class="large" id="bilan" role="status"></p>
+            <label class="large">{esc(c['de'])} <input id="de" maxlength="30" placeholder="{esc(c['votre_prenom'])}"></label>
+            <div class="envoi large">
+            <button class="btn">{esc(t['voir'])}</button>
+            {send}
+            </div>
+            <p class="prive large">{esc(t['prive'])}</p>
+          </form>
+        </div>
+        {strip}
+      </div>
+    </section>
+
+    <section aria-labelledby="morceaux">
+      <div class="wrap">
+        <h2 id="morceaux">{esc(t['morceaux'])}</h2>
+        <p class="lead">{esc(t['morceaux_texte'])}</p>
+        <ul class="liens" role="list">{songs}</ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="faq">
+      <div class="wrap">
+        <div class="faq">
+          <h2 id="faq">{UI[lg]['faq']}</h2>{questions(t['faq'])}
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="autres">
+      <div class="wrap">
+        <h2 id="autres">{esc(DAYS[lg]['autres'])}</h2>
+        <ul class="liens" role="list">{others}</ul>
+      </div>
+    </section>
+    <script type="application/json" id="textes">{json.dumps(data, ensure_ascii=False).replace('</', '<' + chr(92) + '/')}</script>"""
+    view = f"""  <section class="carte air" id="air" role="dialog" aria-modal="true" aria-label="{esc(t['air'])}" tabindex="-1">
+    <div class="scene">
+      <canvas id="toile" aria-hidden="true"></canvas>
+      <div class="couverture">
+        <p class="pour"><bdi class="grand" id="pour_nom"></bdi> <span id="pour"></span></p>
+        <button type="button" class="btn" id="ouvrir">{esc(t['ecouter_air'])}</button>
+        <small id="duree"></small>
+      </div>
+      <p id="attente" role="status" hidden>{esc(c['attente'])}</p>
+      <p class="fin">{esc(t['fin'])}</p>
+    </div>
+    <div class="bas">
+      <div class="envoi">
+            {send}
+      </div>
+      <div class="apres">
+        <div class="envoi">
+          <button type="button" class="btn" id="mon_tour">{esc(t['mon_tour'])}</button>
+          <button type="button" class="autre" id="revoir">{esc(t['revoir'])}</button>
+        </div>
+        {strip}
+      </div>
+    </div>
+    <button type="button" class="fermer" id="fermer" aria-label="{esc(t['fermer'])}">×</button>
+  </section>"""
+    return shell("pianova", lg, paths, t["titre"], t["description"], ld, main, "piano", CREDIT[lg], tune_picture(lg, "-og"),
+                 dict(titre=t["apercu"], texte=t["apercu_texte"], vue=view, scripts="airs air"))
+
+
+def tune_files() -> None:
+    """The picture that goes with the link, and the poster of the page."""
+    font, icon = ((PUBLIC / x.strip("/")).as_uri() for x in ("/assets/cartes/playfair-latin.woff2", f"{IMG}/pianova-icon.webp"))
+    for lg, t in TUNE.items():
+        site = (SITE + path("pianova", lg)).split("//")[1].rstrip("/")
+        feuilles.picture(air.wide(UI[lg]["lang"], t, font), PUBLIC / tune_picture(lg, "-og").strip("/"), air.WIDE)
+        feuilles.picture(air.tall(UI[lg]["lang"], t, font, icon, site), PUBLIC / tune_picture(lg).strip("/"), air.TALL)
 
 
 # ---------- A 30-minute workshop to run with a group (Kleara) ----------
@@ -1634,11 +1782,11 @@ def sitemap() -> None:
               for s in GUIDES for i in range(len(GUIDES[s]["fr"]["pages"]))]
     pages.append({lg: keyboard_path(lg) for lg in UI})
     pages += [{lg: challenge_path(s, lg) for lg in UI} for s in CHALLENGES]
-    pages += [{lg: days_path(lg) for lg in UI}, {lg: workshop_path(lg) for lg in UI}]
+    pages += [{lg: tune_path(lg) for lg in UI}, {lg: days_path(lg) for lg in UI}, {lg: workshop_path(lg) for lg in UI}]
     pages += [{lg: sleep_path(kind, lg) for lg in UI} for kind in ("coucher", "soirs")]
     pictures = {tool_path("pianova", lg, p["id"]): SITE + song_picture(lg, p["id"]) for lg in UI for p in TOOLS["pianova"][lg]["pages"] if "id" in p}
     pictures |= {challenge_path(s, lg): SITE + challenge_picture(s, lg) for s in CHALLENGES for lg in UI}
-    pictures |= {days_path(lg): SITE + days_picture(lg) for lg in UI} | {workshop_path(lg): SITE + workshop_picture(lg) for lg in UI}
+    pictures |= {tune_path(lg): SITE + tune_picture(lg) for lg in UI} | {days_path(lg): SITE + days_picture(lg) for lg in UI} | {workshop_path(lg): SITE + workshop_picture(lg) for lg in UI}
     pictures |= {sleep_path(kind, lg): SITE + sleep_picture(kind, lg) for kind in ("coucher", "soirs") for lg in UI}
     rows = "".join(
         f"  <url><loc>{SITE + to}</loc><lastmod>{UPDATED}</lastmod><priority>0.8</priority>"
@@ -1717,6 +1865,8 @@ def main() -> None:
         workshop_files()
     if "--sommeil" in sys.argv:
         sleep_files()
+    if "--air" in sys.argv:
+        tune_files()
     for lg in FRONT:
         write(UI[lg]["home"], front(lg))
     for slug in APPS:
@@ -1732,6 +1882,7 @@ def main() -> None:
     for lg in UI:
         write(keyboard_path(lg), keyboard_page(lg))
         write(days_path(lg), days_page(lg))
+        write(tune_path(lg), tune_page(lg))
         write(workshop_path(lg), workshop_page(lg))
         write(bedtime_path(lg), bedtime_page(lg))
         write(evenings_path(lg), evenings_page(lg))
