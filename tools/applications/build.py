@@ -9,6 +9,7 @@
     python3 tools/applications/build.py --pdf      # also (re)create the printable keyboard: see imprimer.py
     python3 tools/applications/build.py --notes    # also (re)create the picture of each song: see feuilles.py
     python3 tools/applications/build.py --defis    # also (re)create the calendars of the 31-day challenges: see defis.py
+    python3 tools/applications/build.py --jours    # also (re)create the keyboard to colour in of the 88 days: see jours.py
 
 Outputs (never edit them by hand, they are overwritten):
     public/<app>/index.html       https://johnmaibwe.com/<app>/      (fr-CA)
@@ -19,20 +20,22 @@ Outputs (never edit them by hand, they are overwritten):
                                   make room on a full phone (kleara)
     public/pianova/<keyboard>/    a piano keyboard to print; its PDF files (--pdf only)
     public/<app>/<challenge>/     31 small tasks to tick (pianova, kleara); the calendar to print (--defis only)
+    public/pianova/<88 days>/     a piano that gains one key a day until Piano Day; the keyboard to colour
+                                  in (--jours only)
     public/assets/applications/   icons, manifests; screenshots, share images (--images only)
     public/assets/outils/         sounds of the online tools (--sounds only), pictures of the
-                                  printable keyboard (--pdf only), of the songs (--notes only)
-                                  and of the challenges (--defis only)
+                                  printable keyboard (--pdf only), of the songs (--notes only), of the
+                                  challenges (--defis only) and of the 88 days (--jours only)
     public/sitemap.xml            the block between the « applications » markers
 
 Texts come from apps.json (apps), outils.json (online tools) and guides.json (guides) for French and
 English, and from one file per added language (es.json, pt.json) with the same shape. The printable
-keyboard and the challenges have their four languages in clavier.json and defis.json. Only state what
-the published app does. The visible FAQ and the FAQPage structured data share the same text,
+keyboard, the challenges and the 88 days have their four languages in clavier.json, defis.json and
+jours.json. Only state what the published app does. The visible FAQ and the FAQPage structured data share the same text,
 so they cannot drift apart. Styles: public/assets/applications/applications.css (every page) and
 public/assets/outils/outils.css (online tools).
 Scripts: page.js (one-tap install, share) on every page, piano.js, sons.js or photos.js on the tools,
-defi.js on the challenges.
+defi.js on the challenges, piano.js and jours.js on the 88 days.
 """
 from __future__ import annotations
 
@@ -49,6 +52,7 @@ from urllib.parse import quote
 import defis
 import feuilles
 import imprimer
+import jours
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parent.parent
@@ -64,6 +68,8 @@ GUIDES = json.loads((HERE / "guides.json").read_text(encoding="utf-8"))
 KEYBOARD = json.loads((HERE / "clavier.json").read_text(encoding="utf-8"))
 CHALLENGES = json.loads((HERE / "defis.json").read_text(encoding="utf-8"))
 CHALLENGE_UI = CHALLENGES.pop("commun")
+DAYS = json.loads((HERE / "jours.json").read_text(encoding="utf-8"))
+DAY_LIST = DAYS.pop("jours")
 for added in ("es", "pt"):
     texts = json.loads((HERE / f"{added}.json").read_text(encoding="utf-8"))
     for group, name in ((APPS, "apps"), (TOOLS, "outils"), (GUIDES, "guides")):
@@ -182,6 +188,11 @@ def challenge_path(slug: str, lg: str) -> str:
     return path(f"{slug}/{CHALLENGES[slug][lg]['adresse']}", lg)
 
 
+def days_path(lg: str) -> str:
+    """Address of the piano that gains one key a day."""
+    return path(f"pianova/{DAYS[lg]['adresse']}", lg)
+
+
 def guide_links(slug: str, lg: str, here: str = "") -> str:
     """One link per guide of the app, except the page we are on."""
     return "".join(f'<li><a href="{path(slug + "/" + p["adresse"], lg)}">{esc(p["nom"])}</a></li>'
@@ -229,7 +240,7 @@ def faq_ld(url: str, lg: str, faq: list) -> dict:
 def shell(slug: str | None, lg: str, paths: dict, title: str, description: str, ld: list, main: str,
           tool: str = "", credit: str = "", share: str = "") -> str:
     """Everything around <main>. paths: address of the page in each language. No slug: a front page.
-    share: the picture shown with the link, when it is not the one of the app."""
+    tool: its scripts. share: the picture shown with the link, when it is not the one of the app."""
     app, u = APPS.get(slug), UI[lg]
     og = SITE + (share or (f"{IMG}/{slug}-og-{lg}.jpg" if app else f"{IMG}/apps-og.jpg"))
     links = "\n".join(f'  <link rel="alternate" hreflang="{code}" href="{to}">' for code, to in alternates(paths).items())
@@ -243,7 +254,7 @@ def shell(slug: str | None, lg: str, paths: dict, title: str, description: str, 
     privacy = f'\n        <a href="/{slug}/confidentialite.html">{u["privacy"]}</a>' if app else ""
     graph = json.dumps({"@context": "https://schema.org", "@graph": ld}, ensure_ascii=False, indent=1)
     styles = f'\n  <link rel="stylesheet" href="{TOOL}/outils.css">' if tool else ""
-    script = f'\n  <script src="{TOOL}/{tool}.js" defer></script>' if tool else ""
+    script = "".join(f'\n  <script src="{TOOL}/{name}.js" defer></script>' for name in tool.split())
     credit = f"\n      <p>{credit}</p>" if credit else ""
     return f"""<!doctype html>
 <html lang="{u['lang']}">
@@ -333,6 +344,8 @@ def page(slug: str, lg: str) -> str:
         trial = f'\n          <p class="trial"><a href="{tool_path(slug, lg)}">{esc(TOOLS[slug][lg]["lien"])}</a></p>'
     if slug in CHALLENGES:
         trial += f'\n          <p class="trial"><a href="{challenge_path(slug, lg)}">{esc(CHALLENGES[slug][lg]["nom"])}</a></p>'
+    if slug == "pianova":
+        trial += f'\n          <p class="trial"><a href="{days_path(lg)}">{esc(DAYS[lg]["nom"])}</a></p>'
     guides = guide_list(slug, lg) + "\n" if slug in GUIDES else ""
     # One paragraph that says what the app is, for whom and what is free: search engines and assistants
     # such as ChatGPT quote passages, not whole pages.
@@ -410,6 +423,7 @@ def front(lg: str) -> str:
     tools = "".join(f'<li><a href="{tool_path(s, lg, p.get("id"))}">{esc(p.get("nom", p["h1"]))}</a></li>'
                     for s in TOOLS for p in TOOLS[s][lg]["pages"])
     tools += "".join(f'<li><a href="{challenge_path(s, lg)}">{esc(CHALLENGES[s][lg]["nom"])}</a></li>' for s in CHALLENGES)
+    tools += f'<li><a href="{days_path(lg)}">{esc(DAYS[lg]["nom"])}</a></li>'
     guides = "".join("\n" + guide_list(s, lg, f"guides-{s}") for s in GUIDES)
     main = f"""    <section class="outil" aria-labelledby="h1">
       <div class="wrap">
@@ -609,6 +623,8 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
         credit, printable = CREDIT[lg], f' <a href="{keyboard_path(lg)}">{esc(KEYBOARD[lg]["nom"])} (PDF)</a>'
     if slug in CHALLENGES:
         printable += f' <a href="{challenge_path(slug, lg)}">{esc(CHALLENGES[slug][lg]["nom"])}</a>'
+    if slug == "pianova":
+        printable += f' <a href="{days_path(lg)}">{esc(DAYS[lg]["nom"])}</a>'
     crumbs = " › ".join(f'<a href="{to}">{esc(name)}</a>' for name, to in trail)
     others = "".join(f'<li><a href="{tool_path(slug, lg, x["id"])}">{esc(x["nom"])}</a></li>'
                      for x in t["pages"] if x.get("id", ident) != ident)
@@ -724,7 +740,8 @@ def keyboard_page(lg: str) -> str:
                     f"<figcaption>{esc(caption)}</figcaption></figure>" for n, caption in t["vues"])
     steps = "".join(f'\n          <li class="card"><h3>{esc(a)}</h3><p>{esc(b)}</p></li>' for a, b in t["etapes"])
     links = (f'<li><a href="{tool_path("pianova", lg)}">{esc(tool["nom"])}</a></li>'
-             f'<li><a href="{challenge_path("pianova", lg)}">{esc(CHALLENGES["pianova"][lg]["nom"])}</a></li>') + "".join(
+             f'<li><a href="{challenge_path("pianova", lg)}">{esc(CHALLENGES["pianova"][lg]["nom"])}</a></li>'
+             f'<li><a href="{days_path(lg)}">{esc(DAYS[lg]["nom"])}</a></li>') + "".join(
         f'<li><a href="{tool_path("pianova", lg, p["id"])}">{esc(p["nom"])}</a></li>' for p in tool["pages"] if "id" in p)
     main = f"""    <section class="outil" aria-labelledby="h1">
       <div class="wrap">
@@ -899,6 +916,149 @@ def challenge_files() -> None:
         list(pool.map(lambda job: job[0](job[1], PUBLIC / job[2].strip("/"), *job[3:]), jobs))
 
 
+# ---------- 88 days, 88 keys: a piano that gains one key a day until Piano Day (Pianova) ----------
+
+def days_picture(lg: str, shape: str = "") -> str:
+    """The keyboard to colour in as a picture. shape: « -og » for the one that goes with the link."""
+    return f"{TOOL}/jours/{lg}{shape}.jpg"
+
+
+def days_pdf(lg: str, paper: str) -> str:
+    return f"{days_path(lg)}{DAYS[lg]['adresse']}-{paper}.pdf"
+
+
+def days_page(lg: str) -> str:
+    app, t, u, tool = APPS["pianova"], DAYS[lg], TOOL_UI[lg], TOOLS["pianova"][lg]
+    paths = {x: days_path(x) for x in UI}
+    url = SITE + paths[lg]
+    letters = tool["textes"]["notes"] == "letters"
+    names = dict(zip("CDEFGAB", "CDEFGAB" if letters else SOLFEGE[lg].split()))
+
+    def day(n: int) -> str:
+        x = DAY_LIST[n - 1]
+        iso, date = jours.when(n, t)
+        key = names[x["touche"][0]] + ("♯" if "s" in x["touche"] else "")
+        return (f'\n            <li><small><time datetime="{iso}">{esc(date)}</time><span> · <b>{key}</b></span></small>'
+                f'<h3>{esc(x[lg][0])}</h3><p>{esc(x[lg][1])}</p></li>')
+
+    start, months = 1, ""
+    for label, size in zip(t["liste"], (31, 28, 29)):
+        months += f"""
+        <details>
+          <summary>{esc(label)}</summary>
+          <ol class="histoires" start="{start}" role="list">{"".join(day(n) for n in range(start, start + size))}
+          </ol>
+        </details>"""
+        start += size
+    title, story = DAY_LIST[0][lg]
+    files = "".join(f'<a href="{days_pdf(lg, paper)}">{esc(label)}</a>' for paper, label in t["fichiers"])
+    others = "".join(f'<li><a href="{to}">{esc(name)}</a></li>' for to, name in (
+        (tool_path("pianova", lg), tool["nom"]), (challenge_path("pianova", lg), CHALLENGES["pianova"][lg]["nom"]),
+        (keyboard_path(lg), KEYBOARD[lg]["nom"]),
+        *((path("pianova", lg) + c[lg]["adresse"] + "/", c[lg]["nom"]) for c in CARDS.values())))
+    reminder = f"https://calendar.google.com/calendar/render?action=TEMPLATE&text={quote(t['agenda'])}&details={quote(url)}"
+    ld = [
+        {"@type": "LearningResource", "@id": url + "#jours", "name": t["h1"], "url": url, "description": t["description"],
+         "image": SITE + days_picture(lg), "isAccessibleForFree": True, "timeRequired": f"P{len(DAY_LIST)}D",
+         "inLanguage": UI[lg]["lang"], "publisher": PUBLISHER},
+        breadcrumbs([(app["name"], path("pianova", lg)), (t["h1"], paths[lg])]), faq_ld(url, lg, t["faq"])]
+    keys = [jours.midi(x["touche"]) for x in DAY_LIST]
+    data = {
+        **{k: tool["textes"][k] for k in ("notes", "ecouter", "arreter")}, "solfege": SOLFEGE[lg], "morceaux": {},
+        **dict.fromkeys(("parfait", "erreur", "erreurs"), t["bravo"]),
+        **{k: t[k] for k in ("fini", "jour", "plan", "demain", "attente", "jouer", "partage", "suite_apres")},
+        "touches": keys, "jours": jours.tunes(DAY_LIST, TOOLS["pianova"]["morceaux"])}
+    w, h = defis.TALL
+    main = f"""    <section class="outil" aria-labelledby="h1">
+      <div class="wrap">
+        <nav class="fil" aria-label="{u['trail']}"><a href="{path('pianova', lg)}">{esc(app['name'])}</a></nav>
+        <h1 id="h1">{esc(t['h1'])}</h1>
+        <p class="lead">{esc(t['intro'])}</p>
+        <div class="jeu pousse">
+          <div class="reglages date">
+            <button type="button" id="avant" aria-label="{esc(t['avant'])}" disabled>‹</button>
+            <p><strong id="jour">{esc(t['jour'].format(n=1))}</strong> <span id="date">{esc(jours.when(1, t)[1])}</span></p>
+            <button type="button" id="apres" aria-label="{esc(t['apres'])}" disabled>›</button>
+          </div>
+          <div aria-live="polite">
+            <h2 id="titre-jour">{esc(title)}</h2>
+            <p id="texte-jour">{esc(story)}</p>
+          </div>
+          <div class="reglages" id="lecon">
+            <button type="button" id="ecouter">{esc(tool['textes']['ecouter'])}</button>
+            <button type="button" id="recommencer">{u['restart']}</button>
+            <progress id="avance" max="1" value="0" aria-label="{esc(t['avance'])}"></progress>
+          </div>
+          <div id="clavier" role="group" aria-label="{u['keyboard']}"></div>
+          <p class="bravo" id="bravo" role="status" hidden><strong id="resultat"></strong> <button type="button" id="suivant" hidden>{esc(t['apres'])}</button> <button type="button" id="rejouer">{u['again']}</button></p>
+          <p class="aide" id="demain"></p>
+          <div class="plan">
+            <button type="button" id="grave" aria-label="{u['lower']}">←</button>
+            {jours.plan(DAY_LIST)}
+            <button type="button" id="aigu" aria-label="{u['higher']}">→</button>
+          </div>
+          <div class="reglages">
+            <p>{esc(t['touche'])} <b id="nouvelle">{names['C']}</b><br><span id="compte">{esc(t['plan'].format(n=1))}</span></p>
+            <label>{u['names']} <select id="noms"><option value="{tool['textes']['notes']}">{u['names_first']}</option><option value="{u['names_other_id']}">{u['names_other']}</option><option value="none">{u['names_none']}</option></select></label>
+          </div>
+        </div>
+        <p class="partage"><button type="button" data-partager="{esc(t['partage'].format(n=1))}" data-copie="{u['copied']}">{esc(t['inviter'])}</button> <a id="rappel" href="{esc(reminder)}" target="_blank" rel="noopener">{esc(t['rappel'])}</a></p>
+        <p class="note" id="rappel-aide">{esc(t['rappel_aide'])}</p>
+        <div class="suite">
+          <img src="{IMG}/pianova-icon.webp" width="64" height="64" alt="">
+          <p><strong id="suite">{esc(t['suite'])}</strong>{esc(t['suite_texte'])}</p>
+          {button('pianova', lg, 'pianova-88')}
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="calendrier">
+      <div class="wrap">
+        <h2 id="calendrier">{esc(t['calendrier'])}</h2>
+        <p class="lead">{esc(t['principe'])}</p>{months}
+      </div>
+    </section>
+
+    <section aria-labelledby="colorier">
+      <div class="wrap morceau">
+        <div>
+          <h2 id="colorier">{esc(t['colorier'])}</h2>
+          <p>{esc(t['colorier_texte'])}</p>
+          <p class="partage">{files}</p>
+          <div class="faq">
+            <h2 id="faq">{UI[lg]['faq']}</h2>{questions(t['faq'])}
+          </div>
+        </div>
+        <figure>
+          <img src="{days_picture(lg)}" width="{w}" height="{h}" alt="{esc(t['colorier'])}" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </section>
+
+    <section aria-labelledby="autres">
+      <div class="wrap">
+        <h2 id="autres">{esc(t['autres'])}</h2>
+        <ul class="liens" role="list">{others}</ul>
+      </div>
+    </section>
+    <script type="application/json" id="textes">{json.dumps(data, ensure_ascii=False).replace('</', '<' + chr(92) + '/')}</script>"""
+    return shell("pianova", lg, paths, t["titre"], t["description"], ld, main, "piano jours", CREDIT[lg], days_picture(lg, "-og"))
+
+
+def days_files() -> None:
+    """The keyboard to colour in: PDF files next to the page, and its two pictures."""
+    icon, tasks = (PUBLIC / f"{IMG}/pianova-icon.webp".strip("/")).as_uri(), []
+    for lg, t in DAYS.items():
+        lang, url = UI[lg]["lang"], SITE + days_path(lg)
+        site = url.split("//")[1].rstrip("/")
+        for paper, _ in t["fichiers"]:
+            tasks.append((imprimer.print_pdf, jours.colouring(lang, t, DAY_LIST, paper, icon, url), days_pdf(lg, paper)))
+        tasks.append((feuilles.picture, jours.tall(lang, t, DAY_LIST, icon, site), days_picture(lg), defis.TALL))
+        tasks.append((feuilles.picture, jours.wide(lang, t, DAY_LIST, icon, site), days_picture(lg, "-og"), defis.WIDE))
+    with ThreadPoolExecutor(4) as pool:
+        list(pool.map(lambda task: task[0](task[1], PUBLIC / task[2].strip("/"), *task[3:]), tasks))
+
+
 def manifest(slug: str) -> str:
     """Lets Chrome (Android) open Google Play's install window on top of the page."""
     app = APPS[slug]
@@ -920,8 +1080,10 @@ def sitemap() -> None:
               for s in GUIDES for i in range(len(GUIDES[s]["fr"]["pages"]))]
     pages.append({lg: keyboard_path(lg) for lg in UI})
     pages += [{lg: challenge_path(s, lg) for lg in UI} for s in CHALLENGES]
+    pages.append({lg: days_path(lg) for lg in UI})
     pictures = {tool_path("pianova", lg, p["id"]): SITE + song_picture(lg, p["id"]) for lg in UI for p in TOOLS["pianova"][lg]["pages"] if "id" in p}
     pictures |= {challenge_path(s, lg): SITE + challenge_picture(s, lg) for s in CHALLENGES for lg in UI}
+    pictures |= {days_path(lg): SITE + days_picture(lg) for lg in UI}
     rows = "".join(
         f"  <url><loc>{SITE + to}</loc><lastmod>{UPDATED}</lastmod><priority>0.8</priority>"
         + "".join(f'<xhtml:link rel="alternate" hreflang="{code}" href="{link}"/>' for code, link in alternates(paths).items())
@@ -962,7 +1124,7 @@ def sounds() -> None:
     out = PUBLIC / TOOL.lstrip("/")
     for folder in ("piano", "sons"):
         (out / folder).mkdir(parents=True, exist_ok=True)
-    for note in ("c3", "fs3", "c4", "fs4", "c5", "fs5", "c6"):
+    for note in ("a0", "c1", "fs1", "c2", "fs2", "c3", "fs3", "c4", "fs4", "c5", "fs5", "c6", "fs6", "c7", "fs7", "c8"):
         shutil.copy(REPO.parent / f"pianova/assets/samples/{note}.mp3", out / "piano")
     source = REPO.parent / "lunavo/tools/synth_sounds.py"
     code = re.sub(r"^N = .*$", "N = SR * 30", source.read_text(encoding="utf-8"), flags=re.M)
@@ -993,6 +1155,8 @@ def main() -> None:
         song_pictures()
     if "--defis" in sys.argv:
         challenge_files()
+    if "--jours" in sys.argv:
+        days_files()
     for lg in FRONT:
         write(UI[lg]["home"], front(lg))
     for slug in APPS:
@@ -1007,6 +1171,7 @@ def main() -> None:
         write(path(f"{slug}/{p['adresse']}", lg), guide_page(slug, lg, p))
     for lg in UI:
         write(keyboard_path(lg), keyboard_page(lg))
+        write(days_path(lg), days_page(lg))
         for slug in CHALLENGES:
             write(challenge_path(slug, lg), challenge_page(slug, lg))
     sitemap()
