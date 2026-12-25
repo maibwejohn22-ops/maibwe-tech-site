@@ -237,7 +237,6 @@
       "suite_texte": "Lunavo tiene 24 sonidos, 8 de ellos gratis, y un temporizador de 15 minutos a 4 horas. Para Android.",
       "autres": "Más sonidos para escuchar",
       "partage": "Escucha estos sonidos para dormir, son gratis:",
-      "application": "En la app",
       "sons": {
         "rain": "Lluvia",
         "ocean": "Olas del mar",
@@ -248,24 +247,58 @@
         "fire": "Fogata",
         "fan": "Ventilador"
       },
+      "dans_app": {
+        "heavyrain": "Lluvia intensa",
+        "rainroof": "Lluvia en el tejado",
+        "thunder": "Tormenta",
+        "stream": "Arroyo",
+        "waterfall": "Cascada",
+        "chimes": "Campanillas",
+        "pink": "Ruido rosa",
+        "ac": "Aire acondicionado",
+        "airplane": "Cabina de avión",
+        "train": "Tren nocturno",
+        "clock": "Reloj",
+        "heartbeat": "Latidos",
+        "womb": "Vientre materno",
+        "bowl": "Cuenco tibetano",
+        "space": "Espacio profundo",
+        "delta": "Ondas delta"
+      },
+      "melanges": {
+        "titre": "Mezclas listas:",
+        "noms": {
+          "rain-fire": "Lluvia y chimenea",
+          "ocean-dream": "Sueño marino",
+          "deep-focus": "Concentración",
+          "summer-night": "Noche de verano",
+          "fan-rain": "Ventilador y lluvia"
+        }
+      },
+      "recu": {"titre": "Una mezcla para dormir", "ecouter": "Escuchar"},
       "textes": {
         "charge": "Cargando…",
         "echec": "El sonido no cargó. Revisa tu conexión y vuelve a tocarlo.",
         "reste": "Se apaga en {t}",
-        "fini": "El temporizador apagó el sonido."
+        "fini": "El temporizador apagó el sonido.",
+        "envoyer": ["Enviar este sonido", "Enviar esta mezcla"],
+        "envoi": "Escucha esto para dormir: {m}",
+        "seulement": "En la app: {m}"
       },
       "pages": [
         {
           "adresse": "escuchar",
           "titre": "Sonidos para dormir en línea: lluvia, olas, ruido marrón | Lunavo",
-          "description": "Escucha lluvia, olas del mar, ruido blanco o ruido marrón en tu navegador. Mezcla sonidos y pon un temporizador, sin registro.",
+          "description": "Lluvia, olas del mar, ruido blanco, ruido marrón, ventilador, viento, grillos o fogata: escucha y mezcla ocho sonidos en tu navegador, con temporizador.",
           "h1": "Sonidos para dormir en línea",
-          "intro": "Toca un sonido para escucharlo, agrega otro y pon el temporizador. Gratis, sin cuenta y sin anuncios.",
+          "intro": "Toca un sonido, agrega otro y pon el temporizador. ¿Te gusta tu mezcla? Envíala con un enlace. Gratis, sin cuenta y sin anuncios.",
           "faq": [
             ["¿Sigue sonando cuando se apaga la pantalla del teléfono?", "No siempre: un navegador puede cortar el sonido. La app Lunavo sigue sonando con la pantalla apagada, incluso sin internet."],
             ["¿Se oye un corte cuando el sonido se repite?", "No. Cada sonido está calculado para que su final se una con su principio."],
             ["¿De dónde vienen estos sonidos?", "Los crea un programa. No se grabaron en la calle, así que no hay voces, autos ni perros que ladran."],
-            ["¿A qué volumen conviene escucharlos?", "Lo más bajo que te sirva, sobre todo con audífonos o cerca de un niño."]
+            ["¿A qué volumen conviene escucharlos?", "Lo más bajo que te sirva, sobre todo con audífonos o cerca de un niño."],
+            ["¿Cómo envío mi mezcla?", "Pon tus sonidos, ajusta su volumen y toca «Enviar esta mezcla». Quien abre el enlace oye los mismos sonidos, sin instalar nada."],
+            ["¿Gasta muchos datos?", "No: cada sonido pesa menos de 400 KB y se carga una sola vez, aunque lo escuches toda la noche."]
           ]
         },
         {
@@ -322,6 +355,121 @@
           "reponse": [
             "Cada ola sube y baja en 8 a 12 segundos, nunca con la misma fuerza. No hay gaviotas ni voces.",
             "Agrega un poco de lluvia para suavizar el silencio entre dos olas."
+          ]
+        },
+        {
+          "adresse": "escuchar/sonido-de-ventilador",
+          "id": "fan",
+          "nom": "Sonido de ventilador",
+          "titre": "Sonido de ventilador para dormir, gratis, sin anuncios | Lunavo",
+          "description": "Escucha un ventilador en tu navegador, sin el aire frío, con temporizador y control de volumen. Mézclalo con lluvia.",
+          "h1": "Sonido de ventilador en línea",
+          "intro": "El soplo constante de un ventilador, sin el aire frío. Escúchalo solo o mézclalo con lluvia. Gratis, sin cuenta y sin anuncios.",
+          "question": "El ventilador, también en invierno",
+          "reponse": [
+            "Cuando duermes todo el verano con un ventilador, el cuarto se siente muy callado el día que se apaga. Este sonido lo reemplaza en invierno, de viaje o durante un apagón.",
+            "Lo creó un programa: un soplo grave, el golpeteo rápido de las aspas y el zumbido del motor. Casi no cambia de intensidad, y así tapa los pequeños ruidos sin llamar la atención."
+          ]
+        },
+        {
+          "adresse": "escuchar/sonido-de-chimenea",
+          "id": "fire",
+          "nom": "Sonido de chimenea",
+          "noms": {"fire": "Chimenea"},
+          "titre": "Sonido de chimenea en línea, gratis y sin anuncios | Lunavo",
+          "description": "Escucha el fuego de una chimenea en tu navegador, con temporizador y control de volumen. Mézclalo con lluvia o viento.",
+          "h1": "Sonido de chimenea en línea",
+          "intro": "Un fuego de leña que murmura y crepita, sin humo y sin video que cargar. Gratis, sin cuenta y sin anuncios.",
+          "question": "Un fuego sin brasas que vigilar",
+          "reponse": [
+            "Un programa crea este fuego: un murmullo grave, un soplo ligero y cientos de pequeños chasquidos, con uno más fuerte de vez en cuando.",
+            "Baja un poco el fuego y sube la lluvia, o agrega viento, y ya tienes tu noche de invierno. En la app, este sonido se llama «Fogata»."
+          ]
+        },
+        {
+          "adresse": "escuchar/lluvia-y-chimenea",
+          "id": "rain-fire",
+          "nom": "Lluvia y chimenea",
+          "noms": {"fire": "Chimenea"},
+          "titre": "Sonido de lluvia y chimenea para dormir, sin anuncios | Lunavo",
+          "description": "Lluvia y chimenea juntas en tu navegador. Ajusta cada sonido, pon un temporizador y envía tu mezcla con un enlace.",
+          "h1": "Sonido de lluvia y chimenea",
+          "intro": "Afuera llueve, adentro crepita el fuego. Un botón enciende los dos, y tú ajustas cada sonido. Gratis, sin cuenta y sin anuncios.",
+          "question": "Ajusta tu noche",
+          "reponse": [
+            "Sube el fuego para acercarte a la chimenea, o la lluvia para entreabrir la ventana. Con un poco de viento, es una noche de invierno.",
+            "Cuando te guste la mezcla, envíala con un enlace: quien lo abre oye los mismos sonidos, al mismo volumen, sin instalar nada."
+          ]
+        },
+        {
+          "adresse": "escuchar/sonido-del-viento",
+          "id": "wind",
+          "nom": "Sonido del viento",
+          "titre": "Sonido del viento para dormir, gratis, sin anuncios | Lunavo",
+          "description": "Escucha el viento en tu navegador, con temporizador y control de volumen. Mézclalo con una fogata o con las olas del mar.",
+          "h1": "Sonido del viento en línea",
+          "intro": "Un viento que sube y baja alrededor de la casa. Escúchalo solo o con una fogata. Gratis, sin cuenta y sin anuncios.",
+          "question": "Viento sin tormenta",
+          "reponse": [
+            "Cuatro soplos, del más grave al más claro, suben y bajan cada uno a su ritmo, sin tormenta ni silbidos repentinos.",
+            "Con una fogata, es una noche de invierno; con las olas, una noche en la costa. Si los cambios no te dejan dormir, prueba el ruido marrón, que se mantiene parejo."
+          ]
+        },
+        {
+          "adresse": "escuchar/sonido-de-grillos",
+          "id": "crickets",
+          "nom": "Sonido de grillos",
+          "titre": "Sonido de grillos para dormir, gratis, sin anuncios | Lunavo",
+          "description": "Escucha grillos de noche en tu navegador, con temporizador y control de volumen. Agrega un poco de viento o una fogata.",
+          "h1": "Sonido de grillos en línea",
+          "intro": "Una noche de verano en el campo, con grillos que se responden. Gratis, sin cuenta y sin anuncios.",
+          "question": "Una noche de verano en cualquier época",
+          "reponse": [
+            "Siete grillos creados por un programa cantan cada uno a su ritmo, unos cerca y otros más lejos, sobre un leve soplo de aire.",
+            "Es un sonido agudo: baja el volumen, o agrega viento y una fogata para una noche bajo las estrellas."
+          ]
+        },
+        {
+          "adresse": "escuchar/ruido-blanco-para-bebes",
+          "id": "baby",
+          "nom": "Ruido blanco para bebés",
+          "seulement": ["white", "brown", "fan", "rain"],
+          "titre": "Ruido blanco para bebés, con consejos de pediatras | Lunavo",
+          "description": "Ruido blanco para bebés, a volumen bajo, que se apaga solo a los 30 minutos. Con cinco reglas sacadas de los consejos de pediatras. Gratis, sin anuncios.",
+          "h1": "Ruido blanco para bebés",
+          "intro": "Un sonido constante, un volumen bajo y un temporizador ya puesto en 30 minutos. Lee primero las cinco reglas de más abajo. Gratis, sin cuenta y sin anuncios.",
+          "partage": "Ruido blanco para bebés, con cinco reglas sencillas:",
+          "regles": {
+            "titre": "Cinco reglas antes de encenderlo",
+            "affiche": "Ruido blanco para bebés: 5 reglas",
+            "liste": [
+              ["Lejos de la cuna", "A dos metros si el cuarto lo permite, nunca dentro de la cuna ni en el barandal."],
+              ["Al volumen más bajo", "Junto a la cuna, el sonido queda por debajo de una conversación tranquila."],
+              ["No toda la noche", "Un temporizador de 30 minutos, o apágalo cuando el bebé duerma profundamente."],
+              ["Un sonido constante", "Sin voces, sin música y sin cambios bruscos: ruido blanco, ruido marrón, ventilador o lluvia."],
+              ["Tu bebé decide", "Si el sonido le molesta, apágalo. Si duerme bien sin él, no lo necesita."]
+            ],
+            "garder": ["Guardar el cartel", "para pegarlo en el cuarto o enviarlo a quien cuida al bebé"]
+          },
+          "sections": [
+            ["Lo que dicen los estudios", ["En 1990, 40 recién nacidos de 2 a 7 días participaron en un ensayo: 16 de 20 se durmieron en menos de cinco minutos con ruido blanco, frente a 5 de 20 sin él. Es un ensayo pequeño, y solo miraba el momento de dormirse.", "En 2014, unos investigadores midieron 14 máquinas de sonido vendidas para bebés. Al volumen máximo, todas menos una pasaban de 50 decibelios, incluso a dos metros, y tres pasaban de 85 decibelios a 30 centímetros. De ahí las tres primeras reglas."]],
+            ["Con un teléfono", ["Déjalo con la pantalla apagada, fuera de la vista del bebé y en modo avión: ninguna llamada despertará a la casa.", "Un navegador puede cortar el sonido cuando se apaga la pantalla. La app Lunavo sigue sonando, incluso sin internet, así que el teléfono puede quedarse en modo avión."]]
+          ],
+          "faq": [
+            ["¿Se puede dejar el ruido blanco toda la noche?", "Los pediatras aconsejan más bien poco tiempo. Con el temporizador, el sonido baja poco a poco en el último minuto y luego se apaga."],
+            ["¿Cómo sé si está demasiado fuerte?", "Pon tu oído donde está el de tu bebé: debes poder hablar muy bajito y oírte. Una app de sonómetro da una idea del nivel, no una medida exacta."],
+            ["¿Ruido blanco o ruido marrón?", "Los dos son constantes. El ruido blanco es más claro; el marrón, más grave y más suave. Quédate con el que calma a tu bebé, a bajo volumen."],
+            ["¿Qué más hace la app?", "Suena con la pantalla apagada y sin internet, con un temporizador de 15 minutos a 4 horas. Ocho sonidos son gratis, incluidos los cuatro de esta página."]
+          ],
+          "note": "Esta página no reemplaza el consejo de un médico. Si tienes dudas sobre el sueño o la audición de tu bebé, habla con su pediatra.",
+          "sources": [
+            "Fuentes:",
+            ["Academia Americana de Pediatría", "https://www.healthychildren.org/Spanish/safety-prevention/all-around/Paginas/how-noise-affects-your-child.aspx"],
+            ["Henry Ford Health", "https://www.henryford.com/blog/2026/06/are-white-noise-machines-safe-for-your-baby"],
+            ["Children’s National", "https://riseandshine.childrensnational.org/baby-sound-machines-and-hearing-loss/"],
+            ["Gobierno de La Rioja", "https://www.larioja.org/escueladefamilias/es/noticias-actualidad/sirve-ruido-blanco-bebes"],
+            ["estudio de 2014", "https://clinician.nejm.org/nejm-jw.NA34176"],
+            ["ensayo de 1990", "https://pubmed.ncbi.nlm.nih.gov/2405784/"]
           ]
         }
       ]

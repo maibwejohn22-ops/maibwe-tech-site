@@ -14,6 +14,7 @@
     python3 tools/applications/build.py --sommeil  # also (re)create the bedtime chart and the sleep diary: see sommeil.py
     python3 tools/applications/build.py --air      # also (re)create the pictures of the tune sent by a link: see air.py
     python3 tools/applications/build.py --bouton   # also (re)create the drawings of the button of the TV: see bouton.py
+    python3 tools/applications/build.py --bebe     # also (re)create the rules of the white noise for babies: see bebe.py
 
 Outputs (never edit them by hand, they are overwritten):
     public/<app>/index.html       https://johnmaibwe.com/<app>/      (fr-CA)
@@ -36,8 +37,8 @@ Outputs (never edit them by hand, they are overwritten):
                                   printable keyboard (--pdf only), of the songs (--notes only), of the
                                   challenges (--defis only), of the 88 days (--jours only), of the
                                   workshop (--atelier only), of the two sleep pages (--sommeil only),
-                                  of the tune sent by a link (--air only) and of the button of the TV
-                                  (--bouton only)
+                                  of the tune sent by a link (--air only), of the button of the TV
+                                  (--bouton only) and of the white noise for babies (--bebe only)
     public/sitemap.xml            the block between the « applications » markers
 
 Texts come from apps.json (apps), outils.json (online tools) and guides.json (guides) for French and
@@ -67,6 +68,7 @@ from urllib.parse import quote
 
 import air
 import atelier
+import bebe
 import bouton
 import defis
 import feuilles
@@ -629,30 +631,60 @@ def piano(slug: str, lg: str, p: dict) -> tuple[str, str, dict]:
 """, data
 
 
+def baby_picture(lg: str, shape: str = "") -> str:
+    """The five rules of the white noise for babies. shape: « -og » for the picture that goes with the link."""
+    return f"{TOOL}/bebe/{lg}{shape}.jpg"
+
+
+def baby_files() -> None:
+    """The poster of the five rules, and the picture that goes with the link."""
+    icon = (PUBLIC / f"{IMG}/lunavo-icon.webp".strip("/")).as_uri()
+    tasks = []
+    for lg in UI:
+        r = next(p for p in TOOLS["lunavo"][lg]["pages"] if "regles" in p)["regles"]
+        site = (SITE + path("lunavo", lg)).split("//")[1].rstrip("/")  # short enough to be typed
+        tasks += [(bebe.tall(UI[lg]["lang"], r["affiche"], r["liste"], icon, site), baby_picture(lg), defis.TALL),
+                  (bebe.wide(UI[lg]["lang"], r["affiche"], icon, site), baby_picture(lg, "-og"), defis.WIDE)]
+    with ThreadPoolExecutor(4) as pool:
+        list(pool.map(lambda task: feuilles.picture(task[0], PUBLIC / task[1].strip("/"), task[2]), tasks))
+
+
 def sleep(slug: str, lg: str, p: dict) -> tuple[str, str, dict]:
-    """The sound tiles, what to read below them, and the texts their script needs."""
+    """The sound tiles, what to read below them, and the texts their script needs. Keys of a page, all optional:
+    « noms », another name for a sound; « seulement », the only sounds shown; « regles », the page for babies,
+    where the sound starts low and stops by itself."""
     t, u = TOOLS[slug][lg], TOOL_UI[lg]
-    names = t["sons"]
+    mixes, ident, baby = TOOLS[slug]["melanges"], p.get("id"), "regles" in p
+    names = {**t["sons"], **p.get("noms", {})}
     icons = {s: f'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="{d}"/></svg>'
              for s, d in TOOLS[slug]["icones"].items()}
-    online = [x["id"] for x in t["pages"] if "id" in x]
-    online.sort(key=lambda s: s != p.get("id"))  # The sound of the page comes first.
+    mix = mixes.get(ident, "")
+    first = re.findall("[a-z]+", mix) or [ident]
+    shown = p.get("seulement") or sorted(names, key=lambda s: s not in first)  # The sounds of the page come first.
     tiles = "".join(
         f'\n            <li><button type="button" class="son" data-son="{s}" aria-pressed="false">{icons[s]}{esc(names[s])}</button>'
-        f'<input type="range" min="0" max="1" step="0.01" value="0.7" aria-label="{u["volume"]} {esc(names[s])}" hidden></li>'
-        for s in online)
-    more = "".join(
-        f'\n            <li><a class="son" href="{esc(play(APPS[slug], slug + "-en-ligne"))}" rel="noopener">{icons[s]}{esc(names[s])}'
-        f'<small>{t["application"]}</small></a></li>' for s in names if s not in online)
-    player = f"""<ul role="list">{tiles}{more}
-          </ul>
+        f'<input type="range" min="0" max="1" step="0.01" value="{0.35 if baby else 0.7}" aria-label="{u["volume"]} {esc(names[s])}" hidden></li>'
+        for s in shown)
+    ready = "" if baby else f'\n          <p class="melanges"><span>{esc(t["melanges"]["titre"])}</span>' + "".join(
+        f' <a href="#mix={mixes[x]}">{esc(name)}</a>' for x, name in t["melanges"]["noms"].items() if x != ident) + "</p>"
+    timer = "".join(f'<option value="{n}"{" selected" if baby and n == 30 else ""}>{f"{n} min" if n else u["timer_off"]}</option>' for n in (0, 15, 30, 60))
+    player = f"""<div class="recu" id="recu"{f' data-mix="#mix={mix}"' if mix else ' hidden'}>
+            <p><strong id="recu-titre">{esc(p['nom'] if mix else t['recu']['titre'])}</strong><span id="recu-sons">{esc(' + '.join(names[s] for s in first)) if mix else ''}</span><a id="recu-app" href="{esc(play(APPS[slug], slug + '-melange'))}" rel="noopener"></a></p>
+            <button type="button" id="ecouter">{esc(t['recu']['ecouter'])}</button>
+          </div>
+          <ul role="list">{tiles}
+          </ul>{ready}
           <div class="reglages">
-            <label>{u['timer']} <select id="minuterie"><option value="0">{u['timer_off']}</option><option value="15">15 min</option><option value="30">30 min</option><option value="60">60 min</option></select></label>
+            <label>{u['timer']} <select id="minuterie">{timer}</select></label>
             <button type="button" id="arreter" disabled>{u['stop_all']}</button>
+            <button type="button" id="envoyer" data-partager="" data-copie="{u['copied']}" hidden></button>
             <span id="etat" role="status"></span>
           </div>"""
-    if "id" not in p:
-        return player, "", t["textes"]
+    data = {**t["textes"], "dans_app": t["dans_app"]}
+    if not ident:
+        return player, "", data
+    if baby:
+        return player, baby_rules(lg, p), data
     text = "".join(f"\n        <p>{esc(x)}</p>" for x in p["reponse"])
     return player, f"""
     <section aria-labelledby="notes">
@@ -660,7 +692,36 @@ def sleep(slug: str, lg: str, p: dict) -> tuple[str, str, dict]:
         <h2 id="notes">{esc(p['question'])}</h2>{text}
       </div>
     </section>
-""", t["textes"]
+""", data
+
+
+def baby_rules(lg: str, p: dict) -> str:
+    """The rules, their poster, and what the studies say."""
+    r = p["regles"]
+    rules = "".join(f"\n            <li><h3>{esc(title)}</h3><p>{esc(rule)}</p></li>" for title, rule in r["liste"])
+    text = "".join(f"\n        <h2>{esc(title)}</h2>" + "".join(f"\n        <p>{esc(x)}</p>" for x in body) for title, body in p["sections"])
+    save, use = r["garder"]
+    return f"""
+    <section aria-labelledby="regles">
+      <div class="wrap">
+        <h2 id="regles">{esc(r['titre'])}</h2>
+        <div class="regles">
+          <ol class="etapes" role="list">{rules}
+          </ol>
+          <figure>
+            <img src="{baby_picture(lg)}" width="{defis.TALL[0]}" height="{defis.TALL[1]}" alt="{esc(r['affiche'])}" loading="lazy" decoding="async">
+            <figcaption><a href="{baby_picture(lg)}" download>{esc(save)}</a> {esc(use)}</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap texte guide">{text}
+        <p class="note">{esc(p['note'])} {sleep_sources(p)}</p>
+      </div>
+    </section>
+"""
 
 
 def finder(slug: str, lg: str, p: dict) -> tuple[str, str, dict]:
@@ -746,7 +807,7 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
         <div class="jeu {TOOLS[slug]['outil']}">
           {player}
         </div>
-        <p class="partage"><button type="button" data-partager="{esc(t['partage'])}" data-copie="{u['copied']}">{u['share']}</button>{printable}</p>{send}
+        <p class="partage"><button type="button" data-partager="{esc(p.get('partage', t['partage']))}" data-copie="{u['copied']}">{u['share']}</button>{printable}</p>{send}
         <div class="suite">
           <img src="{IMG}/{slug}-icon.webp" width="64" height="64" alt="">
           <p><strong>{esc(t['suite'])}</strong>{esc(t['suite_texte'])}</p>
@@ -757,7 +818,8 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
 {reading}{faq}{others}
     <script type="application/json" id="textes">{json.dumps(data, ensure_ascii=False).replace('</', '<' + chr(92) + '/')}</script>"""
     scripts = {"piano": "airs piano"}.get(TOOLS[slug]["outil"], TOOLS[slug]["outil"])
-    return shell(slug, lg, paths, p["titre"], p["description"], ld, main, scripts, credit)
+    share = baby_picture(lg, "-og") if "regles" in p else ""
+    return shell(slug, lg, paths, p["titre"], p["description"], ld, main, scripts, credit, share)
 
 
 # ---------- Guides: the lost remote, one page per kind of TV (Zapio); the full phone (Kleara) ----------
@@ -1756,14 +1818,13 @@ def evenings_page(lg: str) -> str:
     paths = {x: evenings_path(x) for x in UI}
     url, place, first = SITE + paths[lg], "lunavo-soirs", t["etapes"][0]
     part = sleep_parts("soirs", lg, place)
-    online = [x["id"] for x in tool["pages"] if "id" in x]
     icons = {s: f'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="{d}"/></svg>'
              for s, d in {**TOOLS["lunavo"]["icones"], "mix": "M6 3v7.3a3 3 0 0 0 0 5.4V21h2v-5.3a3 3 0 0 0 0-5.4V3H6zm5 0v1.3a3 3 0 0 0 0 5.4V21h2V9.7a3 3 0 0 0 0-5.4V3h-2zm5 0v10.3a3 3 0 0 0 0 5.4V21h2v-2.3a3 3 0 0 0 0-5.4V3h-2z"}.items()}
     tiles = ""
     for n, (sound, name) in enumerate(zip(EVENING_SOUNDS, evening_sounds(lg)), 1):
-        tiles += f'\n            <li data-soir="{n}"{"" if sound in online else " hidden"}>' + (
+        tiles += f'\n            <li data-soir="{n}"{"" if sound in tool["sons"] else " hidden"}>' + (
             f'<button type="button" class="son" data-son="{sound}" aria-pressed="false">{icons[sound]}{esc(name)}</button>'
-            f'<input type="range" min="0" max="1" step="0.01" value="0.7" aria-label="{u["volume"]} {esc(name)}" hidden>' if sound in online else
+            f'<input type="range" min="0" max="1" step="0.01" value="0.7" aria-label="{u["volume"]} {esc(name)}" hidden>' if sound in tool["sons"] else
             f'<a class="son" href="{esc(play(app, place))}" rel="noopener">{icons[sound]}{esc(name)}<small>{esc(t["gratuit"])}</small></a>') + "</li>"
     evenings = "".join(f"""
           <li>
@@ -1936,6 +1997,7 @@ def sitemap() -> None:
     pictures = {tool_path("pianova", lg, p["id"]): SITE + song_picture(lg, p["id"]) for lg in UI for p in TOOLS["pianova"][lg]["pages"] if "id" in p}
     pictures |= {challenge_path(s, lg): SITE + challenge_picture(s, lg) for s in CHALLENGES for lg in UI}
     pictures |= {tune_path(lg): SITE + tune_picture(lg) for lg in UI} | {days_path(lg): SITE + days_picture(lg) for lg in UI} | {workshop_path(lg): SITE + workshop_picture(lg) for lg in UI}
+    pictures |= {tool_path("lunavo", lg, "baby"): SITE + baby_picture(lg) for lg in UI}
     pictures |= {sleep_path(kind, lg): SITE + sleep_picture(kind, lg) for kind in ("coucher", "soirs") for lg in UI}
     pictures |= {guide_path("zapio", lg, p["id"]): SITE + button_picture(p["id"]) for lg in UI for p in BUTTON[lg]["pages"]}
     rows = "".join(
@@ -1984,7 +2046,7 @@ def sounds() -> None:
     code = re.sub(r"^N = .*$", "N = SR * 30", source.read_text(encoding="utf-8"), flags=re.M)
     lunavo = {"__name__": "lunavo", "__file__": str(source)}
     exec(compile(code, str(source), "exec"), lunavo)
-    for name in ("rain", "ocean", "white", "brown"):
+    for name in ("rain", "ocean", "white", "brown", "wind", "crickets", "fire", "fan"):  # The ones that are free in the app.
         x = lunavo["finish"](lunavo["SOUNDS"][name]())
         x = lunavo["np"].concatenate([x, x[:lunavo["SR"] // 4]])  # See « LOOP » in sons.js.
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", str(lunavo["SR"]), "-ac", "1", "-i", "-",
@@ -2019,6 +2081,8 @@ def main() -> None:
         tune_files()
     if "--bouton" in sys.argv:
         button_files()
+    if "--bebe" in sys.argv:
+        baby_files()
     for lg in FRONT:
         write(UI[lg]["home"], front(lg))
     for slug in APPS:
