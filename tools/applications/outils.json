@@ -124,6 +124,7 @@
           "h1": "« Lettre à Élise » au piano",
           "intro": "L’un des thèmes les plus connus du piano, à la main droite, avec seulement deux touches noires. Suivez la touche allumée : elle vous attend.",
           "aide": "« Do (grave) » est le do du milieu, et « mi (grave) » le premier mi à sa droite. Le signe ♯ désigne la touche noire juste à droite de la note.",
+          "carte": "amour",
           "faq": [
             [
               "Où placer la main droite ?",
@@ -242,6 +243,7 @@
           "h1": "Für Elise on piano",
           "intro": "One of the best-known piano themes, for the right hand, with only two black keys. Follow the lit key: it waits for you.",
           "aide": "“C (low)” is middle C, and “E (low)” is the first E to its right. The ♯ sign means the black key just to the right of the note.",
+          "carte": "amour",
           "faq": [
             [
               "Where do I put my right hand?",

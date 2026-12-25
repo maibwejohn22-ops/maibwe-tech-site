@@ -86,13 +86,16 @@
       source.onended = () => playing.delete(source);
     }
 
-    /* ---------- Feu d'artifice ou ballons : chaque note en lance un, depuis sa touche ---------- */
+    /* ---------- Feu d'artifice, ballons ou cœurs : chaque note en lance un, depuis sa touche ---------- */
     const sky = $('ciel');
     const pen = sky.getContext('2d');
     const calm = matchMedia('(prefers-reduced-motion: reduce)');
-    const COLORS = T.ballons
-      ? ['#ff5f8f', '#ffb454', '#ffe27a', '#6fd6a8', '#64b5ff', '#b592ff']
-      : ['#ffd98a', '#ff7eae', '#8fd0ff', '#fff3d6', '#c3a1ff', '#ffb067'];
+    const COLORS = {
+      fusees: ['#ffd98a', '#ff7eae', '#8fd0ff', '#fff3d6', '#c3a1ff', '#ffb067'],
+      ballons: ['#ff5f8f', '#ffb454', '#ffe27a', '#6fd6a8', '#64b5ff', '#b592ff'],
+      coeurs: ['#ff5f8f', '#ffc2d4', '#ff7a6b', '#ffd98a', '#ff8fb1'],
+    }[T.envol];
+    const HEART = new Path2D('M0 .95C-1.35 .1-1.05-.85-.5-.85-.22-.85 0-.68 0-.42 0-.68 .22-.85 .5-.85 1.05-.85 1.35 .1 0 .95z');
     let things = [];
     let before = 0;
 
@@ -103,8 +106,8 @@
       const y = keyboard.getBoundingClientRect().top;
       const color = COLORS[midi % COLORS.length];
       if (things.length === 0) requestAnimationFrame((now) => { before = now; draw(now); });
-      if (T.ballons) things.push({ draw: balloon, x, y, color, size: strong ? 26 : 19, speed: 70 + Math.random() * 45, time: Math.random() * 6 });
-      else things.push({ draw: rocket, x, y, from: y, to: y * (0.12 + Math.random() * 0.4), color, strong, time: 0 });
+      if (T.envol === 'fusees') things.push({ draw: rocket, x, y, from: y, to: y * (0.12 + Math.random() * 0.4), color, strong, time: 0 });
+      else things.push({ draw: T.envol === 'coeurs' ? heart : balloon, x, y, color, size: strong ? 26 : 19, speed: 70 + Math.random() * 45, time: Math.random() * 6 });
     }
 
     function rocket(it, dt) {
@@ -148,6 +151,20 @@
       pen.ellipse(x - it.size * 0.35, it.y - it.size * 0.45, it.size * 0.18, it.size * 0.3, 0.5, 0, 2 * Math.PI);
       pen.fill();
       return foot + 34 > 0;
+    }
+
+    function heart(it, dt) {
+      it.time += dt;
+      it.y -= it.speed * dt;
+      pen.save();
+      pen.translate(it.x + Math.sin(it.time * 1.4) * 9, it.y);
+      pen.rotate(Math.sin(it.time * 1.1) * 0.25);
+      pen.scale(it.size, it.size);
+      pen.globalAlpha = 0.92;
+      pen.fillStyle = it.color;
+      pen.fill(HEART);
+      pen.restore();
+      return it.y + it.size > 0;
     }
 
     function line(x1, y1, x2, y2, color, width, alpha) {
