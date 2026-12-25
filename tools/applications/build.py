@@ -41,8 +41,9 @@ Outputs (never edit them by hand, they are overwritten):
                                   challenges (--defis only), of the 88 days (--jours only), of the
                                   workshop (--atelier only), of the two sleep pages (--sommeil only),
                                   of the tune sent by a link (--air only), of the button of the TV
-                                  (--bouton only), of the white noise for babies (--bebe only) and of
-                                  the sign for guests (--affiche only)
+                                  (--bouton only), of the white noise for babies (--bebe only), of
+                                  the sign for guests (--affiche only) and of the freed space
+                                  (--libere only)
     public/sitemap.xml            the block between the « applications » markers
 
 Texts come from apps.json (apps), outils.json (online tools) and guides.json (guides) for French and
@@ -50,7 +51,8 @@ English, and from one file per added language (es.json, pt.json) with the same s
 keyboard, the challenges, the 88 days, the workshop, the sleep pages, the tune sent by a link and the
 button of the TV have their four languages in clavier.json, defis.json, jours.json, atelier.json,
 sommeil.json, air.json and bouton.json. The sign for guests and the page its code opens are in maison.json;
-what they say in the language of each guest is in maison-langues.json.
+what they say in the language of each guest is in maison-langues.json. In the same way, the page that Kleara
+sends after a clean-up is in libere.json and libere-langues.json (words of the app itself).
 Only state what the published app does. The visible FAQ and the FAQPage structured data share the same
 text, so they cannot drift apart. Styles: public/assets/applications/applications.css (every page) and
 public/assets/outils/outils.css (online tools).
@@ -58,8 +60,8 @@ Scripts: page.js (one-tap install, share) on every page, piano.js, sons.js or ph
 defi.js on the challenges, piano.js and jours.js on the 88 days, atelier.js on the workshop,
 heures.js with coucher.js on the bedtimes, and with sons.js and soirs.js on the seven evenings,
 airs.js wherever the piano teaches a song (to send what was played), and with air.js on the page of the tune,
-qr.js (a library) and affiche.js on the sign for guests, maison.js on the page its code opens, and
-langue.js on both.
+qr.js (a library) and affiche.js on the sign for guests, maison.js on the page its code opens, libere.js
+on the page that Kleara sends, and langue.js on all three.
 """
 from __future__ import annotations
 
@@ -82,6 +84,7 @@ import defis
 import feuilles
 import imprimer
 import jours
+import libere
 import sommeil
 
 HERE = Path(__file__).resolve().parent
@@ -108,6 +111,8 @@ AGES, NAPS, WAKES, EVENING_SOUNDS = (SLEEP.pop(x) for x in ("ages", "siestes", "
 TUNE = json.loads((HERE / "air.json").read_text(encoding="utf-8"))
 HOUSE = json.loads((HERE / "maison.json").read_text(encoding="utf-8"))
 SPOKEN = json.loads((HERE / "maison-langues.json").read_text(encoding="utf-8"))
+FREED = json.loads((HERE / "libere.json").read_text(encoding="utf-8"))
+FREED_WORDS = json.loads((HERE / "libere-langues.json").read_text(encoding="utf-8"))
 for added in ("es", "pt"):
     texts = json.loads((HERE / f"{added}.json").read_text(encoding="utf-8"))
     for group, name in ((APPS, "apps"), (TOOLS, "outils"), (GUIDES, "guides")):
@@ -257,6 +262,12 @@ def home_path(lg: str) -> str:
     return path(f"zapio/{HOUSE[lg]['maison']['adresse']}", lg)
 
 
+def freed_path(step: int, lg: str) -> str:
+    """Address that Kleara sends after a clean-up. step: freed megabytes, rounded down to one of STEPS."""
+    amount = re.sub(r"\s", "-", freed_amount(step, lg)).lower() if step else ""
+    return path(f"kleara/{FREED[lg]['adresse']}/{amount}".rstrip("/"), lg)
+
+
 def bedtime_path(lg: str) -> str:
     """Address of the page that counts back from the wake-up time."""
     return path(f"lunavo/{SLEEP[lg]['coucher']['adresse']}", lg)
@@ -326,9 +337,10 @@ def faq_ld(url: str, lg: str, faq: list) -> dict:
 
 
 def shell(slug: str | None, lg: str, paths: dict, title: str, description: str, ld: list, main: str,
-          tool: str = "", credit: str = "", share: str = "", sent: dict | None = None) -> str:
+          tool: str = "", credit: str = "", share: str = "", sent: dict | None = None, listed: bool = True) -> str:
     """Everything around <main>. paths: address of the page in each language. No slug: a front page.
     tool: its scripts. share: the picture shown with the link, when it is not the one of the app.
+    listed: False for a page that only makes sense for the person who receives its link.
     sent: a page that people send with something of their own after the « # » of the link. « titre » and
     « texte » go with that link, « vue » covers the page of the person who opens it, « scripts » run
     before the page is drawn. Such a page never gives its address: apps would send it instead of the
@@ -363,7 +375,7 @@ def shell(slug: str | None, lg: str, paths: dict, title: str, description: str, 
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{esc(title)}</title>
   <meta name="description" content="{esc(description)}">
-  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="robots" content="{'index, follow, max-image-preview:large' if listed else 'noindex, follow'}">
   <meta name="theme-color" content="#05070d">{canonical}
 {links}
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">{installs}
@@ -1036,10 +1048,13 @@ PRINTED = ("bienvenue", "scan_wifi", "reseau", "cle", "telecommande", "scan_tele
 NEIGHBOURS = {"es-ES": "es", "ca": "es", "pt-PT": "pt"}
 
 
+def tie(s: str) -> str:
+    """For the texts that a script writes: the spaces that a line must not end on."""
+    return re.sub(r" (?=[?!:;»])|(?<=«) |(?<=Google) (?=Play)", "\N{NO-BREAK SPACE}", s)
+
+
 def spoken(keys: tuple) -> dict:
-    """These texts in every language, with the spaces that a line must not end on."""
-    def tie(s: str) -> str:
-        return re.sub(r" (?=[?!:;»])|(?<=«) |(?<=Google) (?=Play)", "\N{NO-BREAK SPACE}", s)
+    """These texts in every language."""
     return {lg: {k: tie(t[k]) for k in keys} for lg, t in SPOKEN.items()}
 
 
@@ -1192,6 +1207,84 @@ def sign_files() -> None:
         tasks.append((affiche.phones(lang, *t["maison"]["image"], (folder / f"zapio-{lg}-1.webp").as_uri(), icon), house_picture("maison", lg, "-og"), defis.WIDE))
     with ThreadPoolExecutor(4) as pool:
         list(pool.map(lambda task: feuilles.picture(task[0], PUBLIC / task[1].strip("/"), task[2]), tasks))
+
+
+# ---------- What the app sends after a clean-up: the freed space, in big (Kleara) ----------
+
+# Megabytes. The preview of a link only shows what its address says, so there is one page per step, below
+# the real figure: libere.js reads the exact one after the « # ». 0 is for less than the first step.
+# The app knows the same steps (src/share.ts in its repository): add some if needed, never remove one.
+STEPS = (0, 100, 250, 500, 1000, 2000, 3000, 5000, 10000, 20000, 50000)
+
+
+def freed_amount(step: int, lg: str) -> str:
+    """« 500 Mo », « 2 Go »."""
+    small, big = FREED_WORDS[lg]["unites"]
+    return f"{step // 1000}\N{NO-BREAK SPACE}{big}" if step >= 1000 else f"{step}\N{NO-BREAK SPACE}{small}"
+
+
+def freed_title(step: int, lg: str, key: str) -> str:
+    """The title for this step, « {n} » included. « 1 Go libéré », without the « s » of « 2 Go libérés »."""
+    title = FREED[lg][key][0 if step else 1]
+    return re.sub(r"(libéré|liberado)s\b", r"\1", title) if step == 1000 else title
+
+
+def freed_picture(step: int, lg: str) -> str:
+    return f"{TOOL}/libere/{step}-{lg}.jpg"
+
+
+def freed_page(step: int, lg: str) -> str:
+    """Somebody has just freed some space: how much, then the app, then a five-minute challenge."""
+    app, t, w, u = APPS["kleara"], FREED[lg], FREED_WORDS[lg], UI[lg]
+    paths = {x: freed_path(step, x) for x in UI}
+    title, h1 = (freed_title(step, lg, k) for k in ("titre", "h1"))
+    amount, following = freed_amount(step, lg), next((s for s in STEPS if s > step), 10 ** 6)
+    btn = button("kleara", lg, "kleara-libere").replace("<small>", '<small data-t="bouton">')
+    steps = "".join(f'\n          <li class="card"><h3>{esc(name)}</h3><p>{esc(what)}</p></li>' for name, what in t["etapes"])
+    words = {x: {k: tie(v) if isinstance(v, str) else v for k, v in said.items()} for x, said in FREED_WORDS.items()}
+    main = f"""    <section class="outil libere" aria-labelledby="h1">
+      <div class="wrap" id="recu">
+        <div class="gagne">
+          <a href="{path('kleara', lg)}"><img src="{IMG}/kleara-icon.webp" width="48" height="48" alt="">{esc(app['name'])}</a>
+          <h1 id="h1">{esc(h1).replace('{n}', f'<b>{esc(amount)}</b>')}</h1>
+          <p data-ailleurs>{esc(t['recu'])}</p>
+        </div>
+        <h2 data-t="question">{esc(t['question'])}</h2>
+        <p class="lead" data-t="texte">{esc(w['texte'])}</p>
+        {btn}
+        <p class="note" id="iphone" data-t="iphone">{esc(w['iphone'])}</p>
+        <p class="note" data-t="prive">{esc(w['prive'])}</p>
+        <p id="en-ligne" data-ailleurs>{esc(t['en_ligne'])} <a href="{tool_path('kleara', lg)}">{esc(TOOLS['kleara'][lg]['lien'])}</a></p>
+      </div>
+    </section>
+
+    <section aria-labelledby="defi" data-ailleurs>
+      <div class="wrap">
+        <h2 id="defi">{esc(t['defi'])}</h2>
+        <ol class="steps" role="list">{steps}
+        </ol>
+      </div>
+    </section>
+
+    <section aria-labelledby="faq" data-ailleurs>
+      <div class="wrap">
+        <div class="faq">
+          <h2 id="faq">{u['faq']}</h2>{questions(t['faq'])}
+        </div>
+      </div>
+    </section>
+    {data_island({"de": step, "avant": following, "langues": words, "adresses": paths})}"""
+    ld = [breadcrumbs([(app["name"], path("kleara", lg)), (t["nom"], paths[lg])])]
+    return shell("kleara", lg, paths, title.replace("{n}", amount), t["description"], ld, main, "langue libere",
+                 share=freed_picture(step, lg), listed=False)
+
+
+def freed_files() -> None:
+    icon = (PUBLIC / IMG.strip("/") / "kleara-icon.webp").as_uri()
+    tasks = [(libere.wide(UI[lg]["lang"], freed_title(step, lg, "h1"), freed_amount(step, lg), t["question"], icon), freed_picture(step, lg))
+             for step in STEPS for lg, t in FREED.items()]
+    with ThreadPoolExecutor(4) as pool:
+        list(pool.map(lambda task: feuilles.picture(task[0], PUBLIC / task[1].strip("/"), defis.WIDE), tasks))
 
 
 # ---------- A piano keyboard to print (Pianova) ----------
@@ -2277,6 +2370,8 @@ def main() -> None:
         baby_files()
     if "--affiche" in sys.argv:
         sign_files()
+    if "--libere" in sys.argv:
+        freed_files()
     for lg in FRONT:
         write(UI[lg]["home"], front(lg))
     for slug in APPS:
@@ -2298,6 +2393,8 @@ def main() -> None:
         write(evenings_path(lg), evenings_page(lg))
         write(sign_path(lg), sign_page(lg))
         write(home_path(lg), home_page(lg))
+        for step in STEPS:
+            write(freed_path(step, lg), freed_page(step, lg))
         for slug in CHALLENGES:
             write(challenge_path(slug, lg), challenge_page(slug, lg))
     sitemap()
