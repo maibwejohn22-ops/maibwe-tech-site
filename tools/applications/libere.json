@@ -1,0 +1,90 @@
+{
+  "fr": {
+    "adresse": "libere",
+    "nom": "Place libérée",
+    "titre": ["Plus de {n} libérés avec Kleara : et sur votre téléphone ?", "De la place retrouvée avec Kleara : et sur votre téléphone ?"],
+    "description": "À gauche pour supprimer, à droite pour garder : Kleara aide à trier ses photos en quelques minutes. Gratuit pour commencer, sans compte, et rien n’est envoyé.",
+    "h1": ["Plus de {n} libérés", "Place retrouvée"],
+    "recu": "C’est la place retrouvée en triant des photos avec Kleara.",
+    "question": "Et sur votre téléphone ?",
+    "en_ligne": "Sans rien installer, sur iPhone et sur ordinateur aussi :",
+    "defi": "Le défi des cinq minutes, à deux",
+    "etapes": [
+      ["Installez Kleara", "Sans compte et sans publicité. Vos 500 premières photos sont gratuites."],
+      ["Triez cinq minutes", "Commencez par les grosses vidéos et les captures d’écran, souvent les plus faciles à supprimer."],
+      ["Comparez vos chiffres", "À la fin, touchez « Partager mon résultat ». Le plus grand chiffre gagne."]
+    ],
+    "faq": [
+      ["Qu’est-ce qui libère le plus de place ?", "Les vidéos : une seule minute peut peser autant que des dizaines de photos. Dans Kleara, la catégorie « Grosses vidéos » les range de la plus lourde à la plus légère."],
+      ["La place revient-elle tout de suite ?", "À partir d’Android 11, les photos supprimées restent 30 jours dans la corbeille : on peut encore les récupérer, mais elles prennent toujours de la place. Videz la corbeille pour la retrouver tout de suite."],
+      ["Mes photos sont-elles envoyées sur Internet ?", "Non. Le tri se fait sur votre téléphone, sans compte et sans envoi dans le cloud."],
+      ["Kleara est-elle gratuite ?", "Le téléchargement et le tri de vos 500 premières photos sont gratuits. Ensuite, un achat unique débloque Kleara Pro, sans abonnement."]
+    ]
+  },
+  "en": {
+    "adresse": "freed",
+    "nom": "Space freed up",
+    "titre": ["More than {n} freed with Kleara: how about your phone?", "Space freed up with Kleara: how about your phone?"],
+    "description": "Left to delete, right to keep: Kleara helps you sort your photos in a few minutes. Free to start, no account, and nothing is uploaded.",
+    "h1": ["More than {n} freed", "Space freed up"],
+    "recu": "That’s the space won back by sorting photos with Kleara.",
+    "question": "How about your phone?",
+    "en_ligne": "Without installing anything, on iPhone and computers too:",
+    "defi": "The five-minute challenge, for two",
+    "etapes": [
+      ["Install Kleara", "No account, no ads. Your first 500 photos are free."],
+      ["Sort for five minutes", "Start with large videos and screenshots: they are often the easiest to delete."],
+      ["Compare your numbers", "At the end, tap “Share my result”. The biggest number wins."]
+    ],
+    "faq": [
+      ["What frees up the most space?", "Videos: a single minute can take up as much space as dozens of photos. In Kleara, the “Large videos” category lists them from the heaviest to the lightest."],
+      ["Does the space come back right away?", "On Android 11 and later, deleted photos stay in the trash for 30 days: you can still get them back, but they keep taking up space. Empty the trash to get that space back right away."],
+      ["Are my photos uploaded anywhere?", "No. Sorting happens on your phone, with no account and no cloud upload."],
+      ["Is Kleara free?", "The download and your first 500 photos are free. After that, a one-time purchase unlocks Kleara Pro, with no subscription."]
+    ]
+  },
+  "es": {
+    "adresse": "liberado",
+    "nom": "Espacio liberado",
+    "titre": ["Más de {n} liberados con Kleara: ¿y en tu teléfono?", "Espacio liberado con Kleara: ¿y en tu teléfono?"],
+    "description": "A la izquierda para borrar, a la derecha para conservar: Kleara te ayuda a ordenar tus fotos en pocos minutos. Gratis para empezar, sin cuenta y sin nube.",
+    "h1": ["Más de {n} liberados", "Espacio liberado"],
+    "recu": "Es el espacio recuperado al ordenar fotos con Kleara.",
+    "question": "¿Y en tu teléfono?",
+    "en_ligne": "Sin instalar nada, también en iPhone y en la computadora:",
+    "defi": "El reto de los cinco minutos, entre dos",
+    "etapes": [
+      ["Instala Kleara", "Sin cuenta y sin anuncios. Tus primeras 500 fotos son gratis."],
+      ["Ordena cinco minutos", "Empieza por los videos pesados y las capturas de pantalla: suelen ser lo más fácil de borrar."],
+      ["Comparen sus números", "Al final, toca «Compartir mi resultado». Gana el número más grande."]
+    ],
+    "faq": [
+      ["¿Qué libera más espacio?", "Los videos: un solo minuto puede ocupar tanto como decenas de fotos. En Kleara, la categoría de videos grandes los muestra del más pesado al más ligero."],
+      ["¿El espacio se recupera enseguida?", "A partir de Android 11, las fotos borradas se quedan 30 días en la papelera: todavía se pueden recuperar, pero siguen ocupando espacio. Vacía la papelera para recuperarlo enseguida."],
+      ["¿Mis fotos se suben a algún lugar?", "No. Todo pasa en tu teléfono, sin cuenta y sin nube."],
+      ["¿Kleara es gratis?", "La descarga y tus primeras 500 fotos son gratis. Después, un pago único desbloquea Kleara Pro, sin suscripción."]
+    ]
+  },
+  "pt": {
+    "adresse": "liberado",
+    "nom": "Espaço liberado",
+    "titre": ["Mais de {n} liberados com o Kleara: e no seu celular?", "Espaço liberado com o Kleara: e no seu celular?"],
+    "description": "Para a esquerda, apagar; para a direita, manter: o Kleara ajuda a organizar as fotos em poucos minutos. Grátis para começar, sem conta e sem nuvem.",
+    "h1": ["Mais de {n} liberados", "Espaço liberado"],
+    "recu": "É o espaço recuperado ao organizar fotos com o Kleara.",
+    "question": "E no seu celular?",
+    "en_ligne": "Sem instalar nada, também no iPhone e no computador:",
+    "defi": "O desafio dos cinco minutos, a dois",
+    "etapes": [
+      ["Instale o Kleara", "Sem conta e sem anúncios. As primeiras 500 fotos são grátis."],
+      ["Organize por cinco minutos", "Comece pelos vídeos pesados e pelos prints: costumam ser os mais fáceis de apagar."],
+      ["Comparem os números", "No final, toque em “Compartilhar resultado”. Ganha o maior número."]
+    ],
+    "faq": [
+      ["O que libera mais espaço?", "Os vídeos: um único minuto pode ocupar tanto quanto dezenas de fotos. No Kleara, a categoria de vídeos grandes mostra do mais pesado ao mais leve."],
+      ["O espaço volta na hora?", "A partir do Android 11, as fotos apagadas ficam 30 dias na lixeira: ainda dá para recuperá-las, mas elas continuam ocupando espaço. Esvazie a lixeira para ter esse espaço de volta na hora."],
+      ["Minhas fotos são enviadas para algum lugar?", "Não. Tudo acontece no seu celular, sem conta e sem nuvem."],
+      ["O Kleara é grátis?", "O download e as primeiras 500 fotos são grátis. Depois, uma compra única desbloqueia o Kleara Pro, sem assinatura."]
+    ]
+  }
+}

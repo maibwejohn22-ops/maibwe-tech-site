@@ -1,0 +1,300 @@
+{
+  "ui": {
+    "og": "cs_CZ",
+    "name": "Čeština",
+    "skip": "Přejít k obsahu",
+    "get": "Nyní na",
+    "brief": "{} stručně",
+    "feat": "Co aplikace umí",
+    "shots": "Aplikace na obrazovce",
+    "faq": "Otázky a odpovědi",
+    "more": "Naše další aplikace pro Android",
+    "privacy": "Ochrana soukromí",
+    "contact": "Kontakt",
+    "brand": "Domovská stránka Applications John Maibwe, v angličtině",
+    "made": "je aplikace z Québecu, kterou vyvíjí",
+    "marks": "Google Play a Android jsou ochranné známky společnosti Google LLC. Ostatní známky patří jejich vlastníkům.",
+    "nav": "Stránky aplikace",
+    "trail": "Nacházíte se zde",
+    "copied": "Odkaz zkopírován",
+    "others": "Další jazyky"
+  },
+  "autres": {
+    "kleara": "Úklid fotek jedním přejetím",
+    "lunavo": "Zvuky pro spánek",
+    "pianova": "Klavír s 88 klávesami"
+  },
+  "apps": {
+    "zapio": {
+      "kind": "Ovladač na televizi přes Wi-Fi",
+      "title": "Zapio: ovladač na televizi Smart TV pro Android",
+      "description": "Ztratil se ovladač? Zapio ovládá televizi Smart TV přes Wi-Fi: Samsung, LG, Android TV, Google TV, Roku i Fire TV.",
+      "h1": "Ztracený ovladač? Použijte telefon",
+      "lead": "Zapio najde vaši Smart TV v domácí síti Wi-Fi. Jednou potvrďte na obrazovce televize a můžete ovládat.",
+      "bref": "Zapio je aplikace pro Android, která nahrazuje ovladač televize Smart TV a funguje přes Wi-Fi. Hodí se, když se ovladač ztratí, rozbije nebo mu dojdou baterie, i když telefon nemá infraport. Funguje s televizemi Samsung (od roku 2016), LG, Android TV, Google TV a Roku a také s Amazon Fire TV. Bez reklam, bez účtu a bez předplatného: základní ovladač je zdarma pro jednu televizi a jednorázový nákup odemkne zbytek.",
+      "facts": ["Android", "33 jazyků", "Bez infraportu", "Základní ovladač zdarma pro jednu televizi"],
+      "features": [
+        ["Podporované televize", "Samsung (Tizen, od roku 2016)", "LG (webOS)", "Android TV a Google TV", "Roku a Amazon Fire TV"],
+        ["Zdarma pro jednu televizi", "Šipky, OK, zpět, domů a menu", "Hlasitost, ztlumení a kanály", "Vibrace při stisku"],
+        ["V Zapio Pro", "Touchpad a klávesnice telefonu", "Zkratky aplikací a číselná klávesnice", "Více televizí"]
+      ],
+      "shots": ["Zapio: ovladač na obrazovce telefonu", "Zapio: automatické vyhledání televize", "Zapio: režim touchpadu"],
+      "faq": [
+        ["Funguje Zapio bez infraportu?", "Ano. Zapio používá Wi-Fi. Telefon a televize musí být ve stejné síti."],
+        ["Které televize nejsou podporované?", "Vizio, Panasonic, Hisense se systémem VIDAA a televize bez funkcí Smart TV."],
+        ["Umí Zapio televizi zapnout?", "Jen když televize v pohotovostním režimu udržuje síť."],
+        ["Je Zapio zdarma?", "Základní ovladač je zdarma pro jednu televizi. Jednorázový nákup odemkne Zapio Pro, bez předplatného."]
+      ]
+    }
+  },
+  "guides": {
+    "zapio": {
+      "titre_liens": "Ztracený ovladač? Vyberte svou televizi",
+      "autres": "Máte jinou televizi?",
+      "suite": "Zdarma pro jednu televizi",
+      "suite_texte": "Šipky, OK, zpět, domů, hlasitost a kanály. Bez účtu a bez reklam. Pro Android.",
+      "faq_commune": {
+        "prix": ["Je Zapio zdarma?", "Základní ovladač je zdarma pro jednu televizi: šipky, OK, zpět, domů, hlasitost a kanály. Jednorázový nákup odemkne Zapio Pro (klávesnice, touchpad, zkratky aplikací, více televizí), bez předplatného."],
+        "infrarouge": ["Musí mít telefon infraport?", "Ne. Zapio používá Wi-Fi. Telefon a televize musí být ve stejné síti."],
+        "allumer": ["Můžu televizi zapnout telefonem?", "Ano, pokud televize v pohotovostním režimu udržuje síť, jako většina novějších modelů. Jinak použijte tlačítko na televizi."]
+      },
+      "etapes_commune": {
+        "ouvrir": ["Otevřete Zapio", "Telefon musí být ve stejné síti Wi-Fi jako televize. Zapio ji samo najde: klepněte na její název."]
+      },
+      "pages": [
+        {
+          "id": "samsung",
+          "adresse": "televize-samsung-bez-ovladace",
+          "nom": "Samsung",
+          "titre": "Ztracený ovladač k televizi Samsung? Použijte telefon | Zapio",
+          "description": "Ovládejte televizi Samsung Smart TV telefonem s Androidem přes Wi-Fi. A zjistěte, jak na televizi zvolit „Povolit“ bez ovladače.",
+          "h1": "Ztracený ovladač k televizi Samsung? Použijte telefon",
+          "intro": "Televizi Samsung Smart TV z roku 2016 nebo novější můžete ovládat telefonem s Androidem, bez infraportu. Stačí, aby obě zařízení byla ve stejné síti Wi-Fi.",
+          "etapes": [
+            ["Zapněte televizi", "Bez ovladače stiskněte tlačítko na televizi: dole uprostřed nebo vpravo, blízko červené kontrolky."],
+            "ouvrir",
+            ["Zvolte na televizi „Povolit“", "Zpráva se zobrazí jen jednou. Potom už televize váš telefon zná."]
+          ],
+          "sections": [
+            ["Jak zvolit „Povolit“ úplně bez ovladače?", [
+              "Připojte k portu USB televize počítačovou klávesnici, kabelem nebo malým přijímačem. Šipkami se posouváte, klávesou Enter potvrdíte.",
+              "Samsung upozorňuje, že záleží na modelu. Myš nestačí: na těchto televizích funguje jen v prohlížeči Internet."
+            ]],
+            ["Zvolili jste omylem „Odmítnout“?", [
+              "Na televizi otevřete Nastavení › Obecné › Správce externích zařízení › Správce připojení zařízení › Seznam zařízení. U novějších modelů je tento správce v části Nastavení › Připojení. Odeberte Zapio ze seznamu a zkuste to znovu."
+            ]],
+            ["Zapio televizi nenajde?", [
+              "Zkontrolujte, že telefon není v síti pro hosty ani na mobilních datech. Televizi můžete také přidat podle IP adresy, kterou najdete v jejím nastavení sítě."
+            ]]
+          ],
+          "faq": [
+            ["Které televize Samsung fungují se Zapio?", "Televize Samsung Smart TV od roku 2016, tedy ty se systémem Tizen. Starší modely nejsou podporované."],
+            "allumer", "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "lg",
+          "adresse": "televize-lg-bez-ovladace",
+          "nom": "LG",
+          "titre": "Ztracený ovladač k televizi LG? Použijte telefon | Zapio",
+          "description": "Ovládejte televizi LG s webOS telefonem s Androidem. Jak potvrdit připojení bez ovladače a co umí tlačítko na televizi.",
+          "h1": "Ztracený ovladač k televizi LG? Použijte telefon",
+          "intro": "Televizi LG Smart TV se systémem webOS, prodávanou od roku 2014, můžete ovládat telefonem s Androidem ve stejné síti Wi-Fi. Bez infraportu a bez ovladače Magic.",
+          "etapes": [
+            ["Zapněte televizi", "Bez ovladače stiskněte tlačítko na televizi. Často je pod obrazovkou, ale jeho místo záleží na modelu."],
+            "ouvrir",
+            ["Zvolte na televizi „Přijmout“", "Žádost se zobrazí jen jednou. Potom už televize váš telefon zná."]
+          ],
+          "sections": [
+            ["Jak potvrdit úplně bez ovladače?", [
+              "Připojte k portu USB televize myš nebo počítačovou klávesnici, kabelem nebo malým přijímačem, a zvolte „Přijmout“.",
+              "LG je u svých televizí Smart TV podporuje, ale upozorňuje, že na některých obrazovkách může být jejich funkce omezená."
+            ]],
+            ["Co umí tlačítko na televizi", [
+              "Jedno stisknutí otevře na obrazovce malou nabídku: vypnout, změnit vstup, nastavení. Dalšími stisky se v ní posouváte a podržením déle než sekundu vybíráte.",
+              "U některých modelů se tlačítkem dá hýbat i do stran, tím se mění hlasitost, a nahoru a dolů, tím se přepínají kanály."
+            ]],
+            ["Zapio televizi nenajde?", [
+              "Zkontrolujte, že telefon není v síti pro hosty ani na mobilních datech. U některých modelů zapněte také Nastavení › Síť › LG Connect Apps."
+            ]]
+          ],
+          "faq": [
+            ["Které televize LG fungují se Zapio?", "Televize LG Smart TV se systémem webOS od roku 2014. Starší modely nejsou podporované."],
+            "allumer", "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "android",
+          "adresse": "android-tv-bez-ovladace",
+          "nom": "Android TV a Google TV",
+          "titre": "Ztracený ovladač k Android TV nebo Google TV? | Zapio",
+          "description": "Sony, TCL, Philips, Xiaomi, Chromecast: televize ukáže kód a vy ho zadáte v telefonu s Androidem. Starý ovladač není potřeba.",
+          "h1": "Ztracený ovladač k Android TV nebo Google TV? Stačí kód",
+          "intro": "Sony, TCL, Philips, Xiaomi, Chromecast s Google TV: televize ukáže kód, vy ho zadáte v telefonu s Androidem a od té chvíle je ovladačem telefon. Starý ovladač k tomu není potřeba.",
+          "etapes": [
+            ["Zapněte televizi", "Použijte její tlačítko. Chromecast nebo TV stick se spustí hned po zapojení do elektřiny."],
+            "ouvrir",
+            ["Zadejte šestimístný kód", "Na televizi se zobrazí jen jednou. Pokud ho odmítne, zkuste to znovu: objeví se nový kód."]
+          ],
+          "sections": [
+            ["Zařízení už není ve správné síti Wi-Fi?", [
+              "Chromecast nebo TV stick si pamatuje starou síť. Zapněte v telefonu hotspot s přesně stejným názvem a heslem, jaké měla stará Wi-Fi: zařízení se k němu připojí samo.",
+              "Potom ve stejném telefonu otevřete Zapio a v nastavení televize vyberte novou Wi-Fi. Stačí jeden telefon.",
+              "Pokud má televize síťovou zásuvku, vyřeší to i kabel k routeru."
+            ]],
+            ["A co Fire TV Stick?", [
+              "Princip je stejný, jen kód má 4 číslice. Zapojte Fire TV Stick, otevřete Zapio a zadejte kód, který ukáže televize."
+            ]],
+            ["Vaše značka tu není?", [
+              "Rozhoduje systém: hledejte nápis „Android TV“ nebo „Google TV“ při spuštění nebo v nastavení. Hisense s Google TV funguje, Hisense s VIDAA ne."
+            ]]
+          ],
+          "faq": [
+            ["Musím si založit účet?", "Ne. Zapio se připojuje přímo k televizi ve vaší síti Wi-Fi, bez účtu a bez reklam."],
+            "allumer", "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "wifi",
+          "adresse": "televize-wifi-bez-ovladace",
+          "nom": "Změna Wi-Fi bez ovladače",
+          "titre": "Jak připojit televizi k Wi-Fi bez ovladače | Zapio",
+          "description": "Nový router a ztracený ovladač? Stačí jeden telefon s Androidem: nahradí starou Wi-Fi, televize se k němu připojí a vy ji zase ovládáte.",
+          "h1": "Jak připojit televizi k Wi-Fi bez ovladače, jediným telefonem",
+          "intro": "Televize pořád hledá starou Wi-Fi a bez ovladače jí nemůžete ukázat novou. Řešení: telefon převezme název staré Wi-Fi, televize se k němu sama připojí a Zapio ji ovládá.",
+          "etapes": [
+            ["Obnovte starou Wi-Fi", "V nastavení telefonu s Androidem otevřete hotspot Wi-Fi. Dejte mu přesně stejný název a heslo, jaké měla stará Wi-Fi, a zapněte ho."],
+            ["Restartujte televizi", "Vytáhněte televizi ze zásuvky, počkejte minutu a zase ji zapojte. Televize pozná název sítě a připojí se sama."],
+            ["Otevřete Zapio", "Zapio ve stejném telefonu najde televizi: klepněte na její název. Šipkami otevřete nastavení sítě v televizi a vyberte novou Wi-Fi."]
+          ],
+          "sections": [
+            ["Proč stačí jeden telefon", [
+              "Skoro všude radí použít dva telefony: jeden sdílí síť, druhý ovládá televizi. Mnoho aplikací totiž televizi nevidí, když je hotspotem tentýž telefon. Zapio hledá i v této síti.",
+              "Jakmile je televize v nové Wi-Fi, vypněte hotspot a připojte telefon ke stejné síti. Zapio televizi znovu najde."
+            ]],
+            ["O co vás televize požádá", [
+              "Android TV, Google TV a Fire TV: na obrazovce se objeví kód, který zadáte v telefonu. To je vše.",
+              "Samsung a LG: pokud tento telefon televizi už ovládal, televize ho pozná. Pokud ne, je třeba připojení jednou potvrdit na obrazovce, počítačovou klávesnicí zapojenou do portu USB."
+            ]],
+            ["Televize se nepřipojí?", [
+              "Zkontrolujte název a heslo písmeno po písmenu: jediné velké písmeno nebo mezera dokáže všechno zablokovat. Staré heslo bývá na štítku pod starým routerem nebo v uložených sítích telefonu.",
+              "Pokud to nastavení hotspotu umožňuje, zvolte pásmo 2,4 GHz a zabezpečení WPA2: starší televize často jiná neznají."
+            ]],
+            ["Máte síťový kabel?", [
+              "Propojte televizi s routerem: bude v síti bez jakýchkoli triků. Zapio ji najde a vy v jejím nastavení vyberete novou Wi-Fi."
+            ]]
+          ],
+          "faq": [
+            ["Spotřebovává hotspot moje data?", "Samotné ovládání televize data nespotřebovává: telefon a televize spolu mluví přímo. Televize s přístupem k internetu ale může stahovat aktualizace. Pokud máte limit, vypněte na tu chvíli mobilní data."],
+            ["Potřebuji staré heslo?", "Ano. Televize se sama připojí jen tehdy, když jsou název i heslo stejné jako dřív."],
+            "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "hdmi",
+          "adresse": "prepnout-televizi-na-hdmi-bez-ovladace",
+          "nom": "Přepnutí na HDMI bez ovladače",
+          "titre": "Jak přepnout televizi na HDMI bez ovladače: 3 způsoby | Zapio",
+          "description": "Set-top box, konzole nebo stick je připojený, ale ovladač chybí? Vstup změní samo zařízení, tlačítko na televizi nebo telefon s Androidem.",
+          "h1": "Jak přepnout televizi na HDMI bez ovladače",
+          "intro": "Set-top box nebo konzole už je připojená, ale televize ukazuje něco jiného a ovladač zmizel. Tady jsou tři způsoby. Zkuste je v tomto pořadí.",
+          "etapes": [
+            ["Vypněte a zapněte zařízení", "Při zapnuté televizi vypněte set-top box, konzoli nebo stick, pak zařízení znovu zapněte a pusťte video nebo hru. Mnoho televizí se samo přepne na správný vstup."],
+            ["Zkuste tlačítko na televizi", "Krátké stisknutí často otevře na obrazovce malou nabídku. Hledejte „Zdroj“ nebo „Vstup“: krátkými stisky se posouváte, dlouhým vybíráte."],
+            ["Vezměte telefon", "Otevřete Zapio na stejné Wi-Fi jako televize. Klepněte na Domů a na obrazovce najděte vstup HDMI, šipkami a tlačítkem OK."]
+          ],
+          "sections": [
+            ["Kde na obrazovce najdete HDMI", [
+              "Samsung: domovská obrazovka, šipka vlevo a pak seznam připojených zařízení. U modelů z let 2016 až 2021: domovská obrazovka a pak „Zdroj“.",
+              "LG: z domovské obrazovky otevřete „Home Hub“. Najdete tam vstupy i zařízení. U o něco starších modelů hledejte „Home Dashboard“.",
+              "Android TV (Sony, TCL, Philips, Xiaomi): ikona vstupů je na domovské obrazovce vpravo nahoře. U Google TV otevřete nastavení a najděte vstupy.",
+              "Televize s vestavěným Fire TV: domovská obrazovka, pak nastavení a vstupy.",
+              "Ke kanálům se vrátíte tak, že ve stejném seznamu vyberete „TV“."
+            ]],
+            ["Co umí tlačítko na televizi", [
+              "LG: jedno stisknutí otevře nabídku, ve které je změna vstupu. Dalšími stisky se posouváte a podržením déle než sekundu vybíráte.",
+              "Samsung: u některých modelů otevře malý joystick nabídku, ve které je „Zdroj“. U nejnovějších umí tlačítko často jen vypnout, měnit kanály a hlasitost: použijte telefon.",
+              "Sony: se třemi tlačítky stiskněte několikrát tlačítko napájení, dokud se nedostanete ke vstupům, a pak vybírejte tlačítky + a −. S jediným tlačítkem se krátkými stisky posouváte a dlouhým vybíráte.",
+              "Philips: pokud je to joystick, jedno stisknutí otevře nabídku, ve které jsou zdroje.",
+              "TCL, Hisense, Xiaomi: jejich stránky nápovědy to neuvádějí. Zkuste krátké stisknutí při zapnuté televizi."
+            ]],
+            ["Poprvé televize požádá o svolení", [
+              "Android TV, Google TV a Fire TV: na obrazovce se objeví kód, který zadáte v telefonu.",
+              "Samsung a LG: zpráva se objeví jen jednou. Bez jakéhokoli ovladače odpovězte počítačovou klávesnicí zapojenou do portu USB."
+            ]],
+            ["Televize se nepřepne sama?", [
+              "Tato funkce se jmenuje HDMI-CEC a musí být zapnutá v nastavení televize. Každá značka jí říká jinak: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips).",
+              "Můžete ji zapnout pomocí Zapio. Televize se pak sama přepne na zařízení, které zapnete, i bez ovladače."
+            ]],
+            ["Televize není na vaší Wi-Fi?", [
+              "Zapio funguje přes Wi-Fi. Pokud televize stále hledá starou síť, stačí jeden telefon s Androidem a znovu ji připojíte."
+            ], "wifi"]
+          ],
+          "faq": [
+            ["HDMI 1 nebo HDMI 2: jak poznám, který to je?", "Číslo je napsané vedle portu, vzadu nebo z boku televize. Mnoho televizí ukazuje na obrazovce i název zařízení."],
+            ["A starší televize bez Wi-Fi?", "Tu Zapio neovládá. Hledejte z boku nebo vzadu tlačítko „Source“, „Input“ nebo „AV“: takové televize ho často mají."],
+            "infrarouge", "prix"
+          ]
+        }
+      ]
+    }
+  },
+  "bouton": {
+    "titre_liens": "Televize je vypnutá a ovladač nikde? Najděte tlačítko",
+    "dessin": "Nákres televize zepředu a zezadu: čísla ukazují, kde hledat tlačítko",
+    "legende": "Televize zepředu, potom zezadu. Přesné místo záleží na modelu.",
+    "aide": "Pomáháte někomu na dálku?",
+    "inviter": "Poslat tuto stránku",
+    "partage": "Kde je tlačítko pro zapnutí televize? Tady:",
+    "ensuite": "Televize běží? Dál stačí telefon",
+    "marque": "Najděte svou značku",
+    "apres": "Televize je zapnutá? Návod pro váš systém",
+    "sources": "Podle oficiálních stránek podpory (v angličtině):",
+    "affiche": ["Ztracený ovladač? Tlačítko je na televizi", "Hledejte ho tady, značku po značce."],
+    "pages": [
+      {
+        "id": "allumer",
+        "adresse": "zapnout-televizi-bez-ovladace",
+        "nom": "Všechny značky",
+        "lien": "Kde je tlačítko na televizi, značku po značce",
+        "titre": "Jak zapnout televizi bez ovladače: kde je tlačítko? | Zapio",
+        "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Xiaomi: nákres ukazuje, kde se tlačítko skrývá. Potom ovladač nahradí telefon s Androidem.",
+        "h1": "Jak zapnout televizi bez ovladače: kde je tlačítko?",
+        "intro": "Skoro každá televize má tlačítko, jen dobře schované. Tady zjistíte, kde ho nahmatat, značku po značce. Jakmile televize běží, ovladač nahradí telefon s Androidem.",
+        "places": ["Pod obrazovkou, uprostřed, za logem.", "Pod obrazovkou, vpravo.", "Na zadní straně: u okrajů, potom dole."],
+        "marques": {
+          "allumer-samsung": "Pod obrazovkou, uprostřed nebo vpravo",
+          "allumer-lg": "Pod logem nebo vzadu",
+          "allumer-sony": "Pod obrazovkou, vpravo od loga",
+          "allumer-tcl": "Za logem, směřuje dolů",
+          "allumer-hisense": "Za obrazovkou, a když ne, tak pod ní",
+          "allumer-philips": "Malý joystick, vespod nebo vzadu",
+          "allumer-xiaomi": "Samotné logo nebo vzadu"
+        },
+        "etapes": [
+          ["Stiskněte jednou", "Počkejte pár sekund. Nic? Stiskněte znovu a držte tři sekundy: některé televize to vyžadují."],
+          "ouvrir",
+          ["Jednou potvrďte", "Podle televize zadejte kód v telefonu, nebo potvrďte zprávu na obrazovce."]
+        ],
+        "sections": [
+          ["Nikde žádné tlačítko?", [
+            "Televizi může zapnout zařízení připojené přes HDMI. Pošlete video do Chromecastu nebo vložte zapnutou konzoli Nintendo Switch do doku: některé televize se tím samy zapnou.",
+            "V nastavení televize musí být zapnuté HDMI-CEC. Každá značka mu říká jinak: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips)."
+          ]],
+          ["Obrazovka zůstává černá?", [
+            "Najděte malou kontrolku, obvykle dole na televizi. Pokud nesvítí, zatlačte napájecí kabel na obou koncích a pak zkuste jinou zásuvku, bez prodlužky.",
+            "Než to zkusíte znovu, odpojte televizi od elektřiny na celou minutu."
+          ]],
+          ["Televize pořád hledá starou Wi-Fi?", [
+            "Po stěhování nebo výměně routeru stačí jeden telefon s Androidem, aby se znovu připojila, bez ovladače."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["Můžu televizi zapnout telefonem?", "Ano, pokud televize už váš telefon zná a v pohotovostním režimu udržuje síť: stiskněte v Zapio tlačítko napájení. Napoprvé použijte tlačítko na televizi."],
+          ["Které televize Zapio ovládá?", "Televize Samsung od roku 2016, LG s webOS od roku 2014 a televize s Google TV, Android TV, Roku nebo Fire TV. Vizio, Panasonic, Hisense s VIDAA a Philips s Titan OS nejsou podporované."],
+          "infrarouge", "prix"
+        ]
+      }
+    ]
+  }
+}

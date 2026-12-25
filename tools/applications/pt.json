@@ -237,7 +237,6 @@
       "suite_texte": "O Lunavo tem 24 sons, 8 deles grátis, e um timer de 15 minutos a 4 horas. Para Android.",
       "autres": "Mais sons para ouvir",
       "partage": "Ouça estes sons para dormir, são grátis:",
-      "application": "No app",
       "sons": {
         "rain": "Chuva",
         "ocean": "Ondas do mar",
@@ -248,24 +247,58 @@
         "fire": "Fogueira",
         "fan": "Ventilador"
       },
+      "dans_app": {
+        "heavyrain": "Chuva forte",
+        "rainroof": "Chuva no telhado",
+        "thunder": "Tempestade",
+        "stream": "Riacho",
+        "waterfall": "Cachoeira",
+        "chimes": "Sinos de vento",
+        "pink": "Ruído rosa",
+        "ac": "Ar-condicionado",
+        "airplane": "Cabine de avião",
+        "train": "Trem noturno",
+        "clock": "Relógio",
+        "heartbeat": "Batimentos",
+        "womb": "Útero",
+        "bowl": "Taça tibetana",
+        "space": "Espaço profundo",
+        "delta": "Ondas delta"
+      },
+      "melanges": {
+        "titre": "Misturas prontas:",
+        "noms": {
+          "rain-fire": "Chuva e lareira",
+          "ocean-dream": "Sonho do mar",
+          "deep-focus": "Foco total",
+          "summer-night": "Noite de verão",
+          "fan-rain": "Ventilador e chuva"
+        }
+      },
+      "recu": {"titre": "Uma mistura para dormir", "ecouter": "Ouvir"},
       "textes": {
         "charge": "Carregando…",
         "echec": "O som não carregou. Confira sua conexão e toque nele de novo.",
         "reste": "Desliga em {t}",
-        "fini": "O timer desligou o som."
+        "fini": "O timer desligou o som.",
+        "envoyer": ["Enviar este som", "Enviar esta mistura"],
+        "envoi": "Ouça isto para dormir: {m}",
+        "seulement": "No app: {m}"
       },
       "pages": [
         {
           "adresse": "ouvir",
           "titre": "Sons para dormir online: chuva, ondas, ruído marrom | Lunavo",
-          "description": "Ouça chuva, ondas do mar, ruído branco ou ruído marrom no navegador. Misture sons e use o timer, sem cadastro.",
+          "description": "Chuva, ondas do mar, ruído branco, ruído marrom, ventilador, vento, grilos ou fogueira: ouça e misture oito sons no navegador, com timer.",
           "h1": "Sons para dormir online",
-          "intro": "Toque em um som para ouvir, adicione outro e ajuste o timer. Grátis, sem conta e sem anúncios.",
+          "intro": "Toque em um som, adicione outro e ajuste o timer. Gostou da sua mistura? Envie por um link. Grátis, sem conta e sem anúncios.",
           "faq": [
             ["Continua tocando quando a tela do celular apaga?", "Nem sempre: o navegador pode cortar o som. O app Lunavo continua tocando com a tela apagada, mesmo sem internet."],
             ["Dá para ouvir um corte quando o som se repete?", "Não. Cada som é calculado para que o fim se encontre com o começo."],
             ["De onde vêm estes sons?", "Eles são criados por um programa. Não foram gravados na rua, então não há vozes, carros nem latidos."],
-            ["Em que volume devo ouvir?", "O mais baixo que funcionar para você, principalmente com fones de ouvido ou perto de uma criança."]
+            ["Em que volume devo ouvir?", "O mais baixo que funcionar para você, principalmente com fones de ouvido ou perto de uma criança."],
+            ["Como envio a minha mistura?", "Ligue os seus sons, ajuste o volume de cada um e toque em “Enviar esta mistura”. Quem abre o link ouve os mesmos sons, sem instalar nada."],
+            ["Gasta muitos dados?", "Não: cada som pesa menos de 400 KB e carrega uma única vez, mesmo que você ouça a noite toda."]
           ]
         },
         {
@@ -322,6 +355,121 @@
           "reponse": [
             "Cada onda sobe e desce em 8 a 12 segundos, nunca com a mesma força. Não há gaivotas nem vozes.",
             "Adicione um pouco de chuva para suavizar o silêncio entre duas ondas."
+          ]
+        },
+        {
+          "adresse": "ouvir/barulho-de-ventilador",
+          "id": "fan",
+          "nom": "Barulho de ventilador",
+          "titre": "Barulho de ventilador para dormir, grátis, sem anúncios | Lunavo",
+          "description": "Ouça o barulho de um ventilador no navegador, sem o vento frio, com timer e controle de volume. Misture com chuva.",
+          "h1": "Barulho de ventilador online",
+          "intro": "O sopro constante de um ventilador, sem o vento frio. Ouça só ele ou misture com chuva. Grátis, sem conta e sem anúncios.",
+          "question": "O ventilador, também no inverno",
+          "reponse": [
+            "Quem dorme o verão todo com o ventilador ligado acha o quarto silencioso demais no dia em que ele para. Este som fica no lugar dele no inverno, em viagem ou quando falta luz.",
+            "Um programa criou o som: um sopro grave, a batida rápida das pás e o zumbido do motor. Ele quase não muda de intensidade, e assim cobre os pequenos barulhos sem chamar a atenção."
+          ]
+        },
+        {
+          "adresse": "ouvir/som-de-lareira",
+          "id": "fire",
+          "nom": "Som de lareira",
+          "noms": {"fire": "Lareira"},
+          "titre": "Som de lareira online, grátis e sem anúncios | Lunavo",
+          "description": "Ouça uma lareira estalando no navegador, com timer e controle de volume. Misture com chuva ou vento.",
+          "h1": "Som de lareira online",
+          "intro": "Um fogo de lenha que murmura e estala, sem fumaça e sem vídeo para carregar. Grátis, sem conta e sem anúncios.",
+          "question": "Um fogo sem brasas para vigiar",
+          "reponse": [
+            "Um programa cria este fogo: um murmúrio grave, um sopro leve e centenas de pequenos estalos, com um mais forte de vez em quando.",
+            "Abaixe um pouco o fogo e aumente a chuva, ou adicione vento, e a sua noite de inverno está pronta. No app, este som se chama “Fogueira”."
+          ]
+        },
+        {
+          "adresse": "ouvir/chuva-e-lareira",
+          "id": "rain-fire",
+          "nom": "Chuva e lareira",
+          "noms": {"fire": "Lareira"},
+          "titre": "Som de chuva e lareira para dormir, sem anúncios | Lunavo",
+          "description": "Chuva e lareira juntas no navegador. Ajuste cada som, ligue o timer e envie a sua mistura por um link.",
+          "h1": "Som de chuva e lareira",
+          "intro": "Lá fora chove, aqui dentro o fogo estala. Um botão liga os dois, e você ajusta cada som. Grátis, sem conta e sem anúncios.",
+          "question": "Ajuste a sua noite",
+          "reponse": [
+            "Aumente o fogo para chegar perto da lareira, ou a chuva para abrir um pouco a janela. Com um pouco de vento, é uma noite de inverno.",
+            "Quando gostar da mistura, envie por um link: quem abre ouve os mesmos sons, no mesmo volume, sem instalar nada."
+          ]
+        },
+        {
+          "adresse": "ouvir/som-do-vento",
+          "id": "wind",
+          "nom": "Som do vento",
+          "titre": "Som do vento para dormir, grátis, sem anúncios | Lunavo",
+          "description": "Ouça o vento no navegador, com timer e controle de volume. Misture com uma fogueira ou com as ondas do mar.",
+          "h1": "Som do vento online",
+          "intro": "Um vento que sobe e desce em volta da casa. Ouça só ele ou misture com uma fogueira. Grátis, sem conta e sem anúncios.",
+          "question": "Vento sem tempestade",
+          "reponse": [
+            "Quatro sopros, do mais grave ao mais claro, sobem e descem cada um no seu ritmo, sem tempestade e sem assobios de repente.",
+            "Com uma fogueira, é uma noite de inverno; com as ondas, uma noite na praia. Se as mudanças não deixam você dormir, experimente o ruído marrom, que fica sempre igual."
+          ]
+        },
+        {
+          "adresse": "ouvir/som-de-grilos",
+          "id": "crickets",
+          "nom": "Som de grilos",
+          "titre": "Som de grilos para dormir, grátis, sem anúncios | Lunavo",
+          "description": "Ouça grilos à noite no navegador, com timer e controle de volume. Adicione um pouco de vento ou uma fogueira.",
+          "h1": "Som de grilos online",
+          "intro": "Uma noite de verão no interior, com grilos que respondem uns aos outros. Grátis, sem conta e sem anúncios.",
+          "question": "Uma noite de verão, em qualquer estação",
+          "reponse": [
+            "Sete grilos criados por um programa cantam cada um no seu ritmo, uns bem perto, outros mais longe, sobre um leve sopro de ar.",
+            "É um som agudo: abaixe o volume, ou adicione vento e uma fogueira para uma noite sob as estrelas."
+          ]
+        },
+        {
+          "adresse": "ouvir/ruido-branco-para-bebe",
+          "id": "baby",
+          "nom": "Ruído branco para bebê",
+          "seulement": ["white", "brown", "fan", "rain"],
+          "titre": "Ruído branco para bebê, com conselhos de pediatras | Lunavo",
+          "description": "Ruído branco para bebê, em volume baixo, que desliga sozinho depois de 30 minutos. Com cinco regras tiradas dos conselhos de pediatras. Grátis.",
+          "h1": "Ruído branco para bebê",
+          "intro": "Um som constante, volume baixo e um timer já ajustado para 30 minutos. Leia primeiro as cinco regras mais abaixo. Grátis, sem conta e sem anúncios.",
+          "partage": "Ruído branco para bebê, com cinco regras simples:",
+          "regles": {
+            "titre": "Cinco regras antes de ligar",
+            "affiche": "Ruído branco para bebê: 5 regras",
+            "liste": [
+              ["Longe do berço", "A dois metros, se o quarto permitir, nunca dentro do berço nem preso na grade."],
+              ["No volume mais baixo", "Perto do berço, o som fica abaixo de uma conversa tranquila."],
+              ["Não a noite toda", "Um timer de 30 minutos, ou desligue quando o bebê dormir profundamente."],
+              ["Um som constante", "Sem vozes, sem música e sem mudanças bruscas: ruído branco, ruído marrom, ventilador ou chuva."],
+              ["O bebê decide", "Se o som incomodar, desligue. Se ele dorme bem sem o som, não precisa dele."]
+            ],
+            "garder": ["Salvar o cartaz", "para colar no quarto ou enviar a quem cuida do bebê"]
+          },
+          "sections": [
+            ["O que dizem os estudos", ["Em 1990, 40 recém-nascidos de 2 a 7 dias participaram de um teste: 16 em 20 dormiram em menos de cinco minutos com ruído branco, contra 5 em 20 sem ele. É um teste pequeno, que só olhava o momento de pegar no sono.", "Em 2014, pesquisadores mediram 14 aparelhos de som vendidos para bebês. No volume máximo, todos menos um passavam de 50 decibéis, mesmo a dois metros, e três passavam de 85 decibéis a 30 centímetros. Daí as três primeiras regras."]],
+            ["Com um celular", ["Deixe o celular com a tela apagada, fora da vista do bebê e no modo avião: nenhuma ligação vai acordar a casa.", "O navegador pode cortar o som quando a tela apaga. O app Lunavo continua tocando, mesmo sem internet, e por isso o celular pode ficar no modo avião."]]
+          ],
+          "faq": [
+            ["Posso deixar o ruído branco a noite toda?", "Os pediatras aconselham pouco tempo. Com o timer, o som abaixa aos poucos no último minuto e depois para."],
+            ["Como sei se está alto demais?", "Coloque o seu ouvido no lugar do ouvido do bebê: você precisa conseguir falar baixinho e se ouvir. Um app de decibelímetro dá uma ideia do nível, não uma medida exata."],
+            ["Ruído branco ou ruído marrom?", "Os dois são constantes. O ruído branco é mais claro; o marrom, mais grave e mais suave. Fique com o que acalma o seu bebê, em volume baixo."],
+            ["O que o app faz a mais?", "Ele toca com a tela apagada e sem internet, com um timer de 15 minutos a 4 horas. Oito sons são grátis, incluindo os quatro desta página."]
+          ],
+          "note": "Esta página não substitui o conselho de um médico. Em caso de dúvida sobre o sono ou a audição do seu filho, fale com o pediatra.",
+          "sources": [
+            "Fontes:",
+            ["Academia Americana de Pediatria", "https://healthychildren.org/English/safety-prevention/all-around/Pages/how-noise-affects-your-child.aspx"],
+            ["Henry Ford Health", "https://www.henryford.com/blog/2026/06/are-white-noise-machines-safe-for-your-baby"],
+            ["Children’s National", "https://riseandshine.childrensnational.org/baby-sound-machines-and-hearing-loss/"],
+            ["Tua Saúde", "https://www.tuasaude.com/news/2026/12/18/ruido-branco-rosa-marrom-sabe-sobre-esses-sons/"],
+            ["estudo de 2014", "https://clinician.nejm.org/nejm-jw.NA34176"],
+            ["teste de 1990", "https://pubmed.ncbi.nlm.nih.gov/2405784/"]
           ]
         }
       ]
@@ -644,6 +792,66 @@
             ["Preciso da senha antiga?", "Sim. A TV só se conecta sozinha se o nome e a senha forem os mesmos de antes."],
             "infrarouge",
             "prix"
+          ]
+        },
+        {
+          "id": "hdmi",
+          "adresse": "mudar-tv-para-hdmi-sem-controle",
+          "nom": "Mudar para HDMI sem controle remoto",
+          "titre": "Mudar a TV para HDMI sem controle remoto: 3 jeitos | Zapio",
+          "description": "Receptor, console ou stick conectado, mas sem controle? O próprio aparelho, o botão da TV ou o seu celular Android podem trocar a entrada.",
+          "h1": "Como mudar a TV para HDMI sem controle remoto",
+          "intro": "O receptor ou o console já está conectado, mas a TV mostra outra coisa e o controle remoto sumiu. Veja três jeitos de resolver. Tente nesta ordem.",
+          "etapes": [
+            ["Desligue e ligue o aparelho", "Com a TV ligada, desligue o receptor, o console ou o stick, ligue de novo e coloque um vídeo ou um jogo. Muitas TVs passam então sozinhas para a entrada certa."],
+            ["Tente o botão da TV", "Um toque curto costuma abrir um pequeno menu na tela. Procure “Fonte” ou “Entrada”: toques curtos avançam e um toque longo seleciona."],
+            ["Pegue o celular", "Abra o Zapio no mesmo Wi-Fi da TV. Toque em Início e procure a entrada HDMI na tela, com as setas e OK."]
+          ],
+          "sections": [
+            ["Onde está o HDMI na tela, TV por TV", [
+              "Samsung: Início, seta para a esquerda e “Dispositivos conectados”. Nos modelos de 2016 a 2021: Início e depois “Fonte”.",
+              "LG: abra o “Home Hub” na tela inicial. Ele reúne as entradas e os aparelhos. Nos modelos um pouco mais antigos, procure o painel inicial (“Home Dashboard”).",
+              "Android TV (Sony, TCL, Philips, Xiaomi): o ícone “Entradas” fica no alto, à direita, na tela inicial. Com Google TV, olhe em Configurações › Entradas.",
+              "Roku TV: cada entrada HDMI tem o seu bloco na tela inicial. Vá até ele e toque em OK.",
+              "TV com Fire TV integrado: Início e depois Configurações › Entradas.",
+              "Para voltar aos canais, escolha “TV” na mesma lista."
+            ]],
+            ["O que o botão faz, marca por marca", [
+              "LG: um toque abre um menu que inclui “Entrada”. Mais toques avançam e, segurando por mais de um segundo, você seleciona.",
+              "Roku TV: um toque curto abre a lista de entradas, e os seguintes avançam. Não segure: depois de dois segundos, a TV desliga.",
+              "Samsung: em alguns modelos, o pequeno joystick abre um menu que inclui “Fonte”. Nos mais recentes, o botão costuma servir só para desligar, para os canais e para o volume: use o celular.",
+              "Sony: com três botões, aperte várias vezes o de ligar até chegar às entradas e escolha com + e −. Com um só botão, cada toque avança e um toque longo seleciona.",
+              "Philips: se for um joystick, um toque abre um menu que inclui “Fontes”.",
+              "TCL, Hisense, Xiaomi: as páginas de ajuda não dizem. Tente um toque curto com a TV ligada."
+            ]],
+            ["Na primeira vez, a TV pede a sua permissão", [
+              "Android TV, Google TV e Fire TV: um código aparece na tela e você digita no celular.",
+              "Samsung e LG: a mensagem aparece uma única vez. Sem nenhum controle remoto, responda com um teclado de computador conectado à porta USB.",
+              "Roku: não há nada para aceitar, mas a opção “Controle por apps para dispositivos móveis” precisa estar em “Ativado”. O nosso guia do Roku mostra como."
+            ]],
+            ["A TV não acompanha o aparelho?", [
+              "Essa função se chama HDMI-CEC e precisa estar ativada nas configurações da TV. Cada marca dá um nome a ela: Anynet+ na Samsung, SimpLink na LG, BRAVIA Sync na Sony, EasyLink na Philips.",
+              "Você pode ativá-la com o Zapio. Depois disso, a TV passa sozinha para o aparelho que você liga, mesmo sem controle remoto."
+            ]],
+            ["A TV não está no seu Wi-Fi?", [
+              "O Zapio funciona por Wi-Fi. Se a TV ainda procura a rede antiga, basta um celular Android para reconectá-la."
+            ], "wifi"]
+          ],
+          "faq": [
+            ["HDMI 1 ou HDMI 2: como saber qual é?", "O número está escrito ao lado da porta, atrás da TV ou na lateral. Na tela, muitas TVs mostram também o nome do aparelho."],
+            ["E uma TV mais antiga, sem Wi-Fi?", "O Zapio não controla essa TV. Procure na lateral ou atrás um botão “Source”, “Input” ou “AV”: essas TVs costumam ter um."],
+            "infrarouge", "prix"
+          ],
+          "sources": [
+            ["Samsung Colômbia", "https://www.samsung.com/co/support/tv-audio-video/smart-tv-nu7100-how-to-change-the-source-or-origin-of-the-tv/"],
+            ["Samsung, Anynet+", "https://www.samsung.com/latin/support/tv-audio-video/use-anynetplus-hdmi-cec-on-your-samsung-smart-tv/"],
+            ["LG Brasil", "https://www.lg.com/br/suporte/suporte-ao-producto/solucionar-problemas/help-library/cs-CT20096005-20150131744227/"],
+            ["LG, o botão da TV", "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008333-20155122684838/"],
+            ["Sony", "https://www.sony.pt/electronics/support/articles/00252977"],
+            ["Philips", "https://tv-sound-monitors.philips.com/s/article/How-to-use-the-Philips-TV-without-the-remote-control-1702548082333?language=en_US"],
+            ["TCL", "https://support.tcl.com/en_US/how-to-change-inputs-gtv"],
+            ["Panasonic, sobre o Fire TV", "https://help.na.panasonic.com/answers/how-to-switch-inputs-on-my-amazon-tv/"],
+            ["Roku", "https://image.roku.com/c3VwcG9ydC1B/RokuTVUserGuide-15-0-CA.pdf"]
           ]
         }
       ]

@@ -1,6 +1,19 @@
 # Applications John Maibwe (AJM)
 
-> Applications John Maibwe (AJM) is a software studio in Québec, Canada. It builds web and mobile apps, custom software and AI automations, and publishes its own apps, including Scrollcast, a teleprompter app for iPhone.
+> Applications John Maibwe (AJM) is a software studio in Québec, Canada. It builds web and mobile apps, custom software and AI automations, and publishes its own apps: Meetika (AI notes for meetings and classes), Scrollcast (teleprompter for iPhone), Kleara (photo cleaner for Android), Zapio (TV remote over Wi-Fi for Android), Lunavo (sleep sounds for Android) and Pianova (88-key piano for Android), among others.
+
+## Meetika: AI Meeting Notes (iPhone, Android, web)
+
+Meetika is an AI note-taking app. It records a meeting, a lecture or an interview, transcribes it and tells the voices apart, then writes a summary, the decisions, the action items and, when needed, formal minutes.
+
+- [Meetika website](https://meetika.johnmaibwe.com/en): uses, price, questions. It has [its own summary for AI assistants](https://meetika.johnmaibwe.com/llms.txt)
+- [Meetika on the App Store](https://apps.apple.com/app/id6829870291)
+- [Meetika on Google Play](https://play.google.com/store/apps/details?id=com.johnmaibwe.kumbuka)
+
+Key facts (December 2026):
+- Price: 3 free recording hours every month, no card needed. Need more? Packs of 3, 10 or 25 hours, with no subscription: hours you buy never expire.
+- Recordings can be in English, French, Spanish, Portuguese, Arabic, German, Italian or Swahili.
+- Transcription is done by Soniox and summaries by Claude, from Anthropic. There are no ads in the app.
 
 ## Scrollcast: Teleprompter (iPhone)
 
@@ -21,6 +34,136 @@ Key facts (December 2026, app version 2.0.3):
 - Privacy: no account, no ads, no tracking, works offline.
 - Price: Scrollcast Pro subscription required: US$4.99 per week, US$7.99 per month or US$39.99 per year, with a 7-day free trial on the yearly plan.
 - Formerly named PromptCam (TELEPromptCam Pro); renamed Scrollcast in November 2026.
+
+## Other apps
+
+- [Église Connect](https://www.egliseconnect.ca) (iPhone, Android, web): announcements, Mass times, events and service requests, for parishes and dioceses. [App Store](https://apps.apple.com/app/id6766056580) · [Google Play](https://play.google.com/store/apps/details?id=ca.paroisseresurrection.app)
+- Campus RDC (iPhone, Android): an independent directory of public information about universities in DR Congo, with its sources. [App Store](https://apps.apple.com/app/id6764663959) · [Google Play](https://play.google.com/store/apps/details?id=com.campusrdc.mobile)
+- [VillageMap RDC](https://villagemap-rdc.vercel.app) (iPhone, Android, web): anyone can submit a village of DR Congo, with its GPS location and photos, to put it on the map. [App Store](https://apps.apple.com/app/id6784472711) · [Google Play](https://play.google.com/store/apps/details?id=com.maibwetech.villagemaprdc)
+- [PDF Origami](https://pdforigami.johnmaibwe.com/en) (web): free PDF tools (merge, split, compress, convert) and AI translation of PDF and Word files, with no account and no ads.
+
+<!-- applications: start -->
+## Kleara: Swipe photo cleaner (Android)
+
+Kleara is an Android app that helps you clean up the photos on your phone and free up space. You swipe left to delete and right to keep, month by month. It also gathers screenshots, shots taken in a burst and large videos. Nothing is deleted before you review it, and your photos never leave your phone. No ads, no account, no subscription: the first 500 photos are free, then a one-time purchase unlocks the rest.
+
+- [Kleara on Google Play](https://play.google.com/store/apps/details?id=com.maibwetech.kleara)
+- [Clean up your photos with a swipe](https://johnmaibwe.com/en/kleara/): Kleara helps you sort your Android gallery: swipe to keep or delete, and find old screenshots, similar photos and large videos.
+- [Find your duplicate photos](https://johnmaibwe.com/en/kleara/duplicate-photos/): Find duplicate and near-identical photos right in your browser. Free, with no account: your photos never leave your device.
+- [You deleted photos, but your phone is still full?](https://johnmaibwe.com/en/kleara/deleted-photos-storage-still-full/): A deleted photo stays in the trash for 30 days and takes up just as much space. How to empty it on Samsung, in Google Photos and in your files.
+- [Delete all your screenshots at once](https://johnmaibwe.com/en/kleara/delete-all-screenshots/): Samsung, Google Photos, Files by Google: where your screenshots are, how to delete them together, and how to keep the ones that matter.
+- [Is WhatsApp filling up your phone?](https://johnmaibwe.com/en/kleara/whatsapp-storage-full/): Big files, group photos, hidden copies of the photos you send: where WhatsApp keeps them on Android, and how to delete them.
+- [How to sort thousands of photos on your phone](https://johnmaibwe.com/en/kleara/sort-phone-photos/): Where to start, how long it takes and how to avoid regrets: a simple method for an Android phone, five minutes at a time.
+- [31 days to declutter your phone](https://johnmaibwe.com/en/kleara/31-day-challenge/): One small task a day to free up space on a full phone: videos, screenshots, WhatsApp, duplicate photos. A free 31-day calendar, to tick online or print.
+- [Clean up our phones together, in 30 minutes](https://johnmaibwe.com/en/kleara/workshop/): Put this page on the big screen: the steps and the timer follow each other, and the group adds up the space it frees. Free, with handouts to print.
+- Kleara in other languages: [Français](https://johnmaibwe.com/kleara/), [Español](https://johnmaibwe.com/es/kleara/), [Português](https://johnmaibwe.com/pt/kleara/)
+
+Key facts (December 2026):
+- Android; 33 languages; No account, no ads; First 500 photos free.
+- Find the clutter: Screenshots you forgot about; Similar photos and bursts, with the best shot kept; Large videos; Sorting month by month.
+- Delete without worry: Review everything before deleting; One tap rescues a photo; Deleted photos can be recovered for 30 days (Android 11 and later).
+- Private: Everything happens on your phone; No cloud upload; No account, no ads, no tracking.
+- How do I delete many photos quickly on Android? Open Kleara and pick a month or a category. Swipe left to delete and right to keep, then review your selection before confirming.
+- Can I get a deleted photo back? Yes, for 30 days, on Android 11 and later: they are in the trash of your photo app, such as Google Photos. Older versions of Android have no trash: Kleara warns you before erasing anything.
+- Are my photos uploaded anywhere? No. Sorting happens on your phone, with no account and no cloud upload.
+- Is Kleara free? The download and your first 500 photos are free. After that, a one-time purchase unlocks Kleara Pro, with no subscription.
+
+## Zapio: Wi-Fi TV remote (Android)
+
+Zapio is an Android app that replaces the remote of a smart TV over Wi-Fi. It helps when the remote is lost, broken or out of batteries, even if the phone has no infrared. It works with Samsung (2016 and newer), LG, Android TV, Google TV and Roku TVs, and with Amazon Fire TV. No ads, no account, no subscription: the basic remote is free for one TV, and a one-time purchase unlocks the rest.
+
+- [Zapio on Google Play](https://play.google.com/store/apps/details?id=com.maibwetech.zapio)
+- [Lost the remote? Use your phone](https://johnmaibwe.com/en/zapio/): Lost the remote? Zapio controls your smart TV over Wi-Fi: Samsung, LG, Android TV, Google TV, Roku and Fire TV.
+- [Lost your Samsung TV remote? Use your phone](https://johnmaibwe.com/en/zapio/samsung-tv/): Control a Samsung smart TV with an Android phone over Wi-Fi. And how to choose “Allow” on the TV when you have no remote at all.
+- [Lost your LG TV remote? Use your phone](https://johnmaibwe.com/en/zapio/lg-tv/): Control an LG webOS TV with an Android phone over Wi-Fi. How to accept the connection without a remote, and what the button on the TV can do.
+- [Lost your Android TV or Google TV remote? A code is enough](https://johnmaibwe.com/en/zapio/android-tv-google-tv/): Sony, TCL, Philips, Xiaomi, Chromecast with Google TV: the TV shows a code, you type it on an Android phone. No remote needed.
+- [Lost your Roku remote? One setting, and your phone replaces it](https://johnmaibwe.com/en/zapio/roku/): Control a Roku or a Roku TV with an Android phone. The setting to change when remote apps stopped working after the December 2024 update.
+- [Lost your Fire TV remote? Four digits are enough](https://johnmaibwe.com/en/zapio/fire-tv/): Control a Fire TV Stick with an Android phone: a 4-digit code is enough. And the trick for a stick still on your old Wi-Fi.
+- [Connect a TV to Wi-Fi without a remote, with just one phone](https://johnmaibwe.com/en/zapio/connect-tv-to-wifi-without-remote/): New router and a lost remote? One Android phone is enough: it stands in for your old Wi-Fi, the TV joins it, and you take control.
+- [How to change your TV to HDMI without a remote](https://johnmaibwe.com/en/zapio/change-tv-to-hdmi-without-remote/): Cable box, console or stick plugged in, but no remote? The device itself, the button on the TV or your Android phone can change the input.
+- [Turn on a TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-tv-without-remote/): Samsung, LG, Sony, TCL, Hisense, Philips, Xiaomi: a drawing shows where the power button hides. Then your Android phone replaces the remote.
+- [Turn on a Samsung TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-samsung-tv-without-remote/): The button of a Samsung TV is under the screen, in the middle or on the right, or behind it. A drawing shows where, then your phone replaces the remote.
+- [Turn on an LG TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-lg-tv-without-remote/): The button of an LG TV is under the logo or behind the TV. A drawing shows where to feel for it, then your Android phone replaces the remote.
+- [Turn on a Sony TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-sony-tv-without-remote/): Every Sony TV has a power button, often under the screen, right of the logo. A drawing shows where, then your Android phone replaces the remote.
+- [Turn on a TCL TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-tcl-tv-without-remote/): The button of a TCL TV is often under the screen, facing down. A drawing shows where, then your Android phone replaces the remote: Google TV, Roku, Fire TV.
+- [Turn on a Hisense TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-hisense-tv-without-remote/): Look for the button of a Hisense TV behind the screen, then under it. A drawing shows where, and the TV’s system tells if your phone can control it.
+- [Turn on a Philips TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-philips-tv-without-remote/): A tiny joystick under the screen or behind it turns a Philips TV on and changes the volume. Where to find it, then how to carry on with an Android phone.
+- [Turn on a Xiaomi TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-xiaomi-tv-without-remote/): Touch the logo under the screen, or look for the button behind the TV. A drawing shows where, then your Android phone replaces the remote.
+- [Printable Wi-Fi sign, with the TV remote on it](https://johnmaibwe.com/en/zapio/wifi-sign/): Make a free Wi-Fi sign for your guests: one QR code to connect, one to control the TV from their phone. 33 languages, no account, nothing leaves your browser.
+- Zapio in other languages: [Français](https://johnmaibwe.com/zapio/), [Español](https://johnmaibwe.com/es/zapio/), [Português](https://johnmaibwe.com/pt/zapio/), [العربية](https://johnmaibwe.com/ar/zapio/), [Čeština](https://johnmaibwe.com/cs/zapio/), [Ελληνικά](https://johnmaibwe.com/el/zapio/), [Suomi](https://johnmaibwe.com/fi/zapio/), [עברית](https://johnmaibwe.com/he/zapio/), [हिन्दी](https://johnmaibwe.com/hi/zapio/), [Hrvatski](https://johnmaibwe.com/hr/zapio/), [Magyar](https://johnmaibwe.com/hu/zapio/), [Bahasa Indonesia](https://johnmaibwe.com/id/zapio/), [Nederlands](https://johnmaibwe.com/nl/zapio/), [Polski](https://johnmaibwe.com/pl/zapio/), [Română](https://johnmaibwe.com/ro/zapio/), [Slovenčina](https://johnmaibwe.com/sk/zapio/), [ไทย](https://johnmaibwe.com/th/zapio/), [Türkçe](https://johnmaibwe.com/tr/zapio/), [Українська](https://johnmaibwe.com/uk/zapio/)
+
+Key facts (December 2026):
+- Android; 33 languages; No infrared needed; Basic remote free for one TV.
+- Supported TVs: Samsung (Tizen, 2016 and newer); LG (webOS); Android TV and Google TV; Roku and Amazon Fire TV.
+- Free for one TV: D-pad, OK, back, home and menu; Volume, mute and channels; Haptic feedback.
+- With Zapio Pro: Touchpad and phone keyboard; App shortcuts and number pad; Several TVs.
+- Does Zapio work without infrared? Yes. Zapio uses Wi-Fi. Your phone and TV must be on the same network.
+- Which TVs are not supported? Vizio, Panasonic, Hisense VIDAA and non-smart TVs are not supported.
+- Can Zapio turn my TV on? Only if the TV keeps its network on in standby.
+- Is Zapio free? The basic remote is free for one TV. A one-time purchase unlocks Zapio Pro, with no subscription.
+
+## Lunavo: Sleep sounds (Android)
+
+Lunavo is an Android app with sounds to sleep, relax or focus: white, pink and brown noise, rain, waves, wind, campfire, fan. You mix several sounds and set a timer from 15 minutes to 4 hours that fades out gently. It works offline and with the screen off. No ads, no account, no subscription: eight sounds, brown noise included, and mixes of 3 sounds are free. A one-time purchase unlocks all 24 sounds.
+
+- [Lunavo on Google Play](https://play.google.com/store/apps/details?id=com.maibwetech.lunavo)
+- [Sleep sounds, with no ad to wake you up](https://johnmaibwe.com/en/lunavo/): Lunavo mixes rain, ocean, brown noise and fan sounds for sleep. Offline, screen off, with a timer, on Android.
+- [Sleep sounds, online](https://johnmaibwe.com/en/lunavo/listen/): Rain, ocean waves, white noise, brown noise, a fan, wind, crickets or a wood fire: play and mix eight sounds in your browser, with a timer.
+- [White noise online](https://johnmaibwe.com/en/lunavo/listen/white-noise/): Play white noise in your browser, with a timer and a volume slider. Mix it with rain or ocean waves.
+- [Brown noise online](https://johnmaibwe.com/en/lunavo/listen/brown-noise/): Play brown noise in your browser, with a timer and a volume slider. A deep, soft rumble, like a distant waterfall.
+- [Rain sounds online](https://johnmaibwe.com/en/lunavo/listen/rain-sounds/): Play steady rain in your browser, with no thunder, and set a timer. Mix it with ocean waves or brown noise.
+- [Ocean waves online](https://johnmaibwe.com/en/lunavo/listen/ocean-waves/): Play slow ocean waves in your browser, with a timer and a volume slider. Mix them with rain.
+- [Fan noise online](https://johnmaibwe.com/en/lunavo/listen/fan-noise/): Play the sound of a fan in your browser, without the cold air, with a timer and a volume slider. Mix it with rain.
+- [Fireplace sounds online](https://johnmaibwe.com/en/lunavo/listen/fireplace-sounds/): Play a crackling fireplace in your browser, with a timer and a volume slider. Mix it with rain or wind.
+- [Rain and fireplace sounds](https://johnmaibwe.com/en/lunavo/listen/rain-and-fireplace/): Rain and a crackling fireplace together, in your browser. Set the level of each sound, start a timer and send your mix with a link.
+- [Wind sounds online](https://johnmaibwe.com/en/lunavo/listen/wind-sounds/): Play the wind in your browser, with a timer and a volume slider. Mix it with a wood fire or with ocean waves.
+- [Cricket sounds online](https://johnmaibwe.com/en/lunavo/listen/cricket-sounds/): Play crickets at night in your browser, with a timer and a volume slider. Add a little wind or a campfire.
+- [White noise for babies](https://johnmaibwe.com/en/lunavo/listen/white-noise-for-babies/): White noise for a baby, at a low level, that stops by itself after 30 minutes. With five rules taken from pediatricians’ advice. Free, no ads.
+- [What time should you go to bed?](https://johnmaibwe.com/en/lunavo/bedtime-calculator/): Pick an age and a wake-up time to see when the lights should go out, based on the recommended hours of sleep. Free bedtime chart to print.
+- [Seven evenings to better sleep](https://johnmaibwe.com/en/lunavo/seven-evenings/): One small change and one soft sound each evening, one note each morning: after a week, you know your sleep. Free sleep diary to print.
+- Lunavo in other languages: [Français](https://johnmaibwe.com/lunavo/), [Español](https://johnmaibwe.com/es/lunavo/), [Português](https://johnmaibwe.com/pt/lunavo/)
+
+Key facts (December 2026):
+- Android; 33 languages; Works offline; 8 free sounds.
+- 24 sounds: Rain, waves, wind, crickets, campfire; White, pink and brown noise; Fan, airplane, night train.
+- Your mixes: Several sounds at once, each with its own volume; Ready-made mixes; Save your favourites.
+- Made for the night: Timer from 15 minutes to 4 hours; Gentle fade-out; Keeps playing on a locked screen.
+- Does Lunavo work without internet? Yes. The sounds are inside the app and play offline.
+- Is brown noise free? Yes. Brown noise, white noise, rain, ocean, wind, crickets, fire and fan are free.
+- Does it keep playing with the screen off? Yes, playback continues on a locked screen, until the timer ends if you set one.
+- Is there a subscription? No. Eight sounds and 3-sound mixes are free. A one-time purchase unlocks the rest.
+
+## Pianova: 88-key piano (Android)
+
+Pianova is an Android app that turns a phone or tablet into an 88-key piano with the recorded sound of a real concert grand. It suits beginners: the keys light up, and the song waits for the right note. Notes show as Do Re Mi or C D E, with the name of each chord. It works offline. No ads, no account, no subscription: the grand piano and 5 songs are free, and a one-time purchase unlocks all 24 songs and 6 instruments.
+
+- [Pianova on Google Play](https://play.google.com/store/apps/details?id=com.maibwetech.pianova)
+- [An 88-key piano in your pocket](https://johnmaibwe.com/en/pianova/): Pianova is an 88-key piano for Android: glowing keys to learn songs, chord names, Do Re Mi notes and a recorder.
+- [Online piano](https://johnmaibwe.com/en/pianova/play/): Play piano in your browser with your fingers, your mouse or your computer keyboard. Note names and 7 songs to learn, with no sign-up.
+- [Happy Birthday on piano](https://johnmaibwe.com/en/pianova/play/happy-birthday/): Easy letter notes for Happy Birthday, line by line, with an online piano that lights up the next key to play. One hand, no black keys.
+- [Auld Lang Syne on piano](https://johnmaibwe.com/en/pianova/play/auld-lang-syne/): Easy letter notes for Auld Lang Syne, line by line, with an online piano that lights up the next key to play. One hand, no black keys.
+- [Twinkle, Twinkle, Little Star on piano](https://johnmaibwe.com/en/pianova/play/twinkle-twinkle-little-star/): Easy letter notes for Twinkle, Twinkle, Little Star, with an online piano that lights up the next key to play.
+- [Frère Jacques on piano](https://johnmaibwe.com/en/pianova/play/frere-jacques/): Easy letter notes for Frère Jacques (Are You Sleeping), line by line, with an online piano that lights up the next key to play.
+- [Für Elise on piano](https://johnmaibwe.com/en/pianova/play/fur-elise/): Easy letter notes for the main theme of Beethoven’s Für Elise, right hand only, with an online piano that lights up the next key to play.
+- [Ode to Joy on piano](https://johnmaibwe.com/en/pianova/play/ode-to-joy/): Easy letter notes for Beethoven’s Ode to Joy, right hand only, with an online piano that lights up the next key to play.
+- [Mary Had a Little Lamb on piano](https://johnmaibwe.com/en/pianova/play/mary-had-a-little-lamb/): Easy letter notes for Mary Had a Little Lamb, with an online piano that lights up the next key to play. You only need four notes.
+- [Printable piano keyboard](https://johnmaibwe.com/en/pianova/printable-keyboard/): A life-size paper piano keyboard with note names. Free PDF, with four songs to play and a worksheet for the classroom.
+- [31 days of piano, 10 minutes a day](https://johnmaibwe.com/en/pianova/31-day-challenge/): One small piano exercise a day for 31 days, for complete beginners. A free calendar to tick online or print, with an online piano and easy songs in letter notes.
+- [Play a tune, send it as a link](https://johnmaibwe.com/en/pianova/record/): An online piano with a Record button. Play a tune, send the link on WhatsApp, and the other person watches your notes fall onto the keys. Free, no account.
+- [88 days, 88 keys](https://johnmaibwe.com/en/pianova/88-days-of-piano/): An online piano with a single key on January 1 that gains one a day until March 29, Piano Day. Each day brings a tune to play or a true story. Free, no account.
+- Pianova in other languages: [Français](https://johnmaibwe.com/pianova/), [Español](https://johnmaibwe.com/es/pianova/), [Português](https://johnmaibwe.com/pt/pianova/)
+
+Key facts (December 2026):
+- Android phones and tablets; 33 languages; Works offline; 5 free songs.
+- Learn: 24 songs, including Für Elise; Glowing keys that wait for you; Up to 3 stars per song.
+- Play: Recorded concert grand sound; 6 instruments; Two keyboards at once.
+- Practise: Chord names on screen; Notes in Do Re Mi or C D E; Metronome, pedal and recorder.
+- Can I show notes as Do Re Mi? Yes, keys can be labelled Do Re Mi or C D E.
+- Does Pianova work offline? Yes, with no internet and no account.
+- Which songs can I learn? 24 songs, from Happy Birthday and Twinkle Twinkle to Für Elise and Canon in D.
+- Is Pianova free? The grand piano and 5 songs are free. A one-time purchase unlocks everything, with no subscription.
+
+<!-- applications: end -->
 
 ## Company
 

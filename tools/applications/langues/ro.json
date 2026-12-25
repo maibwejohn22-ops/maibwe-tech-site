@@ -1,0 +1,300 @@
+{
+  "ui": {
+    "og": "ro_RO",
+    "name": "Română",
+    "skip": "Sari la conținut",
+    "get": "Acum pe",
+    "brief": "{} pe scurt",
+    "feat": "Ce știe aplicația",
+    "shots": "Aplicația pe ecran",
+    "faq": "Întrebări și răspunsuri",
+    "more": "Celelalte aplicații ale noastre pentru Android",
+    "privacy": "Confidențialitate",
+    "contact": "Contact",
+    "brand": "Pagina principală Applications John Maibwe, în engleză",
+    "made": "este o aplicație din Québec, creată de",
+    "marks": "Google Play și Android sunt mărci comerciale ale Google LLC. Celelalte mărci aparțin proprietarilor lor.",
+    "nav": "Paginile aplicației",
+    "trail": "Te afli aici",
+    "copied": "Link copiat",
+    "others": "Alte limbi"
+  },
+  "autres": {
+    "kleara": "Ordine în poze cu un singur gest",
+    "lunavo": "Sunete pentru somn",
+    "pianova": "Pian cu 88 de clape"
+  },
+  "apps": {
+    "zapio": {
+      "kind": "Telecomandă TV prin Wi-Fi",
+      "title": "Zapio: telecomandă pentru televizor Smart TV pe Android",
+      "description": "Ai pierdut telecomanda? Zapio controlează televizorul Smart TV prin Wi-Fi: Samsung, LG, Android TV, Google TV, Roku și Fire TV.",
+      "h1": "Ai pierdut telecomanda? Folosește telefonul",
+      "lead": "Zapio găsește televizorul Smart TV în rețeaua Wi-Fi de acasă. Accepți o dată pe ecranul televizorului și gata, îl controlezi.",
+      "bref": "Zapio este o aplicație pentru Android care înlocuiește telecomanda televizorului Smart TV și funcționează prin Wi-Fi. E utilă când telecomanda s-a pierdut, s-a stricat sau are bateriile descărcate, chiar dacă telefonul nu are infraroșu. Merge cu televizoare Samsung (din 2016), LG, Android TV, Google TV și Roku, precum și cu Amazon Fire TV. Fără reclame, fără cont și fără abonament: telecomanda de bază este gratuită pentru un televizor, iar o singură plată deblochează restul.",
+      "facts": ["Android", "33 de limbi", "Fără infraroșu", "Telecomandă de bază gratuită pentru un televizor"],
+      "features": [
+        ["Televizoare compatibile", "Samsung (Tizen, din 2016)", "LG (webOS)", "Android TV și Google TV", "Roku și Amazon Fire TV"],
+        ["Gratuit pentru un televizor", "Săgeți, OK, înapoi, acasă și meniu", "Volum, fără sunet și canale", "Vibrație la apăsare"],
+        ["În Zapio Pro", "Touchpad și tastatura telefonului", "Scurtături către aplicații și tastatură numerică", "Mai multe televizoare"]
+      ],
+      "shots": ["Zapio: telecomanda pe ecranul telefonului", "Zapio: căutarea automată a televizorului", "Zapio: modul touchpad"],
+      "faq": [
+        ["Funcționează Zapio fără infraroșu?", "Da. Zapio folosește Wi-Fi. Telefonul și televizorul trebuie să fie în aceeași rețea."],
+        ["Ce televizoare nu sunt compatibile?", "Vizio, Panasonic, Hisense cu sistemul VIDAA și televizoarele fără funcții Smart TV."],
+        ["Poate Zapio să pornească televizorul?", "Doar dacă televizorul păstrează rețeaua activă în standby."],
+        ["Este Zapio gratuit?", "Telecomanda de bază este gratuită pentru un televizor. O singură plată deblochează Zapio Pro, fără abonament."]
+      ]
+    }
+  },
+  "guides": {
+    "zapio": {
+      "titre_liens": "Ai pierdut telecomanda? Alege televizorul tău",
+      "autres": "Ai alt televizor?",
+      "suite": "Gratuit pentru un televizor",
+      "suite_texte": "Săgeți, OK, înapoi, acasă, volum și canale. Fără cont și fără reclame. Pentru Android.",
+      "faq_commune": {
+        "prix": ["Este Zapio gratuit?", "Telecomanda de bază este gratuită pentru un televizor: săgeți, OK, înapoi, acasă, volum și canale. O singură plată deblochează Zapio Pro (tastatură, touchpad, scurtături către aplicații, mai multe televizoare), fără abonament."],
+        "infrarouge": ["Trebuie ca telefonul să aibă infraroșu?", "Nu. Zapio folosește Wi-Fi. Telefonul și televizorul trebuie să fie în aceeași rețea."],
+        "allumer": ["Pot porni televizorul cu telefonul?", "Da, dacă televizorul păstrează rețeaua activă în standby, ca majoritatea modelelor recente. Altfel, folosește butonul de pe televizor."]
+      },
+      "etapes_commune": {
+        "ouvrir": ["Deschide Zapio", "Telefonul trebuie să fie în aceeași rețea Wi-Fi cu televizorul. Zapio îl găsește singur: atinge numele lui."]
+      },
+      "pages": [
+        {
+          "id": "samsung",
+          "adresse": "televizor-samsung-fara-telecomanda",
+          "nom": "Samsung",
+          "titre": "Ai pierdut telecomanda Samsung? Folosește telefonul | Zapio",
+          "description": "Controlează televizorul Samsung Smart TV cu un telefon Android, prin Wi-Fi. Și vezi cum alegi „Permite” pe televizor fără telecomandă.",
+          "h1": "Ai pierdut telecomanda televizorului Samsung? Folosește telefonul",
+          "intro": "Un televizor Samsung Smart TV din 2016 sau mai nou poate fi controlat cu un telefon Android, fără infraroșu. E de ajuns ca ambele să fie în aceeași rețea Wi-Fi.",
+          "etapes": [
+            ["Pornește televizorul", "Fără telecomandă, apasă butonul de pe televizor: jos, la mijloc sau în dreapta, aproape de ledul roșu."],
+            "ouvrir",
+            ["Alege „Permite” pe televizor", "Mesajul apare o singură dată. Apoi televizorul îți cunoaște telefonul."]
+          ],
+          "sections": [
+            ["Cum alegi „Permite” fără nicio telecomandă?", [
+              "Conectează o tastatură de calculator la portul USB al televizorului, prin cablu sau cu un mic receptor. Săgețile mută selecția, iar Enter confirmă.",
+              "Samsung precizează că depinde de model. Mouse-ul nu ajunge: pe aceste televizoare merge doar în browserul Internet."
+            ]],
+            ["Ai ales „Refuză” din greșeală?", [
+              "Pe televizor, deschide Setări › General › Manager dispozitive externe › Manager conexiune dispozitive › Listă dispozitive. Pe modelele mai noi, acest manager este în Setări › Conexiune. Șterge Zapio din listă și încearcă din nou."
+            ]],
+            ["Zapio nu găsește televizorul?", [
+              "Verifică dacă telefonul nu este în rețeaua pentru oaspeți sau pe date mobile. Poți adăuga televizorul și după adresa IP, pe care o vezi în setările lui de rețea."
+            ]]
+          ],
+          "faq": [
+            ["Ce televizoare Samsung merg cu Zapio?", "Televizoarele Samsung Smart TV din 2016 încoace, adică cele cu sistemul Tizen. Modelele mai vechi nu sunt compatibile."],
+            "allumer", "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "lg",
+          "adresse": "televizor-lg-fara-telecomanda",
+          "nom": "LG",
+          "titre": "Ai pierdut telecomanda LG? Folosește telefonul | Zapio",
+          "description": "Controlează televizorul LG cu webOS cu un telefon Android. Cum accepți conexiunea fără telecomandă și ce poate face butonul de pe televizor.",
+          "h1": "Ai pierdut telecomanda televizorului LG? Folosește telefonul",
+          "intro": "Un televizor LG Smart TV cu webOS, vândut din 2014 încoace, poate fi controlat cu un telefon Android din aceeași rețea Wi-Fi. Fără infraroșu și fără telecomanda Magic.",
+          "etapes": [
+            ["Pornește televizorul", "Fără telecomandă, apasă butonul de pe televizor. De multe ori e sub ecran, dar locul depinde de model."],
+            "ouvrir",
+            ["Alege „Acceptă” pe televizor", "Cererea apare o singură dată. Apoi televizorul îți cunoaște telefonul."]
+          ],
+          "sections": [
+            ["Cum accepți fără nicio telecomandă?", [
+              "Conectează un mouse sau o tastatură de calculator la portul USB al televizorului, prin cablu sau cu un mic receptor, și alege „Acceptă”.",
+              "LG le acceptă pe televizoarele sale Smart TV, dar avertizează că pe unele ecrane funcționarea poate fi limitată."
+            ]],
+            ["Ce poate face butonul de pe televizor", [
+              "O apăsare deschide pe ecran un mic meniu: oprire, schimbarea sursei, setări. Următoarele apăsări te mută prin meniu, iar o apăsare mai lungă de o secundă alege.",
+              "Pe unele modele, butonul se mișcă și în lateral, pentru volum, și în sus și în jos, pentru canale."
+            ]],
+            ["Zapio nu găsește televizorul?", [
+              "Verifică dacă telefonul nu este în rețeaua pentru oaspeți sau pe date mobile. Pe unele modele, activează și Setări › Rețea › LG Connect Apps."
+            ]]
+          ],
+          "faq": [
+            ["Ce televizoare LG merg cu Zapio?", "Televizoarele LG Smart TV cu webOS, din 2014 încoace. Modelele mai vechi nu sunt compatibile."],
+            "allumer", "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "android",
+          "adresse": "android-tv-fara-telecomanda",
+          "nom": "Android TV și Google TV",
+          "titre": "Ai pierdut telecomanda Android TV sau Google TV? | Zapio",
+          "description": "Sony, TCL, Philips, Xiaomi, Chromecast: televizorul arată un cod, iar tu îl scrii pe telefonul Android. Nu ai nevoie de vechea telecomandă.",
+          "h1": "Ai pierdut telecomanda Android TV sau Google TV? Ajunge un cod",
+          "intro": "Sony, TCL, Philips, Xiaomi, Chromecast cu Google TV: televizorul arată un cod, îl scrii pe telefonul Android și, din acel moment, telefonul este telecomanda. Nu ai nevoie de cea veche.",
+          "etapes": [
+            ["Pornește televizorul", "Folosește butonul lui. Un Chromecast sau un stick TV pornește singur imediat ce îl alimentezi."],
+            "ouvrir",
+            ["Scrie codul de 6 caractere", "Apare pe televizor o singură dată. Dacă este refuzat, încearcă din nou: apare un cod nou."]
+          ],
+          "sections": [
+            ["Aparatul nu mai este în rețeaua Wi-Fi potrivită?", [
+              "Chromecastul sau stick-ul TV își amintește rețeaua veche. Pornește pe telefon un hotspot cu exact același nume și aceeași parolă ca vechiul Wi-Fi: aparatul se conectează singur la el.",
+              "Apoi deschide Zapio pe același telefon și alege noul Wi-Fi în setările televizorului. Ajunge un singur telefon.",
+              "Dacă televizorul are mufă de rețea, un cablu până la router rezolvă și el problema."
+            ]],
+            ["Dar Fire TV Stick?", [
+              "Principiul e același, doar că are codul din 4 cifre. Conectează Fire TV Stick, deschide Zapio și scrie codul pe care îl arată televizorul."
+            ]],
+            ["Marca ta nu e aici?", [
+              "Contează sistemul: caută „Android TV” sau „Google TV” la pornire ori în setări. Hisense cu Google TV merge, Hisense cu VIDAA nu."
+            ]]
+          ],
+          "faq": [
+            ["Trebuie să îmi fac un cont?", "Nu. Zapio se conectează direct la televizor în rețeaua ta Wi-Fi, fără cont și fără reclame."],
+            "allumer", "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "wifi",
+          "adresse": "televizor-wifi-fara-telecomanda",
+          "nom": "Schimbarea rețelei Wi-Fi fără telecomandă",
+          "titre": "Cum conectezi televizorul la Wi-Fi fără telecomandă | Zapio",
+          "description": "Router nou și telecomandă pierdută? Ajunge un telefon Android: ține locul vechiului Wi-Fi, televizorul se conectează la el, iar tu îl controlezi din nou.",
+          "h1": "Cum conectezi televizorul la Wi-Fi fără telecomandă, cu un singur telefon",
+          "intro": "Televizorul tot caută vechiul Wi-Fi, iar fără telecomandă nu i-l poți arăta pe cel nou. Soluția: telefonul preia numele vechiului Wi-Fi, televizorul se conectează singur la el, iar Zapio îl controlează.",
+          "etapes": [
+            ["Refă vechiul Wi-Fi", "În setările telefonului Android, deschide hotspotul Wi-Fi. Dă-i exact numele și parola vechiului Wi-Fi, apoi pornește-l."],
+            ["Repornește televizorul", "Scoate televizorul din priză, așteaptă un minut și bagă-l la loc. Televizorul recunoaște numele rețelei și se conectează singur."],
+            ["Deschide Zapio", "Zapio găsește televizorul pe același telefon: atinge numele lui. Cu săgețile, deschide setările de rețea ale televizorului și alege noul Wi-Fi."]
+          ],
+          "sections": [
+            ["De ce ajunge un singur telefon", [
+              "Aproape peste tot se recomandă două telefoane: unul împarte rețeaua, celălalt controlează televizorul. Multe aplicații nu văd televizorul când același telefon este hotspotul. Zapio caută și în această rețea.",
+              "După ce televizorul e pe noul Wi-Fi, oprește hotspotul și conectează telefonul la aceeași rețea. Zapio găsește din nou televizorul."
+            ]],
+            ["Ce îți va cere televizorul", [
+              "Android TV, Google TV și Fire TV: pe ecran apare un cod, pe care îl scrii pe telefon. Atât.",
+              "Samsung și LG: dacă acest telefon a mai controlat televizorul, televizorul îl recunoaște. Dacă nu, trebuie să accepți o dată pe ecran, cu o tastatură de calculator conectată la portul USB."
+            ]],
+            ["Televizorul nu se conectează?", [
+              "Verifică numele și parola literă cu literă: o singură majusculă sau un singur spațiu poate bloca totul. Vechea parolă e adesea pe eticheta de sub vechiul router sau în rețelele salvate ale telefonului.",
+              "Dacă setările hotspotului permit, alege banda de 2,4 GHz și securitatea WPA2: televizoarele mai vechi adesea nu cunosc altceva."
+            ]],
+            ["Ai un cablu de rețea?", [
+              "Leagă televizorul de router: va fi în rețea fără niciun truc. Zapio îl găsește, iar tu alegi noul Wi-Fi în setările lui."
+            ]]
+          ],
+          "faq": [
+            ["Hotspotul îmi consumă internetul?", "Controlul televizorului nu consumă date: telefonul și televizorul comunică direct. Un televizor cu acces la internet poate însă să descarce actualizări. Dacă ai o limită, oprește datele mobile cât durează."],
+            ["Am nevoie de vechea parolă?", "Da. Televizorul se conectează singur doar dacă numele și parola sunt aceleași ca înainte."],
+            "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "hdmi",
+          "adresse": "televizor-pe-hdmi-fara-telecomanda",
+          "nom": "Trecerea pe HDMI fără telecomandă",
+          "titre": "Cum treci televizorul pe HDMI fără telecomandă: 3 metode | Zapio",
+          "description": "Decodorul, consola sau stickul e conectat, dar nu ai telecomandă? Sursa se schimbă din aparat, din butonul televizorului sau din telefonul Android.",
+          "h1": "Cum treci televizorul pe HDMI fără telecomandă",
+          "intro": "Decodorul sau consola e deja conectată, dar televizorul arată altceva, iar telecomanda a dispărut. Iată trei metode. Încearcă-le în această ordine.",
+          "etapes": [
+            ["Oprește și pornește aparatul", "Cu televizorul pornit, oprește decodorul, consola sau stickul, pornește-l din nou și lansează un film sau un joc. Multe televizoare trec atunci singure pe intrarea potrivită."],
+            ["Încearcă butonul de pe televizor", "O apăsare scurtă deschide adesea un mic meniu pe ecran. Caută „Sursă” sau „Intrare”: apăsările scurte te mută, una lungă alege."],
+            ["Ia telefonul", "Deschide Zapio pe același Wi-Fi ca televizorul. Atinge Acasă, apoi caută intrarea HDMI pe ecran, cu săgețile și OK."]
+          ],
+          "sections": [
+            ["Unde găsești HDMI pe ecran", [
+              "Samsung: ecranul principal, săgeata stânga, apoi lista dispozitivelor conectate. La modelele din 2016 până în 2021: ecranul principal, apoi „Sursă”.",
+              "LG: deschide „Home Hub” din ecranul principal. Acolo sunt intrările și dispozitivele. La modelele puțin mai vechi, caută „Home Dashboard”.",
+              "Android TV (Sony, TCL, Philips, Xiaomi): pictograma intrărilor este în dreapta sus pe ecranul principal. La Google TV, deschide setările și caută intrările.",
+              "Televizor cu Fire TV încorporat: ecranul principal, apoi setările și intrările.",
+              "Ca să revii la canale, alege „TV” în aceeași listă."
+            ]],
+            ["Ce poate butonul de pe televizor", [
+              "LG: o apăsare deschide un meniu în care se află schimbarea sursei. Următoarele apăsări te mută, iar una mai lungă de o secundă alege.",
+              "Samsung: la unele modele, micul joystick deschide un meniu în care se află „Sursă”. La cele mai noi, butonul controlează adesea doar oprirea, canalele și volumul: folosește telefonul.",
+              "Sony: cu trei butoane, apasă de mai multe ori butonul de pornire până ajungi la intrări, apoi alege cu + și −. Cu un singur buton, apăsările scurte te mută, iar una lungă alege.",
+              "Philips: dacă e un joystick, o apăsare deschide un meniu în care se află sursele.",
+              "TCL, Hisense, Xiaomi: paginile lor de ajutor nu precizează. Încearcă o apăsare scurtă cu televizorul pornit."
+            ]],
+            ["Prima dată, televizorul îți cere permisiunea", [
+              "Android TV, Google TV și Fire TV: pe ecran apare un cod, pe care îl scrii pe telefon.",
+              "Samsung și LG: mesajul apare o singură dată. Fără nicio telecomandă, răspunde cu o tastatură de calculator conectată la portul USB."
+            ]],
+            ["Televizorul nu trece singur pe aparat?", [
+              "Funcția se numește HDMI-CEC și trebuie activată în setările televizorului. Fiecare marcă o numește altfel: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips).",
+              "O poți activa cu Zapio. Apoi televizorul trece singur pe aparatul pe care îl pornești, chiar și fără telecomandă."
+            ]],
+            ["Televizorul nu e pe Wi-Fi-ul tău?", [
+              "Zapio funcționează prin Wi-Fi. Dacă televizorul încă mai caută rețeaua veche, un singur telefon Android e de ajuns ca să îl reconectezi."
+            ], "wifi"]
+          ],
+          "faq": [
+            ["HDMI 1 sau HDMI 2: cum știu care e?", "Numărul e scris lângă port, în spatele televizorului sau pe lateral. Multe televizoare arată pe ecran și numele aparatului."],
+            ["Dar un televizor mai vechi, fără Wi-Fi?", "Zapio nu îl poate controla. Caută pe lateral sau în spate un buton „Source”, „Input” sau „AV”: astfel de televizoare au adesea unul."],
+            "infrarouge", "prix"
+          ]
+        }
+      ]
+    }
+  },
+  "bouton": {
+    "titre_liens": "Televizorul e oprit și telecomanda lipsește? Găsește butonul",
+    "dessin": "Desen al unui televizor din față și din spate: numerele arată unde să cauți butonul",
+    "legende": "Televizorul din față, apoi din spate. Locul exact depinde de model.",
+    "aide": "Ajuți pe cineva de la distanță?",
+    "inviter": "Trimite această pagină",
+    "partage": "Unde este butonul de pornire al televizorului? Aici:",
+    "ensuite": "Televizorul merge? De aici ajunge telefonul",
+    "marque": "Găsește marca ta",
+    "apres": "Televizorul e pornit? Ghidul pentru sistemul tău",
+    "sources": "Pe baza paginilor oficiale de ajutor (în engleză):",
+    "affiche": ["Ai pierdut telecomanda? Butonul e pe televizor", "Caută-l aici, marcă după marcă."],
+    "pages": [
+      {
+        "id": "allumer",
+        "adresse": "pornire-televizor-fara-telecomanda",
+        "nom": "Toate mărcile",
+        "lien": "Unde este butonul de pe televizor, marcă după marcă",
+        "titre": "Cum pornești televizorul fără telecomandă: unde e butonul? | Zapio",
+        "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Xiaomi: desenul arată unde e ascuns butonul. Apoi un telefon Android ține loc de telecomandă.",
+        "h1": "Cum pornești televizorul fără telecomandă: unde e butonul?",
+        "intro": "Aproape orice televizor are un buton, doar că e bine ascuns. Iată unde să îl cauți cu degetul, marcă după marcă. După ce televizorul pornește, un telefon Android ține loc de telecomandă.",
+        "places": ["Sub ecran, la mijloc, în spatele logoului.", "Sub ecran, în partea dreaptă.", "În spatele televizorului: pe margini, apoi jos."],
+        "marques": {
+          "allumer-samsung": "Sub ecran, la mijloc sau în dreapta",
+          "allumer-lg": "Sub logo sau în spate",
+          "allumer-sony": "Sub ecran, în dreapta logoului",
+          "allumer-tcl": "În spatele logoului, îndreptat în jos",
+          "allumer-hisense": "În spatele ecranului, iar dacă nu, sub el",
+          "allumer-philips": "Un mic joystick, dedesubt sau în spate",
+          "allumer-xiaomi": "Chiar logoul sau în spate"
+        },
+        "etapes": [
+          ["Apasă o dată", "Așteaptă câteva secunde. Nimic? Apasă din nou și ține apăsat trei secunde: unele televizoare cer asta."],
+          "ouvrir",
+          ["Acceptă o dată", "În funcție de televizor, scrie codul pe telefon sau acceptă mesajul de pe ecran."]
+        ],
+        "sections": [
+          ["Nu există niciun buton?", [
+            "Un aparat conectat prin HDMI poate porni televizorul. Trimite un videoclip către Chromecast sau pune consola Nintendo Switch pornită în stația de andocare: unele televizoare pornesc atunci singure.",
+            "În setările televizorului trebuie să fie activat HDMI-CEC. Fiecare marcă îl numește altfel: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips)."
+          ]],
+          ["Ecranul rămâne negru?", [
+            "Caută ledul mic, de obicei în partea de jos a televizorului. Dacă nu luminează, apasă bine cablul de alimentare la ambele capete, apoi încearcă altă priză, fără prelungitor.",
+            "Scoate televizorul din priză un minut întreg înainte să încerci din nou."
+          ]],
+          ["Televizorul tot caută vechiul Wi-Fi?", [
+            "După o mutare sau un router nou, ajunge un telefon Android ca să îl conectezi din nou, fără telecomandă."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["Pot porni televizorul cu telefonul?", "Da, dacă televizorul îți cunoaște deja telefonul și păstrează rețeaua activă în standby: apasă butonul de pornire în Zapio. Prima dată, folosește butonul de pe televizor."],
+          ["Ce televizoare controlează Zapio?", "Televizoarele Samsung din 2016 încoace, LG cu webOS din 2014 încoace și televizoarele cu Google TV, Android TV, Roku sau Fire TV. Vizio, Panasonic, Hisense cu VIDAA și Philips cu Titan OS nu sunt compatibile."],
+          "infrarouge", "prix"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Piano virtual para grabar y enviar una melodía | Pianova</title>
+  <meta name="description" content="Un piano en línea con botón Grabar. Toca una melodía y envía el enlace por WhatsApp: la otra persona ve caer tus notas sobre las teclas. Gratis, sin cuenta.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#05070d">
+  <link rel="alternate" hreflang="fr" href="https://johnmaibwe.com/pianova/enregistrer/">
+  <link rel="alternate" hreflang="en" href="https://johnmaibwe.com/en/pianova/record/">
+  <link rel="alternate" hreflang="es" href="https://johnmaibwe.com/es/pianova/grabar/">
+  <link rel="alternate" hreflang="pt" href="https://johnmaibwe.com/pt/pianova/gravar/">
+  <link rel="alternate" hreflang="x-default" href="https://johnmaibwe.com/en/pianova/record/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/assets/applications/pianova-manifest.json">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Applications John Maibwe">
+  <meta property="og:locale" content="es_LA">
+  <meta property="og:title" content="Una melodía al piano, tocada para ti">
+  <meta property="og:description" content="Ábrela con sonido y mira caer las notas sobre las teclas.">
+  <meta property="og:image" content="https://johnmaibwe.com/assets/outils/airs/es-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/applications/applications.css">
+  <link rel="stylesheet" href="/assets/outils/outils.css">
+  <link rel="stylesheet" href="/assets/cartes/carte.css">
+  <script src="/assets/outils/airs.js"></script>
+  <script src="/assets/outils/air.js"></script>
+  <script src="/assets/applications/page.js" defer></script>
+  <script src="/assets/outils/piano.js" defer></script>
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "@id": "https://johnmaibwe.com/es/pianova/grabar/#outil",
+   "name": "Toca una melodía y envíala con un enlace",
+   "url": "https://johnmaibwe.com/es/pianova/grabar/",
+   "description": "Un piano en línea con botón Grabar. Toca una melodía y envía el enlace por WhatsApp: la otra persona ve caer tus notas sobre las teclas. Gratis, sin cuenta.",
+   "applicationCategory": "MultimediaApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "Requires JavaScript",
+   "isAccessibleForFree": true,
+   "inLanguage": "es",
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://johnmaibwe.com/#organization",
+    "name": "Applications John Maibwe",
+    "url": "https://johnmaibwe.com/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Pianova",
+     "item": "https://johnmaibwe.com/es/pianova/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Piano en línea",
+     "item": "https://johnmaibwe.com/es/pianova/tocar/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Toca una melodía y envíala con un enlace",
+     "item": "https://johnmaibwe.com/es/pianova/grabar/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://johnmaibwe.com/es/pianova/grabar/#faq",
+   "inLanguage": "es",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Necesito una cuenta o una app?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No, ni para grabar ni para escuchar. Todo ocurre en el navegador del teléfono, la tablet o la computadora."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Dónde se guarda mi grabación?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "En el propio enlace, después del signo #. El navegador nunca transmite esa parte a nuestro sitio: no la vemos y no guardamos nada. Guarda el enlace si tu melodía te importa."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto puede durar una melodía?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tres minutos o 400 notas. El tiempo cuenta desde la primera nota: coloca los dedos con calma."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "No sé tocar. ¿Qué puedo enviar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Elige una canción encima del teclado: la siguiente tecla se ilumina y te espera. Tus pausas se acortan en el enlace."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo descargar la melodía en MP3?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. La melodía viaja como un enlace que se abre y suena en el navegador."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Y en la app Pianova?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tiene las 88 teclas y funciona sin internet. La primera grabación es gratis y se queda en el teléfono; las siguientes son parte de Pianova Pro."
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
+</head>
+<body style="--accent:#e0447c;--glow:#47163a">
+  <a class="sr-only" href="#main">Ir al contenido</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="/es/" aria-label="Volver a la portada de Applications John Maibwe">
+        <img src="/assets/ajm-icon.svg" alt="" width="34" height="34">
+        <span><small>APPLICATIONS</small><b>JOHN MAIBWE</b></span>
+      </a>
+      <nav aria-label="Páginas de la app"><a href="/pianova/enregistrer/" hreflang="fr-CA" lang="fr" aria-label="Français (FR)">FR</a><a href="/en/pianova/record/" hreflang="en" lang="en" aria-label="English (EN)">EN</a><a href="/pt/pianova/gravar/" hreflang="pt-BR" lang="pt" aria-label="Português (PT)">PT</a></nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="outil" aria-labelledby="h1">
+      <div class="wrap">
+        <nav class="fil" aria-label="Estás aquí"><a href="/es/pianova/">Pianova</a> › <a href="/es/pianova/tocar/">Piano en línea</a></nav>
+        <h1 id="h1">Toca una melodía y envíala con un enlace</h1>
+        <p class="lead">Pulsa «Grabar», toca y envía el enlace. Quien lo recibe oye lo que tocaste y ve caer cada nota sobre su tecla.</p>
+        <div class="jeu piano">
+          <div class="reglages prise" id="prise">
+            <button type="button" id="enregistrer">Grabar</button>
+            <b id="temps" role="timer"></b>
+            <span id="etat" role="status"></span>
+          </div>
+          <div class="reglages">
+            <label>Canción <select id="morceau"><option value="">Tocar libremente</option><option value="birthday">Cumpleaños feliz</option><option value="auld">Vals de las velas (Auld Lang Syne)</option><option value="twinkle">Estrellita, ¿dónde estás?</option><option value="elise">Para Elisa</option><option value="ode">Himno a la alegría</option><option value="mary">María tenía un corderito</option><option value="jacques">Martinillo (Frère Jacques)</option></select></label>
+            <label>Notas <select id="noms"><option value="solfege">Do Re Mi</option><option value="letters">C D E</option><option value="none">Sin nombres</option></select></label>
+            <span class="octaves"><button type="button" id="grave" aria-label="Hacia las notas graves">←</button><button type="button" id="aigu" aria-label="Hacia las notas agudas">→</button></span>
+          </div>
+          <div class="reglages" id="lecon" hidden>
+            <button type="button" id="ecouter">Escuchar</button>
+            <button type="button" id="recommencer">Volver a empezar</button>
+            <progress id="avance" max="1" value="0" aria-label="Avance de la canción"></progress>
+          </div>
+          <div id="clavier" role="group" aria-label="Teclado de piano"></div>
+          <p class="bravo" id="bravo" role="status" hidden><strong id="resultat"></strong> <button type="button" id="rejouer">Tocar otra vez</button> <a id="envoyer" href="/es/pianova/grabar/">Enviar mi versión</a></p>
+          <form class="creer" id="envoi" autocomplete="off" hidden>
+            <p class="large" id="bilan" role="status"></p>
+            <label class="large">De parte de <input id="de" maxlength="30" placeholder="Tu nombre"></label>
+            <div class="envoi large">
+            <button class="btn">Ver y escuchar</button>
+            <a class="btn whatsapp" href="https://wa.me/" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+            <button type="button" class="autre" data-partager="" data-copie="Enlace copiado">Enviar de otra forma</button>
+            </div>
+            <p class="prive large">Tu melodía y tu nombre están escritos en el enlace. Nuestro sitio no los recibe y no guarda nada.</p>
+          </form>
+        </div>
+        <div class="suite">
+          <img src="/assets/applications/pianova-icon.webp" width="64" height="64" alt="">
+          <p><strong>88 teclas y 24 canciones en la app</strong>Pianova funciona sin internet, en teléfonos y tablets Android. El piano de cola y 5 canciones son gratis.</p>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.maibwetech.pianova&amp;utm_source=johnmaibwe.com&amp;utm_medium=site&amp;utm_campaign=pianova-air&amp;referrer=utm_source%3Djohnmaibwe.com%26utm_medium%3Dsite%26utm_campaign%3Dpianova-air" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.2c0-.8.9-1.3 1.6-.9l13 8.8c.6.4.6 1.4 0 1.8l-13 8.8c-.7.4-1.6-.1-1.6-.9z"/></svg><span><small>Disponible en</small>Google Play</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="morceaux">
+      <div class="wrap">
+        <h2 id="morceaux">Una canción para regalar</h2>
+        <p class="lead">En cada una de estas páginas, la siguiente tecla se ilumina y te espera. Al final, tu versión sale en un enlace.</p>
+        <ul class="liens" role="list"><li><a href="/es/pianova/tocar/cumpleanos-feliz/">Cumpleaños feliz</a></li><li><a href="/es/pianova/tocar/vals-de-las-velas/">Vals de las velas (Auld Lang Syne)</a></li><li><a href="/es/pianova/tocar/estrellita-donde-estas/">Estrellita, ¿dónde estás?</a></li><li><a href="/es/pianova/tocar/para-elisa/">Para Elisa</a></li><li><a href="/es/pianova/tocar/himno-a-la-alegria/">Himno a la alegría</a></li><li><a href="/es/pianova/tocar/maria-tenia-un-corderito/">María tenía un corderito</a></li><li><a href="/es/pianova/tocar/martinillo/">Martinillo (Frère Jacques)</a></li></ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="faq">
+      <div class="wrap">
+        <div class="faq">
+          <h2 id="faq">Preguntas</h2>
+          <details><summary>¿Necesito una cuenta o una app?</summary><p>No, ni para grabar ni para escuchar. Todo ocurre en el navegador del teléfono, la tablet o la computadora.</p></details>
+          <details><summary>¿Dónde se guarda mi grabación?</summary><p>En el propio enlace, después del signo #. El navegador nunca transmite esa parte a nuestro sitio: no la vemos y no guardamos nada. Guarda el enlace si tu melodía te importa.</p></details>
+          <details><summary>¿Cuánto puede durar una melodía?</summary><p>Tres minutos o 400 notas. El tiempo cuenta desde la primera nota: coloca los dedos con calma.</p></details>
+          <details><summary>No sé tocar. ¿Qué puedo enviar?</summary><p>Elige una canción encima del teclado: la siguiente tecla se ilumina y te espera. Tus pausas se acortan en el enlace.</p></details>
+          <details><summary>¿Puedo descargar la melodía en MP3?</summary><p>No. La melodía viaja como un enlace que se abre y suena en el navegador.</p></details>
+          <details><summary>¿Y en la app Pianova?</summary><p>Tiene las 88 teclas y funciona sin internet. La primera grabación es gratis y se queda en el teléfono; las siguientes son parte de Pianova Pro.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="autres">
+      <div class="wrap">
+        <h2 id="autres">Para seguir tocando</h2>
+        <ul class="liens" role="list"><li><a href="/es/pianova/tocar/">Piano en línea</a></li><li><a href="/es/pianova/tarjeta-ano-nuevo/">Tarjeta de Año Nuevo al piano</a></li><li><a href="/es/pianova/tarjeta-cumpleanos/">Tarjeta de cumpleaños al piano</a></li><li><a href="/es/pianova/88-dias-de-piano/">88 días de piano: una tecla nueva cada día</a></li><li><a href="/es/pianova/reto-31-dias/">Reto: 31 días de piano</a></li><li><a href="/es/pianova/teclado-para-imprimir/">Teclado para imprimir</a></li></ul>
+      </div>
+    </section>
+    <script type="application/json" id="textes">{"notes": "solfege", "ecouter": "Escuchar", "arreter": "Detener", "parfait": "¡Perfecto, ni una nota equivocada!", "erreur": "¡Muy bien! Solo una nota equivocada.", "erreurs": "¡Muy bien! {n} notas equivocadas.", "solfege": "Do Re Mi Fa Sol La Si", "morceau": "", "morceaux": {"birthday": {"bpm": 96, "notes": "G4:0.75 G4:0.25 A4 G4 C5 B4:2 | G4:0.75 G4:0.25 A4 G4 D5 C5:2 | G4:0.75 G4:0.25 G5 E5 C5 B4 A4 | F5:0.75 F5:0.25 E5 C5 D5 C5:3", "adresse": "/es/pianova/tocar/cumpleanos-feliz/"}, "auld": {"bpm": 88, "notes": "G3 C4:1.5 C4:0.5 C4 E4 D4:1.5 C4:0.5 D4 | E4 C4:1.5 C4:0.5 E4 G4 A4:3 | A4 G4:1.5 E4:0.5 E4 C4 D4:1.5 C4:0.5 D4 | E4 C4:1.5 A3:0.5 A3 G3 C4:3 | A4 G4:1.5 E4:0.5 E4 C4 D4:1.5 C4:0.5 D4 | A4 G4:1.5 E4:0.5 E4 G4 A4:3 | A4 G4:1.5 E4:0.5 E4 C4 D4:1.5 C4:0.5 D4 | E4 C4:1.5 A3:0.5 A3 G3 C4:3", "adresse": "/es/pianova/tocar/vals-de-las-velas/"}, "twinkle": {"bpm": 100, "notes": "C4 C4 G4 G4 A4 A4 G4:2 | F4 F4 E4 E4 D4 D4 C4:2 | G4 G4 F4 F4 E4 E4 D4:2 | G4 G4 F4 F4 E4 E4 D4:2 | C4 C4 G4 G4 A4 A4 G4:2 | F4 F4 E4 E4 D4 D4 C4:2", "adresse": "/es/pianova/tocar/estrellita-donde-estas/"}, "elise": {"bpm": 144, "graves": ["C4", "E4"], "notes": "E5 Ds5 E5 Ds5 E5 B4 D5 C5 A4:3 | C4 E4 A4 B4:3 | E4 Gs4 B4 C5:3 | E4 E5 Ds5 E5 Ds5 E5 B4 D5 C5 A4:3 | C4 E4 A4 B4:3 | E4 C5 B4 A4:4", "adresse": "/es/pianova/tocar/para-elisa/"}, "ode": {"bpm": 108, "notes": "E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 E4:1.5 D4:0.5 D4:2 | E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 D4:1.5 C4:0.5 C4:2 | D4 D4 E4 C4 D4 E4:0.5 F4:0.5 E4 C4 D4 E4:0.5 F4:0.5 E4 D4 C4 D4 G3:2 | E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 D4:1.5 C4:0.5 C4:2", "adresse": "/es/pianova/tocar/himno-a-la-alegria/"}, "mary": {"bpm": 110, "notes": "E4 D4 C4 D4 E4 E4 E4:2 | D4 D4 D4:2 | E4 G4 G4:2 | E4 D4 C4 D4 E4 E4 E4 | E4 D4 D4 E4 D4 C4:4", "adresse": "/es/pianova/tocar/maria-tenia-un-corderito/"}, "jacques": {"bpm": 112, "notes": "C4 D4 E4 C4 | C4 D4 E4 C4 | E4 F4 G4:2 | E4 F4 G4:2 | G4:0.5 A4:0.5 G4:0.5 F4:0.5 E4 C4 | G4:0.5 A4:0.5 G4:0.5 F4:0.5 E4 C4 | C4 G3 C4:2 | C4 G3 C4:2", "adresse": "/es/pianova/tocar/martinillo/"}}, "enregistrer": "Grabar", "terminer": "Terminar", "recommencer": "Grabar otra vez", "jouez": "¡Te toca! La grabación empieza con la primera nota.", "rien": "No se tocó ninguna nota.", "bilan": "Tu melodía está lista ({s} s). ¿Para quién es?", "partage": "Toqué esto en el piano para ti 🎹 Escucha:", "pour": "Alguien tocó una melodía al piano para ti", "pour_nom": "tocó una melodía al piano para ti", "duree": "{s} s, mejor con sonido", "ecouter_air": "Escuchar", "abime": "Este enlace no llegó completo. Pide que te lo envíen otra vez.", "jouer": "Tocar una melodía", "touches": ["Do", "Re", "Mi", "Fa", "Sol", "La", "Si"]}</script>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Pianova es una app creada en Quebec por <a href="/es/">Applications John Maibwe (AJM)</a>.</p>
+      <nav aria-label="Pianova">
+        <a href="/pianova/confidentialite.html">Privacidad</a>
+        <a href="mailto:john@johnmaibwe.com">Contacto</a>
+      </nav>
+      <p>Sonido del piano: <a href="https://sfzinstruments.github.io/pianos/salamander" rel="noopener">Salamander Grand Piano</a> de Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/deed.es" rel="license noopener">CC BY 3.0</a>, notas acortadas.</p>
+      <p>Google Play y Android son marcas de Google LLC. Las demás marcas pertenecen a sus propietarios.</p>
+    </div>
+  </footer>
+  <section class="carte air" id="air" role="dialog" aria-modal="true" aria-label="Una melodía al piano" tabindex="-1">
+    <div class="scene">
+      <canvas id="toile" aria-hidden="true"></canvas>
+      <div class="couverture">
+        <p class="pour"><bdi class="grand" id="pour_nom"></bdi> <span id="pour"></span></p>
+        <button type="button" class="btn" id="ouvrir">Escuchar</button>
+        <small id="duree"></small>
+      </div>
+      <p id="attente" role="status" hidden>La música está llegando…</p>
+      <p class="fin">¿Y si respondes con otra?</p>
+    </div>
+    <div class="bas">
+      <div class="envoi">
+            <a class="btn whatsapp" href="https://wa.me/" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+            <button type="button" class="autre" data-partager="" data-copie="Enlace copiado">Enviar de otra forma</button>
+      </div>
+      <div class="apres">
+        <div class="envoi">
+          <button type="button" class="btn" id="mon_tour">Responder al piano</button>
+          <button type="button" class="autre" id="revoir">Escuchar otra vez</button>
+        </div>
+        <div class="suite">
+          <img src="/assets/applications/pianova-icon.webp" width="64" height="64" alt="">
+          <p><strong>88 teclas y 24 canciones en la app</strong>Pianova funciona sin internet, en teléfonos y tablets Android. El piano de cola y 5 canciones son gratis.</p>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.maibwetech.pianova&amp;utm_source=johnmaibwe.com&amp;utm_medium=site&amp;utm_campaign=pianova-air&amp;referrer=utm_source%3Djohnmaibwe.com%26utm_medium%3Dsite%26utm_campaign%3Dpianova-air" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.2c0-.8.9-1.3 1.6-.9l13 8.8c.6.4.6 1.4 0 1.8l-13 8.8c-.7.4-1.6-.1-1.6-.9z"/></svg><span><small>Disponible en</small>Google Play</span></a>
+        </div>
+      </div>
+    </div>
+    <button type="button" class="fermer" id="fermer" aria-label="Cerrar">×</button>
+  </section>
+</body>
+</html>
