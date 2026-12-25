@@ -114,6 +114,9 @@
             ["Que veulent dire les choix du Roku ?", [
               "Avec « Limited », le choix de départ des Roku récents, les touches des autres applications de télécommande sont bloquées. Avec « Enabled », elles fonctionnent. Zapio n’a besoin de rien d’autre : inutile de choisir « Permissive »."
             ]],
+            ["Peut-on allumer une Roku TV depuis le téléphone ?", [
+              "Oui, avec un second réglage : Paramètres › Système › Alimentation › Démarrage rapide du téléviseur. Même éteinte, la télé reste alors reliée au Wi-Fi, et la touche Marche/Arrêt de Zapio l’allume. En échange, elle consomme plus en veille. Avant ce réglage, il faut appuyer une fois sur le bouton de la télé."
+            ], "allumer-roku"],
             ["Le Roku est resté sur votre ancien Wi-Fi ?", [
               "Sur votre téléphone, créez un partage de connexion avec exactement le même nom et le même mot de passe que l’ancien Wi-Fi. Le Roku s’y connecte tout seul. Si le réglage ci-dessus est déjà sur « Activé », ouvrez Zapio sur ce même téléphone, puis choisissez le nouveau Wi-Fi dans les paramètres du Roku. Sinon, faites-le avec l’application de Roku, sur un second téléphone relié à ce partage."
             ]]
@@ -360,6 +363,9 @@
             ["What do the Roku choices mean?", [
               "With “Limited”, the starting choice on recent Roku devices, the buttons of other remote apps are blocked. With “Enabled”, they work. That is all Zapio needs: no need to choose “Permissive”."
             ]],
+            ["Can the phone turn a Roku TV on?", [
+              "Yes, with a second setting: Settings › System › Power › Fast TV Start. Even when it is off, the TV then stays on Wi-Fi, and the Power button in Zapio turns it on. In return, it uses more power in standby. Until then, press the button on the TV once."
+            ], "allumer-roku"],
             ["Is the Roku still on your old Wi-Fi?", [
               "On your phone, create a hotspot with exactly the same name and password as the old Wi-Fi. The Roku connects to it by itself. If the setting above is already on “Enabled”, open Zapio on that same phone, then choose the new Wi-Fi in the Roku settings. If not, do it with Roku’s own app, on a second phone connected to that hotspot."
             ]]

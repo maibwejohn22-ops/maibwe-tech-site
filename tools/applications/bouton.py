@@ -25,6 +25,7 @@ PLACES = {
     "allumer-sony": ("SONY", ("logo-droite", "dos")),
     "allumer-tcl": ("TCL", ("centre", "bord", "dos")),
     "allumer-hisense": ("Hisense", ("dos", "bord")),
+    "allumer-roku": ("Roku TV", ("centre", "dos")),
     "allumer-philips": ("PHILIPS", ("bord", "dos")),
     "allumer-xiaomi": ("xiaomi", ("facade", "dos")),
 }
@@ -135,7 +136,7 @@ h1:is(:lang(ar), :lang(he), :lang(hi), :lang(th)) {{ line-height: 1.25; letter-s
 main > p {{ margin-top: 18px; font-size: 35px; line-height: 1.3; color: #f0cfd3; text-wrap: balance; }}
 svg {{ display: block; margin: 6px -36px 0; }}
 ol {{ margin-top: 2px; }}
-li {{ display: grid; grid-template-columns: 220px 1fr; align-items: baseline; gap: 20px; padding: 13px 0; border-top: 2px solid rgba(255, 255, 255, 0.16); font-size: 32px; line-height: 1.25; }}
+li {{ display: grid; grid-template-columns: 220px 1fr; align-items: baseline; gap: 20px; padding: {13 if len(rows) < 8 else 8}px 0; border-top: 2px solid rgba(255, 255, 255, 0.16); font-size: 32px; line-height: 1.25; }}
 li b {{ font-size: 36px; color: {MARK}; }}
 footer {{ position: absolute; left: 0; right: 0; bottom: 0; height: 128px; padding: 0 56px; display: flex; align-items: center; gap: 22px; background: #0b0710; font-size: 34px; line-height: 1.2; color: #f0cfd3; }}
 footer img {{ width: 84px; height: 84px; border-radius: 19px; }}

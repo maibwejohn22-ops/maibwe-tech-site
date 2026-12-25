@@ -648,6 +648,9 @@
             ["O que significam as opções do Roku?", [
               "Com “Limitado” (Limited), a opção inicial nos Roku recentes, os botões dos outros apps de controle ficam bloqueados. Com “Ativado” (Enabled), eles funcionam. O Zapio não precisa de mais que isso: não é preciso escolher “Permissivo” (Permissive)."
             ]],
+            ["O celular consegue ligar uma Roku TV?", [
+              "Sim, com uma segunda configuração: Configurações › Sistema › Energia › Início rápido da TV. Mesmo desligada, a TV continua no Wi-Fi, e o botão de ligar do Zapio liga a TV. Em troca, ela gasta mais energia em espera. Antes disso, é preciso apertar uma vez o botão da TV."
+            ], "allumer-roku"],
             ["O Roku ainda está no Wi-Fi antigo?", [
               "No seu celular, crie um ponto de acesso Wi-Fi (hotspot) com exatamente o mesmo nome e a mesma senha do Wi-Fi antigo. O Roku se conecta sozinho. Se a opção acima já estiver em “Ativado”, abra o Zapio nesse mesmo celular e escolha o Wi-Fi novo nas configurações do Roku. Se não, faça isso com o app da Roku, em um segundo celular conectado a esse ponto de acesso."
             ]]
