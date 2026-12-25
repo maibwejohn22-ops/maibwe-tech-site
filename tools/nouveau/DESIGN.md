@@ -451,7 +451,8 @@ starting point — keep the facts exact (§ 11). Reuse/adapt the current site's 
   au Québec pour les paroisses, les écoles, les organismes, les PME et les entrepreneurs, ici
   comme en Afrique francophone. »
 - CTAs: `.btn--primary` « Parlons de votre projet » → `#contact`; `.btn--ghost` « Voir nos applications » → `#apps`.
-- Small facts line under CTAs (real): « 4 applications sur l’App Store · 3 sur Google Play ».
+- Small facts line under CTAs (real): « 6 applications sur l’App Store, 11 sur Google Play »
+  (numbers of 25 Dec 2026, see § 11).
 - **The object:** one `.device-phone` (with `--shadow-3` and a soft gold glow behind), slightly turned
   in 3D (e.g. `rotateY(-14deg) rotateX(6deg)`). Its screen holds 4 real screenshots stacked
   (`ec-accueil` eager + `fetchpriority="high"`; `cr-accueil`, `vm-accueil`, `pc-teleprompteur` lazy)
@@ -537,7 +538,8 @@ starting point — keep the facts exact (§ 11). Reuse/adapt the current site's 
 ### 9.4 `apps` — theme `navy` (+ subtle `bg-signal` optional) — 7 products, ARIA tabs
 (Original brief. As built: a horizontal gallery, see the comment at the top of `sections/apps.html`.
 Since 2026-12-20 it has 8 products — PDF Origami is card 05, one screenshot only (the 700 KB budget
-has no room for a second) — and the h2 reads « Huit produits ».)
+has no room for a second). Since 2026-12-25 six more are named in the text above the cards — Meetika,
+Kleara, Zapio, Pagelo, Lunavo, Pianova — and the h2 reads « 14 produits ».)
 - Head: eyebrow « Produits », h2 « Sept produits, <em>un même soin.</em> », lead « Certains sont
   déjà sur l’App Store et Google Play, d’autres sont en chemin — leur état est toujours indiqué
   clairement. »
@@ -591,8 +593,8 @@ has no room for a second) — and the h2 reads « Huit produits ».)
 - Head: eyebrow « En chiffres », h2 « Des faits, <em>pas des promesses.</em> »
 - 6 figures in a grid with hairline dividers; number in Montserrat 800 at
   `clamp(4rem, 2rem + 8vw, 9rem)`, tracking −0.05em, label below (`--fg-muted`):
-  « 7 » produits développés ou en chemin · « 4 » applications sur l’App Store · « 3 » applications
-  sur Google Play · « 8 » services · « 2 » marchés — Québec · RDC et Afrique francophone ·
+  « 14 » produits développés ou en chemin · « 6 » applications sur l’App Store · « 11 » applications
+  sur Google Play (see § 11) · « 8 » services · « 2 » marchés — Québec · RDC et Afrique francophone ·
   « 360+ » téléchargements depuis avril 2026.
 - Footnote (small, muted): « Premiers téléchargements cumulés : 261 sur l’App Store et 104 sur
   Google Play, d’avril 2026 au 7 octobre 2026. »
@@ -715,7 +717,7 @@ Test on the mobile preset: no horizontal scroll (`document.documentElement.scrol
 | Product | What | Status chip | Links (exact) |
 |---|---|---|---|
 | Église Connect | App for Catholic parishes: announcements, Mass times, events, service requests, notifications; mobile app + admin portal + public site | Disponible | web https://www.egliseconnect.ca · App Store https://apps.apple.com/ca/app/%C3%A9glise-connect/id6766056580 · Google Play https://play.google.com/store/apps/details?id=ca.paroisseresurrection.app |
-| Campus RDC | Directory of DR Congo universities: admission, fees, faculties, documents, official contacts | Disponible | https://apps.apple.com/ca/app/campus-rdc/id6764663959 · https://play.google.com/store/apps/details?id=com.campusrdc.mobile |
+| Campus RDC | Independent directory of DR Congo universities, which names its sources (never « official », see Google Play’s refusal of August 2026): admission, fees, faculties, documents, contacts | Disponible | https://apps.apple.com/ca/app/campus-rdc/id6764663959 · https://play.google.com/store/apps/details?id=com.campusrdc.mobile |
 | VillageMap RDC | Citizen mapping of DR Congo villages (GPS position + photos) | Disponible | web https://villagemap-rdc.vercel.app · https://apps.apple.com/ca/app/villagemap-rdc/id6784472711 · https://play.google.com/store/apps/details?id=com.maibwetech.villagemaprdc |
 | Scrollcast | iPhone teleprompter: text scrolls just under the camera; iCloud sync of scripts | Disponible (iPhone) | https://apps.apple.com/ca/app/scrollcast-teleprompter/id6762070943 · /promptcam/support.html |
 | AdProtectX | Family filter for ads and unwanted content via iOS encrypted DNS — no VPN, does not read pages | Bientôt sur l’App Store | /adprotectx/support.html · /adprotectx/confidentialite.html |
@@ -723,9 +725,13 @@ Test on the mobile preset: no horizontal scroll (`document.documentElement.scrol
 | Castor IA | French-language AI assistant (web, iPhone, Android) | En conception | `#contact` « Suivre le projet » |
 | PDF Origami (added 2026-12-20, card 05) | Free PDF tools (merge, split, compress, convert) + AI translation of PDF and Word files, no account, no ads; web + Android app | Disponible | web https://pdforigami.johnmaibwe.com (EN: `/en`) · https://play.google.com/store/apps/details?id=com.johnmaibwe.pdforigami |
 
-- **Numbers you may show:** 8 produits · 4 applications sur l’App Store (Église Connect, Campus RDC,
-  VillageMap RDC, Scrollcast) · 4 sur Google Play (Église Connect, Campus RDC, VillageMap RDC,
-  PDF Origami) · 8 services · 2 marchés · « plus de 360 téléchargements depuis avril 2026 » (App Store
+- **Also on the stores, in the text above the cards and not as cards:** Meetika (AI minutes of meetings and
+  classes; iPhone, Android, web; https://meetika.johnmaibwe.com/fr, EN: `/en`), Kleara, Zapio, Pagelo,
+  Lunavo and Pianova (Android; their pages are on this site). Nexora Caisse has no page here.
+- **Numbers you may show:** 14 produits (the 8 cards and the 6 of the text) · 6 applications sur l’App Store (Église Connect, Campus RDC,
+  VillageMap RDC, Scrollcast, Meetika, Nexora Caisse) · 11 sur Google Play (the same without Scrollcast, plus
+  PDF Origami, Kleara, Zapio, Pagelo, Lunavo and Pianova), counted on the two developer pages on
+  25 Dec 2026 · 8 services · 2 marchés · « plus de 360 téléchargements depuis avril 2026 » (App Store
   261 + Google Play 104 first-time downloads, to 7 Oct 2026, before PDF Origami). Nothing else: no
   client counts, no percentages, no « 100 % », no years of experience, no response times, no uptime.
 - **Infrastructure & trust:** own server hosted in Québec (OVHcloud, Beauharnois); Docker + Coolify;
