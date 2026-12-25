@@ -11,6 +11,7 @@
     python3 tools/applications/build.py --defis    # also (re)create the calendars of the 31-day challenges: see defis.py
     python3 tools/applications/build.py --jours    # also (re)create the keyboard to colour in of the 88 days: see jours.py
     python3 tools/applications/build.py --atelier  # also (re)create the sheets to print of the workshop: see atelier.py
+    python3 tools/applications/build.py --sommeil  # also (re)create the bedtime chart and the sleep diary: see sommeil.py
 
 Outputs (never edit them by hand, they are overwritten):
     public/<app>/index.html       https://johnmaibwe.com/<app>/      (fr-CA)
@@ -24,21 +25,24 @@ Outputs (never edit them by hand, they are overwritten):
     public/pianova/<88 days>/     a piano that gains one key a day until Piano Day; the keyboard to colour
                                   in (--jours only)
     public/kleara/<workshop>/     a 30-minute session to run with a group; its sheets to print (--atelier only)
+    public/lunavo/<bedtime>/      what time to go to bed, by age, and public/lunavo/<evenings>/, seven evenings to
+                                  sleep better; the chart and the diary to print (--sommeil only)
     public/assets/applications/   icons, manifests; screenshots, share images (--images only)
     public/assets/outils/         sounds of the online tools (--sounds only), pictures of the
                                   printable keyboard (--pdf only), of the songs (--notes only), of the
-                                  challenges (--defis only), of the 88 days (--jours only) and of the
-                                  workshop (--atelier only)
+                                  challenges (--defis only), of the 88 days (--jours only), of the
+                                  workshop (--atelier only) and of the two sleep pages (--sommeil only)
     public/sitemap.xml            the block between the « applications » markers
 
 Texts come from apps.json (apps), outils.json (online tools) and guides.json (guides) for French and
 English, and from one file per added language (es.json, pt.json) with the same shape. The printable
-keyboard, the challenges, the 88 days and the workshop have their four languages in clavier.json,
-defis.json, jours.json and atelier.json. Only state what the published app does. The visible FAQ and the FAQPage structured data share the same text,
+keyboard, the challenges, the 88 days, the workshop and the sleep pages have their four languages in
+clavier.json, defis.json, jours.json, atelier.json and sommeil.json. Only state what the published app does. The visible FAQ and the FAQPage structured data share the same text,
 so they cannot drift apart. Styles: public/assets/applications/applications.css (every page) and
 public/assets/outils/outils.css (online tools).
 Scripts: page.js (one-tap install, share) on every page, piano.js, sons.js or photos.js on the tools,
-defi.js on the challenges, piano.js and jours.js on the 88 days, atelier.js on the workshop.
+defi.js on the challenges, piano.js and jours.js on the 88 days, atelier.js on the workshop,
+heures.js with coucher.js on the bedtimes, and with sons.js and soirs.js on the seven evenings.
 """
 from __future__ import annotations
 
@@ -57,6 +61,7 @@ import defis
 import feuilles
 import imprimer
 import jours
+import sommeil
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parent.parent
@@ -76,6 +81,8 @@ DAYS = json.loads((HERE / "jours.json").read_text(encoding="utf-8"))
 DAY_LIST = DAYS.pop("jours")
 WORKSHOP = json.loads((HERE / "atelier.json").read_text(encoding="utf-8"))
 STEP_MINUTES, LENGTHS = WORKSHOP.pop("minutes"), WORKSHOP.pop("durees")
+SLEEP = json.loads((HERE / "sommeil.json").read_text(encoding="utf-8"))
+AGES, NAPS, WAKES, EVENING_SOUNDS = (SLEEP.pop(x) for x in ("ages", "siestes", "levers", "sons"))
 for added in ("es", "pt"):
     texts = json.loads((HERE / f"{added}.json").read_text(encoding="utf-8"))
     for group, name in ((APPS, "apps"), (TOOLS, "outils"), (GUIDES, "guides")):
@@ -202,6 +209,16 @@ def days_path(lg: str) -> str:
 def workshop_path(lg: str) -> str:
     """Address of the 30-minute workshop, short enough to be typed from a screen."""
     return path(f"kleara/{WORKSHOP[lg]['adresse']}", lg)
+
+
+def bedtime_path(lg: str) -> str:
+    """Address of the page that counts back from the wake-up time."""
+    return path(f"lunavo/{SLEEP[lg]['coucher']['adresse']}", lg)
+
+
+def evenings_path(lg: str) -> str:
+    """Address of the seven evenings and their sleep diary."""
+    return path(f"lunavo/{SLEEP[lg]['soirs']['adresse']}", lg)
 
 
 def guide_links(slug: str, lg: str, here: str = "") -> str:
@@ -359,6 +376,9 @@ def page(slug: str, lg: str) -> str:
         trial += f'\n          <p class="trial"><a href="{days_path(lg)}">{esc(DAYS[lg]["nom"])}</a></p>'
     if slug == "kleara":
         trial += f'\n          <p class="trial"><a href="{workshop_path(lg)}">{esc(WORKSHOP[lg]["nom"])}</a></p>'
+    if slug == "lunavo":
+        trial += "".join(f'\n          <p class="trial"><a href="{to}">{esc(SLEEP[lg][x]["nom"])}</a></p>'
+                         for x, to in (("coucher", bedtime_path(lg)), ("soirs", evenings_path(lg))))
     guides = guide_list(slug, lg) + "\n" if slug in GUIDES else ""
     # One paragraph that says what the app is, for whom and what is free: search engines and assistants
     # such as ChatGPT quote passages, not whole pages.
@@ -640,6 +660,9 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
         printable += f' <a href="{days_path(lg)}">{esc(DAYS[lg]["nom"])}</a>'
     if slug == "kleara":
         printable += f' <a href="{workshop_path(lg)}">{esc(WORKSHOP[lg]["nom"])}</a>'
+    if slug == "lunavo":
+        printable += (f' <a href="{evenings_path(lg)}">{esc(SLEEP[lg]["soirs"]["nom"])}</a>'
+                      f' <a href="{bedtime_path(lg)}">{esc(SLEEP[lg]["coucher"]["nom"])}</a>')
     crumbs = " › ".join(f'<a href="{to}">{esc(name)}</a>' for name, to in trail)
     others = "".join(f'<li><a href="{tool_path(slug, lg, x["id"])}">{esc(x["nom"])}</a></li>'
                      for x in t["pages"] if x.get("id", ident) != ident)
@@ -1261,6 +1284,335 @@ def workshop_files() -> None:
         list(pool.map(lambda task: task[0](task[1], PUBLIC / task[2].strip("/"), *task[3:]), tasks))
 
 
+# ---------- Bedtimes by age, and seven evenings to sleep better (Lunavo) ----------
+
+def sleep_path(kind: str, lg: str) -> str:
+    return bedtime_path(lg) if kind == "coucher" else evenings_path(lg)
+
+
+def sleep_picture(kind: str, lg: str, shape: str = "") -> str:
+    """kind: « coucher » or « soirs ». shape: « -og » for the picture that goes with the link."""
+    return f"{TOOL}/sommeil/{kind}-{lg}{shape}.jpg"
+
+
+def sleep_pdf(kind: str, lg: str, paper: str) -> str:
+    return f"{sleep_path(kind, lg)}{SLEEP[lg][kind]['adresse']}-{paper}.pdf"
+
+
+def sleep_sources(t: dict) -> str:
+    label, *sources = t["sources"]
+    return f"{esc(label)} " + ", ".join(f'<a href="{to}" rel="noopener">{esc(name)}</a>' for name, to in sources) + "."
+
+
+def sleep_parts(kind: str, lg: str, place: str) -> dict:
+    """What the two pages share: the line about the app, the questions, the links to the other pages."""
+    t, other = SLEEP[lg][kind], "soirs" if kind == "coucher" else "coucher"
+    sounds = "".join(f'<li><a href="{tool_path("lunavo", lg, p.get("id"))}">{esc(p.get("nom") or p["h1"])}</a></li>'
+                     for p in TOOLS["lunavo"][lg]["pages"])
+    return {
+        "files": "".join(f'<a href="{sleep_pdf(kind, lg, paper)}">{esc(label)}</a>' for paper, label in t["fichiers"]),
+        "next": f"""<div class="suite">
+          <img src="{IMG}/lunavo-icon.webp" width="64" height="64" alt="">
+          <p><strong>{esc(t['suite'])}</strong>{esc(t['suite_texte'])}</p>
+          {button('lunavo', lg, place)}
+        </div>""",
+        "end": f"""
+    <section aria-labelledby="faq">
+      <div class="wrap">
+        <div class="faq">
+          <h2 id="faq">{UI[lg]['faq']}</h2>{questions(t['faq'])}
+        </div>
+        <p class="note">{sleep_sources(t)}</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="autres">
+      <div class="wrap">
+        <h2 id="autres">{esc(t['autres'])}</h2>
+        <ul class="liens" role="list"><li><a href="{sleep_path(other, lg)}">{esc(SLEEP[lg][other]["nom"])}</a></li>{sounds}</ul>
+      </div>
+    </section>"""}
+
+
+def minutes_list(name: str, values: tuple, chosen: int, patterns: list[str], none: str = "") -> str:
+    """A menu of durations: « 15 min », « 1 h 30 »."""
+    def label(n: int) -> str:
+        if not n and none:
+            return none
+        h, m = divmod(n, 60)
+        return patterns[3 if not h else 0 if m else 1 if h > 1 else 2].format(h=h, m=f"{m:02d}" if h else m)
+    return f'<select id="{name}">' + "".join(
+        f'<option value="{n}"{" selected" if n == chosen else ""}>{esc(label(n))}</option>' for n in values) + "</select>"
+
+
+def bedtime_page(lg: str) -> str:
+    app, t = APPS["lunavo"], SLEEP[lg]["coucher"]
+    clock, length = SLEEP[lg]["heure"], SLEEP[lg]["duree"]
+    paths = {x: bedtime_path(x) for x in UI}
+    url, place, adult, wake = SITE + paths[lg], "lunavo-coucher", len(AGES) - 2, 420
+    part = sleep_parts("coucher", lg, place)
+    ages = "".join(f'<label><input type="radio" name="age" value="{n}"{" checked" if n == adult else ""}><span>{esc(x)}</span></label>'
+                   for n, x in enumerate(t["ages"]))
+    latest = sommeil.bedtimes(wake, AGES[adult])[1]
+    head = "".join(f'<th scope="col">{esc(x)}</th>' for x in [t["colonne"], *t["ages"][1:]])
+    body = "".join(
+        f'\n              <tr><th scope="row">{esc(at)}</th>' + "".join(f"<td>{sommeil.cell(SLEEP[lg], *x)}</td>" for x in times) + "</tr>"
+        for at, times in sommeil.rows(SLEEP[lg], AGES, WAKES))
+    reading = "".join(f"\n        <h2>{esc(title)}</h2>\n        <p>{esc(x)}</p>" for title, x in t["lire"])
+    data = {"heure": clock, "duree": length, "ages": AGES, "siestes": NAPS, "adresse": paths[lg], **{k: t[k] for k in (
+        "conseil", "conseil_sieste", "conseil_adulte", "sommeil", "minimum", "maintenant", "assez", "manque", "trop_tot",
+        "deja", "plan", "plan_un")}}
+    reminder = (f"https://calendar.google.com/calendar/render?action=TEMPLATE&text={quote(t['agenda'])}&details={quote(url)}"
+                f"&recur={quote('RRULE:FREQ=DAILY')}")
+    ld = [
+        {"@type": "WebApplication", "@id": url + "#outil", "name": t["h1"], "url": url, "description": t["description"],
+         "image": SITE + sleep_picture("coucher", lg), "applicationCategory": app["category"], "operatingSystem": "Any",
+         "browserRequirements": "Requires JavaScript", "isAccessibleForFree": True, "inLanguage": UI[lg]["lang"], "publisher": PUBLISHER},
+        breadcrumbs([(app["name"], path("lunavo", lg)), (t["h1"], paths[lg])]), faq_ld(url, lg, t["faq"])]
+    w, h = defis.TALL
+    main = f"""    <section class="outil" aria-labelledby="h1">
+      <div class="wrap">
+        <nav class="fil" aria-label="{TOOL_UI[lg]['trail']}"><a href="{path('lunavo', lg)}">{esc(app['name'])}</a></nav>
+        <h1 id="h1">{esc(t['h1'])}</h1>
+        <p class="lead">{esc(t['intro'])}</p>
+        <div class="jeu coucher">
+          <fieldset class="ages"><legend>{esc(t['pour'])}</legend>{ages}</fieldset>
+          <div class="reglages">
+            <label>{esc(t['lever'])} <input type="time" id="lever" value="{wake // 60:02d}:{wake % 60:02d}" required></label>
+            <label>{esc(t['endormir'])} {minutes_list('endormir', (5, 10, 15, 20, 30, 45, 60), sommeil.ASLEEP, length)}</label>
+            <label id="choix-sieste" hidden>{esc(t['sieste'])} {minutes_list('sieste', (0, 30, 60, 90, 120, 150, 180), 0, length, t['aucune'])}</label>
+          </div>
+          <div role="status">
+            <p class="reponse">{esc(t['resultat'])} <strong id="heure">{esc(sommeil.hour(latest, clock))}</strong></p>
+            <p class="aide" id="conseil">{esc(t['conseil_adulte'].format(d=length[1].format(h=AGES[adult][0])))}</p>
+          </div>
+          <ul id="nuits" class="nuits" role="list"></ul>
+          <div class="reglages">
+            <button type="button" id="eteindre">{esc(t['eteindre'])}</button>
+            <a id="rappel" href="{esc(reminder)}" target="_blank" rel="noopener">{esc(t['rappel'])}</a>
+            <button type="button" id="envoyer" data-partager="{esc(t['partage'])}" data-copie="{TOOL_UI[lg]['copied']}">{esc(t['partager'])}</button>
+          </div>
+          <p class="aide" id="maintenant" role="status"></p>
+          <p class="aide">{esc(t['rappel_aide'])}</p>
+        </div>
+        {part['next']}
+      </div>
+    </section>
+
+    <section aria-labelledby="tableau">
+      <div class="wrap morceau">
+        <div>
+          <h2 id="tableau">{esc(t['tableau'])}</h2>
+          <p>{esc(t['tableau_texte'])}</p>
+          <div class="defile" tabindex="0" role="region" aria-labelledby="tableau">
+            <table class="heures">
+              <thead><tr>{head}</tr></thead>
+              <tbody>{body}
+              </tbody>
+            </table>
+          </div>
+          <p class="note">{esc(t['tableau_note'])}</p>
+          <p class="partage"><strong>{esc(t['imprimer'])}</strong> {part['files']}</p>
+        </div>
+        <figure>
+          <img src="{sleep_picture('coucher', lg)}" width="{w}" height="{h}" alt="{esc(t['tableau'])}" loading="lazy" decoding="async">
+          <figcaption><a href="{sleep_picture('coucher', lg)}" download>{esc(t['image'])}</a></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section aria-labelledby="retard">
+      <div class="wrap">
+        <h2 id="retard">{esc(t['retard'])}</h2>
+        <p class="intro">{esc(t['retard_texte'])}</p>
+        <div class="jeu coucher">
+          <div class="reglages">
+            <label>{esc(t['actuel'])} <input type="time" id="actuel" value="23:30" required></label>
+            <label>{esc(t['but'])} <input type="time" id="but" value="{latest % 1440 // 60:02d}:{latest % 60:02d}" required></label>
+          </div>
+          <p class="reponse" id="plan" role="status"></p>
+          <ol id="etapes" role="list"></ol>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap texte guide">{reading}
+        <p><a href="{evenings_path(lg)}">{esc(SLEEP[lg]['soirs']['nom'])}</a></p>
+      </div>
+    </section>
+{part['end']}
+    <script type="application/json" id="textes">{json.dumps(data, ensure_ascii=False).replace('</', '<' + chr(92) + '/')}</script>"""
+    return shell("lunavo", lg, paths, t["titre"], t["description"], ld, main, "heures coucher", share=sleep_picture("coucher", lg, "-og"))
+
+
+def evening_sounds(lg: str) -> list[str]:
+    """The name of the sound of each evening; the last one is a mix of your own."""
+    names = {**TOOLS["lunavo"][lg]["sons"], "mix": SLEEP[lg]["soirs"]["melange"]}
+    return [names[x] for x in EVENING_SOUNDS]
+
+
+def evenings_page(lg: str) -> str:
+    app, t, u, tool = APPS["lunavo"], SLEEP[lg]["soirs"], TOOL_UI[lg], TOOLS["lunavo"][lg]
+    length = SLEEP[lg]["duree"]
+    paths = {x: evenings_path(x) for x in UI}
+    url, place, first = SITE + paths[lg], "lunavo-soirs", t["etapes"][0]
+    part = sleep_parts("soirs", lg, place)
+    online = [x["id"] for x in tool["pages"] if "id" in x]
+    icons = {s: f'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="{d}"/></svg>'
+             for s, d in {**TOOLS["lunavo"]["icones"], "mix": "M6 3v7.3a3 3 0 0 0 0 5.4V21h2v-5.3a3 3 0 0 0 0-5.4V3H6zm5 0v1.3a3 3 0 0 0 0 5.4V21h2V9.7a3 3 0 0 0 0-5.4V3h-2zm5 0v10.3a3 3 0 0 0 0 5.4V21h2v-2.3a3 3 0 0 0 0-5.4V3h-2z"}.items()}
+    tiles = ""
+    for n, (sound, name) in enumerate(zip(EVENING_SOUNDS, evening_sounds(lg)), 1):
+        tiles += f'\n            <li data-soir="{n}"{"" if sound in online else " hidden"}>' + (
+            f'<button type="button" class="son" data-son="{sound}" aria-pressed="false">{icons[sound]}{esc(name)}</button>'
+            f'<input type="range" min="0" max="1" step="0.01" value="0.7" aria-label="{u["volume"]} {esc(name)}" hidden>' if sound in online else
+            f'<a class="son" href="{esc(play(app, place))}" rel="noopener">{icons[sound]}{esc(name)}<small>{esc(t["gratuit"])}</small></a>') + "</li>"
+    evenings = "".join(f"""
+          <li>
+            <h3>{esc(x['titre'])}</h3>
+            <p>{esc(x['texte'])}</p>
+            <p class="ou"><b>{esc(t['ce_soir'])}</b> {esc(x['action'])}</p>
+          </li>""" for x in t["etapes"])
+    tabs = "".join(f'<li><button type="button" aria-label="{esc(t["soir"].format(n=n))}"{" aria-current=" + chr(34) + "step" + chr(34) if n == 1 else ""}>{n}</button></li>'
+                   for n in range(1, 8))
+    marks = "".join(f'<label><input type="radio" name="note" value="{n}"><span>{esc(x)}</span></label>' for n, x in enumerate(t["notes"], 1))
+    day = re.sub(r"worldsleepday\.org", r'<a href="https://\g<0>/" rel="noopener">\g<0></a>', esc(t["journee_texte"]))
+    data = {**tool["textes"], "heure": SLEEP[lg]["heure"], "duree": length, "icone": f"{IMG}/lunavo-icon.webp",
+            "site": url.split("//")[1].rstrip("/"), **{k: t[k] for k in (
+                "soir", "bonne_nuit", "matin", "notee", "impossible", "nuit", "moyenne", "regularite", "image_titre", "effacer_question")}}
+    reminder = (f"https://calendar.google.com/calendar/render?action=TEMPLATE&text={quote(t['agenda_titre'])}&details={quote(url)}"
+                f"&recur={quote('RRULE:FREQ=DAILY;COUNT=7')}")
+    ld = [
+        {"@type": "LearningResource", "@id": url + "#soirs", "name": t["h1"], "url": url, "description": t["description"],
+         "image": SITE + sleep_picture("soirs", lg), "isAccessibleForFree": True, "timeRequired": "P7D",
+         "inLanguage": UI[lg]["lang"], "publisher": PUBLISHER},
+        breadcrumbs([(app["name"], path("lunavo", lg)), (t["h1"], paths[lg])]), faq_ld(url, lg, t["faq"])]
+    w, h = defis.TALL
+    main = f"""    <section class="outil" aria-labelledby="h1">
+      <div class="wrap">
+        <nav class="fil" aria-label="{u['trail']}"><a href="{path('lunavo', lg)}">{esc(app['name'])}</a></nav>
+        <h1 id="h1">{esc(t['h1'])}</h1>
+        <p class="lead">{esc(t['intro'])}</p>
+        <div class="jeu sons soirs">
+          <ol id="semaine" role="list">{tabs}</ol>
+          <div aria-live="polite">
+            <h2 id="titre-soir"><small>{esc(t['soir'].format(n=1))}</small> <span>{esc(first['titre'])}</span></h2>
+            <p id="texte-soir">{esc(first['texte'])}</p>
+            <p id="action-soir">{esc(t['ce_soir'])} {esc(first['action'])}</p>
+          </div>
+          <p id="compter"><a href="{bedtime_path(lg)}">{esc(t['compter'])}</a></p>
+          <div class="reglages">
+            <label class="fait"><input type="checkbox" id="fait"> {esc(t['fait'])}</label>
+            <span class="aide" id="bonne-nuit" role="status"></span>
+          </div>
+          <h3>{esc(t['son'])}</h3>
+          <ul role="list">{tiles}
+          </ul>
+          <div class="reglages">
+            <label>{u['timer']} <select id="minuterie"><option value="0">{u['timer_off']}</option><option value="15">15 min</option><option value="30" selected>30 min</option><option value="60">60 min</option></select></label>
+            <button type="button" id="arreter" disabled>{u['stop_all']}</button>
+            <span id="etat" role="status"></span>
+          </div>
+          <p class="aide">{esc(t['ecran'])}</p>
+          <form id="matin">
+            <h3 id="titre-matin">{esc(t['matin'].format(n=1))}</h3>
+            <div class="reglages">
+              <label>{esc(t['coucher'])} <input type="time" id="coucher" value="23:00" required></label>
+              <label>{esc(t['endormir'])} {minutes_list('endormir', (5, 10, 15, 20, 30, 45, 60, 90, 120), 15, length)}</label>
+              <label>{esc(t['eveil'])} {minutes_list('eveil', (0, 5, 10, 20, 30, 45, 60, 90, 120, 180), 0, length)}</label>
+              <label>{esc(t['lever'])} <input type="time" id="lever" value="07:00" required></label>
+            </div>
+            <fieldset class="ages"><legend>{esc(t['note'])}</legend>{marks}</fieldset>
+            <div class="reglages">
+              <button>{esc(t['noter'])}</button>
+              <span class="aide" id="notee" role="status"></span>
+            </div>
+          </form>
+        </div>
+        <p class="partage"><button type="button" data-partager="{esc(t['partage'])}" data-copie="{u['copied']}">{esc(t['inviter'])}</button> <a id="rappel" href="{esc(reminder)}" target="_blank" rel="noopener">{esc(t['rappel'])}</a></p>
+      </div>
+    </section>
+
+    <section id="agenda" aria-labelledby="titre-agenda">
+      <div class="wrap">
+        <h2 id="titre-agenda">{esc(t['agenda'])}</h2>
+        <p id="agenda-vide">{esc(t['agenda_vide'])}</p>
+        <div class="jeu" id="bilan-nuits" hidden>
+          <p class="reponse" id="moyenne"></p>
+          <p class="aide" id="regularite"></p>
+          <ul id="nuits" class="nuits" role="list"></ul>
+          <div class="reglages">
+            <button type="button" id="image">{esc(t['image'])}</button>
+            <button type="button" id="effacer">{esc(t['effacer'])}</button>
+          </div>
+        </div>
+        {part['next']}
+      </div>
+    </section>
+
+    <section aria-labelledby="sept">
+      <div class="wrap">
+        <h2 id="sept">{esc(t['semaine'])}</h2>
+        <ol class="etapes" role="list">{evenings}
+        </ol>
+      </div>
+    </section>
+
+    <section aria-labelledby="imprimer">
+      <div class="wrap morceau">
+        <div>
+          <h2 id="imprimer">{esc(t['imprimer'])}</h2>
+          <p>{esc(t['imprimer_texte'])}</p>
+          <p class="partage">{part['files']}</p>
+          <div class="texte guide">
+        <h2>{esc(t['medecin'])}</h2>
+        <p>{esc(t['medecin_texte'])}</p>
+        <h2>{esc(t['journee'])}</h2>
+        <p>{day}</p>
+          </div>
+        </div>
+        <figure>
+          <img src="{sleep_picture('soirs', lg)}" width="{w}" height="{h}" alt="{esc(t['h1'])}" loading="lazy" decoding="async">
+          <figcaption><a href="{sleep_picture('soirs', lg)}" download>{esc(t['affiche_image'])}</a></figcaption>
+        </figure>
+      </div>
+    </section>
+{part['end']}
+    <script type="application/json" id="textes">{json.dumps(data, ensure_ascii=False).replace('</', '<' + chr(92) + '/')}</script>"""
+    return shell("lunavo", lg, paths, t["titre"], t["description"], ld, main, "heures sons soirs", share=sleep_picture("soirs", lg, "-og"))
+
+
+def sleep_files() -> None:
+    """The chart and the diary to print, next to their pages, and the pictures of both pages."""
+    accent, icon = APPS["lunavo"]["accent"], (PUBLIC / f"{IMG}/lunavo-icon.webp".strip("/")).as_uri()
+    tasks = []
+    for lg, t in SLEEP.items():
+        lang, clock = UI[lg]["lang"], t["heure"]
+        bed, evenings = (SITE + sleep_path(kind, lg) for kind in ("coucher", "soirs"))
+        for kind, url in (("coucher", bed), ("soirs", evenings)):
+            for paper, _ in t[kind]["fichiers"]:
+                size = "a4" if paper == "a4" else "lettre"
+                sheet = (sommeil.chart(lang, t, AGES, WAKES, size, accent, icon, url) if kind == "coucher"
+                         else sommeil.diary(lang, t, evening_sounds(lg), size, accent, icon, url))
+                tasks.append((imprimer.print_pdf, sheet, sleep_pdf(kind, lg, paper)))
+        sites = [url.split("//")[1].rstrip("/") for url in (bed, evenings)]
+        times = [f"{sommeil.hour(x, clock)}" for x in (1185, 1245, 1305, 1365)]
+        tasks += [
+            (feuilles.picture, sommeil.chart_tall(lang, t, AGES, WAKES, icon, sites[0]), sleep_picture("coucher", lg), defis.TALL),
+            (feuilles.picture, sommeil.wide(lang, t["coucher"]["h1"], times, icon, sites[0]), sleep_picture("coucher", lg, "-og"), defis.WIDE),
+            (feuilles.picture, sommeil.evenings_tall(lang, t, icon, sites[1]), sleep_picture("soirs", lg), defis.TALL),
+            (feuilles.picture, sommeil.wide(lang, t["soirs"]["h1"], [str(n) for n in range(1, 8)], icon, sites[1]),
+             sleep_picture("soirs", lg, "-og"), defis.WIDE)]
+    with ThreadPoolExecutor(4) as pool:
+        list(pool.map(lambda task: task[0](task[1], PUBLIC / task[2].strip("/"), *task[3:]), tasks))
+    for lg, t in SLEEP.items():
+        for kind, pages in (("coucher", 1), ("soirs", 2)):
+            for paper, _ in t[kind]["fichiers"]:
+                found = (PUBLIC / sleep_pdf(kind, lg, paper).strip("/")).read_bytes().count(b"/Type /Page\n")
+                if found != pages:
+                    raise SystemExit(f"{sleep_pdf(kind, lg, paper)}: {found} pages instead of {pages}")
+
+
 def manifest(slug: str) -> str:
     """Lets Chrome (Android) open Google Play's install window on top of the page."""
     app = APPS[slug]
@@ -1283,9 +1635,11 @@ def sitemap() -> None:
     pages.append({lg: keyboard_path(lg) for lg in UI})
     pages += [{lg: challenge_path(s, lg) for lg in UI} for s in CHALLENGES]
     pages += [{lg: days_path(lg) for lg in UI}, {lg: workshop_path(lg) for lg in UI}]
+    pages += [{lg: sleep_path(kind, lg) for lg in UI} for kind in ("coucher", "soirs")]
     pictures = {tool_path("pianova", lg, p["id"]): SITE + song_picture(lg, p["id"]) for lg in UI for p in TOOLS["pianova"][lg]["pages"] if "id" in p}
     pictures |= {challenge_path(s, lg): SITE + challenge_picture(s, lg) for s in CHALLENGES for lg in UI}
     pictures |= {days_path(lg): SITE + days_picture(lg) for lg in UI} | {workshop_path(lg): SITE + workshop_picture(lg) for lg in UI}
+    pictures |= {sleep_path(kind, lg): SITE + sleep_picture(kind, lg) for kind in ("coucher", "soirs") for lg in UI}
     rows = "".join(
         f"  <url><loc>{SITE + to}</loc><lastmod>{UPDATED}</lastmod><priority>0.8</priority>"
         + "".join(f'<xhtml:link rel="alternate" hreflang="{code}" href="{link}"/>' for code, link in alternates(paths).items())
@@ -1361,6 +1715,8 @@ def main() -> None:
         days_files()
     if "--atelier" in sys.argv:
         workshop_files()
+    if "--sommeil" in sys.argv:
+        sleep_files()
     for lg in FRONT:
         write(UI[lg]["home"], front(lg))
     for slug in APPS:
@@ -1377,6 +1733,8 @@ def main() -> None:
         write(keyboard_path(lg), keyboard_page(lg))
         write(days_path(lg), days_page(lg))
         write(workshop_path(lg), workshop_page(lg))
+        write(bedtime_path(lg), bedtime_page(lg))
+        write(evenings_path(lg), evenings_page(lg))
         for slug in CHALLENGES:
             write(challenge_path(slug, lg), challenge_page(slug, lg))
     sitemap()
