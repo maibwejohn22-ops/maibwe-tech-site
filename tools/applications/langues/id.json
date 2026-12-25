@@ -28,20 +28,20 @@
     "zapio": {
       "kind": "Remote TV lewat Wi-Fi",
       "title": "Zapio: remote Smart TV untuk Android",
-      "description": "Remote hilang? Zapio mengendalikan Smart TV lewat Wi-Fi: Samsung, LG, Android TV, Google TV, Roku, dan Fire TV.",
+      "description": "Remote hilang? Zapio mengendalikan Smart TV lewat Wi-Fi: Samsung, LG, Philips, Panasonic, Android TV, Google TV, Roku, dan Fire TV.",
       "h1": "Remote TV hilang? Pakai ponsel Anda",
       "lead": "Zapio menemukan Smart TV di Wi-Fi rumah Anda. Setujui sekali di layar TV, lalu kendalikan dari ponsel.",
-      "bref": "Zapio adalah aplikasi Android yang menggantikan remote Smart TV dan bekerja lewat Wi-Fi. Berguna saat remote hilang, rusak, atau baterainya habis, meskipun ponsel Anda tidak punya inframerah. Bisa dipakai dengan TV Samsung (mulai 2016), LG, Android TV, Google TV, dan Roku, serta Amazon Fire TV. Tanpa iklan, tanpa akun, dan tanpa langganan: remote dasar gratis untuk satu TV, dan sekali bayar membuka sisanya.",
+      "bref": "Zapio adalah aplikasi Android yang menggantikan remote Smart TV dan bekerja lewat Wi-Fi. Berguna saat remote hilang, rusak, atau baterainya habis, meskipun ponsel Anda tidak punya inframerah. Bisa dipakai dengan TV Samsung (mulai 2016), LG, Philips, Panasonic, Android TV, Google TV, dan Roku, serta Amazon Fire TV. Tanpa iklan, tanpa akun, dan tanpa langganan: remote dasar gratis untuk satu TV, dan sekali bayar membuka sisanya.",
       "facts": ["Android", "33 bahasa", "Tanpa inframerah", "Remote dasar gratis untuk satu TV"],
       "features": [
-        ["TV yang didukung", "Samsung (Tizen, mulai 2016)", "LG (webOS)", "Android TV dan Google TV", "Roku dan Amazon Fire TV"],
-        ["Gratis untuk satu TV", "Panah, OK, kembali, beranda, dan menu", "Volume, bisu, dan saluran", "Getar di setiap tekanan"],
+        ["TV yang didukung", "Samsung (Tizen, mulai 2016)", "LG (webOS)", "Philips (Titan OS, Saphi), Panasonic, dan Vizio", "Android TV dan Google TV", "Roku dan Amazon Fire TV"],
+        ["Gratis untuk satu TV", "Panah, OK, kembali, beranda, menu, dan sumber", "Volume, bisu, dan saluran", "Getar di setiap tekanan"],
         ["Di Zapio Pro", "Touchpad dan keyboard ponsel", "Pintasan aplikasi dan tombol angka", "Beberapa TV"]
       ],
       "shots": ["Zapio: remote di layar ponsel", "Zapio: pencarian TV otomatis", "Zapio: mode touchpad"],
       "faq": [
         ["Apakah Zapio bisa dipakai tanpa inframerah?", "Ya. Zapio memakai Wi-Fi. Ponsel dan TV harus berada di jaringan yang sama."],
-        ["TV apa yang tidak didukung?", "Vizio, Panasonic, Hisense dengan sistem VIDAA, dan TV yang bukan Smart TV."],
+        ["TV apa yang tidak didukung?", "Hisense dengan sistem VIDAA, TV dengan TiVo, dan TV yang bukan Smart TV."],
         ["Bisakah Zapio menyalakan TV?", "Hanya jika TV menjaga jaringan tetap aktif saat siaga."],
         ["Apakah Zapio gratis?", "Remote dasar gratis untuk satu TV. Sekali bayar membuka Zapio Pro, tanpa langganan."]
       ]
@@ -201,7 +201,7 @@
           "etapes": [
             ["Matikan lalu nyalakan perangkatnya", "Dengan TV menyala, matikan dekoder, konsol, atau stick, nyalakan lagi, lalu putar video atau game. Banyak TV kemudian berpindah sendiri ke input yang tepat."],
             ["Coba tombol di TV", "Tekanan singkat sering membuka menu kecil di layar. Cari \"Sumber\" atau \"Input\": tekanan singkat untuk berpindah, tekanan lama untuk memilih."],
-            ["Ambil ponsel Anda", "Buka Zapio di Wi-Fi yang sama dengan TV. Ketuk Beranda, lalu cari input HDMI di layar dengan tombol panah dan OK."]
+            ["Ambil ponsel Anda", "Buka Zapio di Wi-Fi yang sama dengan TV. Ketuk Sumber, lalu pilih input HDMI, di ponsel atau di TV. Daftarnya tidak muncul? Ketuk Beranda, lalu cari input di layar dengan tombol panah dan OK."]
           ],
           "sections": [
             ["Di mana HDMI di layar", [
@@ -216,14 +216,15 @@
               "Samsung: pada beberapa model, joystick kecil membuka menu yang berisi \"Sumber\". Pada model terbaru, tombolnya sering hanya untuk mematikan, saluran, dan volume: gunakan ponsel.",
               "Sony: jika ada tiga tombol, tekan tombol daya beberapa kali sampai ke input, lalu pilih dengan + dan −. Jika hanya satu tombol, tekanan singkat untuk berpindah dan tekanan lama untuk memilih.",
               "Philips: jika berupa joystick, satu tekanan membuka menu yang berisi sumber.",
+              "Panasonic: tekan tombol input di belakang TV beberapa kali sampai perangkat Anda muncul.",
               "TCL, Hisense, Xiaomi: halaman bantuannya tidak menjelaskan ini. Coba tekanan singkat saat TV menyala."
             ]],
             ["Pertama kali, TV meminta izin Anda", [
-              "Android TV, Google TV, dan Fire TV: sebuah kode muncul di layar, lalu Anda mengetiknya di ponsel.",
+              "Android TV, Google TV, Fire TV, dan Philips: sebuah kode muncul di layar, lalu Anda mengetiknya di ponsel.",
               "Samsung dan LG: pesannya hanya muncul sekali. Tanpa remote apa pun, jawab dengan keyboard komputer di port USB."
             ]],
             ["TV tidak berpindah sendiri?", [
-              "Fitur ini bernama HDMI-CEC dan harus aktif di pengaturan TV. Setiap merek menamainya berbeda: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips).",
+              "Fitur ini bernama HDMI-CEC dan harus aktif di pengaturan TV. Setiap merek menamainya berbeda: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips), VIERA Link (Panasonic).",
               "Anda bisa mengaktifkannya dengan Zapio. Setelah itu, TV berpindah sendiri ke perangkat yang Anda nyalakan, bahkan tanpa remote."
             ]],
             ["TV tidak ada di Wi-Fi Anda?", [
@@ -258,7 +259,7 @@
         "nom": "Semua merek",
         "lien": "Letak tombol di TV, merek demi merek",
         "titre": "Cara menyalakan TV tanpa remote: di mana tombolnya? | Zapio",
-        "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Xiaomi: gambar ini menunjukkan letak tombol yang tersembunyi. Setelah itu ponsel Android menggantikan remote.",
+        "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Panasonic, Xiaomi: gambar menunjukkan letak tombol yang tersembunyi. Setelah itu ponsel Android menggantikan remote.",
         "h1": "Cara menyalakan TV tanpa remote: di mana tombolnya?",
         "intro": "Hampir semua TV punya tombol, hanya saja tersembunyi. Inilah tempat mencarinya dengan jari, merek demi merek. Setelah TV menyala, ponsel Android menggantikan remote.",
         "places": ["Di bawah layar, di tengah, di balik logo.", "Di bawah layar, di sisi kanan.", "Di belakang TV: di dekat sisi, lalu di bawah."],
@@ -269,6 +270,7 @@
           "allumer-tcl": "Di balik logo, menghadap ke bawah",
           "allumer-hisense": "Di balik layar, atau di bawahnya",
           "allumer-philips": "Joystick kecil, di bawah atau di belakang",
+          "allumer-panasonic": "Di belakang TV, di salah satu sisi",
           "allumer-xiaomi": "Logonya sendiri atau di belakang"
         },
         "etapes": [
@@ -279,7 +281,7 @@
         "sections": [
           ["Tidak ada tombol sama sekali?", [
             "Perangkat yang tersambung lewat HDMI bisa menyalakan TV. Kirim video ke Chromecast atau pasang Nintendo Switch yang menyala ke dok: beberapa TV akan menyala sendiri.",
-            "Di pengaturan TV, HDMI-CEC harus aktif. Setiap merek menamainya berbeda: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips)."
+            "Di pengaturan TV, HDMI-CEC harus aktif. Setiap merek menamainya berbeda: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips), VIERA Link (Panasonic)."
           ]],
           ["Layar tetap hitam?", [
             "Cari lampu kecil, biasanya di bagian bawah TV. Jika tidak menyala, tekan kabel daya di kedua ujungnya, lalu coba stopkontak lain tanpa kabel sambungan.",
@@ -291,7 +293,7 @@
         ],
         "faq": [
           ["Bisakah saya menyalakan TV dengan ponsel?", "Bisa, jika TV sudah mengenal ponsel Anda dan menjaga jaringan tetap aktif saat siaga: tekan tombol daya di Zapio. Untuk pertama kali, gunakan tombol di TV."],
-          ["TV apa saja yang bisa dikendalikan Zapio?", "TV Samsung mulai 2016, LG dengan webOS mulai 2014, serta TV dengan Google TV, Android TV, Roku, atau Fire TV. Vizio, Panasonic, Hisense dengan VIDAA, dan Philips dengan Titan OS tidak didukung."],
+          ["TV apa saja yang bisa dikendalikan Zapio?", "TV Samsung mulai 2016, LG dengan webOS mulai 2014, sebagian besar Smart TV Philips dan Panasonic, Vizio mulai 2016, serta TV dengan Google TV, Android TV, Roku, atau Fire TV. Hisense dengan VIDAA tidak didukung."],
           "infrarouge", "prix"
         ]
       }

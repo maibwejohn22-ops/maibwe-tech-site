@@ -70,36 +70,42 @@ Key facts (December 2026):
 
 ## Zapio: Wi-Fi TV remote (Android)
 
-Zapio is an Android app that replaces the remote of a smart TV over Wi-Fi. It helps when the remote is lost, broken or out of batteries, even if the phone has no infrared. It works with Samsung (2016 and newer), LG, Android TV, Google TV and Roku TVs, and with Amazon Fire TV. No ads, no account, no subscription: the basic remote is free for one TV, and a one-time purchase unlocks the rest.
+Zapio is an Android app that replaces the remote of a smart TV over Wi-Fi. It helps when the remote is lost, broken or out of batteries, even if the phone has no infrared. It works with Samsung (2016 and newer), LG, Philips, Panasonic, Vizio, Android TV, Google TV and Roku TVs, and with Amazon Fire TV. No ads, no account, no subscription: the basic remote is free for one TV, and a one-time purchase unlocks the rest.
 
 - [Zapio on Google Play](https://play.google.com/store/apps/details?id=com.maibwetech.zapio)
-- [Lost the remote? Use your phone](https://johnmaibwe.com/en/zapio/): Lost the remote? Zapio controls your smart TV over Wi-Fi: Samsung, LG, Android TV, Google TV, Roku and Fire TV.
+- [Lost the remote? Use your phone](https://johnmaibwe.com/en/zapio/): Lost the remote? Zapio controls your smart TV over Wi-Fi: Samsung, LG, Philips, Panasonic, Vizio, Android TV, Google TV, Roku and Fire TV.
+- [Which app can control your TV?](https://johnmaibwe.com/en/zapio/which-tv-remote-app/): Samsung, LG, Roku, Fire TV, Google TV, TCL, Hisense, Vizio, Sony: the official remote app for each TV, what it asks for, and whether Zapio works too.
 - [Lost your Samsung TV remote? Use your phone](https://johnmaibwe.com/en/zapio/samsung-tv/): Control a Samsung smart TV with an Android phone over Wi-Fi. And how to choose “Allow” on the TV when you have no remote at all.
 - [Lost your LG TV remote? Use your phone](https://johnmaibwe.com/en/zapio/lg-tv/): Control an LG webOS TV with an Android phone over Wi-Fi. How to accept the connection without a remote, and what the button on the TV can do.
 - [Lost your Android TV or Google TV remote? A code is enough](https://johnmaibwe.com/en/zapio/android-tv-google-tv/): Sony, TCL, Philips, Xiaomi, Chromecast with Google TV: the TV shows a code, you type it on an Android phone. No remote needed.
 - [Lost your Roku remote? One setting, and your phone replaces it](https://johnmaibwe.com/en/zapio/roku/): Control a Roku or a Roku TV with an Android phone. The setting to change when remote apps stopped working after the December 2024 update.
 - [Lost your Fire TV remote? Four digits are enough](https://johnmaibwe.com/en/zapio/fire-tv/): Control a Fire TV Stick with an Android phone: a 4-digit code is enough. And the trick for a stick still on your old Wi-Fi.
+- [Lost your Philips TV remote? A code is enough](https://johnmaibwe.com/en/zapio/philips-tv/): Philips TV with Titan OS, Saphi or Google TV: it shows a code, you type it on an Android phone, and the phone replaces the lost remote.
+- [Lost your Vizio or Onn TV remote? Four digits are enough](https://johnmaibwe.com/en/zapio/vizio-tv/): Vizio TV from 2016 onwards, or Onn with Vizio OS: a 4-digit code is enough to control it with an Android phone. And what the button on the TV does.
+- [Lost your Panasonic TV remote? Your phone takes over](https://johnmaibwe.com/en/zapio/panasonic-tv/): Control a Panasonic VIERA smart TV with an Android phone, over Wi-Fi. And how to open its settings without a remote, with the buttons on the TV.
 - [Connect a TV to Wi-Fi without a remote, with just one phone](https://johnmaibwe.com/en/zapio/connect-tv-to-wifi-without-remote/): New router and a lost remote? One Android phone is enough: it stands in for your old Wi-Fi, the TV joins it, and you take control.
 - [How to change your TV to HDMI without a remote](https://johnmaibwe.com/en/zapio/change-tv-to-hdmi-without-remote/): Cable box, console or stick plugged in, but no remote? The device itself, the button on the TV or your Android phone can change the input.
-- [Turn on a TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-tv-without-remote/): Samsung, LG, Sony, TCL, Hisense, Philips, Xiaomi: a drawing shows where the power button hides. Then your Android phone replaces the remote.
+- [Turn on a TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-tv-without-remote/): Samsung, LG, Sony, TCL, Hisense, Vizio, Philips, Panasonic, Xiaomi: a drawing shows where the button hides. Then your Android phone replaces the remote.
 - [Turn on a Samsung TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-samsung-tv-without-remote/): The button of a Samsung TV is under the screen, in the middle or on the right, or behind it. A drawing shows where, then your phone replaces the remote.
 - [Turn on an LG TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-lg-tv-without-remote/): The button of an LG TV is under the logo or behind the TV. A drawing shows where to feel for it, then your Android phone replaces the remote.
 - [Turn on a Sony TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-sony-tv-without-remote/): Every Sony TV has a power button, often under the screen, right of the logo. A drawing shows where, then your Android phone replaces the remote.
 - [Turn on a TCL TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-tcl-tv-without-remote/): The button of a TCL TV is often under the screen, facing down. A drawing shows where, then your Android phone replaces the remote: Google TV, Roku, Fire TV.
 - [Turn on a Hisense TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-hisense-tv-without-remote/): Look for the button of a Hisense TV behind the screen, then under it. A drawing shows where, and the TV’s system tells if your phone can control it.
 - [Turn on a Roku TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-roku-tv-without-remote/): TCL, Hisense, Onn or Philips: on a Roku TV, the button hides under the screen or behind it. A drawing shows where, then your Android phone takes over.
+- [Turn on a Vizio TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-vizio-tv-without-remote/): Under the screen on recent Vizio TVs, behind older ones: a drawing shows where. Then a 4-digit code turns your Android phone into the remote.
 - [Turn on a Philips TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-philips-tv-without-remote/): A tiny joystick under the screen or behind it turns a Philips TV on and changes the volume. Where to find it, then how to carry on with an Android phone.
+- [Turn on a Panasonic TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-panasonic-tv-without-remote/): The buttons of a Panasonic TV are behind it, on one side. What each one does, how to open the menu with them, then how your phone takes over.
 - [Turn on a Xiaomi TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-xiaomi-tv-without-remote/): Touch the logo under the screen, or look for the button behind the TV. A drawing shows where, then your Android phone replaces the remote.
 - [Printable Wi-Fi sign, with the TV remote on it](https://johnmaibwe.com/en/zapio/wifi-sign/): Make a free Wi-Fi sign for your guests: one QR code to connect, one to control the TV from their phone. 33 languages, no account, nothing leaves your browser.
 - Zapio in other languages: [Français](https://johnmaibwe.com/zapio/), [Español](https://johnmaibwe.com/es/zapio/), [Português](https://johnmaibwe.com/pt/zapio/), [العربية](https://johnmaibwe.com/ar/zapio/), [Čeština](https://johnmaibwe.com/cs/zapio/), [Ελληνικά](https://johnmaibwe.com/el/zapio/), [Suomi](https://johnmaibwe.com/fi/zapio/), [עברית](https://johnmaibwe.com/he/zapio/), [हिन्दी](https://johnmaibwe.com/hi/zapio/), [Hrvatski](https://johnmaibwe.com/hr/zapio/), [Magyar](https://johnmaibwe.com/hu/zapio/), [Bahasa Indonesia](https://johnmaibwe.com/id/zapio/), [Nederlands](https://johnmaibwe.com/nl/zapio/), [Polski](https://johnmaibwe.com/pl/zapio/), [Română](https://johnmaibwe.com/ro/zapio/), [Slovenčina](https://johnmaibwe.com/sk/zapio/), [ไทย](https://johnmaibwe.com/th/zapio/), [Türkçe](https://johnmaibwe.com/tr/zapio/), [Українська](https://johnmaibwe.com/uk/zapio/)
 
 Key facts (December 2026):
 - Android; 33 languages; No infrared needed; Basic remote free for one TV.
-- Supported TVs: Samsung (Tizen, 2016 and newer); LG (webOS); Android TV and Google TV; Roku and Amazon Fire TV.
-- Free for one TV: D-pad, OK, back, home and menu; Volume, mute and channels; Haptic feedback.
+- Supported TVs: Samsung (Tizen, 2016 and newer); LG (webOS); Philips (Titan OS, Saphi), Panasonic and Vizio; Android TV and Google TV; Roku and Amazon Fire TV.
+- Free for one TV: D-pad, OK, back, home, menu and source; Volume, mute and channels; Haptic feedback.
 - With Zapio Pro: Touchpad and phone keyboard; App shortcuts and number pad; Several TVs.
 - Does Zapio work without infrared? Yes. Zapio uses Wi-Fi. Your phone and TV must be on the same network.
-- Which TVs are not supported? Vizio, Panasonic, Hisense VIDAA and non-smart TVs are not supported.
+- Which TVs are not supported? Hisense TVs with VIDAA, TVs with TiVo and non-smart TVs are not supported.
 - Can Zapio turn my TV on? Only if the TV keeps its network on in standby.
 - Is Zapio free? The basic remote is free for one TV. A one-time purchase unlocks Zapio Pro, with no subscription.
 

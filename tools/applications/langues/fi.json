@@ -28,20 +28,20 @@
     "zapio": {
       "kind": "Television kaukosäädin wifin kautta",
       "title": "Zapio: älytelevision kaukosäädin Androidille",
-      "description": "Kaukosäädin hukassa? Zapio ohjaa älytelevisiota wifin kautta: Samsung, LG, Android TV, Google TV, Roku ja Fire TV.",
+      "description": "Kaukosäädin hukassa? Zapio ohjaa älytelevisiota wifin kautta: Samsung, LG, Philips, Panasonic, Android TV, Google TV, Roku ja Fire TV.",
       "h1": "Kaukosäädin hukassa? Käytä puhelinta",
       "lead": "Zapio löytää älytelevisiosi kodin wifistä. Hyväksy kerran television ruudulla, ja ohjaat sitä jo puhelimella.",
-      "bref": "Zapio on Android-sovellus, joka korvaa älytelevision kaukosäätimen ja toimii wifin kautta. Siitä on apua, kun kaukosäädin on hukassa tai rikki tai sen paristot ovat lopussa, vaikka puhelimessa ei olisi infrapunaa. Se toimii Samsungin (vuodesta 2016), LG:n, Android TV-, Google TV- ja Roku-televisioiden sekä Amazon Fire TV:n kanssa. Ei mainoksia, ei tiliä eikä tilausta: perusohjain on ilmainen yhdelle televisiolle, ja kertaostolla saat loput.",
+      "bref": "Zapio on Android-sovellus, joka korvaa älytelevision kaukosäätimen ja toimii wifin kautta. Siitä on apua, kun kaukosäädin on hukassa tai rikki tai sen paristot ovat lopussa, vaikka puhelimessa ei olisi infrapunaa. Se toimii Samsungin (vuodesta 2016), LG:n, Philipsin, Panasonicin, Android TV-, Google TV- ja Roku-televisioiden sekä Amazon Fire TV:n kanssa. Ei mainoksia, ei tiliä eikä tilausta: perusohjain on ilmainen yhdelle televisiolle, ja kertaostolla saat loput.",
       "facts": ["Android", "33 kieltä", "Ei infrapunaa", "Perusohjain ilmaiseksi yhdelle televisiolle"],
       "features": [
-        ["Tuetut televisiot", "Samsung (Tizen, vuodesta 2016)", "LG (webOS)", "Android TV ja Google TV", "Roku ja Amazon Fire TV"],
-        ["Ilmainen yhdelle televisiolle", "Nuolet, OK, takaisin, koti ja valikko", "Äänenvoimakkuus, mykistys ja kanavat", "Värinä jokaisella painalluksella"],
+        ["Tuetut televisiot", "Samsung (Tizen, vuodesta 2016)", "LG (webOS)", "Philips (Titan OS, Saphi), Panasonic ja Vizio", "Android TV ja Google TV", "Roku ja Amazon Fire TV"],
+        ["Ilmainen yhdelle televisiolle", "Nuolet, OK, takaisin, koti, valikko ja lähde", "Äänenvoimakkuus, mykistys ja kanavat", "Värinä jokaisella painalluksella"],
         ["Zapio Prossa", "Kosketuslevy ja puhelimen näppäimistö", "Sovellusten pikakuvakkeet ja numeronäppäimet", "Useita televisioita"]
       ],
       "shots": ["Zapio: kaukosäädin puhelimen ruudulla", "Zapio: television automaattinen haku", "Zapio: kosketuslevytila"],
       "faq": [
         ["Toimiiko Zapio ilman infrapunaa?", "Kyllä. Zapio käyttää wifiä. Puhelimen ja television on oltava samassa verkossa."],
-        ["Mitä televisioita ei tueta?", "Vizio, Panasonic, VIDAA-järjestelmällä toimiva Hisense ja muut kuin älytelevisiot."],
+        ["Mitä televisioita ei tueta?", "VIDAA-järjestelmällä toimiva Hisense, TiVo-televisiot ja muut kuin älytelevisiot."],
         ["Voiko Zapio käynnistää television?", "Vain jos televisio pitää verkon päällä valmiustilassa."],
         ["Onko Zapio ilmainen?", "Perusohjain on ilmainen yhdelle televisiolle. Kertaosto avaa Zapio Pron, ilman tilausta."]
       ]
@@ -201,7 +201,7 @@
           "etapes": [
             ["Sammuta laite ja käynnistä se uudelleen", "Pidä televisio päällä. Sammuta digiboksi, konsoli tai tikku, käynnistä se uudelleen ja avaa video tai peli. Moni televisio vaihtaa silloin itse oikeaan tuloon."],
             ["Kokeile television painiketta", "Lyhyt painallus avaa usein ruudulle pienen valikon. Etsi ”Lähde” tai ”Tulo”: lyhyillä painalluksilla siirryt, pitkä valitsee."],
-            ["Ota puhelin esiin", "Avaa Zapio samassa wifissä kuin televisio. Napauta Koti ja etsi ruudulta HDMI-tulo nuolilla ja OK-painikkeella."]
+            ["Ota puhelin esiin", "Avaa Zapio samassa wifissä kuin televisio. Napauta Lähde ja valitse HDMI-tulo puhelimesta tai televisiosta. Eikö luetteloa näy? Napauta Koti ja etsi tulo ruudulta nuolilla ja OK-painikkeella."]
           ],
           "sections": [
             ["Missä HDMI on ruudulla", [
@@ -216,14 +216,15 @@
               "Samsung: joissakin malleissa pieni ohjaussauva avaa valikon, jossa on ”Lähde”. Uusimmissa painike hoitaa usein vain sammutuksen, kanavat ja äänenvoimakkuuden: käytä puhelinta.",
               "Sony: jos painikkeita on kolme, paina virtapainiketta useita kertoja, kunnes pääset tuloihin, ja valitse sitten painikkeilla + ja −. Jos painikkeita on yksi, lyhyillä painalluksilla siirryt ja pitkä valitsee.",
               "Philips: jos painike on ohjaussauva, yksi painallus avaa valikon, jossa ovat lähteet.",
+              "Panasonic: paina television takana olevaa tulopainiketta useita kertoja, kunnes laitteesi kuva näkyy.",
               "TCL, Hisense, Xiaomi: niiden ohjesivut eivät kerro tästä. Kokeile lyhyttä painallusta, kun televisio on päällä."
             ]],
             ["Ensimmäisellä kerralla televisio pyytää luvan", [
-              "Android TV, Google TV ja Fire TV: ruudulle tulee koodi, jonka kirjoitat puhelimeen.",
+              "Android TV, Google TV, Fire TV ja Philips: ruudulle tulee koodi, jonka kirjoitat puhelimeen.",
               "Samsung ja LG: viesti näkyy vain kerran. Jos sinulla ei ole mitään kaukosäädintä, vastaa USB-porttiin kytketyllä tietokoneen näppäimistöllä."
             ]],
             ["Eikö televisio vaihda itse?", [
-              "Toiminnon nimi on HDMI-CEC, ja sen on oltava käytössä television asetuksissa. Jokainen merkki kutsuu sitä eri nimellä: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips).",
+              "Toiminnon nimi on HDMI-CEC, ja sen on oltava käytössä television asetuksissa. Jokainen merkki kutsuu sitä eri nimellä: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips), VIERA Link (Panasonic).",
               "Voit ottaa sen käyttöön Zapiolla. Sen jälkeen televisio vaihtaa itse laitteeseen, jonka käynnistät, myös ilman kaukosäädintä."
             ]],
             ["Eikö televisio ole wifissäsi?", [
@@ -258,7 +259,7 @@
         "nom": "Kaikki merkit",
         "lien": "Missä television painike on, merkki merkiltä",
         "titre": "Televisio päälle ilman kaukosäädintä: missä painike on? | Zapio",
-        "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Xiaomi: piirros näyttää, minne painike on piilotettu. Sitten Android-puhelin korvaa kaukosäätimen.",
+        "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Panasonic, Xiaomi: piirros näyttää, minne painike on piilotettu. Sitten Android-puhelin korvaa kaukosäätimen.",
         "h1": "Televisio päälle ilman kaukosäädintä: missä painike on?",
         "intro": "Melkein jokaisessa televisiossa on painike, se on vain hyvin piilossa. Tästä näet, mistä etsit sitä sormella, merkki merkiltä. Kun televisio on päällä, Android-puhelin korvaa kaukosäätimen.",
         "places": ["Ruudun alla, keskellä, logon takana.", "Ruudun alla, oikealla puolella.", "Television takana: reunoissa, sitten alhaalla."],
@@ -269,6 +270,7 @@
           "allumer-tcl": "Logon takana, alaspäin",
           "allumer-hisense": "Ruudun takana, tai jos ei siellä, sen alla",
           "allumer-philips": "Pieni ohjaussauva, alla tai takana",
+          "allumer-panasonic": "Television takana, toisella sivulla",
           "allumer-xiaomi": "Itse logo tai takana"
         },
         "etapes": [
@@ -279,7 +281,7 @@
         "sections": [
           ["Eikö painiketta ole lainkaan?", [
             "HDMI-liitännässä oleva laite voi käynnistää television. Lähetä video Chromecastiin tai aseta päällä oleva Nintendo Switch telakkaan: jotkin televisiot käynnistyvät silloin itsestään.",
-            "Television asetuksissa on oltava käytössä HDMI-CEC. Jokainen merkki kutsuu sitä eri nimellä: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips)."
+            "Television asetuksissa on oltava käytössä HDMI-CEC. Jokainen merkki kutsuu sitä eri nimellä: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips), VIERA Link (Panasonic)."
           ]],
           ["Pysyykö ruutu mustana?", [
             "Etsi pieni valo, yleensä television alareunasta. Jos se ei pala, paina virtajohto kunnolla kiinni molemmista päistä ja kokeile toista pistorasiaa ilman jatkojohtoa.",
@@ -291,7 +293,7 @@
         ],
         "faq": [
           ["Voinko käynnistää television puhelimella?", "Kyllä, jos televisio tuntee jo puhelimesi ja pitää verkon päällä valmiustilassa: paina Zapion virtapainiketta. Käytä ensimmäisellä kerralla television omaa painiketta."],
-          ["Mitä televisioita Zapio ohjaa?", "Samsungin televisioita vuodesta 2016, LG:n webOS-televisioita vuodesta 2014 sekä televisioita, joissa on Google TV, Android TV, Roku tai Fire TV. Vizio, Panasonic, VIDAA-järjestelmän Hisense ja Titan OS -järjestelmän Philips eivät ole tuettuja."],
+          ["Mitä televisioita Zapio ohjaa?", "Samsungin televisioita vuodesta 2016, LG:n webOS-televisioita vuodesta 2014, useimpia Philipsin ja Panasonicin älytelevisioita, Vizion televisioita vuodesta 2016 sekä televisioita, joissa on Google TV, Android TV, Roku tai Fire TV. VIDAA-järjestelmän Hisense ei ole tuettu."],
           "infrarouge", "prix"
         ]
       }

@@ -52,7 +52,9 @@ Texts come from apps.json (apps), outils.json (online tools) and guides.json (gu
 English, and from one file per added language (es.json, pt.json) with the same shape. The printable
 keyboard, the challenges, the 88 days, the workshop, the sleep pages, the tune sent by a link and the
 button of the TV have their four languages in clavier.json, defis.json, jours.json, atelier.json,
-sommeil.json, air.json and bouton.json. The sign for guests and the page its code opens are in maison.json;
+sommeil.json, air.json and bouton.json. The guide that says which app goes with which TV is in choix.json:
+« teles » holds, for each kind of TV, whether Zapio controls it and the guide that goes on from there.
+The sign for guests and the page its code opens are in maison.json;
 what they say in the language of each guest is in maison-langues.json. In the same way, the page that Kleara
 sends after a clean-up is in libere.json and libere-langues.json (words of the app itself).
 A language that only speaks about some apps has everything in one file, langues/<language>.json: its words for
@@ -138,6 +140,11 @@ for lg, texts in BUTTON.items():  # These guides join the others of Zapio.
         if len(guide["places"]) != len(bouton.PLACES[guide["id"]][1]):
             raise SystemExit(f"bouton.json, {lg}, {guide['id']}: not as many « places » as numbers on the drawing")
     GUIDES["zapio"][lg]["pages"] += texts["pages"]
+CHOICE = json.loads((HERE / "choix.json").read_text(encoding="utf-8"))
+for lg in ("fr", "en", "es", "pt"):  # And this one comes first: it leads to the others.
+    if {row[0] for row in CHOICE[lg]["page"]["teles"]} != set(CHOICE["teles"]):
+        raise SystemExit(f"choix.json, {lg}: not the same TVs as in « teles »")
+    GUIDES["zapio"][lg]["pages"].insert(0, CHOICE[lg]["page"])
 
 UI = {
     "fr": dict(lang="fr-CA", skip="Aller au contenu", home="/", name="Français", others="Autres langues", get="Disponible sur", brief="{}, en bref", feat="Ce que fait l’app",
@@ -992,8 +999,9 @@ def guide_page(slug: str, lg: str, p: dict) -> str:
 
 # ---------- Guides: where the button of a TV is, one page per brand (Zapio) ----------
 
-# What the TV shows once it is on, and the guide that goes on from there, when Zapio controls it.
-SYSTEM_GUIDES = {"google": "android", "roku": "roku", "firetv": "firetv"}
+# What the TV shows once it is on, and the guide that goes on from there, when Zapio controls it. « vizio » is
+# here for its help pages only: they stay out of the languages that have no guide for that brand.
+SYSTEM_GUIDES = {"google": "android", "roku": "roku", "firetv": "firetv", "titan": "philips", "viera": "panasonic", "vizio": "vizio"}
 
 
 def button_picture(ident: str) -> str:
@@ -1099,6 +1107,71 @@ def button_page(lg: str, p: dict) -> str:
     </section>
 {others}{link_section("apres", b["apres"], guide_links("zapio", lg))}"""
     return shell("zapio", lg, paths, p["titre"], p["description"], ld, main, share=button_picture(p["id"]))
+
+
+def linked(s: str) -> str:
+    """For the texts that name official pages: [words](address) becomes a link."""
+    return re.sub(r"\[([^]]+)]\(([^)]+)\)", r'<a href="\2">\1</a>', esc(s))
+
+
+def choice_page(lg: str, p: dict) -> str:
+    """Which app controls which TV: the official one first and what it asks for, then whether Zapio does too."""
+    app, t, c = APPS["zapio"], GUIDES["zapio"][lg], CHOICE[lg]
+    place = f"zapio-{p['id']}"
+    paths, btn = guide_paths("zapio", p["id"]), button("zapio", lg, place)
+    url = SITE + paths[lg]
+    faq = shared(t, p, "faq")
+    ld = [breadcrumbs([(app["name"], path("zapio", lg)), (p["h1"], paths[lg])]), faq_ld(url, lg, faq)]
+    brands = "".join(f'<li><a href="#{ident}">{esc(BUTTON[lg]["autres"] if ident == "autres-marques" else name)}</a></li>'
+                     for ident, name, *_ in p["teles"])
+    cards, there = "", {q["id"] for q in t["pages"]}  # Portuguese has no guide for the brands not sold in Brazil.
+    for ident, name, official, ours in p["teles"]:
+        answer, guide = CHOICE["teles"][ident]
+        links = [(guide_path("zapio", lg, guide), BUTTON[lg]["guide"], f"{BUTTON[lg]['guide']} ({name})")] if guide in there else []
+        if answer != "non":
+            links.append((play(app, place), c["installer"], f"{c['installer']} ({name})"))
+        more = " ".join(f'<a href="{esc(to)}" aria-label="{esc(label)}">{esc(words)}</a>' for to, words, label in links)
+        cards += f"""
+          <article class="card" id="{ident}">
+            <div><h3>{esc(name)}</h3><span class="{answer}">{esc(c['verdict'][answer])}</span></div>
+            <p>{linked(official)}</p>
+            <p>{linked(ours)}</p>{f'{chr(10)}            <p class="vers">{more}</p>' if more else ""}
+          </article>"""
+    main = f"""    <section class="outil" aria-labelledby="h1">
+      <div class="wrap">
+        <nav class="fil" aria-label="{TOOL_UI[lg]['trail']}"><a href="{path('zapio', lg)}">{esc(app['name'])}</a></nav>
+        <h1 id="h1">{esc(p['h1'])}</h1>
+        <p class="lead">{esc(p['intro'])}</p>
+        <p class="intro">{esc(p['franc'])}</p>
+        <h2 id="choisir">{esc(c['choisir'])}</h2>
+        <ul class="liens" role="list">{brands}</ul>
+        <div class="choix">{cards}
+        </div>
+        <p class="partage">{esc(c['aide'])} <button type="button" data-partager="{esc(c['partage'])}" data-copie="{TOOL_UI[lg]['copied']}">{esc(BUTTON[lg]['inviter'])}</button></p>
+        <div class="suite">
+          <img src="{IMG}/zapio-icon.webp" width="64" height="64" alt="">
+          <p><strong>{esc(t['suite'])}</strong>{esc(t['suite_texte'])}</p>
+          {btn}
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap texte guide">{reading("zapio", lg, p["sections"])}
+      </div>
+    </section>
+
+    <section aria-labelledby="faq">
+      <div class="wrap">
+        <div class="faq">
+          <h2 id="faq">{WORDS[lg]['faq']}</h2>{questions(faq)}
+        </div>
+        <p class="again">{btn}</p>
+      </div>
+    </section>
+{link_section("guides", t["titre_liens"], guide_links("zapio", lg, p["id"]))}
+{link_section("guides-bouton", BUTTON[lg]["titre_liens"], guide_links("zapio", lg, places=True))}"""
+    return shell("zapio", lg, paths, p["titre"], p["description"], ld, main)
 
 
 def button_files() -> None:
@@ -2495,7 +2568,8 @@ def main() -> None:
         write(path(f"{slug}/{p['adresse']}", lg), tool_page(slug, lg, p))
     guides = [(s, lg, p) for s in GUIDES for lg in WORDS if lg in GUIDES[s] for p in GUIDES[s][lg]["pages"]]
     for slug, lg, p in guides:
-        write(guide_path(slug, lg, p["id"]), button_page(lg, p) if "places" in p else guide_page(slug, lg, p))
+        special = button_page if "places" in p else choice_page if "teles" in p else None
+        write(guide_path(slug, lg, p["id"]), special(lg, p) if special else guide_page(slug, lg, p))
     for lg in UI:
         write(keyboard_path(lg), keyboard_page(lg))
         write(days_path(lg), days_page(lg))
