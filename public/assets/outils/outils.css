@@ -1,5 +1,5 @@
 /* Online tools of the Android apps: the piano, the sleep sounds, the duplicate photos, the 31-day
-   challenges and the 88 days of piano (tools/applications/build.py). Comes on top of applications.css. */
+   challenges, the 88 days of piano and the 30-minute workshop (tools/applications/build.py). Comes on top of applications.css. */
 [hidden] { display: none !important; }
 
 /* The tool */
@@ -141,7 +141,68 @@ details:has(.histoires) summary { padding: 12px 0; font-size: 20px; font-weight:
 .histoires .futur { grid-column: span 1; align-self: start; background: none; border-style: dashed; }
 .histoires .futur h3 { margin-bottom: 0; font-size: 16px; color: var(--muted); }
 .histoires .futur :is(p, span) { display: none; }
-.morceau .partage + .faq { margin-top: 48px; }
+.morceau .partage + :is(.faq, .guide) { margin-top: 48px; }
+
+/* 30-minute workshop: the big screen, the counter of the group, the sheet of each person */
+.atelier { scroll-margin-top: 12px; }
+.atelier h2 { margin: 0 0 6px; font-size: clamp(22px, 3vw, 28px); line-height: 1.2; }
+.atelier .aide, .mesure .aide { margin: 0; color: var(--muted); font-size: 16px; }
+.atelier .aide + .reglages { margin-top: 14px; }
+.atelier .reglages label, .mesure .reglages label { font-size: 16px; }
+.atelier #accueil + #seance + #compteur { margin-top: 22px; padding-top: 20px; border-top: 1px solid var(--line); }
+.atelier #accueil[hidden] + #seance + #compteur { margin-top: 0; padding-top: 0; border-top: 0; }
+.atelier #commencer { min-height: 56px; padding: 0 28px; font-size: 19px; }
+.atelier :is(#commencer, #apres, form button) { background: var(--accent); border-color: var(--accent-ink); color: #fff; }
+.atelier :is(#commencer, #apres, form button):hover { background: var(--accent); filter: brightness(1.12); }
+.jeu input[type="text"] {
+  font: inherit; font-size: 18px; font-weight: 600; color: var(--text); min-height: 44px; min-width: 0; padding: 0 12px;
+  background: #0d1222; border: 1px solid rgba(255, 255, 255, 0.28); border-radius: 12px;
+}
+.atelier .rang { display: flex; align-items: center; gap: 16px; margin: 0; color: var(--accent-ink); font-weight: 700; }
+.atelier .corps { display: grid; gap: 20px; margin: 18px 0; }
+#consigne h3 { margin: 0 0 10px; font-size: clamp(30px, 5.2vw, 60px); line-height: 1.06; letter-spacing: -0.02em; }
+#consigne p { margin: 0 0 12px; font-size: clamp(18px, 2.2vw, 27px); line-height: 1.4; }
+.ou b { color: var(--accent-ink); margin-right: 4px; }
+.minuteur { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+#reste { font-size: clamp(64px, 12vw, 128px); line-height: 1; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.minuteur figure { margin: 0; width: 132px; font-size: 13px; line-height: 1.3; text-align: center; color: var(--muted); }
+.minuteur figure img { width: 100%; border-radius: 10px; margin-bottom: 6px; }
+.minuteur figure b { display: block; color: var(--text); overflow-wrap: anywhere; }
+@media (min-width: 860px) {
+  .atelier .corps { grid-template-columns: minmax(0, 1fr) auto; gap: 40px; margin: 26px 0; }
+  .minuteur { flex-direction: column; justify-content: start; }
+  .minuteur figure { width: 190px; font-size: 15px; }
+}
+.atelier:fullscreen { display: flex; flex-direction: column; justify-content: safe center; overflow: auto; padding: 3vh 5vw; background: var(--bg); border: 0; border-radius: 0; }
+.atelier:fullscreen #consigne h3 { font-size: min(5.6vw, 9vh); }
+.atelier:fullscreen #consigne p { font-size: min(2.6vw, 4vh); }
+.atelier:fullscreen #reste { font-size: min(14vw, 22vh); }
+.atelier:fullscreen :is(.rang, #ensuite) { font-size: min(1.9vw, 3vh); }
+.atelier:fullscreen .minuteur figure { width: min(18vw, 27vh); font-size: min(1.5vw, 2.2vh); }
+#seance .reglages { margin: 18px 0 0; }
+.atelier .reglages input[type="checkbox"] { width: 22px; height: 22px; accent-color: var(--accent); }
+.atelier #alerte:not(:empty) { margin: 0 0 12px; color: #ffb3a8; }
+#somme { margin-top: 8px; }
+#somme p { margin: 0; color: var(--muted); }
+#total { display: block; font-size: clamp(48px, 9vw, 96px); line-height: 1.1; letter-spacing: -0.03em; color: var(--text); }
+#chiffres { list-style: none; margin: 14px 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.atelier #chiffres button { min-height: 40px; font-variant-numeric: tabular-nums; }
+.mesure .reglages { gap: 14px 28px; }
+.mesure #resultat { margin: 0 0 10px; font-size: 20px; font-weight: 700; }
+.mesure #resultat:empty { display: none; }
+#fiche { scroll-margin-top: 0; }
+.etapes { list-style: none; counter-reset: etape; margin: 24px 0 0; padding: 0; display: grid; gap: 12px; }
+@media (min-width: 760px) { .etapes { grid-template-columns: repeat(2, 1fr); } }
+.etapes li { counter-increment: etape; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 18px 16px; }
+.etapes h3 { display: flex; align-items: center; gap: 12px; font-size: 20px; line-height: 1.25; margin: 0 0 10px; }
+.etapes h3::before {
+  content: counter(etape); flex: none; display: grid; place-items: center; width: 36px; height: 36px;
+  border-radius: 50%; background: var(--accent); color: #fff; font-weight: 800; font-size: 17px;
+}
+.etapes p { margin: 0 0 8px; color: #d3daea; line-height: 1.5; }
+.etapes .ou { font-size: 16px; color: var(--muted); }
+.etapes .vers { margin: 0; }
+.etapes .vers a { display: inline-block; padding: 6px 0; font-weight: 600; }
 
 /* The notes of a song */
 .partition { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 14px; }

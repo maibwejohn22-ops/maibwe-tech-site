@@ -10,6 +10,7 @@
     python3 tools/applications/build.py --notes    # also (re)create the picture of each song: see feuilles.py
     python3 tools/applications/build.py --defis    # also (re)create the calendars of the 31-day challenges: see defis.py
     python3 tools/applications/build.py --jours    # also (re)create the keyboard to colour in of the 88 days: see jours.py
+    python3 tools/applications/build.py --atelier  # also (re)create the sheets to print of the workshop: see atelier.py
 
 Outputs (never edit them by hand, they are overwritten):
     public/<app>/index.html       https://johnmaibwe.com/<app>/      (fr-CA)
@@ -22,20 +23,22 @@ Outputs (never edit them by hand, they are overwritten):
     public/<app>/<challenge>/     31 small tasks to tick (pianova, kleara); the calendar to print (--defis only)
     public/pianova/<88 days>/     a piano that gains one key a day until Piano Day; the keyboard to colour
                                   in (--jours only)
+    public/kleara/<workshop>/     a 30-minute session to run with a group; its sheets to print (--atelier only)
     public/assets/applications/   icons, manifests; screenshots, share images (--images only)
     public/assets/outils/         sounds of the online tools (--sounds only), pictures of the
                                   printable keyboard (--pdf only), of the songs (--notes only), of the
-                                  challenges (--defis only) and of the 88 days (--jours only)
+                                  challenges (--defis only), of the 88 days (--jours only) and of the
+                                  workshop (--atelier only)
     public/sitemap.xml            the block between the « applications » markers
 
 Texts come from apps.json (apps), outils.json (online tools) and guides.json (guides) for French and
 English, and from one file per added language (es.json, pt.json) with the same shape. The printable
-keyboard, the challenges and the 88 days have their four languages in clavier.json, defis.json and
-jours.json. Only state what the published app does. The visible FAQ and the FAQPage structured data share the same text,
+keyboard, the challenges, the 88 days and the workshop have their four languages in clavier.json,
+defis.json, jours.json and atelier.json. Only state what the published app does. The visible FAQ and the FAQPage structured data share the same text,
 so they cannot drift apart. Styles: public/assets/applications/applications.css (every page) and
 public/assets/outils/outils.css (online tools).
 Scripts: page.js (one-tap install, share) on every page, piano.js, sons.js or photos.js on the tools,
-defi.js on the challenges, piano.js and jours.js on the 88 days.
+defi.js on the challenges, piano.js and jours.js on the 88 days, atelier.js on the workshop.
 """
 from __future__ import annotations
 
@@ -49,6 +52,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import quote
 
+import atelier
 import defis
 import feuilles
 import imprimer
@@ -70,6 +74,8 @@ CHALLENGES = json.loads((HERE / "defis.json").read_text(encoding="utf-8"))
 CHALLENGE_UI = CHALLENGES.pop("commun")
 DAYS = json.loads((HERE / "jours.json").read_text(encoding="utf-8"))
 DAY_LIST = DAYS.pop("jours")
+WORKSHOP = json.loads((HERE / "atelier.json").read_text(encoding="utf-8"))
+STEP_MINUTES, LENGTHS = WORKSHOP.pop("minutes"), WORKSHOP.pop("durees")
 for added in ("es", "pt"):
     texts = json.loads((HERE / f"{added}.json").read_text(encoding="utf-8"))
     for group, name in ((APPS, "apps"), (TOOLS, "outils"), (GUIDES, "guides")):
@@ -191,6 +197,11 @@ def challenge_path(slug: str, lg: str) -> str:
 def days_path(lg: str) -> str:
     """Address of the piano that gains one key a day."""
     return path(f"pianova/{DAYS[lg]['adresse']}", lg)
+
+
+def workshop_path(lg: str) -> str:
+    """Address of the 30-minute workshop, short enough to be typed from a screen."""
+    return path(f"kleara/{WORKSHOP[lg]['adresse']}", lg)
 
 
 def guide_links(slug: str, lg: str, here: str = "") -> str:
@@ -346,6 +357,8 @@ def page(slug: str, lg: str) -> str:
         trial += f'\n          <p class="trial"><a href="{challenge_path(slug, lg)}">{esc(CHALLENGES[slug][lg]["nom"])}</a></p>'
     if slug == "pianova":
         trial += f'\n          <p class="trial"><a href="{days_path(lg)}">{esc(DAYS[lg]["nom"])}</a></p>'
+    if slug == "kleara":
+        trial += f'\n          <p class="trial"><a href="{workshop_path(lg)}">{esc(WORKSHOP[lg]["nom"])}</a></p>'
     guides = guide_list(slug, lg) + "\n" if slug in GUIDES else ""
     # One paragraph that says what the app is, for whom and what is free: search engines and assistants
     # such as ChatGPT quote passages, not whole pages.
@@ -423,7 +436,7 @@ def front(lg: str) -> str:
     tools = "".join(f'<li><a href="{tool_path(s, lg, p.get("id"))}">{esc(p.get("nom", p["h1"]))}</a></li>'
                     for s in TOOLS for p in TOOLS[s][lg]["pages"])
     tools += "".join(f'<li><a href="{challenge_path(s, lg)}">{esc(CHALLENGES[s][lg]["nom"])}</a></li>' for s in CHALLENGES)
-    tools += f'<li><a href="{days_path(lg)}">{esc(DAYS[lg]["nom"])}</a></li>'
+    tools += f'<li><a href="{days_path(lg)}">{esc(DAYS[lg]["nom"])}</a></li><li><a href="{workshop_path(lg)}">{esc(WORKSHOP[lg]["nom"])}</a></li>'
     guides = "".join("\n" + guide_list(s, lg, f"guides-{s}") for s in GUIDES)
     main = f"""    <section class="outil" aria-labelledby="h1">
       <div class="wrap">
@@ -625,6 +638,8 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
         printable += f' <a href="{challenge_path(slug, lg)}">{esc(CHALLENGES[slug][lg]["nom"])}</a>'
     if slug == "pianova":
         printable += f' <a href="{days_path(lg)}">{esc(DAYS[lg]["nom"])}</a>'
+    if slug == "kleara":
+        printable += f' <a href="{workshop_path(lg)}">{esc(WORKSHOP[lg]["nom"])}</a>'
     crumbs = " › ".join(f'<a href="{to}">{esc(name)}</a>' for name, to in trail)
     others = "".join(f'<li><a href="{tool_path(slug, lg, x["id"])}">{esc(x["nom"])}</a></li>'
                      for x in t["pages"] if x.get("id", ident) != ident)
@@ -1059,6 +1074,193 @@ def days_files() -> None:
         list(pool.map(lambda task: task[0](task[1], PUBLIC / task[2].strip("/"), *task[3:]), tasks))
 
 
+# ---------- A 30-minute workshop to run with a group (Kleara) ----------
+
+def workshop_picture(lg: str, shape: str = "") -> str:
+    """The eight steps as a picture. shape: « -og » for the one that goes with the link."""
+    return f"{TOOL}/atelier/{lg}{shape}.jpg"
+
+
+def workshop_pdf(lg: str, paper: str) -> str:
+    return f"{workshop_path(lg)}{WORKSHOP[lg]['adresse']}-{paper}.pdf"
+
+
+def workshop_page(lg: str) -> str:
+    app, t, tool = APPS["kleara"], WORKSHOP[lg], TOOLS["kleara"][lg]
+    paths = {x: workshop_path(x) for x in UI}
+    url, place = SITE + paths[lg], "kleara-atelier"
+    site = url.split("//")[1].rstrip("/")
+    duplicates = f'\n            <p class="vers"><a href="{tool_path("kleara", lg)}">{esc(t["outil"])}</a></p>'
+    steps = "".join(
+        f"""
+          <li>
+            <h3>{esc(x['titre'])}</h3>
+            <p>{esc(x['texte'])}</p>
+            <p class="ou"><b>Android</b> {esc(x['android'])}</p>
+            <p class="ou"><b>iPhone</b> {esc(x['iphone'])}</p>{duplicates if n == 5 else ''}
+          </li>""" for n, x in enumerate(t["etapes"], 1))
+    files = "".join(f'<a href="{workshop_pdf(lg, paper)}">{esc(label)}</a>' for paper, label in t["fichiers"])
+    advice = "".join(f'\n          <article class="card"><h3>{esc(a)}</h3><p>{esc(b)}</p></article>' for a, b in t["conseils"])
+    day = "".join("\n        <p>" + re.sub(r"digital-cleanup-day\.fr|digitalcleanupday\.org", r'<a href="https://\g<0>/" rel="noopener">\g<0></a>', esc(x)) + "</p>"
+                  for x in t["journee_texte"])
+    label, *sources = t["sources"]
+    sources = ", ".join(f'<a href="{to}" rel="noopener">{esc(name)}</a>' for name, to in sources)
+    links = (f'<li><a href="{tool_path("kleara", lg)}">{esc(tool["lien"])}</a></li>'
+             f'<li><a href="{challenge_path("kleara", lg)}">{esc(CHALLENGES["kleara"][lg]["nom"])}</a></li>{guide_links("kleara", lg)}')
+    ld = [
+        {"@type": "LearningResource", "@id": url + "#atelier", "name": t["h1"], "url": url, "description": t["description"],
+         "image": SITE + workshop_picture(lg), "isAccessibleForFree": True, "timeRequired": f"PT{sum(STEP_MINUTES)}M",
+         "inLanguage": UI[lg]["lang"], "publisher": PUBLISHER},
+        breadcrumbs([(app["name"], path("kleara", lg)), (t["h1"], paths[lg])]), faq_ld(url, lg, t["faq"])]
+    data = {"minutes": STEP_MINUTES, "icone": f"{IMG}/kleara-icon.webp", "site": site, **{k: t[k] for k in (
+        "rang", "ensuite", "derniere", "pause", "reprendre", "bilan", "fini", "unites", "enlever", "total", "telephones", "photos",
+        "effacer_question", "invalide", "enorme", "votre_total", "pas_baisse")}}
+    units = "".join(f"<option>{x}</option>" for x in t["unites"])
+    before, after = t["mesure"]
+    w, h = defis.TALL
+    main = f"""    <section class="outil" aria-labelledby="h1">
+      <div class="wrap">
+        <nav class="fil" aria-label="{TOOL_UI[lg]['trail']}"><a href="{path('kleara', lg)}">{esc(app['name'])}</a></nav>
+        <h1 id="h1">{esc(t['h1'])}</h1>
+        <p class="lead">{esc(t['intro'])}</p>
+        <div class="jeu atelier" id="scene">
+          <div id="accueil">
+            <h2>{esc(t['animer'][0])}</h2>
+            <p class="aide">{esc(t['animer'][1])}</p>
+            <div class="reglages">
+              <label>{esc(t['duree'])} <select id="duree">{"".join(f'<option value="{n}"{" selected" if n == sum(STEP_MINUTES) else ""}>{esc(t["minutes"].format(n=n))}</option>' for n in LENGTHS)}</select></label>
+              <button type="button" id="commencer">{esc(t['commencer'])}</button>
+            </div>
+          </div>
+          <div id="seance" hidden>
+            <p class="rang"><span id="rang"></span> <progress id="avance" max="{len(STEP_MINUTES)}" value="0" aria-labelledby="rang"></progress></p>
+            <div class="corps">
+              <div id="consigne" aria-live="polite"></div>
+              <div class="minuteur">
+                <b id="reste" role="timer"></b>
+                <figure><img src="{TOOL}/atelier/{lg}-code.svg" width="160" height="160" alt=""><figcaption>{esc(t['code'])} <b>{esc(site).replace("/", "/<wbr>")}</b></figcaption></figure>
+              </div>
+            </div>
+            <p class="aide" id="ensuite"></p>
+            <div class="reglages">
+              <button type="button" id="avant">{esc(t['avant'])}</button>
+              <button type="button" id="pause">{esc(t['pause'])}</button>
+              <button type="button" id="plus">{esc(t['plus'])}</button>
+              <button type="button" id="apres">{esc(t['apres'])}</button>
+              <button type="button" id="plein" hidden>{esc(t['plein'])}</button>
+              <button type="button" id="arreter">{esc(t['arreter'])}</button>
+              <label><input type="checkbox" id="son" checked> {esc(t['son'])}</label>
+            </div>
+          </div>
+          <div id="compteur">
+            <h2 id="titre-compteur">{esc(t['bilan'])}</h2>
+            <p class="aide">{esc(t['bilan_aide'])}</p>
+            <form class="reglages" id="ajout">
+              <label>{esc(t['libere'])} <input type="text" id="chiffre" inputmode="decimal" autocomplete="off" size="6" required></label>
+              <select id="unite" aria-label="{esc(t['unite'])}">{units}</select>
+              <button>{esc(t['ajouter'])}</button>
+            </form>
+            <p class="aide" id="alerte" role="alert"></p>
+            <div id="somme" hidden>
+              <p>{esc(t['total'])}<strong id="total" role="status"></strong><span id="telephones"></span><br><span id="photos"></span></p>
+              <ul id="chiffres" role="list"></ul>
+              <div class="reglages">
+                <label>{esc(t['groupe'])} <input type="text" id="groupe" maxlength="40" autocomplete="off"></label>
+                <button type="button" id="image">{esc(t['image'])}</button>
+                <button type="button" id="effacer">{esc(t['effacer'])}</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="partage"><button type="button" data-partager="{esc(t['partage'])}" data-copie="{TOOL_UI[lg]['copied']}">{esc(t['inviter'])}</button> <strong>{esc(t['imprimer'])}</strong> {files}</p>
+      </div>
+    </section>
+
+    <section id="fiche" aria-labelledby="titre-fiche">
+      <div class="wrap">
+        <h2 id="titre-fiche">{esc(t['fiche'])}</h2>
+        <p class="lead">{esc(t['fiche_aide'])}</p>
+        <div class="jeu mesure">
+          <div class="reglages">
+            <label>{esc(before)} <span><input type="text" id="mesure-avant" inputmode="decimal" autocomplete="off" size="6"> {t['unites'][0]}</span></label>
+            <label>{esc(after)} <span><input type="text" id="mesure-apres" inputmode="decimal" autocomplete="off" size="6"> {t['unites'][0]}</span></label>
+          </div>
+          <p id="resultat" role="status"></p>
+          <p class="aide">{esc(t['garde'])}</p>
+        </div>
+        <ol class="etapes" role="list">{steps}
+        </ol>
+        <div class="suite">
+          <img src="{IMG}/kleara-icon.webp" width="64" height="64" alt="">
+          <p><strong>{esc(t['suite'])}</strong>{esc(t['suite_texte'])}</p>
+          {button('kleara', lg, place)}
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="preparer">
+      <div class="wrap">
+        <h2 id="preparer">{esc(t['preparer'])}</h2>
+        <div class="grid">{advice}
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="imprimer">
+      <div class="wrap morceau">
+        <div>
+          <h2 id="imprimer">{esc(t['imprimer'])}</h2>
+          <p>{esc(t['imprimer_texte'])}</p>
+          <p class="partage">{files}</p>
+          <div class="texte guide">
+        <h2>{esc(t['journee'])}</h2>{day}
+        <p class="note">{esc(label)} {sources}.</p>
+          </div>
+        </div>
+        <figure>
+          <img src="{workshop_picture(lg)}" width="{w}" height="{h}" alt="{esc(t['image_page'])}" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </section>
+
+    <section aria-labelledby="faq">
+      <div class="wrap">
+        <div class="faq">
+          <h2 id="faq">{UI[lg]['faq']}</h2>{questions(t['faq'])}
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="autres">
+      <div class="wrap">
+        <h2 id="autres">{esc(t['autres'])}</h2>
+        <ul class="liens" role="list">{links}</ul>
+      </div>
+    </section>
+    <script type="application/json" id="textes">{json.dumps(data, ensure_ascii=False).replace('</', '<' + chr(92) + '/')}</script>"""
+    return shell("kleara", lg, paths, t["titre"], t["description"], ld, main, "atelier", share=workshop_picture(lg, "-og"))
+
+
+def workshop_files() -> None:
+    """The sheets to print, next to the page; the code shown on the big screen; the two pictures."""
+    accent, icon = APPS["kleara"]["accent"], (PUBLIC / f"{IMG}/kleara-icon.webp".strip("/")).as_uri()
+    # A short link: this one is only ever read from paper, and Play Console needs no more than its source.
+    store = f"https://play.google.com/store/apps/details?id={APPS['kleara']['package']}&utm_source=kleara-fiche"
+    tasks = []
+    for lg, t in WORKSHOP.items():
+        lang, url = UI[lg]["lang"], SITE + workshop_path(lg)
+        site = url.split("//")[1].rstrip("/")
+        atelier.code_file(url + "#fiche", PUBLIC / f"{TOOL}/atelier/{lg}-code.svg".strip("/"))
+        for paper, _ in t["fichiers"]:
+            size = "a4" if paper == "a4" else "lettre"
+            tasks.append((imprimer.print_pdf, atelier.kit(lang, t, STEP_MINUTES, size, accent, icon, url, store),
+                          workshop_pdf(lg, paper)))
+        tasks.append((feuilles.picture, atelier.tall(lang, t, STEP_MINUTES, accent, icon, site), workshop_picture(lg), defis.TALL))
+        tasks.append((feuilles.picture, atelier.wide(lang, t, accent, icon, site), workshop_picture(lg, "-og"), defis.WIDE))
+    with ThreadPoolExecutor(4) as pool:
+        list(pool.map(lambda task: task[0](task[1], PUBLIC / task[2].strip("/"), *task[3:]), tasks))
+
+
 def manifest(slug: str) -> str:
     """Lets Chrome (Android) open Google Play's install window on top of the page."""
     app = APPS[slug]
@@ -1080,10 +1282,10 @@ def sitemap() -> None:
               for s in GUIDES for i in range(len(GUIDES[s]["fr"]["pages"]))]
     pages.append({lg: keyboard_path(lg) for lg in UI})
     pages += [{lg: challenge_path(s, lg) for lg in UI} for s in CHALLENGES]
-    pages.append({lg: days_path(lg) for lg in UI})
+    pages += [{lg: days_path(lg) for lg in UI}, {lg: workshop_path(lg) for lg in UI}]
     pictures = {tool_path("pianova", lg, p["id"]): SITE + song_picture(lg, p["id"]) for lg in UI for p in TOOLS["pianova"][lg]["pages"] if "id" in p}
     pictures |= {challenge_path(s, lg): SITE + challenge_picture(s, lg) for s in CHALLENGES for lg in UI}
-    pictures |= {days_path(lg): SITE + days_picture(lg) for lg in UI}
+    pictures |= {days_path(lg): SITE + days_picture(lg) for lg in UI} | {workshop_path(lg): SITE + workshop_picture(lg) for lg in UI}
     rows = "".join(
         f"  <url><loc>{SITE + to}</loc><lastmod>{UPDATED}</lastmod><priority>0.8</priority>"
         + "".join(f'<xhtml:link rel="alternate" hreflang="{code}" href="{link}"/>' for code, link in alternates(paths).items())
@@ -1157,6 +1359,8 @@ def main() -> None:
         challenge_files()
     if "--jours" in sys.argv:
         days_files()
+    if "--atelier" in sys.argv:
+        workshop_files()
     for lg in FRONT:
         write(UI[lg]["home"], front(lg))
     for slug in APPS:
@@ -1172,6 +1376,7 @@ def main() -> None:
     for lg in UI:
         write(keyboard_path(lg), keyboard_page(lg))
         write(days_path(lg), days_page(lg))
+        write(workshop_path(lg), workshop_page(lg))
         for slug in CHALLENGES:
             write(challenge_path(slug, lg), challenge_page(slug, lg))
     sitemap()
