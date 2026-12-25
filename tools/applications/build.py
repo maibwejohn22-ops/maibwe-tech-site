@@ -15,6 +15,7 @@
     python3 tools/applications/build.py --air      # also (re)create the pictures of the tune sent by a link: see air.py
     python3 tools/applications/build.py --bouton   # also (re)create the drawings of the button of the TV: see bouton.py
     python3 tools/applications/build.py --bebe     # also (re)create the rules of the white noise for babies: see bebe.py
+    python3 tools/applications/build.py --affiche  # also (re)create the pictures of the sign for guests: see affiche.py
 
 Outputs (never edit them by hand, they are overwritten):
     public/<app>/index.html       https://johnmaibwe.com/<app>/      (fr-CA)
@@ -29,6 +30,8 @@ Outputs (never edit them by hand, they are overwritten):
                                   in (--jours only)
     public/pianova/<record>/      records a tune on the online piano and puts it in a link; the same page plays
                                   the tune to the person who opens that link
+    public/zapio/<sign>/          a sign to print for guests: one code for the Wi-Fi, one for the remote; and
+                                  public/zapio/<home>/, the page that second code opens
     public/kleara/<workshop>/     a 30-minute session to run with a group; its sheets to print (--atelier only)
     public/lunavo/<bedtime>/      what time to go to bed, by age, and public/lunavo/<evenings>/, seven evenings to
                                   sleep better; the chart and the diary to print (--sommeil only)
@@ -38,21 +41,25 @@ Outputs (never edit them by hand, they are overwritten):
                                   challenges (--defis only), of the 88 days (--jours only), of the
                                   workshop (--atelier only), of the two sleep pages (--sommeil only),
                                   of the tune sent by a link (--air only), of the button of the TV
-                                  (--bouton only) and of the white noise for babies (--bebe only)
+                                  (--bouton only), of the white noise for babies (--bebe only) and of
+                                  the sign for guests (--affiche only)
     public/sitemap.xml            the block between the « applications » markers
 
 Texts come from apps.json (apps), outils.json (online tools) and guides.json (guides) for French and
 English, and from one file per added language (es.json, pt.json) with the same shape. The printable
 keyboard, the challenges, the 88 days, the workshop, the sleep pages, the tune sent by a link and the
 button of the TV have their four languages in clavier.json, defis.json, jours.json, atelier.json,
-sommeil.json, air.json and bouton.json.
+sommeil.json, air.json and bouton.json. The sign for guests and the page its code opens are in maison.json;
+what they say in the language of each guest is in maison-langues.json.
 Only state what the published app does. The visible FAQ and the FAQPage structured data share the same
 text, so they cannot drift apart. Styles: public/assets/applications/applications.css (every page) and
 public/assets/outils/outils.css (online tools).
 Scripts: page.js (one-tap install, share) on every page, piano.js, sons.js or photos.js on the tools,
 defi.js on the challenges, piano.js and jours.js on the 88 days, atelier.js on the workshop,
 heures.js with coucher.js on the bedtimes, and with sons.js and soirs.js on the seven evenings,
-airs.js wherever the piano teaches a song (to send what was played), and with air.js on the page of the tune.
+airs.js wherever the piano teaches a song (to send what was played), and with air.js on the page of the tune,
+qr.js (a library) and affiche.js on the sign for guests, maison.js on the page its code opens, and
+langue.js on both.
 """
 from __future__ import annotations
 
@@ -66,6 +73,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import quote
 
+import affiche
 import air
 import atelier
 import bebe
@@ -98,6 +106,8 @@ STEP_MINUTES, LENGTHS = WORKSHOP.pop("minutes"), WORKSHOP.pop("durees")
 SLEEP = json.loads((HERE / "sommeil.json").read_text(encoding="utf-8"))
 AGES, NAPS, WAKES, EVENING_SOUNDS = (SLEEP.pop(x) for x in ("ages", "siestes", "levers", "sons"))
 TUNE = json.loads((HERE / "air.json").read_text(encoding="utf-8"))
+HOUSE = json.loads((HERE / "maison.json").read_text(encoding="utf-8"))
+SPOKEN = json.loads((HERE / "maison-langues.json").read_text(encoding="utf-8"))
 for added in ("es", "pt"):
     texts = json.loads((HERE / f"{added}.json").read_text(encoding="utf-8"))
     for group, name in ((APPS, "apps"), (TOOLS, "outils"), (GUIDES, "guides")):
@@ -235,6 +245,16 @@ def tune_path(lg: str) -> str:
 def workshop_path(lg: str) -> str:
     """Address of the 30-minute workshop, short enough to be typed from a screen."""
     return path(f"kleara/{WORKSHOP[lg]['adresse']}", lg)
+
+
+def sign_path(lg: str) -> str:
+    """Address of the sign to print for guests."""
+    return path(f"zapio/{HOUSE[lg]['affiche']['adresse']}", lg)
+
+
+def home_path(lg: str) -> str:
+    """Address of the page that the codes of Zapio open. Signs are printed with it: never change it."""
+    return path(f"zapio/{HOUSE[lg]['maison']['adresse']}", lg)
 
 
 def bedtime_path(lg: str) -> str:
@@ -427,6 +447,9 @@ def page(slug: str, lg: str) -> str:
         trial += f'\n          <p class="trial"><a href="{days_path(lg)}">{esc(DAYS[lg]["nom"])}</a></p>'
     if slug == "kleara":
         trial += f'\n          <p class="trial"><a href="{workshop_path(lg)}">{esc(WORKSHOP[lg]["nom"])}</a></p>'
+    if slug == "zapio":
+        trial += "".join(f'\n          <p class="trial"><a href="{to}">{esc(HOUSE[lg][x]["nom"])}</a></p>'
+                         for x, to in (("maison", home_path(lg)), ("affiche", sign_path(lg))))
     if slug == "lunavo":
         trial += "".join(f'\n          <p class="trial"><a href="{to}">{esc(SLEEP[lg][x]["nom"])}</a></p>'
                          for x, to in (("coucher", bedtime_path(lg)), ("soirs", evenings_path(lg))))
@@ -507,7 +530,7 @@ def front(lg: str) -> str:
     tools = "".join(f'<li><a href="{tool_path(s, lg, p.get("id"))}">{esc(p.get("nom", p["h1"]))}</a></li>'
                     for s in TOOLS for p in TOOLS[s][lg]["pages"])
     tools += "".join(f'<li><a href="{challenge_path(s, lg)}">{esc(CHALLENGES[s][lg]["nom"])}</a></li>' for s in CHALLENGES)
-    tools += f'<li><a href="{tune_path(lg)}">{esc(TUNE[lg]["nom"])}</a></li>'
+    tools += f'<li><a href="{tune_path(lg)}">{esc(TUNE[lg]["nom"])}</a></li><li><a href="{sign_path(lg)}">{esc(HOUSE[lg]["affiche"]["nom"])}</a></li>'
     tools += f'<li><a href="{days_path(lg)}">{esc(DAYS[lg]["nom"])}</a></li><li><a href="{workshop_path(lg)}">{esc(WORKSHOP[lg]["nom"])}</a></li>'
     guides = "".join("\n" + guide_list(s, lg, f"guides-{s}") for s in GUIDES)
     main = f"""    <section class="outil" aria-labelledby="h1">
@@ -830,7 +853,7 @@ def guide_page(slug: str, lg: str, p: dict) -> str:
     url, btn = SITE + paths[lg], button(slug, lg, f"{slug}-{p['id']}")
     faq = [t["faq_commune"][x] if isinstance(x, str) else x for x in p["faq"]]
     ld = [breadcrumbs([(app["name"], path(slug, lg)), (p["h1"], paths[lg])]), faq_ld(url, lg, faq)]
-    h1 = esc(p["h1"]).replace("Wi-Fi", '<span class="uni">Wi-Fi</span>')  # never cut after the hyphen
+    h1 = one_piece(p["h1"])
     steps = "".join(f'\n          <li class="card"><h2>{esc(a)}</h2><p>{esc(b)}</p></li>' for a, b in p["etapes"])
     text = "".join(f"\n        <h2>{esc(title)}</h2>" + "".join(f"\n        <p>{esc(x)}</p>" for x in body)
                    for title, body in p["sections"])
@@ -1000,6 +1023,173 @@ def button_files() -> None:
         site = (SITE + path("zapio", lg)).split("//")[1].rstrip("/")  # short enough to be typed
         rows = [(p["nom"], hub["marques"][p["id"]]) for p in brands]
         tasks.append((bouton.tall(UI[lg]["lang"], *t["affiche"], rows, icon, site), button_poster(lg), defis.TALL))
+    with ThreadPoolExecutor(4) as pool:
+        list(pool.map(lambda task: feuilles.picture(task[0], PUBLIC / task[1].strip("/"), task[2]), tasks))
+
+
+# ---------- A sign for guests, with a code for the Wi-Fi and one for the remote (Zapio) ----------
+
+# What the received page and the sign say in 35 languages. A guest whose language has no page of its own
+# gets the page of a neighbour, or the English one: maison.js puts the first lines in their language.
+RECEIVED = ("titre", "texte", "installer", "bouton", "iphone", "meme_wifi", "accepter", "compatibles")
+PRINTED = ("bienvenue", "scan_wifi", "reseau", "cle", "telecommande", "scan_tele", "accepter", "gratuit")
+NEIGHBOURS = {"es-ES": "es", "ca": "es", "pt-PT": "pt"}
+
+
+def spoken(keys: tuple) -> dict:
+    """These texts in every language, with the spaces that a line must not end on."""
+    def tie(s: str) -> str:
+        return re.sub(r" (?=[?!:;»])|(?<=«) |(?<=Google) (?=Play)", "\N{NO-BREAK SPACE}", s)
+    return {lg: {k: tie(t[k]) for k in keys} for lg, t in SPOKEN.items()}
+
+
+def codes() -> dict:
+    """What the second code of the sign opens. « en » serves every language that is not listed."""
+    pages = {lg: lg for lg in UI} | NEIGHBOURS
+    return {lg: f"{SITE}{home_path(to)}#a" for lg, to in pages.items()}
+
+
+def one_piece(s: str) -> str:
+    """A title where « Wi-Fi » is never cut after its hyphen."""
+    return esc(s).replace("Wi-Fi", '<span class="uni">Wi-Fi</span>')
+
+
+def data_island(data: dict) -> str:
+    return f'<script type="application/json" id="textes">{json.dumps(data, ensure_ascii=False).replace("</", "<" + chr(92) + "/")}</script>'
+
+
+def house_picture(kind: str, lg: str, shape: str = "") -> str:
+    """kind: « affiche » or « maison ». shape: « -og » for the picture that goes with the link."""
+    return f"{TOOL}/affiche/{kind}-{lg}{shape}.jpg"
+
+
+def home_page(lg: str) -> str:
+    """Somebody scanned the code of Zapio: what it is, the button, then three steps."""
+    app, t, w, u = APPS["zapio"], HOUSE[lg]["maison"], SPOKEN[lg], UI[lg]
+    paths = {x: home_path(x) for x in UI}
+    url = SITE + paths[lg]
+    ld = [breadcrumbs([(app["name"], path("zapio", lg)), (t["nom"], paths[lg])]), faq_ld(url, lg, t["faq"])]
+    btn = button("zapio", lg, "zapio-maison").replace("<small>", '<small data-t="bouton">')
+    steps = "".join(f'\n          <li class="card"><h2 data-t="{k}">{esc(w[k])}</h2></li>' for k in ("installer", "meme_wifi", "accepter"))
+    main = f"""    <section class="outil maison" aria-labelledby="h1">
+      <div class="wrap" id="recu">
+        <nav class="fil" aria-label="{TOOL_UI[lg]['trail']}"><a href="{path('zapio', lg)}">{esc(app['name'])}</a></nav>
+        <h1 id="h1" data-t="titre">{esc(w['titre'])}</h1>
+        <p class="lead" data-t="texte">{esc(w['texte'])}</p>
+        <p class="note" id="iphone" data-t="iphone">{esc(w['iphone'])}</p>
+        {btn}
+        <ol class="steps" role="list">{steps}
+        </ol>
+        <p class="note" data-t="compatibles">{esc(w['compatibles'])}</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="faq" data-ailleurs>
+      <div class="wrap">
+        <div class="faq">
+          <h2 id="faq">{u['faq']}</h2>{questions(t['faq'])}
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="invites" data-ailleurs>
+      <div class="wrap">
+        <h2 id="invites">{esc(t['affiche'])}</h2>
+        <p class="lead">{esc(t['affiche_texte'])}</p>
+        <ul class="liens" role="list"><li><a href="{sign_path(lg)}">{esc(HOUSE[lg]['affiche']['nom'])}</a></li></ul>
+      </div>
+    </section>
+    {data_island({"langues": spoken(RECEIVED), "adresses": paths})}"""
+    return shell("zapio", lg, paths, t["titre"], t["description"], ld, main, "langue maison", share=house_picture("maison", lg, "-og"))
+
+
+def sign_page(lg: str) -> str:
+    """The sign: a small form, its preview, and the reasons to put the remote on it."""
+    app, t, u = APPS["zapio"], HOUSE[lg]["affiche"], TOOL_UI[lg]
+    paths = {x: sign_path(x) for x in UI}
+    url, f = SITE + paths[lg], {k: esc(x) for k, x in t["champs"].items()}
+    ld = [
+        {"@type": "WebApplication", "@id": url + "#outil", "name": t["h1"], "url": url, "description": t["description"],
+         "image": SITE + house_picture("affiche", lg), "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any",
+         "browserRequirements": "Requires JavaScript", "isAccessibleForFree": True, "inLanguage": UI[lg]["lang"], "publisher": PUBLISHER},
+        breadcrumbs([(app["name"], path("zapio", lg)), (t["h1"], paths[lg])]), faq_ld(url, lg, t["faq"])]
+
+    def languages(ident: str, chosen: str, none: str = "") -> str:
+        first = f'<option value="">{none}</option>' if none else ""
+        return f'<select id="{ident}">{first}' + "".join(
+            f'<option value="{code}"{" selected" if code == chosen else ""}>{esc(w["nom"])}</option>' for code, w in SPOKEN.items()) + "</select>"
+
+    typed = 'type="text" maxlength="64" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false"'
+    data = {**t["textes"], "exemple": t["champs"]["reseau"], "icone": f"{IMG}/zapio-icon-192.png", "adresses": codes(), "langues": spoken(PRINTED)}
+    reading = "".join(f"\n        <h2>{one_piece(title)}</h2>\n        <p>{esc(x)}</p>" for title, x in t["lire"])
+    w, h = defis.TALL
+    main = f"""    <section class="outil" aria-labelledby="h1">
+      <div class="wrap">
+        <nav class="fil" aria-label="{u['trail']}"><a href="{path('zapio', lg)}">{esc(app['name'])}</a></nav>
+        <h1 id="h1">{one_piece(t['h1'])}</h1>
+        <p class="lead">{esc(t['intro'])}</p>
+        <div class="jeu affiche">
+          <div class="champs">
+            <label>{f['reseau']} <input {typed} id="reseau"></label>
+            <label>{f['cle']} <input {typed} id="cle"></label>
+            <label>{f['langue']} {languages('langue', lg)}</label>
+            <label>{f['seconde']} {languages('seconde', '', f['aucune'])}</label>
+            <label class="case"><input type="checkbox" id="montrer" checked> {f['montrer']}</label>
+            <label class="case"><input type="checkbox" id="tele" checked> {f['tele']}</label>
+            <p id="etat" role="status">{esc(t['textes']['vide'])}</p>
+            <div class="reglages">
+              <button type="button" id="imprimer" disabled>{f['imprimer']}</button>
+              <button type="button" id="enregistrer" disabled>{f['enregistrer']}</button>
+            </div>
+            <p class="aide">{f['aide']}</p>
+          </div>
+          <canvas id="affiche" width="1700" height="2200" role="img" aria-label="{esc(t['textes']['apercu'])}"></canvas>
+        </div>
+        <p class="partage"><button type="button" data-partager="{esc(t['partage'])}" data-copie="{u['copied']}">{u['share']}</button></p>
+        <div class="suite">
+          <img src="{IMG}/zapio-icon.webp" width="64" height="64" alt="">
+          <p><strong>{esc(t['suite'])}</strong>{esc(t['suite_texte'])}</p>
+          {button('zapio', lg, 'zapio-affiche-page')}
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap morceau">
+        <div class="texte guide">{reading}
+          <p class="note">{sleep_sources(t)}</p>
+        </div>
+        <figure>
+          <img src="{house_picture('affiche', lg)}" width="{w}" height="{h}" alt="{esc(' '.join(t['image']))}" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </section>
+
+    <section aria-labelledby="faq">
+      <div class="wrap">
+        <div class="faq">
+          <h2 id="faq">{UI[lg]['faq']}</h2>{questions(t['faq'])}
+        </div>
+      </div>
+    </section>
+{guide_list('zapio', lg)}
+    {data_island(data)}"""
+    return shell("zapio", lg, paths, t["titre"], t["description"], ld, main, "qr langue affiche", share=house_picture("affiche", lg, "-og"))
+
+
+def sign_files() -> None:
+    """In each language, the sign in its frame (to pin, and with the link) and the link of the received page."""
+    scripts, folder = PUBLIC / TOOL.strip("/"), PUBLIC / IMG.strip("/")
+    icon, words, addresses = (folder / "zapio-icon.webp").as_uri(), spoken(PRINTED), codes()
+    tasks = []
+    for lg, t in HOUSE.items():
+        lang, site = UI[lg]["lang"], (SITE + sign_path(lg)).split("//")[1].rstrip("/")
+        network, password, second = t["affiche"]["exemple"]
+        choice = {"langue": lg, "seconde": second, "reseau": network, "cle": password, "montrer": True, "tele": True}
+        drawn = affiche.sign(scripts, words, choice, addresses, icon)
+        tasks.append((affiche.tall(lang, *t["affiche"]["image"], drawn, icon, site), house_picture("affiche", lg), defis.TALL))
+        tasks.append((affiche.wide(lang, *t["affiche"]["image"], drawn, icon, SITE.split("//")[1]), house_picture("affiche", lg, "-og"), defis.WIDE))
+        tasks.append((affiche.phones(lang, *t["maison"]["image"], (folder / f"zapio-{lg}-1.webp").as_uri(), icon), house_picture("maison", lg, "-og"), defis.WIDE))
     with ThreadPoolExecutor(4) as pool:
         list(pool.map(lambda task: feuilles.picture(task[0], PUBLIC / task[1].strip("/"), task[2]), tasks))
 
@@ -1994,12 +2184,14 @@ def sitemap() -> None:
     pages += [{lg: challenge_path(s, lg) for lg in UI} for s in CHALLENGES]
     pages += [{lg: tune_path(lg) for lg in UI}, {lg: days_path(lg) for lg in UI}, {lg: workshop_path(lg) for lg in UI}]
     pages += [{lg: sleep_path(kind, lg) for lg in UI} for kind in ("coucher", "soirs")]
+    pages += [{lg: sign_path(lg) for lg in UI}, {lg: home_path(lg) for lg in UI}]
     pictures = {tool_path("pianova", lg, p["id"]): SITE + song_picture(lg, p["id"]) for lg in UI for p in TOOLS["pianova"][lg]["pages"] if "id" in p}
     pictures |= {challenge_path(s, lg): SITE + challenge_picture(s, lg) for s in CHALLENGES for lg in UI}
     pictures |= {tune_path(lg): SITE + tune_picture(lg) for lg in UI} | {days_path(lg): SITE + days_picture(lg) for lg in UI} | {workshop_path(lg): SITE + workshop_picture(lg) for lg in UI}
     pictures |= {tool_path("lunavo", lg, "baby"): SITE + baby_picture(lg) for lg in UI}
     pictures |= {sleep_path(kind, lg): SITE + sleep_picture(kind, lg) for kind in ("coucher", "soirs") for lg in UI}
     pictures |= {guide_path("zapio", lg, p["id"]): SITE + button_picture(p["id"]) for lg in UI for p in BUTTON[lg]["pages"]}
+    pictures |= {sign_path(lg): SITE + house_picture("affiche", lg) for lg in UI}
     rows = "".join(
         f"  <url><loc>{SITE + to}</loc><lastmod>{UPDATED}</lastmod><priority>0.8</priority>"
         + "".join(f'<xhtml:link rel="alternate" hreflang="{code}" href="{link}"/>' for code, link in alternates(paths).items())
@@ -2083,6 +2275,8 @@ def main() -> None:
         button_files()
     if "--bebe" in sys.argv:
         baby_files()
+    if "--affiche" in sys.argv:
+        sign_files()
     for lg in FRONT:
         write(UI[lg]["home"], front(lg))
     for slug in APPS:
@@ -2102,6 +2296,8 @@ def main() -> None:
         write(workshop_path(lg), workshop_page(lg))
         write(bedtime_path(lg), bedtime_page(lg))
         write(evenings_path(lg), evenings_page(lg))
+        write(sign_path(lg), sign_page(lg))
+        write(home_path(lg), home_page(lg))
         for slug in CHALLENGES:
             write(challenge_path(slug, lg), challenge_page(slug, lg))
     sitemap()

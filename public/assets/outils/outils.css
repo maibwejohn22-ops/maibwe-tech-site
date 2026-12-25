@@ -1,6 +1,6 @@
 /* Online tools of the Android apps: the piano, the sleep sounds, the duplicate photos, the 31-day
-   challenges, the 88 days of piano, the tune sent by a link, the 30-minute workshop, the bedtimes and
-   the seven evenings (tools/applications/build.py). Comes on top of applications.css. */
+   challenges, the 88 days of piano, the tune sent by a link, the 30-minute workshop, the bedtimes, the
+   seven evenings and the sign for guests (tools/applications/build.py). Comes on top of applications.css. */
 [hidden] { display: none !important; }
 
 /* The tool */
@@ -340,6 +340,34 @@ details:has(.histoires) summary { padding: 12px 0; font-size: 20px; font-weight:
 .soirs form button:hover:enabled { background: var(--accent); filter: brightness(1.12); }
 #bilan-nuits .reglages { margin: 0; }
 #agenda { scroll-margin-top: 0; }
+
+/* The sign for guests: the form, and the sheet as it will be printed */
+.affiche { display: grid; gap: 24px; align-items: start; }
+.affiche .champs { display: grid; gap: 14px; }
+.affiche .champs label { display: grid; gap: 4px; font-size: 16px; color: var(--muted); }
+.affiche .champs :is(input[type="text"], select) { width: 100%; }
+.affiche .champs .case { display: flex; align-items: center; gap: 12px; min-height: 44px; line-height: 1.35; color: var(--text); cursor: pointer; }
+.affiche .case input { flex: none; width: 24px; height: 24px; margin: 0; accent-color: var(--accent); }
+.affiche #etat { margin: 0; font-size: 16px; line-height: 1.45; color: #ffe6a3; }
+.affiche .reglages { margin: 0; }
+.affiche #imprimer { background: var(--accent); border-color: var(--accent-ink); color: #fff; }
+.affiche #imprimer:hover:enabled { background: var(--accent); filter: brightness(1.12); }
+.affiche .aide { margin: 0; font-size: 15px; color: var(--muted); }
+.affiche canvas { display: block; width: 100%; height: auto; border-radius: 10px; }
+@media (min-width: 860px) { .affiche { grid-template-columns: minmax(0, 1fr) minmax(0, 400px); gap: 32px; padding: 24px; } }
+@page affiche { margin: 8mm; }
+@media print {
+  .avec-affiche, .avec-affiche body { background: #fff; }
+  .avec-affiche body > :not(main), .avec-affiche main > :not(.outil), .avec-affiche .outil .wrap > :not(.affiche), .avec-affiche .champs { display: none !important; }
+  .avec-affiche :is(main, .outil, .wrap, .affiche) { display: block; margin: 0; padding: 0; max-width: none; border: 0; background: none; }
+  .avec-affiche canvas { page: affiche; max-height: 100vh; object-fit: contain; border-radius: 0; }
+}
+
+/* The page that the code of the sign opens */
+.maison .btn { margin: 0 0 28px; }
+.maison .lead { margin-bottom: 20px; }
+.maison #iphone { margin: 0 0 16px; }
+.maison #iphone.ici { padding: 14px 18px; font-size: 18px; font-weight: 600; color: var(--text); background: var(--card-hi); border: 1px solid var(--accent-ink); border-radius: 14px; }
 
 /* The notes of a song */
 .partition { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 14px; }
