@@ -1,0 +1,254 @@
+{
+  "ui": {
+    "og": "hr_HR",
+    "name": "Hrvatski",
+    "skip": "Prijeđi na sadržaj",
+    "get": "Dostupno na",
+    "brief": "{} ukratko",
+    "feat": "Što aplikacija može",
+    "shots": "Aplikacija na zaslonu",
+    "faq": "Pitanja i odgovori",
+    "more": "Naše ostale aplikacije za Android",
+    "privacy": "Privatnost",
+    "contact": "Kontakt",
+    "brand": "Početna stranica Applications John Maibwe, na engleskom",
+    "made": "je aplikacija iz Québeca koju izrađuje",
+    "marks": "Google Play i Android žigovi su tvrtke Google LLC. Ostali žigovi pripadaju svojim vlasnicima.",
+    "nav": "Stranice aplikacije",
+    "trail": "Ovdje ste",
+    "copied": "Poveznica je kopirana",
+    "others": "Drugi jezici"
+  },
+  "autres": {
+    "kleara": "Pospremanje fotografija jednim potezom",
+    "lunavo": "Zvukovi za spavanje",
+    "pianova": "Klavir s 88 tipki"
+  },
+  "apps": {
+    "zapio": {
+      "kind": "Daljinski za televizor putem Wi-Fi mreže",
+      "title": "Zapio: daljinski za Smart TV na Androidu",
+      "description": "Izgubljen daljinski? Zapio upravlja televizorom Smart TV putem Wi-Fi mreže: Samsung, LG, Android TV, Google TV, Roku i Fire TV.",
+      "h1": "Izgubljen daljinski? Upotrijebite mobitel",
+      "lead": "Zapio pronalazi vaš Smart TV na kućnoj Wi-Fi mreži. Jednom prihvatite na zaslonu televizora i već upravljate.",
+      "bref": "Zapio je aplikacija za Android koja zamjenjuje daljinski za Smart TV i radi putem Wi-Fi mreže. Dobro dođe kad se daljinski izgubi, pokvari ili mu se isprazne baterije, čak i ako mobitel nema infracrveni odašiljač. Radi s televizorima Samsung (od 2016.), LG, Android TV, Google TV i Roku te s uređajima Amazon Fire TV. Bez oglasa, bez računa i bez pretplate: osnovni daljinski besplatan je za jedan televizor, a jednokratna kupnja otključava ostalo.",
+      "facts": ["Android", "33 jezika", "Bez infracrvenog", "Osnovni daljinski besplatan za jedan televizor"],
+      "features": [
+        ["Podržani televizori", "Samsung (Tizen, od 2016.)", "LG (webOS)", "Android TV i Google TV", "Roku i Amazon Fire TV"],
+        ["Besplatno za jedan televizor", "Strelice, OK, natrag, početna i izbornik", "Glasnoća, utišavanje i kanali", "Vibracija pri pritisku"],
+        ["U verziji Zapio Pro", "Touchpad i tipkovnica mobitela", "Prečaci do aplikacija i numerička tipkovnica", "Više televizora"]
+      ],
+      "shots": ["Zapio: daljinski na zaslonu mobitela", "Zapio: automatsko traženje televizora", "Zapio: način rada touchpada"],
+      "faq": [
+        ["Radi li Zapio bez infracrvenog?", "Da. Zapio koristi Wi-Fi. Mobitel i televizor moraju biti na istoj mreži."],
+        ["Koji televizori nisu podržani?", "Vizio, Panasonic, Hisense sa sustavom VIDAA i televizori bez funkcija Smart TV."],
+        ["Može li Zapio uključiti televizor?", "Samo ako televizor u stanju pripravnosti drži mrežu aktivnom."],
+        ["Je li Zapio besplatan?", "Osnovni daljinski besplatan je za jedan televizor. Jednokratna kupnja otključava Zapio Pro, bez pretplate."]
+      ]
+    }
+  },
+  "guides": {
+    "zapio": {
+      "titre_liens": "Izgubljen daljinski? Odaberite svoj televizor",
+      "autres": "Imate drugi televizor?",
+      "suite": "Besplatno za jedan televizor",
+      "suite_texte": "Strelice, OK, natrag, početna, glasnoća i kanali. Bez računa i bez oglasa. Za Android.",
+      "faq_commune": {
+        "prix": ["Je li Zapio besplatan?", "Osnovni daljinski besplatan je za jedan televizor: strelice, OK, natrag, početna, glasnoća i kanali. Jednokratna kupnja otključava Zapio Pro (tipkovnica, touchpad, prečaci do aplikacija, više televizora), bez pretplate."],
+        "infrarouge": ["Mora li mobitel imati infracrveni odašiljač?", "Ne. Zapio koristi Wi-Fi. Mobitel i televizor moraju biti na istoj mreži."],
+        "allumer": ["Mogu li uključiti televizor mobitelom?", "Da, ako televizor u stanju pripravnosti drži mrežu aktivnom, kao većina novijih modela. U suprotnom pritisnite gumb na televizoru."]
+      },
+      "etapes_commune": {
+        "ouvrir": ["Otvorite Zapio", "Mobitel mora biti na istoj Wi-Fi mreži kao televizor. Zapio ga sam pronalazi: dodirnite njegov naziv."]
+      },
+      "pages": [
+        {
+          "id": "samsung",
+          "adresse": "samsung-tv-bez-daljinskog",
+          "nom": "Samsung",
+          "titre": "Izgubljen daljinski za Samsung TV? Upotrijebite mobitel | Zapio",
+          "description": "Upravljajte televizorom Samsung Smart TV mobitelom s Androidom, putem Wi-Fi mreže. I saznajte kako odabrati „Dopusti” bez daljinskog.",
+          "h1": "Izgubljen daljinski za Samsung TV? Upotrijebite mobitel",
+          "intro": "Televizorom Samsung Smart TV iz 2016. ili novijim možete upravljati mobitelom s Androidom, bez infracrvenog. Dovoljno je da su oba uređaja na istoj Wi-Fi mreži.",
+          "etapes": [
+            ["Uključite televizor", "Bez daljinskog pritisnite gumb na televizoru: dolje u sredini ili desno, blizu crvene lampice."],
+            "ouvrir",
+            ["Odaberite „Dopusti” na televizoru", "Poruka se pojavljuje samo jednom. Nakon toga televizor poznaje vaš mobitel."]
+          ],
+          "sections": [
+            ["Kako odabrati „Dopusti” bez ikakvog daljinskog?", [
+              "Priključite računalnu tipkovnicu u USB priključak televizora, kabelom ili malim prijamnikom. Strelice pomiču odabir, a Enter potvrđuje.",
+              "Samsung navodi da to ovisi o modelu. Miš nije dovoljan: na tim televizorima radi samo u pregledniku Internet."
+            ]],
+            ["Slučajno ste odabrali „Odbij”?", [
+              "Na televizoru otvorite Postavke › Općenito › Upravitelj vanjskih uređaja › Upravitelj povezivanja uređaja › Popis uređaja. Na novijim modelima taj je upravitelj u odjeljku Postavke › Povezivanje. Uklonite Zapio s popisa i pokušajte ponovno."
+            ]],
+            ["Zapio ne pronalazi televizor?", [
+              "Provjerite nije li mobitel na mreži za goste ili na mobilnim podacima. Televizor možete dodati i prema IP adresi, koju vidite u njegovim mrežnim postavkama."
+            ]]
+          ],
+          "faq": [
+            ["Koji televizori Samsung rade sa Zapiom?", "Televizori Samsung Smart TV od 2016., odnosno oni sa sustavom Tizen. Stariji modeli nisu podržani."],
+            "allumer", "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "lg",
+          "adresse": "lg-tv-bez-daljinskog",
+          "nom": "LG",
+          "titre": "Izgubljen daljinski za LG TV? Upotrijebite mobitel | Zapio",
+          "description": "Upravljajte televizorom LG s webOS-om mobitelom s Androidom. Kako prihvatiti povezivanje bez daljinskog i što može gumb na televizoru.",
+          "h1": "Izgubljen daljinski za LG TV? Upotrijebite mobitel",
+          "intro": "Televizorom LG Smart TV sa sustavom webOS, koji se prodaje od 2014., možete upravljati mobitelom s Androidom na istoj Wi-Fi mreži. Bez infracrvenog i bez daljinskog Magic.",
+          "etapes": [
+            ["Uključite televizor", "Bez daljinskog pritisnite gumb na televizoru. Često je ispod zaslona, ali mjesto ovisi o modelu."],
+            "ouvrir",
+            ["Odaberite „Prihvati” na televizoru", "Zahtjev se pojavljuje samo jednom. Nakon toga televizor poznaje vaš mobitel."]
+          ],
+          "sections": [
+            ["Kako prihvatiti bez ikakvog daljinskog?", [
+              "Priključite miš ili računalnu tipkovnicu u USB priključak televizora, kabelom ili malim prijamnikom, i odaberite „Prihvati”.",
+              "LG ih podržava na svojim televizorima Smart TV, ali upozorava da na nekim zaslonima mogu raditi ograničeno."
+            ]],
+            ["Što može gumb na televizoru", [
+              "Jedan pritisak otvara na zaslonu mali izbornik: isključi, promijeni ulaz, postavke. Sljedeći pritisci pomiču se kroz izbornik, a pritisak dulji od jedne sekunde odabire.",
+              "Na nekim se modelima gumb pomiče i u stranu, za glasnoću, te gore i dolje, za promjenu kanala."
+            ]],
+            ["Zapio ne pronalazi televizor?", [
+              "Provjerite nije li mobitel na mreži za goste ili na mobilnim podacima. Na nekim modelima uključite i Postavke › Mreža › LG Connect Apps."
+            ]]
+          ],
+          "faq": [
+            ["Koji televizori LG rade sa Zapiom?", "Televizori LG Smart TV sa sustavom webOS, od 2014. Stariji modeli nisu podržani."],
+            "allumer", "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "android",
+          "adresse": "android-tv-bez-daljinskog",
+          "nom": "Android TV i Google TV",
+          "titre": "Izgubljen daljinski za Android TV ili Google TV? | Zapio",
+          "description": "Sony, TCL, Philips, Xiaomi, Chromecast: televizor prikaže kôd, a vi ga upišete na mobitelu s Androidom. Stari daljinski nije potreban.",
+          "h1": "Izgubljen daljinski za Android TV ili Google TV? Dovoljan je kôd",
+          "intro": "Sony, TCL, Philips, Xiaomi, Chromecast s Google TV-om: televizor prikaže kôd, vi ga upišete na mobitelu s Androidom i od tada je mobitel daljinski. Stari daljinski za to nije potreban.",
+          "etapes": [
+            ["Uključite televizor", "Pritisnite njegov gumb. Chromecast ili TV stick pokreće se sam čim ga priključite na struju."],
+            "ouvrir",
+            ["Upišite kôd od 6 znakova", "Pojavljuje se na televizoru samo jednom. Ako bude odbijen, pokušajte ponovno: pojavit će se novi kôd."]
+          ],
+          "sections": [
+            ["Uređaj više nije na pravoj Wi-Fi mreži?", [
+              "Chromecast ili TV stick pamti staru mrežu. Na mobitelu uključite žarišnu točku s potpuno istim nazivom i istom zaporkom kao stara Wi-Fi mreža: uređaj će se sam povezati s njom.",
+              "Zatim na istom mobitelu otvorite Zapio i u postavkama televizora odaberite novi Wi-Fi. Dovoljan je jedan mobitel.",
+              "Ako televizor ima mrežni priključak, i kabel do usmjernika rješava problem."
+            ]],
+            ["A Fire TV Stick?", [
+              "Načelo je isto, samo kôd ima 4 znamenke. Priključite Fire TV Stick, otvorite Zapio i upišite kôd koji prikaže televizor."
+            ]],
+            ["Vaše marke nema na popisu?", [
+              "Važan je sustav: potražite natpis „Android TV” ili „Google TV” pri pokretanju ili u postavkama. Hisense s Google TV-om radi, Hisense sa sustavom VIDAA ne."
+            ]]
+          ],
+          "faq": [
+            ["Moram li otvoriti račun?", "Ne. Zapio se povezuje izravno s televizorom na vašoj Wi-Fi mreži, bez računa i bez oglasa."],
+            "allumer", "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "wifi",
+          "adresse": "tv-wifi-bez-daljinskog",
+          "nom": "Promjena Wi-Fi mreže bez daljinskog",
+          "titre": "Kako spojiti TV na Wi-Fi bez daljinskog | Zapio",
+          "description": "Novi usmjernik i izgubljen daljinski? Dovoljan je jedan mobitel s Androidom: zamijeni stari Wi-Fi, televizor se spoji na njega, a vi ponovno upravljate.",
+          "h1": "Kako spojiti TV na Wi-Fi bez daljinskog, jednim mobitelom",
+          "intro": "Televizor i dalje traži stari Wi-Fi, a bez daljinskog mu ne možete pokazati novi. Rješenje: mobitel preuzme naziv stare Wi-Fi mreže, televizor se sam spoji na njega, a Zapio njime upravlja.",
+          "etapes": [
+            ["Vratite stari Wi-Fi", "U postavkama mobitela s Androidom otvorite Wi-Fi žarišnu točku. Dajte joj točan naziv i zaporku stare Wi-Fi mreže, a zatim je uključite."],
+            ["Ponovno pokrenite televizor", "Izvucite televizor iz utičnice, pričekajte minutu i ponovno ga priključite. Televizor će prepoznati naziv mreže i sam se spojiti."],
+            ["Otvorite Zapio", "Zapio na istom mobitelu pronalazi televizor: dodirnite njegov naziv. Strelicama otvorite mrežne postavke televizora i odaberite novi Wi-Fi."]
+          ],
+          "sections": [
+            ["Zašto je dovoljan jedan mobitel", [
+              "Gotovo svugdje savjetuju dva mobitela: jedan dijeli mrežu, drugi upravlja televizorom. Mnoge aplikacije naime ne vide televizor kad je žarišna točka isti mobitel. Zapio traži i na toj mreži.",
+              "Kad je televizor na novoj Wi-Fi mreži, isključite žarišnu točku i spojite mobitel na istu mrežu. Zapio će ponovno pronaći televizor."
+            ]],
+            ["Što će televizor tražiti", [
+              "Android TV, Google TV i Fire TV: na zaslonu se pojavi kôd koji upišete na mobitelu. To je sve.",
+              "Samsung i LG: ako je ovaj mobitel već upravljao televizorom, televizor će ga prepoznati. Ako nije, treba jednom prihvatiti na zaslonu, računalnom tipkovnicom priključenom u USB priključak."
+            ]],
+            ["Televizor se ne spaja?", [
+              "Provjerite naziv i zaporku slovo po slovo: jedno veliko slovo ili jedan razmak može sve zaustaviti. Stara zaporka često je na naljepnici ispod starog usmjernika ili među spremljenim mrežama mobitela.",
+              "Ako postavke žarišne točke to dopuštaju, odaberite pojas od 2,4 GHz i zaštitu WPA2: stariji televizori često ne poznaju druge."
+            ]],
+            ["Imate mrežni kabel?", [
+              "Spojite televizor s usmjernikom: bit će na mreži bez ikakvih trikova. Zapio će ga pronaći, a vi ćete u njegovim postavkama odabrati novi Wi-Fi."
+            ]]
+          ],
+          "faq": [
+            ["Troši li žarišna točka moj internet?", "Samo upravljanje televizorom ne troši podatke: mobitel i televizor komuniciraju izravno. Televizor s pristupom internetu ipak može preuzimati ažuriranja. Ako imate ograničenje, za to vrijeme isključite mobilne podatke."],
+            ["Treba li mi stara zaporka?", "Da. Televizor se sam spaja samo ako su naziv i zaporka isti kao prije."],
+            "infrarouge", "prix"
+          ]
+        }
+      ]
+    }
+  },
+  "bouton": {
+    "titre_liens": "Televizor je isključen, a daljinskog nema? Pronađite gumb",
+    "dessin": "Crtež televizora sprijeda i straga: brojevi pokazuju gdje potražiti gumb",
+    "legende": "Televizor sprijeda, zatim straga. Točno mjesto ovisi o modelu.",
+    "aide": "Pomažete nekome na daljinu?",
+    "inviter": "Pošalji ovu stranicu",
+    "partage": "Gdje je gumb za uključivanje televizora? Ovdje:",
+    "ensuite": "Televizor radi? Dalje je dovoljan mobitel",
+    "marque": "Pronađite svoju marku",
+    "apres": "Televizor je uključen? Vodič za vaš sustav",
+    "sources": "Prema službenim stranicama za pomoć (na engleskom):",
+    "affiche": ["Izgubljen daljinski? Gumb je na televizoru", "Potražite ga ovdje, marku po marku."],
+    "pages": [
+      {
+        "id": "allumer",
+        "adresse": "ukljuciti-tv-bez-daljinskog",
+        "nom": "Sve marke",
+        "lien": "Gdje je gumb na televizoru, marku po marku",
+        "titre": "Kako uključiti TV bez daljinskog: gdje je gumb? | Zapio",
+        "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Xiaomi: crtež pokazuje gdje je gumb skriven. Zatim mobitel s Androidom zamjenjuje daljinski.",
+        "h1": "Kako uključiti TV bez daljinskog: gdje je gumb?",
+        "intro": "Gotovo svaki televizor ima gumb, samo je dobro skriven. Evo gdje ga potražiti prstom, marku po marku. Kad televizor radi, mobitel s Androidom zamjenjuje daljinski.",
+        "places": ["Ispod zaslona, u sredini, iza logotipa.", "Ispod zaslona, s desne strane.", "Na poleđini televizora: uz rubove, zatim dolje."],
+        "marques": {
+          "allumer-samsung": "Ispod zaslona, u sredini ili desno",
+          "allumer-lg": "Ispod logotipa ili straga",
+          "allumer-sony": "Ispod zaslona, desno od logotipa",
+          "allumer-tcl": "Iza logotipa, okrenut prema dolje",
+          "allumer-hisense": "Iza zaslona, a ako ne, ispod njega",
+          "allumer-philips": "Mali džojstik, odozdo ili straga",
+          "allumer-xiaomi": "Sam logotip ili straga"
+        },
+        "etapes": [
+          ["Pritisnite jednom", "Pričekajte nekoliko sekundi. Ništa? Pritisnite ponovno i držite tri sekunde: neki televizori to traže."],
+          "ouvrir",
+          ["Prihvatite jednom", "Ovisno o televizoru, upišite kôd na mobitelu ili prihvatite poruku na zaslonu."]
+        ],
+        "sections": [
+          ["Nema nikakvog gumba?", [
+            "Televizor može uključiti uređaj spojen putem HDMI-ja. Pošaljite video na Chromecast ili stavite uključenu konzolu Nintendo Switch u priključnu stanicu: neki se televizori tada sami uključe.",
+            "U postavkama televizora mora biti uključen HDMI-CEC. Svaka ga marka zove drukčije: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips)."
+          ]],
+          ["Zaslon ostaje crn?", [
+            "Potražite malu lampicu, obično na dnu televizora. Ako ne svijetli, dobro pritisnite kabel za napajanje na oba kraja, a zatim pokušajte s drugom utičnicom, bez produžnog kabela.",
+            "Prije novog pokušaja isključite televizor iz struje na punu minutu."
+          ]],
+          ["Televizor i dalje traži stari Wi-Fi?", [
+            "Nakon selidbe ili promjene usmjernika dovoljan je jedan mobitel s Androidom da ga ponovno spojite, bez daljinskog."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["Mogu li uključiti televizor mobitelom?", "Da, ako televizor već poznaje vaš mobitel i u stanju pripravnosti drži mrežu aktivnom: pritisnite gumb za uključivanje u aplikaciji Zapio. Prvi put upotrijebite gumb na televizoru."],
+          ["Kojim televizorima upravlja Zapio?", "Televizorima Samsung od 2016., LG s webOS-om od 2014. te televizorima s Google TV-om, Android TV-om, sustavom Roku ili Fire TV. Vizio, Panasonic, Hisense sa sustavom VIDAA i Philips sa sustavom Titan OS nisu podržani."],
+          "infrarouge", "prix"
+        ]
+      }
+    ]
+  }
+}

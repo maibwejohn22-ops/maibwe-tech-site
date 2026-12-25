@@ -139,13 +139,13 @@
   "repo": "zapio",
   "dir": "store/screenshots/android",
   "files": [
-   "1.png",
-   "2.png",
-   "3.png"
+   "1.jpg",
+   "2.jpg",
+   "3.jpg"
   ],
   "shot": [
    540,
-   1173
+   960
   ],
   "accent": "#e8433f",
   "glow": "#4a1420",

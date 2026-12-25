@@ -1,0 +1,254 @@
+{
+  "ui": {
+    "og": "id_ID",
+    "name": "Bahasa Indonesia",
+    "skip": "Langsung ke isi",
+    "get": "Dapatkan di",
+    "brief": "Sekilas tentang {}",
+    "feat": "Yang bisa dilakukan aplikasi ini",
+    "shots": "Tampilan aplikasi",
+    "faq": "Tanya jawab",
+    "more": "Aplikasi Android kami yang lain",
+    "privacy": "Privasi",
+    "contact": "Kontak",
+    "brand": "Halaman utama Applications John Maibwe, dalam bahasa Inggris",
+    "made": "adalah aplikasi dari Québec, dibuat oleh",
+    "marks": "Google Play dan Android adalah merek dagang Google LLC. Merek lainnya adalah milik pemiliknya masing-masing.",
+    "nav": "Halaman aplikasi",
+    "trail": "Anda di sini",
+    "copied": "Tautan disalin",
+    "others": "Bahasa lain"
+  },
+  "autres": {
+    "kleara": "Rapikan foto dengan sekali geser",
+    "lunavo": "Suara pengantar tidur",
+    "pianova": "Piano dengan 88 tuts"
+  },
+  "apps": {
+    "zapio": {
+      "kind": "Remote TV lewat Wi-Fi",
+      "title": "Zapio: remote Smart TV untuk Android",
+      "description": "Remote hilang? Zapio mengendalikan Smart TV lewat Wi-Fi: Samsung, LG, Android TV, Google TV, Roku, dan Fire TV.",
+      "h1": "Remote TV hilang? Pakai ponsel Anda",
+      "lead": "Zapio menemukan Smart TV di Wi-Fi rumah Anda. Setujui sekali di layar TV, lalu kendalikan dari ponsel.",
+      "bref": "Zapio adalah aplikasi Android yang menggantikan remote Smart TV dan bekerja lewat Wi-Fi. Berguna saat remote hilang, rusak, atau baterainya habis, meskipun ponsel Anda tidak punya inframerah. Bisa dipakai dengan TV Samsung (mulai 2016), LG, Android TV, Google TV, dan Roku, serta Amazon Fire TV. Tanpa iklan, tanpa akun, dan tanpa langganan: remote dasar gratis untuk satu TV, dan sekali bayar membuka sisanya.",
+      "facts": ["Android", "33 bahasa", "Tanpa inframerah", "Remote dasar gratis untuk satu TV"],
+      "features": [
+        ["TV yang didukung", "Samsung (Tizen, mulai 2016)", "LG (webOS)", "Android TV dan Google TV", "Roku dan Amazon Fire TV"],
+        ["Gratis untuk satu TV", "Panah, OK, kembali, beranda, dan menu", "Volume, bisu, dan saluran", "Getar di setiap tekanan"],
+        ["Di Zapio Pro", "Touchpad dan keyboard ponsel", "Pintasan aplikasi dan tombol angka", "Beberapa TV"]
+      ],
+      "shots": ["Zapio: remote di layar ponsel", "Zapio: pencarian TV otomatis", "Zapio: mode touchpad"],
+      "faq": [
+        ["Apakah Zapio bisa dipakai tanpa inframerah?", "Ya. Zapio memakai Wi-Fi. Ponsel dan TV harus berada di jaringan yang sama."],
+        ["TV apa yang tidak didukung?", "Vizio, Panasonic, Hisense dengan sistem VIDAA, dan TV yang bukan Smart TV."],
+        ["Bisakah Zapio menyalakan TV?", "Hanya jika TV menjaga jaringan tetap aktif saat siaga."],
+        ["Apakah Zapio gratis?", "Remote dasar gratis untuk satu TV. Sekali bayar membuka Zapio Pro, tanpa langganan."]
+      ]
+    }
+  },
+  "guides": {
+    "zapio": {
+      "titre_liens": "Remote hilang? Pilih TV Anda",
+      "autres": "Punya TV lain?",
+      "suite": "Gratis untuk satu TV",
+      "suite_texte": "Panah, OK, kembali, beranda, volume, dan saluran. Tanpa akun dan tanpa iklan. Untuk Android.",
+      "faq_commune": {
+        "prix": ["Apakah Zapio gratis?", "Remote dasar gratis untuk satu TV: panah, OK, kembali, beranda, volume, dan saluran. Sekali bayar membuka Zapio Pro (keyboard, touchpad, pintasan aplikasi, beberapa TV), tanpa langganan."],
+        "infrarouge": ["Apakah ponsel harus punya inframerah?", "Tidak. Zapio memakai Wi-Fi. Ponsel dan TV harus berada di jaringan yang sama."],
+        "allumer": ["Bisakah saya menyalakan TV dengan ponsel?", "Bisa, jika TV menjaga jaringan tetap aktif saat siaga, seperti kebanyakan model baru. Jika tidak, gunakan tombol di TV."]
+      },
+      "etapes_commune": {
+        "ouvrir": ["Buka Zapio", "Ponsel harus berada di jaringan Wi-Fi yang sama dengan TV. Zapio menemukannya sendiri: ketuk namanya."]
+      },
+      "pages": [
+        {
+          "id": "samsung",
+          "adresse": "tv-samsung-tanpa-remote",
+          "nom": "Samsung",
+          "titre": "Remote TV Samsung hilang? Pakai ponsel Anda | Zapio",
+          "description": "Kendalikan Smart TV Samsung dengan ponsel Android lewat Wi-Fi. Lihat juga cara memilih \"Izinkan\" di TV tanpa remote.",
+          "h1": "Remote TV Samsung hilang? Pakai ponsel Anda",
+          "intro": "Smart TV Samsung keluaran 2016 atau lebih baru bisa dikendalikan dengan ponsel Android, tanpa inframerah. Cukup pastikan keduanya di jaringan Wi-Fi yang sama.",
+          "etapes": [
+            ["Nyalakan TV", "Tanpa remote, tekan tombol di TV: di bagian bawah, di tengah atau kanan, dekat lampu merah."],
+            "ouvrir",
+            ["Pilih \"Izinkan\" di TV", "Pesan ini hanya muncul sekali. Setelah itu TV sudah mengenal ponsel Anda."]
+          ],
+          "sections": [
+            ["Bagaimana memilih \"Izinkan\" tanpa remote sama sekali?", [
+              "Colokkan keyboard komputer ke port USB di TV, dengan kabel atau penerima kecilnya. Tombol panah memindahkan pilihan, Enter mengonfirmasi.",
+              "Samsung menjelaskan bahwa ini tergantung modelnya. Mouse saja tidak cukup: di TV ini mouse hanya berfungsi di browser Internet."
+            ]],
+            ["Tidak sengaja memilih \"Tolak\"?", [
+              "Di TV, buka Pengaturan › Umum › Pengelola Perangkat Eksternal › Pengelola Koneksi Perangkat › Daftar Perangkat. Pada model yang lebih baru, menu ini ada di Pengaturan › Koneksi. Hapus Zapio dari daftar, lalu coba lagi."
+            ]],
+            ["Zapio tidak menemukan TV?", [
+              "Pastikan ponsel tidak memakai jaringan tamu atau data seluler. TV juga bisa ditambahkan dengan alamat IP yang terlihat di pengaturan jaringannya."
+            ]]
+          ],
+          "faq": [
+            ["TV Samsung mana yang bisa dipakai dengan Zapio?", "Smart TV Samsung mulai 2016, yaitu yang memakai Tizen. Model yang lebih lama tidak didukung."],
+            "allumer", "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "lg",
+          "adresse": "tv-lg-tanpa-remote",
+          "nom": "LG",
+          "titre": "Remote TV LG hilang? Pakai ponsel Anda | Zapio",
+          "description": "Kendalikan TV LG dengan webOS memakai ponsel Android. Cara menerima koneksi tanpa remote, dan apa saja fungsi tombol di TV.",
+          "h1": "Remote TV LG hilang? Pakai ponsel Anda",
+          "intro": "Smart TV LG dengan webOS, yang dijual sejak 2014, bisa dikendalikan dengan ponsel Android di jaringan Wi-Fi yang sama. Tanpa inframerah dan tanpa Magic Remote.",
+          "etapes": [
+            ["Nyalakan TV", "Tanpa remote, tekan tombol di TV. Tombolnya sering ada di bawah layar, tetapi letaknya tergantung model."],
+            "ouvrir",
+            ["Pilih \"Terima\" di TV", "Permintaan ini hanya muncul sekali. Setelah itu TV sudah mengenal ponsel Anda."]
+          ],
+          "sections": [
+            ["Bagaimana menerima tanpa remote sama sekali?", [
+              "Colokkan mouse atau keyboard komputer ke port USB di TV, dengan kabel atau penerima kecilnya, lalu pilih \"Terima\".",
+              "LG mendukungnya di Smart TV miliknya, tetapi memperingatkan bahwa di beberapa layar fungsinya bisa terbatas."
+            ]],
+            ["Apa saja fungsi tombol di TV", [
+              "Satu tekanan membuka menu kecil di layar: matikan, ganti sumber, pengaturan. Tekanan berikutnya berpindah di menu, dan menekan lebih dari satu detik berarti memilih.",
+              "Pada beberapa model, tombol juga bisa digeser ke samping untuk volume, serta ke atas dan ke bawah untuk saluran."
+            ]],
+            ["Zapio tidak menemukan TV?", [
+              "Pastikan ponsel tidak memakai jaringan tamu atau data seluler. Pada beberapa model, aktifkan juga Pengaturan › Jaringan › LG Connect Apps."
+            ]]
+          ],
+          "faq": [
+            ["TV LG mana yang bisa dipakai dengan Zapio?", "Smart TV LG dengan webOS, mulai 2014. Model yang lebih lama tidak didukung."],
+            "allumer", "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "android",
+          "adresse": "android-tv-tanpa-remote",
+          "nom": "Android TV dan Google TV",
+          "titre": "Remote Android TV atau Google TV hilang? | Zapio",
+          "description": "Sony, TCL, Philips, Xiaomi, Chromecast: TV menampilkan kode, Anda mengetiknya di ponsel Android. Remote lama tidak diperlukan.",
+          "h1": "Remote Android TV atau Google TV hilang? Cukup sebuah kode",
+          "intro": "Sony, TCL, Philips, Xiaomi, Chromecast dengan Google TV: TV menampilkan kode, Anda mengetiknya di ponsel Android, dan sejak itu ponsel Anda menjadi remote. Remote lama tidak diperlukan.",
+          "etapes": [
+            ["Nyalakan TV", "Gunakan tombolnya. Chromecast atau stik TV menyala sendiri begitu dicolokkan ke listrik."],
+            "ouvrir",
+            ["Ketik kode 6 karakter", "Kode hanya muncul sekali di TV. Jika ditolak, coba lagi: kode baru akan muncul."]
+          ],
+          "sections": [
+            ["Perangkat tidak lagi di Wi-Fi yang benar?", [
+              "Chromecast atau stik TV mengingat jaringan lama. Nyalakan hotspot di ponsel dengan nama dan sandi yang persis sama dengan Wi-Fi lama: perangkat akan tersambung sendiri.",
+              "Lalu buka Zapio di ponsel yang sama dan pilih Wi-Fi baru di pengaturan TV. Satu ponsel sudah cukup.",
+              "Jika TV punya colokan jaringan, kabel ke router juga menyelesaikan masalah."
+            ]],
+            ["Bagaimana dengan Fire TV Stick?", [
+              "Caranya sama, hanya kodenya 4 angka. Colokkan Fire TV Stick, buka Zapio, lalu ketik kode yang ditampilkan TV."
+            ]],
+            ["Merek Anda tidak ada di sini?", [
+              "Yang penting sistemnya: cari tulisan \"Android TV\" atau \"Google TV\" saat TV menyala atau di pengaturan. Hisense dengan Google TV bisa, Hisense dengan VIDAA tidak."
+            ]]
+          ],
+          "faq": [
+            ["Apakah saya harus membuat akun?", "Tidak. Zapio tersambung langsung ke TV di Wi-Fi Anda sendiri, tanpa akun dan tanpa iklan."],
+            "allumer", "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "wifi",
+          "adresse": "tv-wifi-tanpa-remote",
+          "nom": "Ganti Wi-Fi tanpa remote",
+          "titre": "Cara menyambungkan TV ke Wi-Fi tanpa remote | Zapio",
+          "description": "Router baru dan remote hilang? Cukup satu ponsel Android: ia menggantikan Wi-Fi lama, TV tersambung, dan Anda bisa mengendalikannya lagi.",
+          "h1": "Cara menyambungkan TV ke Wi-Fi tanpa remote, dengan satu ponsel",
+          "intro": "TV masih mencari Wi-Fi lama, dan tanpa remote Anda tidak bisa memilih yang baru. Solusinya: ponsel memakai nama Wi-Fi lama, TV tersambung sendiri, dan Zapio mengendalikannya.",
+          "etapes": [
+            ["Hidupkan lagi Wi-Fi lama", "Di pengaturan ponsel Android, buka hotspot Wi-Fi. Beri nama dan sandi yang persis sama dengan Wi-Fi lama, lalu nyalakan."],
+            ["Nyalakan ulang TV", "Cabut TV dari stopkontak, tunggu satu menit, lalu colokkan lagi. TV mengenali nama jaringan dan tersambung sendiri."],
+            ["Buka Zapio", "Zapio di ponsel yang sama menemukan TV: ketuk namanya. Dengan tombol panah, buka pengaturan jaringan TV dan pilih Wi-Fi baru."]
+          ],
+          "sections": [
+            ["Mengapa satu ponsel sudah cukup", [
+              "Hampir semua panduan menyarankan dua ponsel: satu membagikan jaringan, satu lagi mengendalikan TV. Sebab banyak aplikasi tidak melihat TV ketika hotspot-nya adalah ponsel yang sama. Zapio juga mencari di jaringan itu.",
+              "Setelah TV berada di Wi-Fi baru, matikan hotspot dan sambungkan ponsel ke jaringan yang sama. Zapio akan menemukan TV lagi."
+            ]],
+            ["Apa yang akan diminta TV", [
+              "Android TV, Google TV, dan Fire TV: sebuah kode muncul di layar, lalu Anda mengetiknya di ponsel. Itu saja.",
+              "Samsung dan LG: jika ponsel ini pernah mengendalikan TV, TV akan mengenalinya. Jika belum, Anda perlu menyetujui sekali di layar, dengan keyboard komputer di port USB."
+            ]],
+            ["TV tidak tersambung?", [
+              "Periksa nama dan sandi huruf demi huruf: satu huruf besar atau satu spasi saja bisa menggagalkan semuanya. Sandi lama sering tertulis di stiker di bawah router lama atau di jaringan tersimpan pada ponsel.",
+              "Jika pengaturan hotspot memungkinkan, pilih pita 2,4 GHz dan keamanan WPA2: TV lama sering tidak mengenal yang lain."
+            ]],
+            ["Punya kabel jaringan?", [
+              "Hubungkan TV ke router: TV langsung berada di jaringan tanpa trik apa pun. Zapio menemukannya, dan Anda memilih Wi-Fi baru di pengaturannya."
+            ]]
+          ],
+          "faq": [
+            ["Apakah hotspot menghabiskan kuota saya?", "Mengendalikan TV tidak memakai kuota: ponsel dan TV berkomunikasi langsung. Namun TV yang terhubung ke internet bisa mengunduh pembaruan. Jika kuota Anda terbatas, matikan data seluler untuk sementara."],
+            ["Apakah saya perlu sandi lama?", "Ya. TV hanya tersambung sendiri jika nama dan sandinya sama seperti sebelumnya."],
+            "infrarouge", "prix"
+          ]
+        }
+      ]
+    }
+  },
+  "bouton": {
+    "titre_liens": "TV mati dan remote tidak ada? Temukan tombolnya",
+    "dessin": "Gambar TV dari depan dan belakang: angka menunjukkan di mana mencari tombol",
+    "legende": "TV dari depan, lalu dari belakang. Letak tepatnya tergantung model.",
+    "aide": "Membantu seseorang dari jauh?",
+    "inviter": "Kirim halaman ini",
+    "partage": "Di mana tombol untuk menyalakan TV? Di sini:",
+    "ensuite": "TV sudah menyala? Selanjutnya cukup ponsel",
+    "marque": "Temukan merek Anda",
+    "apres": "TV sudah menyala? Panduan untuk sistem Anda",
+    "sources": "Berdasarkan halaman bantuan resmi (dalam bahasa Inggris):",
+    "affiche": ["Remote hilang? Tombolnya ada di TV", "Cari di sini, merek demi merek."],
+    "pages": [
+      {
+        "id": "allumer",
+        "adresse": "menyalakan-tv-tanpa-remote",
+        "nom": "Semua merek",
+        "lien": "Letak tombol di TV, merek demi merek",
+        "titre": "Cara menyalakan TV tanpa remote: di mana tombolnya? | Zapio",
+        "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Xiaomi: gambar ini menunjukkan letak tombol yang tersembunyi. Setelah itu ponsel Android menggantikan remote.",
+        "h1": "Cara menyalakan TV tanpa remote: di mana tombolnya?",
+        "intro": "Hampir semua TV punya tombol, hanya saja tersembunyi. Inilah tempat mencarinya dengan jari, merek demi merek. Setelah TV menyala, ponsel Android menggantikan remote.",
+        "places": ["Di bawah layar, di tengah, di balik logo.", "Di bawah layar, di sisi kanan.", "Di belakang TV: di dekat sisi, lalu di bawah."],
+        "marques": {
+          "allumer-samsung": "Di bawah layar, di tengah atau di kanan",
+          "allumer-lg": "Di bawah logo atau di belakang",
+          "allumer-sony": "Di bawah layar, di kanan logo",
+          "allumer-tcl": "Di balik logo, menghadap ke bawah",
+          "allumer-hisense": "Di balik layar, atau di bawahnya",
+          "allumer-philips": "Joystick kecil, di bawah atau di belakang",
+          "allumer-xiaomi": "Logonya sendiri atau di belakang"
+        },
+        "etapes": [
+          ["Tekan sekali", "Tunggu beberapa detik. Tidak ada reaksi? Tekan lagi dan tahan tiga detik: beberapa TV memintanya."],
+          "ouvrir",
+          ["Setujui sekali", "Tergantung TV, ketik kode di ponsel atau setujui pesan di layar."]
+        ],
+        "sections": [
+          ["Tidak ada tombol sama sekali?", [
+            "Perangkat yang tersambung lewat HDMI bisa menyalakan TV. Kirim video ke Chromecast atau pasang Nintendo Switch yang menyala ke dok: beberapa TV akan menyala sendiri.",
+            "Di pengaturan TV, HDMI-CEC harus aktif. Setiap merek menamainya berbeda: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips)."
+          ]],
+          ["Layar tetap hitam?", [
+            "Cari lampu kecil, biasanya di bagian bawah TV. Jika tidak menyala, tekan kabel daya di kedua ujungnya, lalu coba stopkontak lain tanpa kabel sambungan.",
+            "Cabut juga TV dari listrik selama satu menit penuh sebelum mencoba lagi."
+          ]],
+          ["TV masih mencari Wi-Fi lama?", [
+            "Setelah pindah rumah atau ganti router, satu ponsel Android cukup untuk menyambungkannya lagi, tanpa remote."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["Bisakah saya menyalakan TV dengan ponsel?", "Bisa, jika TV sudah mengenal ponsel Anda dan menjaga jaringan tetap aktif saat siaga: tekan tombol daya di Zapio. Untuk pertama kali, gunakan tombol di TV."],
+          ["TV apa saja yang bisa dikendalikan Zapio?", "TV Samsung mulai 2016, LG dengan webOS mulai 2014, serta TV dengan Google TV, Android TV, Roku, atau Fire TV. Vizio, Panasonic, Hisense dengan VIDAA, dan Philips dengan Titan OS tidak didukung."],
+          "infrarouge", "prix"
+        ]
+      }
+    ]
+  }
+}

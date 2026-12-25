@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the pages of the Android apps (French, English, Spanish and Portuguese).
+"""Build the pages of the Android apps (French, English, Spanish and Portuguese, and Zapio in 16 more languages).
 
     python3 tools/applications/build.py            # pages + sitemap entries
     python3 tools/applications/build.py --images   # also (re)create the images (needs Pillow
@@ -21,6 +21,7 @@ Outputs (never edit them by hand, they are overwritten):
     public/<app>/index.html       https://johnmaibwe.com/<app>/      (fr-CA)
     public/en/<app>/index.html    https://johnmaibwe.com/en/<app>/   (en), the same in es/ and pt/
     public/es/index.html, pt/…    the front page of the languages that the home page does not speak
+    public/<language>/zapio/      the page of Zapio and five of its guides, in each language of langues/
     public/<app>/<tool>/…         the online piano (pianova), sleep sounds (lunavo) and duplicate photos (kleara)
     public/<app>/<guide>/…        how to do without a lost remote, one page per kind of TV, and where the button
                                   of a TV is, one page per brand (zapio); how to make room on a full phone (kleara)
@@ -53,6 +54,9 @@ button of the TV have their four languages in clavier.json, defis.json, jours.js
 sommeil.json, air.json and bouton.json. The sign for guests and the page its code opens are in maison.json;
 what they say in the language of each guest is in maison-langues.json. In the same way, the page that Kleara
 sends after a clean-up is in libere.json and libere-langues.json (words of the app itself).
+A language that only speaks about some apps has everything in one file, langues/<language>.json: its words for
+the page (« ui »), the other apps to list with a link to Google Play (« autres »), and « apps », « guides » and
+« bouton » with the same shape as above. Adding such a file adds its pages: then run --images and --bouton.
 Only state what the published app does. The visible FAQ and the FAQPage structured data share the same
 text, so they cannot drift apart. Styles: public/assets/applications/applications.css (every page) and
 public/assets/outils/outils.css (online tools).
@@ -119,6 +123,14 @@ for added in ("es", "pt"):
         for app_slug, translation in texts[name].items():
             group[app_slug][added] = translation
 BUTTON = json.loads((HERE / "bouton.json").read_text(encoding="utf-8"))
+# Languages that only speak about some apps so far (langues/<language>.json): the page of the app and its
+# guides, without the other tools. « ui » holds the words that UI and TOOL_UI have for the full languages.
+PARTLY = {f.stem: json.loads(f.read_text(encoding="utf-8")) for f in sorted((HERE / "langues").glob("*.json"))}
+for added, texts in PARTLY.items():
+    for group, name in ((APPS, "apps"), (GUIDES, "guides")):
+        for app_slug, translation in texts[name].items():
+            group[app_slug][added] = translation
+    BUTTON[added] = texts["bouton"]
 for lg, texts in BUTTON.items():  # These guides join the others of Zapio.
     for guide in texts["pages"]:
         if len(guide["places"]) != len(bouton.PLACES[guide["id"]][1]):
@@ -126,27 +138,28 @@ for lg, texts in BUTTON.items():  # These guides join the others of Zapio.
     GUIDES["zapio"][lg]["pages"] += texts["pages"]
 
 UI = {
-    "fr": dict(lang="fr-CA", skip="Aller au contenu", home="/", name="Français", get="Disponible sur", brief="{}, en bref", feat="Ce que fait l’app",
+    "fr": dict(lang="fr-CA", skip="Aller au contenu", home="/", name="Français", others="Autres langues", get="Disponible sur", brief="{}, en bref", feat="Ce que fait l’app",
                shots="L’app en images", faq="Questions", more="Nos autres applications Android", privacy="Confidentialité",
                contact="Contact", brand="Retour à l’accueil d’Applications John Maibwe", made="est conçue au Québec par",
                marks="Google Play et Android sont des marques de Google LLC. Les autres marques appartiennent à leurs propriétaires.",
                og="fr_CA", nav="Pages de l’application"),
-    "en": dict(lang="en", skip="Skip to content", home="/en/", name="English", get="Get it on", brief="{} in short", feat="What the app does",
+    "en": dict(lang="en", skip="Skip to content", home="/en/", name="English", others="Other languages", get="Get it on", brief="{} in short", feat="What the app does",
                shots="See the app", faq="Questions", more="Our other Android apps", privacy="Privacy",
                contact="Contact", brand="Back to the Applications John Maibwe home page", made="is made in Québec by",
                marks="Google Play and Android are trademarks of Google LLC. Other trademarks belong to their owners.",
                og="en_CA", nav="App pages"),
-    "es": dict(lang="es", skip="Ir al contenido", home="/es/", name="Español", get="Disponible en", brief="{}, en resumen", feat="Qué hace la app",
+    "es": dict(lang="es", skip="Ir al contenido", home="/es/", name="Español", others="Otros idiomas", get="Disponible en", brief="{}, en resumen", feat="Qué hace la app",
                shots="La app en imágenes", faq="Preguntas", more="Nuestras otras apps para Android", privacy="Privacidad",
                contact="Contacto", brand="Volver a la portada de Applications John Maibwe", made="es una app creada en Quebec por",
                marks="Google Play y Android son marcas de Google LLC. Las demás marcas pertenecen a sus propietarios.",
                og="es_LA", nav="Páginas de la app"),
-    "pt": dict(lang="pt-BR", skip="Ir para o conteúdo", home="/pt/", name="Português", get="Disponível no", brief="{}, em resumo", feat="O que o app faz",
+    "pt": dict(lang="pt-BR", skip="Ir para o conteúdo", home="/pt/", name="Português", others="Outros idiomas", get="Disponível no", brief="{}, em resumo", feat="O que o app faz",
                shots="O app em imagens", faq="Perguntas", more="Nossos outros apps para Android", privacy="Privacidade",
                contact="Contato", brand="Voltar à página inicial da Applications John Maibwe", made="é um app criado no Quebec por",
                marks="Google Play e Android são marcas da Google LLC. As outras marcas pertencem aos seus donos.",
                og="pt_BR", nav="Páginas do app"),
 }
+WORDS = UI | {lg: dict(texts["ui"], lang=lg, home="/en/") for lg, texts in PARTLY.items()}
 # Front pages: only the languages that the home page of the site does not speak.
 FRONT = {
     "es": dict(title="Cinco apps para Android sin cuenta ni suscripción | AJM",
@@ -190,6 +203,7 @@ TOOL_UI = {
                help_high="“Sol (agudo)” é o segundo sol à direita do dó central.", volume="Volume:", timer="Timer",
                timer_off="Desligado", stop_all="Parar tudo", save="Salvar esta folha", save_help="para guardar no celular ou imprimir", share="Compartilhar", copied="Link copiado", trail="Você está aqui"),
 }
+TOOL_UI |= {lg: texts["ui"] for lg, texts in PARTLY.items()}
 CREDIT = {
     "fr": 'Son du piano : <a href="https://sfzinstruments.github.io/pianos/salamander" rel="noopener">Salamander Grand Piano</a> '
           'd’Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/deed.fr" rel="license noopener">CC BY 3.0</a>, notes raccourcies.',
@@ -210,8 +224,19 @@ def esc(s: str) -> str:
     return html.escape(re.sub(r" (?=[?!:;»])|(?<=«) ", "\N{NO-BREAK SPACE}", s), quote=True)
 
 
+def joined(markup: str) -> str:
+    """The same page, but a line never ends inside « Wi-Fi », nor after a Hebrew prefix (« ה-Wi-Fi »):
+    read from right to left, half of the word on each line looks like two words in the wrong order."""
+    return re.sub(r">[^<]+", lambda text: re.sub(r"(?<=Wi)-(?=Fi)|(?<=[א-ת])-(?=[A-Z])", "\N{NON-BREAKING HYPHEN}", text[0]), markup)
+
+
 def path(slug: str, lg: str) -> str:
     return f"/{slug}/" if lg == "fr" else f"/{lg}/{slug}/"
+
+
+def app_paths(slug: str) -> dict:
+    """The page of an app, in each language that has it."""
+    return {lg: path(slug, lg) for lg in WORDS if lg in APPS[slug]}
 
 
 def alternates(paths: dict) -> dict:
@@ -284,6 +309,12 @@ def guide_path(slug: str, lg: str, ident: str) -> str:
     return path(f"{slug}/{page['adresse']}", lg)
 
 
+def guide_paths(slug: str, ident: str) -> dict:
+    """A guide, in each language that has it."""
+    return {lg: guide_path(slug, lg, ident) for lg in WORDS
+            if lg in GUIDES[slug] and any(p["id"] == ident for p in GUIDES[slug][lg]["pages"])}
+
+
 def guide_links(slug: str, lg: str, here: str = "", places: bool = False) -> str:
     """One link per guide of the app, except the page we are on. places: the guides that show where the
     button of a TV is, instead of the others."""
@@ -318,7 +349,7 @@ def play(app: dict, place: str) -> str:
 
 def button(slug: str, lg: str, place: str) -> str:
     return (f'<a class="btn" href="{esc(play(APPS[slug], place))}" rel="noopener">{PLAY_SVG}'
-            f'<span><small>{UI[lg]["get"]}</small>Google Play</span></a>')
+            f'<span><small>{WORDS[lg]["get"]}</small>Google Play</span></a>')
 
 
 def breadcrumbs(trail: list) -> dict:
@@ -332,7 +363,7 @@ def questions(faq: list) -> str:
 
 
 def faq_ld(url: str, lg: str, faq: list) -> dict:
-    return {"@type": "FAQPage", "@id": url + "#faq", "inLanguage": UI[lg]["lang"], "mainEntity": [
+    return {"@type": "FAQPage", "@id": url + "#faq", "inLanguage": WORDS[lg]["lang"], "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
 
 
@@ -345,13 +376,17 @@ def shell(slug: str | None, lg: str, paths: dict, title: str, description: str, 
     « texte » go with that link, « vue » covers the page of the person who opens it, « scripts » run
     before the page is drawn. Such a page never gives its address: apps would send it instead of the
     whole link."""
-    app, u = APPS.get(slug), UI[lg]
+    app, u = APPS.get(slug), WORDS[lg]
     og = SITE + (share or (f"{IMG}/{slug}-og-{lg}.jpg" if app else f"{IMG}/apps-og.jpg"))
     links = "\n".join(f'  <link rel="alternate" hreflang="{code}" href="{to}">' for code, to in alternates(paths).items())
     homes = {x: UI[x]["home"] for x in UI}
+    top = UI if lg in UI else ("en",)  # The bar has no room for every language: the footer lists the others.
     nav = "".join(
         f'<a href="{to}" hreflang="{UI[x]["lang"]}" lang="{x}" aria-label="{UI[x]["name"]} ({x.upper()})">{x.upper()}</a>'
-        for x, to in (paths if app else homes).items() if x != lg)
+        for x, to in (paths if app else homes).items() if x != lg and x in top)
+    others = "".join(f'\n        <a href="{to}" hreflang="{WORDS[x]["lang"]}" lang="{x}">{WORDS[x]["name"]}</a>'
+                     for x, to in paths.items() if x != lg)
+    others = f'\n      <nav aria-label="{u["others"]}">{others}\n      </nav>' if set(paths) - set(UI) else ""
     installs = f'\n  <link rel="manifest" href="{IMG}/{slug}-manifest.json">' if app else ""
     colors = f' style="--accent:{app["accent"]};--glow:{app["glow"]}"' if app else ""
     about = f"{esc(app['name'])} {u['made']} " if app else ""
@@ -363,13 +398,15 @@ def shell(slug: str | None, lg: str, paths: dict, title: str, description: str, 
     canonical = f'\n  <link rel="canonical" href="{SITE + paths[lg]}">'
     address = f'\n  <meta property="og:url" content="{SITE + paths[lg]}">'
     shown, view = (title, description), ""
+    if lg in PARTLY:
+        main = joined(main)
     if sent:
         canonical = address = ""
         shown, view = (sent["titre"], sent["texte"]), "\n" + sent["vue"]
         styles += '\n  <link rel="stylesheet" href="/assets/cartes/carte.css">'
         styles += "".join(f'\n  <script src="{TOOL}/{name}.js"></script>' for name in sent["scripts"].split())
     return f"""<!doctype html>
-<html lang="{u['lang']}">
+<html lang="{u['lang']}"{f' dir="{u["dir"]}"' if "dir" in u else ""}>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -415,7 +452,7 @@ def shell(slug: str | None, lg: str, paths: dict, title: str, description: str, 
       <p>{about}<a href="{u['home']}">Applications John Maibwe (AJM)</a>.</p>
       <nav aria-label="{esc(app['name'] if app else u['contact'])}">{privacy}
         <a href="mailto:john@johnmaibwe.com">{u['contact']}</a>
-      </nav>{credit}
+      </nav>{others}{credit}
       <p>{u['marks']}</p>
     </div>
   </footer>{view}
@@ -425,17 +462,19 @@ def shell(slug: str | None, lg: str, paths: dict, title: str, description: str, 
 
 
 def app_list(lg: str, here: str = "") -> str:
-    """One link per app, except the one we are on."""
+    """One link per app, except the one we are on. In a language that only has some apps, the others lead
+    to Google Play, where their page speaks it."""
+    rows = [(s, path(s, lg), a[lg]["kind"], "") for s, a in APPS.items() if s != here and lg in a]
+    rows += [(s, esc(play(APPS[s], f"{here}-autres")), kind, ' rel="noopener"') for s, kind in PARTLY.get(lg, {}).get("autres", {}).items()]
     return "".join(
-        f'\n          <li><a href="{path(s, lg)}"><img src="{IMG}/{s}-icon.webp" width="48" height="48" alt="">'
-        f'<span><strong>{esc(a["name"])}</strong>{esc(a[lg]["kind"])}</span></a></li>'
-        for s, a in APPS.items() if s != here)
+        f'\n          <li><a href="{to}"{rel}><img src="{IMG}/{s}-icon.webp" width="48" height="48" alt="">'
+        f'<span><strong>{esc(APPS[s]["name"])}</strong>{esc(kind)}</span></a></li>' for s, to, kind, rel in rows)
 
 
 def page(slug: str, lg: str) -> str:
     """The page of one app."""
-    app, t, u = APPS[slug], APPS[slug][lg], UI[lg]
-    paths = {x: path(slug, x) for x in UI}
+    app, t, u = APPS[slug], APPS[slug][lg], WORDS[lg]
+    paths = app_paths(slug)
     url = SITE + paths[lg]
     store = f"https://play.google.com/store/apps/details?id={app['package']}"
     w, h = app["shot"]
@@ -459,7 +498,7 @@ def page(slug: str, lg: str) -> str:
         trial += f'\n          <p class="trial"><a href="{days_path(lg)}">{esc(DAYS[lg]["nom"])}</a></p>'
     if slug == "kleara":
         trial += f'\n          <p class="trial"><a href="{workshop_path(lg)}">{esc(WORKSHOP[lg]["nom"])}</a></p>'
-    if slug == "zapio":
+    if slug == "zapio" and lg in HOUSE:
         trial += "".join(f'\n          <p class="trial"><a href="{to}">{esc(HOUSE[lg][x]["nom"])}</a></p>'
                          for x, to in (("maison", home_path(lg)), ("affiche", sign_path(lg))))
     if slug == "lunavo":
@@ -859,14 +898,20 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
 
 # ---------- Guides: the lost remote, one page per kind of TV (Zapio); the full phone (Kleara) ----------
 
+def shared(t: dict, p: dict, name: str) -> list:
+    """The questions or the steps of a guide. A name stands for one that several guides have: the texts of
+    the language (t) hold it."""
+    return [t[f"{name}_commune"][x] if isinstance(x, str) else x for x in p[name]]
+
+
 def guide_page(slug: str, lg: str, p: dict) -> str:
     app, t = APPS[slug], GUIDES[slug][lg]
-    paths = {x: guide_path(slug, x, p["id"]) for x in UI}
+    paths = guide_paths(slug, p["id"])
     url, btn = SITE + paths[lg], button(slug, lg, f"{slug}-{p['id']}")
-    faq = [t["faq_commune"][x] if isinstance(x, str) else x for x in p["faq"]]
+    faq = shared(t, p, "faq")
     ld = [breadcrumbs([(app["name"], path(slug, lg)), (p["h1"], paths[lg])]), faq_ld(url, lg, faq)]
     h1 = one_piece(p["h1"])
-    steps = "".join(f'\n          <li class="card"><h2>{esc(a)}</h2><p>{esc(b)}</p></li>' for a, b in p["etapes"])
+    steps = "".join(f'\n          <li class="card"><h2>{esc(a)}</h2><p>{esc(b)}</p></li>' for a, b in shared(t, p, "etapes"))
     text = "".join(f"\n        <h2>{esc(title)}</h2>" + "".join(f"\n        <p>{esc(x)}</p>" for x in body)
                    for title, body in p["sections"])
     beyond = {"outil": lambda: (tool_path(slug, lg), TOOLS[slug][lg]["lien"]),
@@ -876,8 +921,9 @@ def guide_page(slug: str, lg: str, p: dict) -> str:
         to, name = beyond[p["vers"]]()
         more = f'\n        <p class="trial"><a href="{to}">{esc(name)}</a></p>'
     if slug == "zapio":  # the first step is to turn the TV on
-        ident = f"allumer-{p['id']}" if f"allumer-{p['id']}" in bouton.PLACES else "allumer"
-        where = next(q for q in BUTTON[lg]["pages"] if q["id"] == ident)
+        there = {q["id"]: q for q in BUTTON[lg]["pages"]}
+        ident = f"allumer-{p['id']}" if f"allumer-{p['id']}" in there else "allumer"
+        where = there[ident]
         more = f'\n        <p class="trial"><a href="{guide_path(slug, lg, ident)}">{esc(where["lien"])}</a></p>'
     main = f"""    <section class="outil" aria-labelledby="h1">
       <div class="wrap">
@@ -902,7 +948,7 @@ def guide_page(slug: str, lg: str, p: dict) -> str:
     <section aria-labelledby="faq">
       <div class="wrap">
         <div class="faq">
-          <h2 id="faq">{UI[lg]['faq']}</h2>{questions(faq)}
+          <h2 id="faq">{WORDS[lg]['faq']}</h2>{questions(faq)}
         </div>
         <p class="again">{btn}</p>
       </div>
@@ -933,23 +979,30 @@ def button_poster(lg: str) -> str:
     return f"{TOOL}/bouton/affiche-{lg}.jpg"
 
 
+def brand_names() -> dict:
+    """The brands, in the order of the list. Their names are the same in every language."""
+    return {q["id"]: q["nom"] for q in BUTTON["en"]["pages"][1:]}
+
+
 def button_page(lg: str, p: dict) -> str:
     """The TV is off and its remote is lost: where to feel for the button, then the phone takes over.
     The first page of the list leads to the ones of the brands."""
     app, t, b, hub = APPS["zapio"], GUIDES["zapio"][lg], BUTTON[lg], BUTTON[lg]["pages"][0]
-    paths = {x: guide_path("zapio", x, p["id"]) for x in UI}
+    paths = guide_paths("zapio", p["id"])
     url, btn = SITE + paths[lg], button("zapio", lg, f"zapio-{p['id']}")
-    faq = [t["faq_commune"][x] if isinstance(x, str) else x for x in p["faq"]]
+    faq = shared(t, p, "faq")
     trail = [(app["name"], path("zapio", lg))] + ([] if p is hub else [(hub["nom"], guide_path("zapio", lg, hub["id"]))])
     crumbs = " › ".join(f'<a href="{to}">{esc(name)}</a>' for name, to in trail)
     ld = [breadcrumbs([*trail, (p["h1"], paths[lg])]), faq_ld(url, lg, faq)]
     places = "".join(f"\n            <li>{esc(x)}</li>" for x in p["places"])
-    steps = "".join(f'\n          <li class="card"><h3>{esc(a)}</h3><p>{esc(b)}</p></li>' for a, b in p["etapes"])
+    steps = "".join(f'\n          <li class="card"><h3>{esc(a)}</h3><p>{esc(b)}</p></li>' for a, b in shared(t, p, "etapes"))
 
     brands = systems = ""
     if p is hub:
-        rows = "".join(f'\n            <li><a href="{guide_path("zapio", lg, q["id"])}"><span><strong>{esc(q["nom"])}</strong>{esc(p["marques"][q["id"]])}</span></a></li>'
-                       for q in b["pages"][1:])
+        pages, rows = {q["id"] for q in b["pages"]}, ""
+        for ident, name in brand_names().items():
+            words = f"<span><strong>{esc(name)}</strong>{esc(p['marques'][ident])}</span>"
+            rows += f'\n            <li><a href="{guide_path("zapio", lg, ident)}">{words}</a></li>' if ident in pages else f"\n            <li>{words}</li>"
         brands = f"""
         <h2 id="marques">{esc(b['marque'])}</h2>
         <div class="marques">
@@ -981,7 +1034,8 @@ def button_page(lg: str, p: dict) -> str:
         if guide:
             name = next(q["h1"] for q in t["pages"] if q["id"] == guide[0])
             text += f'\n        <p class="trial"><a href="{guide_path("zapio", lg, guide[0])}">{esc(name)}</a></p>'
-    sources = ", ".join(f'<a href="{esc(to)}">{esc(name)}</a>' for name, to in p["sources"])
+    links = p["sources"] if lg in UI else BUTTON["en"]["pages"][0]["sources"]
+    sources = ", ".join(f'<a href="{esc(to)}">{esc(name)}</a>' for name, to in links)
     others = "" if p is hub else link_section("autres", b["autres"], guide_links("zapio", lg, p["id"], places=True)) + "\n"
     main = f"""    <section class="outil" aria-labelledby="h1">
       <div class="wrap">
@@ -990,13 +1044,13 @@ def button_page(lg: str, p: dict) -> str:
         <p class="lead">{esc(p['intro'])}</p>
         <div class="bouton">
           <figure>
-            <img src="{button_picture(p['id'])}" width="{defis.WIDE[0]}" height="{defis.WIDE[1]}" alt="{esc(b['dessin'].format(tele=p['tele']))}" fetchpriority="high">
+            <img src="{button_picture(p['id'])}" width="{defis.WIDE[0]}" height="{defis.WIDE[1]}" alt="{esc(b['dessin'].format(tele=p.get('tele')))}" fetchpriority="high">
             <figcaption>{esc(b['legende'])}</figcaption>
           </figure>
           <ol role="list">{places}
           </ol>
         </div>
-        <p class="partage">{esc(b['aide'])} <button type="button" data-partager="{esc(b['partage'].format(tele=p['tele']))}" data-copie="{TOOL_UI[lg]['copied']}">{esc(b['inviter'])}</button></p>{brands}
+        <p class="partage">{esc(b['aide'])} <button type="button" data-partager="{esc(b['partage'].format(tele=p.get('tele')))}" data-copie="{TOOL_UI[lg]['copied']}">{esc(b['inviter'])}</button></p>{brands}
         <h2 id="ensuite">{esc(b['ensuite'])}</h2>
         <ol class="steps" role="list">{steps}
         </ol>
@@ -1016,7 +1070,7 @@ def button_page(lg: str, p: dict) -> str:
     <section aria-labelledby="faq">
       <div class="wrap">
         <div class="faq">
-          <h2 id="faq">{UI[lg]['faq']}</h2>{questions(faq)}
+          <h2 id="faq">{WORDS[lg]['faq']}</h2>{questions(faq)}
         </div>
         <p class="again">{btn}</p>
         <p class="note">{esc(b['sources'])} {sources}.</p>
@@ -1031,10 +1085,9 @@ def button_files() -> None:
     icon = (PUBLIC / f"{IMG}/zapio-icon.webp".strip("/")).as_uri()
     tasks = [(bouton.wide(ident, icon), button_picture(ident), defis.WIDE) for ident in bouton.PLACES]
     for lg, t in BUTTON.items():
-        hub, *brands = t["pages"]
         site = (SITE + path("zapio", lg)).split("//")[1].rstrip("/")  # short enough to be typed
-        rows = [(p["nom"], hub["marques"][p["id"]]) for p in brands]
-        tasks.append((bouton.tall(UI[lg]["lang"], *t["affiche"], rows, icon, site), button_poster(lg), defis.TALL))
+        rows = [(name, t["pages"][0]["marques"][ident]) for ident, name in brand_names().items()]
+        tasks.append((bouton.tall(WORDS[lg]["lang"], *t["affiche"], rows, icon, site, "dir" in WORDS[lg]), button_poster(lg), defis.TALL))
     with ThreadPoolExecutor(4) as pool:
         list(pool.map(lambda task: feuilles.picture(task[0], PUBLIC / task[1].strip("/"), task[2]), tasks))
 
@@ -2270,9 +2323,9 @@ def manifest(slug: str) -> str:
 def sitemap() -> None:
     f = PUBLIC / "sitemap.xml"
     pages = [{lg: UI[lg]["home"] for lg in FRONT}]
-    pages += [{lg: path(s, lg) for lg in UI} for s in APPS]
+    pages += [app_paths(s) for s in APPS]
     pages += [{lg: tool_path(s, lg, p.get("id")) for lg in UI} for s in TOOLS for p in TOOLS[s]["fr"]["pages"]]
-    pages += [{lg: guide_path(s, lg, p["id"]) for lg in UI} for s in GUIDES for p in GUIDES[s]["fr"]["pages"]]
+    pages += [guide_paths(s, p["id"]) for s in GUIDES for p in GUIDES[s]["fr"]["pages"]]
     pages.append({lg: keyboard_path(lg) for lg in UI})
     pages += [{lg: challenge_path(s, lg) for lg in UI} for s in CHALLENGES]
     pages += [{lg: tune_path(lg) for lg in UI}, {lg: days_path(lg) for lg in UI}, {lg: workshop_path(lg) for lg in UI}]
@@ -2283,7 +2336,7 @@ def sitemap() -> None:
     pictures |= {tune_path(lg): SITE + tune_picture(lg) for lg in UI} | {days_path(lg): SITE + days_picture(lg) for lg in UI} | {workshop_path(lg): SITE + workshop_picture(lg) for lg in UI}
     pictures |= {tool_path("lunavo", lg, "baby"): SITE + baby_picture(lg) for lg in UI}
     pictures |= {sleep_path(kind, lg): SITE + sleep_picture(kind, lg) for kind in ("coucher", "soirs") for lg in UI}
-    pictures |= {guide_path("zapio", lg, p["id"]): SITE + button_picture(p["id"]) for lg in UI for p in BUTTON[lg]["pages"]}
+    pictures |= {guide_path("zapio", lg, p["id"]): SITE + button_picture(p["id"]) for lg in BUTTON for p in BUTTON[lg]["pages"]}
     pictures |= {sign_path(lg): SITE + house_picture("affiche", lg) for lg in UI}
     rows = "".join(
         f"  <url><loc>{SITE + to}</loc><lastmod>{UPDATED}</lastmod><priority>0.8</priority>"
@@ -2307,7 +2360,7 @@ def images() -> None:
         icon.resize((192, 192), Image.LANCZOS).save(out / f"{slug}-icon.webp", quality=88)
         for n in (192, 512):  # Manifest icons: Chrome wants PNG files.
             icon.resize((n, n), Image.LANCZOS).quantize(256, dither=Image.Dither.NONE).save(out / f"{slug}-icon-{n}.png", optimize=True)
-        for lg in UI:
+        for lg in app_paths(slug):
             for i, name in enumerate(app["files"], 1):
                 im = Image.open(src / app["dir"] / lg / name).convert("RGB")
                 im.resize(tuple(app["shot"]), Image.LANCZOS).save(out / f"{slug}-{lg}-{i}.webp", quality=80)
@@ -2376,12 +2429,12 @@ def main() -> None:
         write(UI[lg]["home"], front(lg))
     for slug in APPS:
         (PUBLIC / IMG.strip("/") / f"{slug}-manifest.json").write_text(manifest(slug), encoding="utf-8")
-        for lg in UI:
-            write(path(slug, lg), page(slug, lg))
+        for lg, to in app_paths(slug).items():
+            write(to, page(slug, lg))
     tools = [(s, lg, p) for s in TOOLS for lg in UI for p in TOOLS[s][lg]["pages"]]
     for slug, lg, p in tools:
         write(path(f"{slug}/{p['adresse']}", lg), tool_page(slug, lg, p))
-    guides = [(s, lg, p) for s in GUIDES for lg in UI for p in GUIDES[s][lg]["pages"]]
+    guides = [(s, lg, p) for s in GUIDES for lg in WORDS if lg in GUIDES[s] for p in GUIDES[s][lg]["pages"]]
     for slug, lg, p in guides:
         write(guide_path(slug, lg, p["id"]), button_page(lg, p) if "places" in p else guide_page(slug, lg, p))
     for lg in UI:
@@ -2398,7 +2451,7 @@ def main() -> None:
         for slug in CHALLENGES:
             write(challenge_path(slug, lg), challenge_page(slug, lg))
     sitemap()
-    print(f"{len(FRONT)} front pages, {len(APPS) * len(UI)} app pages, {len(tools)} tool pages, {len(guides)} guides")
+    print(f"{len(FRONT)} front pages, {sum(len(app_paths(s)) for s in APPS)} app pages, {len(tools)} tool pages, {len(guides)} guides")
 
 
 if __name__ == "__main__":

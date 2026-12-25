@@ -1,0 +1,254 @@
+{
+  "ui": {
+    "og": "hu_HU",
+    "name": "Magyar",
+    "skip": "Ugrás a tartalomhoz",
+    "get": "Szerezd meg:",
+    "brief": "A {} röviden",
+    "feat": "Mit tud az alkalmazás",
+    "shots": "Az alkalmazás képernyői",
+    "faq": "Kérdések és válaszok",
+    "more": "További androidos alkalmazásaink",
+    "privacy": "Adatvédelem",
+    "contact": "Kapcsolat",
+    "brand": "Az Applications John Maibwe kezdőlapja, angolul",
+    "made": "– québeci alkalmazás, készítője az",
+    "marks": "A Google Play és az Android a Google LLC védjegye. A többi védjegy a tulajdonosáé.",
+    "nav": "Az alkalmazás oldalai",
+    "trail": "Itt jársz",
+    "copied": "Link másolva",
+    "others": "További nyelvek"
+  },
+  "autres": {
+    "kleara": "Képek rendezése egy húzással",
+    "lunavo": "Hangok az elalváshoz",
+    "pianova": "Zongora 88 billentyűvel"
+  },
+  "apps": {
+    "zapio": {
+      "kind": "Tévé-távirányító Wi-Fin keresztül",
+      "title": "Zapio: okostévé-távirányító Androidra",
+      "description": "Elveszett a távirányító? A Zapio Wi-Fin irányítja az okostévét: Samsung, LG, Android TV, Google TV, Roku és Fire TV.",
+      "h1": "Elveszett a távirányító? Használd a telefonod",
+      "lead": "A Zapio megtalálja az okostévédet az otthoni Wi-Fin. Egyszer jóváhagyod a tévé képernyőjén, és már irányíthatod is.",
+      "bref": "A Zapio androidos alkalmazás, amely Wi-Fin keresztül helyettesíti az okostévé távirányítóját. Jól jön, ha a távirányító elveszett, elromlott vagy lemerült benne az elem, akkor is, ha a telefonban nincs infravörös adó. Samsung (2016-tól), LG, Android TV, Google TV és Roku tévékkel, valamint Amazon Fire TV-vel működik. Nincs reklám, nincs fiók, nincs előfizetés: az alap távirányító egy tévéhez ingyenes, a többit egyszeri vásárlás oldja fel.",
+      "facts": ["Android", "33 nyelv", "Infravörös nélkül", "Ingyenes alap távirányító egy tévéhez"],
+      "features": [
+        ["Támogatott tévék", "Samsung (Tizen, 2016-tól)", "LG (webOS)", "Android TV és Google TV", "Roku és Amazon Fire TV"],
+        ["Egy tévéhez ingyenes", "Nyilak, OK, vissza, kezdőlap és menü", "Hangerő, némítás és csatornák", "Rezgés minden gombnyomásnál"],
+        ["A Zapio Próban", "Érintőpad és a telefon billentyűzete", "Alkalmazásindítók és számbillentyűzet", "Több tévé"]
+      ],
+      "shots": ["Zapio: távirányító a telefon képernyőjén", "Zapio: a tévé automatikus keresése", "Zapio: érintőpad mód"],
+      "faq": [
+        ["Működik a Zapio infravörös nélkül?", "Igen. A Zapio Wi-Fit használ. A telefonnak és a tévének ugyanazon a hálózaton kell lennie."],
+        ["Mely tévék nem támogatottak?", "Vizio, Panasonic, VIDAA rendszerű Hisense és a nem okos tévék."],
+        ["Be tudja kapcsolni a Zapio a tévét?", "Csak akkor, ha a tévé készenlétben is aktívan tartja a hálózatot."],
+        ["Ingyenes a Zapio?", "Az alap távirányító egy tévéhez ingyenes. A Zapio Prót egyszeri vásárlás oldja fel, előfizetés nélkül."]
+      ]
+    }
+  },
+  "guides": {
+    "zapio": {
+      "titre_liens": "Elveszett a távirányító? Válaszd ki a tévédet",
+      "autres": "Más tévéd van?",
+      "suite": "Egy tévéhez ingyenes",
+      "suite_texte": "Nyilak, OK, vissza, kezdőlap, hangerő és csatornák. Fiók és reklám nélkül. Androidra.",
+      "faq_commune": {
+        "prix": ["Ingyenes a Zapio?", "Az alap távirányító egy tévéhez ingyenes: nyilak, OK, vissza, kezdőlap, hangerő és csatornák. A Zapio Prót (billentyűzet, érintőpad, alkalmazásindítók, több tévé) egyszeri vásárlás oldja fel, előfizetés nélkül."],
+        "infrarouge": ["Kell infravörös adó a telefonba?", "Nem. A Zapio Wi-Fit használ. A telefonnak és a tévének ugyanazon a hálózaton kell lennie."],
+        "allumer": ["Bekapcsolhatom a tévét a telefonommal?", "Igen, ha a tévé készenlétben is aktívan tartja a hálózatot, mint a legtöbb újabb modell. Egyébként használd a tévén lévő gombot."]
+      },
+      "etapes_commune": {
+        "ouvrir": ["Nyisd meg a Zapiót", "A telefonnak ugyanazon a Wi-Fin kell lennie, mint a tévének. A Zapio magától megtalálja: koppints a nevére."]
+      },
+      "pages": [
+        {
+          "id": "samsung",
+          "adresse": "samsung-tv-taviranyito-nelkul",
+          "nom": "Samsung",
+          "titre": "Elveszett a Samsung tévé távirányítója? Itt a telefonod | Zapio",
+          "description": "Irányítsd a Samsung okostévét androidos telefonnal, Wi-Fin. És nézd meg, hogyan választhatod az „Engedélyezés” gombot távirányító nélkül.",
+          "h1": "Elveszett a Samsung tévé távirányítója? Használd a telefonod",
+          "intro": "A 2016-os vagy újabb Samsung okostévék androidos telefonnal is irányíthatók, infravörös nélkül. Elég, ha a két készülék ugyanazon a Wi-Fin van.",
+          "etapes": [
+            ["Kapcsold be a tévét", "Távirányító nélkül nyomd meg a tévén lévő gombot: alul középen vagy jobb oldalt, a piros fény közelében."],
+            "ouvrir",
+            ["Válaszd az „Engedélyezés” lehetőséget a tévén", "Az üzenet csak egyszer jelenik meg. Utána a tévé már ismeri a telefonodat."]
+          ],
+          "sections": [
+            ["Hogyan válaszd az „Engedélyezés” gombot távirányító nélkül?", [
+              "Csatlakoztass számítógépes billentyűzetet a tévé USB-portjához, kábellel vagy kis vevővel. A nyilakkal lépkedsz, az Enter jóváhagy.",
+              "A Samsung szerint ez a modelltől függ. Az egér nem elég: ezeken a tévéken csak az Internet böngészőben működik."
+            ]],
+            ["Véletlenül az „Elutasítás” gombot választottad?", [
+              "Nyisd meg a tévén: Beállítások › Általános › Külső eszközkezelő › Eszközkapcsolat-kezelő › Eszközlista. Újabb modelleken ez a kezelő a Beállítások › Csatlakozás részben van. Töröld a Zapiót a listából, és próbáld újra."
+            ]],
+            ["A Zapio nem találja a tévét?", [
+              "Nézd meg, hogy a telefon nem vendéghálózaton vagy mobilneten van-e. A tévét az IP-címével is hozzáadhatod, amelyet a hálózati beállításaiban látsz."
+            ]]
+          ],
+          "faq": [
+            ["Mely Samsung tévék működnek a Zapióval?", "A 2016-tól gyártott, Tizen rendszerű Samsung okostévék. A régebbi modellek nem támogatottak."],
+            "allumer", "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "lg",
+          "adresse": "lg-tv-taviranyito-nelkul",
+          "nom": "LG",
+          "titre": "Elveszett az LG tévé távirányítója? Itt a telefonod | Zapio",
+          "description": "Irányítsd a webOS-es LG tévét androidos telefonnal. Így hagyhatod jóvá távirányító nélkül, és ezt tudja a tévén lévő gomb.",
+          "h1": "Elveszett az LG tévé távirányítója? Használd a telefonod",
+          "intro": "A 2014 óta árult, webOS rendszerű LG okostévék androidos telefonnal is irányíthatók, ugyanazon a Wi-Fin. Infravörös és Magic távirányító nélkül.",
+          "etapes": [
+            ["Kapcsold be a tévét", "Távirányító nélkül nyomd meg a tévén lévő gombot. Gyakran a képernyő alatt van, de a helye a modelltől függ."],
+            "ouvrir",
+            ["Válaszd az „Elfogadás” lehetőséget a tévén", "A kérés csak egyszer jelenik meg. Utána a tévé már ismeri a telefonodat."]
+          ],
+          "sections": [
+            ["Hogyan hagyd jóvá távirányító nélkül?", [
+              "Csatlakoztass egeret vagy számítógépes billentyűzetet a tévé USB-portjához, kábellel vagy kis vevővel, és válaszd az „Elfogadás” gombot.",
+              "Az LG támogatja ezeket az okostévéin, de jelzi, hogy egyes képernyőkön korlátozottan működhetnek."
+            ]],
+            ["Mit tud a tévén lévő gomb", [
+              "Egy nyomásra kis menü jelenik meg a képernyőn: kikapcsolás, bemenet váltása, beállítások. További nyomásokkal lépkedsz a menüben, egy másodpercnél hosszabb nyomással választasz.",
+              "Egyes modelleken a gomb oldalra is mozdítható, ezzel a hangerőt állítod, fel és le pedig a csatornát váltod."
+            ]],
+            ["A Zapio nem találja a tévét?", [
+              "Nézd meg, hogy a telefon nem vendéghálózaton vagy mobilneten van-e. Egyes modelleken kapcsold be ezt is: Beállítások › Hálózat › LG Connect Apps."
+            ]]
+          ],
+          "faq": [
+            ["Mely LG tévék működnek a Zapióval?", "A 2014-től árult, webOS rendszerű LG okostévék. A régebbi modellek nem támogatottak."],
+            "allumer", "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "android",
+          "adresse": "android-tv-taviranyito-nelkul",
+          "nom": "Android TV és Google TV",
+          "titre": "Elveszett az Android TV vagy a Google TV távirányítója? | Zapio",
+          "description": "Sony, TCL, Philips, Xiaomi, Chromecast: a tévé kódot mutat, te beírod az androidos telefonon. A régi távirányító nem kell hozzá.",
+          "h1": "Elveszett az Android TV vagy a Google TV távirányítója? Elég egy kód",
+          "intro": "Sony, TCL, Philips, Xiaomi, Chromecast Google TV-vel: a tévé kódot mutat, te beírod az androidos telefonon, és onnantól a telefon a távirányító. A régi távirányító nem kell hozzá.",
+          "etapes": [
+            ["Kapcsold be a tévét", "Használd a rajta lévő gombot. A Chromecast vagy a tévéokosító magától elindul, amint áramot kap."],
+            "ouvrir",
+            ["Írd be a 6 karakteres kódot", "Csak egyszer jelenik meg a tévén. Ha nem fogadja el, próbáld újra: új kód jelenik meg."]
+          ],
+          "sections": [
+            ["Az eszköz már nem a megfelelő Wi-Fin van?", [
+              "A Chromecast vagy a tévéokosító a régi hálózatra emlékszik. Kapcsolj be a telefonon egy hotspotot pontosan ugyanazzal a névvel és jelszóval, mint a régi Wi-Fi: az eszköz magától csatlakozik hozzá.",
+              "Ezután nyisd meg ugyanazon a telefonon a Zapiót, és válaszd ki az új Wi-Fit a tévé beállításaiban. Egyetlen telefon elég.",
+              "Ha a tévén van hálózati aljzat, egy kábel a routerhez is megoldja."
+            ]],
+            ["És a Fire TV Stick?", [
+              "Az elv ugyanaz, csak a kód 4 jegyű. Csatlakoztasd a Fire TV Sticket, nyisd meg a Zapiót, és írd be a tévén látható kódot."
+            ]],
+            ["Nincs itt a márkád?", [
+              "A rendszer számít: keresd az „Android TV” vagy a „Google TV” feliratot induláskor vagy a beállításokban. A Hisense Google TV-vel működik, VIDAA rendszerrel nem."
+            ]]
+          ],
+          "faq": [
+            ["Kell fiókot létrehoznom?", "Nem. A Zapio közvetlenül a tévéhez csatlakozik a saját Wi-Fidön, fiók és reklám nélkül."],
+            "allumer", "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "wifi",
+          "adresse": "tv-wifi-taviranyito-nelkul",
+          "nom": "Wi-Fi-váltás távirányító nélkül",
+          "titre": "Tévé csatlakoztatása a Wi-Fihez távirányító nélkül | Zapio",
+          "description": "Új router és elveszett távirányító? Elég egy androidos telefon: átveszi a régi Wi-Fi helyét, a tévé csatlakozik hozzá, te pedig újra irányítod.",
+          "h1": "Tévé csatlakoztatása a Wi-Fihez távirányító nélkül, egyetlen telefonnal",
+          "intro": "A tévé még mindig a régi Wi-Fit keresi, és távirányító nélkül nem tudod megmutatni neki az újat. A trükk: a telefon felveszi a régi Wi-Fi nevét, a tévé magától csatlakozik hozzá, a Zapio pedig irányítja.",
+          "etapes": [
+            ["Hozd vissza a régi Wi-Fit", "Az androidos telefon beállításaiban nyisd meg a Wi-Fi-hotspotot. Add meg neki pontosan a régi Wi-Fi nevét és jelszavát, majd kapcsold be."],
+            ["Indítsd újra a tévét", "Húzd ki a tévét a konnektorból, várj egy percet, majd dugd vissza. A tévé felismeri a hálózat nevét, és magától csatlakozik."],
+            ["Nyisd meg a Zapiót", "A Zapio ugyanazon a telefonon megtalálja a tévét: koppints a nevére. A nyilakkal nyisd meg a tévé hálózati beállításait, és válaszd ki az új Wi-Fit."]
+          ],
+          "sections": [
+            ["Miért elég egyetlen telefon", [
+              "Szinte mindenhol két telefont javasolnak: az egyik megosztja a hálózatot, a másik irányítja a tévét. Sok alkalmazás ugyanis nem látja a tévét, ha ugyanaz a telefon a hotspot. A Zapio ezen a hálózaton is keres.",
+              "Ha a tévé már az új Wi-Fin van, kapcsold ki a hotspotot, és csatlakoztasd a telefont ugyanahhoz a hálózathoz. A Zapio újra megtalálja a tévét."
+            ]],
+            ["Mit kér majd a tévé", [
+              "Android TV, Google TV és Fire TV: a képernyőn megjelenik egy kód, amelyet beírsz a telefonon. Ennyi az egész.",
+              "Samsung és LG: ha ez a telefon már irányította a tévét, a tévé felismeri. Ha nem, egyszer jóvá kell hagyni a képernyőn, az USB-portba dugott számítógépes billentyűzettel."
+            ]],
+            ["Nem csatlakozik a tévé?", [
+              "Ellenőrizd a nevet és a jelszót betűről betűre: egyetlen nagybetű vagy szóköz is mindent megakaszthat. A régi jelszó gyakran a régi router alján lévő matricán vagy a telefon mentett hálózatai között van.",
+              "Ha a hotspot beállításai engedik, válaszd a 2,4 GHz-es sávot és a WPA2 biztonságot: a régebbi tévék gyakran mást nem ismernek."
+            ]],
+            ["Van hálózati kábeled?", [
+              "Kösd össze a tévét a routerrel: trükkök nélkül hálózaton lesz. A Zapio megtalálja, te pedig a beállításaiban kiválasztod az új Wi-Fit."
+            ]]
+          ],
+          "faq": [
+            ["Fogyasztja a hotspot a mobilnetemet?", "A tévé irányítása önmagában nem fogyaszt adatot: a telefon és a tévé közvetlenül beszél egymással. Az internethez jutó tévé viszont letölthet frissítéseket. Ha korlátos az adatkereted, addig kapcsold ki a mobilnetet."],
+            ["Kell a régi jelszó?", "Igen. A tévé csak akkor csatlakozik magától, ha a név és a jelszó ugyanaz, mint korábban."],
+            "infrarouge", "prix"
+          ]
+        }
+      ]
+    }
+  },
+  "bouton": {
+    "titre_liens": "Ki van kapcsolva a tévé, és nincs távirányító? Keresd meg a gombot",
+    "dessin": "Tévé rajza elölről és hátulról: a számok mutatják, hol keresd a gombot",
+    "legende": "A tévé elölről, majd hátulról. A pontos hely a modelltől függ.",
+    "aide": "Távolról segítesz valakinek?",
+    "inviter": "Oldal küldése",
+    "partage": "Hol van a tévé bekapcsoló gombja? Itt:",
+    "ensuite": "Megy a tévé? Innentől elég a telefon",
+    "marque": "Keresd meg a márkádat",
+    "apres": "Be van kapcsolva a tévé? Útmutató a rendszeredhez",
+    "sources": "A hivatalos támogatási oldalak alapján (angolul):",
+    "affiche": ["Elveszett a távirányító? A gomb a tévén van", "Itt keresd, márkánként."],
+    "pages": [
+      {
+        "id": "allumer",
+        "adresse": "tv-bekapcsolasa-taviranyito-nelkul",
+        "nom": "Minden márka",
+        "lien": "Hol van a gomb a tévén, márkánként",
+        "titre": "Tévé bekapcsolása távirányító nélkül: hol a gomb? | Zapio",
+        "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Xiaomi: a rajz megmutatja, hova rejtették a gombot. Utána egy androidos telefon a távirányító.",
+        "h1": "Tévé bekapcsolása távirányító nélkül: hol van a gomb?",
+        "intro": "Szinte minden tévén van gomb, csak jól elrejtették. Itt látod márkánként, hol tapogasd ki az ujjaddal. Ha a tévé már megy, egy androidos telefon helyettesíti a távirányítót.",
+        "places": ["A képernyő alatt, középen, a logó mögött.", "A képernyő alatt, jobb oldalt.", "A tévé hátulján: a széleknél, aztán alul."],
+        "marques": {
+          "allumer-samsung": "A képernyő alatt, középen vagy jobb oldalt",
+          "allumer-lg": "A logó alatt vagy hátul",
+          "allumer-sony": "A képernyő alatt, a logótól jobbra",
+          "allumer-tcl": "A logó mögött, lefelé néz",
+          "allumer-hisense": "A képernyő mögött, különben alatta",
+          "allumer-philips": "Kis joystick, alul vagy hátul",
+          "allumer-xiaomi": "Maga a logó, vagy hátul"
+        },
+        "etapes": [
+          ["Nyomd meg egyszer", "Várj néhány másodpercet. Semmi? Nyomd meg újra, és tartsd nyomva három másodpercig: egyes tévék ezt kérik."],
+          "ouvrir",
+          ["Hagyd jóvá egyszer", "A tévétől függően írd be a kódot a telefonon, vagy hagyd jóvá az üzenetet a képernyőn."]
+        ],
+        "sections": [
+          ["Sehol egy gomb?", [
+            "A tévét egy HDMI-n csatlakoztatott készülék is bekapcsolhatja. Küldj egy videót a Chromecastra, vagy tedd a bekapcsolt Nintendo Switch konzolt a dokkolóba: egyes tévék ettől maguktól bekapcsolnak.",
+            "A tévé beállításaiban be kell kapcsolni a HDMI-CEC-et. Minden márka máshogy hívja: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips)."
+          ]],
+          ["Fekete marad a képernyő?", [
+            "Keress egy kis fényt, általában a tévé alján. Ha nem világít, nyomd be jól a tápkábelt mindkét végén, majd próbálj másik konnektort, elosztó nélkül.",
+            "Mielőtt újra próbálod, húzd ki a tévét egy teljes percre."
+          ]],
+          ["A tévé még mindig a régi Wi-Fit keresi?", [
+            "Költözés vagy routercsere után egyetlen androidos telefon elég, hogy újra csatlakozzon, távirányító nélkül."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["Bekapcsolhatom a tévét a telefonommal?", "Igen, ha a tévé már ismeri a telefonodat, és készenlétben is aktívan tartja a hálózatot: nyomd meg a Zapióban a bekapcsoló gombot. Első alkalommal használd a tévén lévő gombot."],
+          ["Mely tévéket irányítja a Zapio?", "A Samsung tévéket 2016-tól, a webOS rendszerű LG tévéket 2014-től, valamint a Google TV, Android TV, Roku és Fire TV készülékeket. A Vizio, a Panasonic, a VIDAA rendszerű Hisense és a Titan OS rendszerű Philips nem támogatott."],
+          "infrarouge", "prix"
+        ]
+      }
+    ]
+  }
+}

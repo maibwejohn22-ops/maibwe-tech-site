@@ -5,8 +5,9 @@
 The wide picture (1200 × 630) shows the TV from the front and from behind, with the places to feel for,
 numbered in the order to try them. It has no sentence: one picture per brand serves every language, in
 the page and with the link, so that the person who receives the link sees the answer at once. The tall one
-(1000 × 1500), to pin or to send, sums up every brand. Texts: bouton.json, where « places » follows the
-numbers of the picture.
+(1000 × 1500), to pin or to send, sums up every brand. Texts: bouton.json and « bouton » in langues/*.json,
+where « places » follows the numbers of the picture. In Arabic, Hebrew, Hindi and Thai, the tall picture needs
+the Noto Sans font of that script on this computer.
 """
 from __future__ import annotations
 
@@ -123,15 +124,16 @@ p {{ position: absolute; right: 56px; bottom: 44px; display: flex; align-items: 
 img {{ width: 78px; height: 78px; border-radius: 18px; }}""", f'{drawing(ident)}<p><img src="{icon}" alt="">Zapio</p>')
 
 
-def tall(lang: str, title: str, lead: str, rows: list[tuple[str, str]], icon: str, site: str) -> str:
-    """rows: each brand and where its button is."""
+def tall(lang: str, title: str, lead: str, rows: list[tuple[str, str]], icon: str, site: str, rtl: bool = False) -> str:
+    """rows: each brand and where its button is. rtl: the language is written from right to left."""
     brands = "".join(f"<li><b>{text(name)}</b><span>{text(place)}</span></li>" for name, place in rows)
     return document(lang, title, f"""
-body {{ position: relative; width: {TALL[0]}px; height: {TALL[1]}px; background: {NIGHT}; color: #fff; }}
+body {{ position: relative; width: {TALL[0]}px; height: {TALL[1]}px; background: {NIGHT}; color: #fff; direction: {"rtl" if rtl else "ltr"}; }}
 main {{ padding: 56px 56px 0; }}
 h1 {{ font-size: 66px; line-height: 1.08; letter-spacing: -0.03em; text-wrap: balance; }}
+h1:is(:lang(ar), :lang(he), :lang(hi), :lang(th)) {{ line-height: 1.25; letter-spacing: normal; }}
 main > p {{ margin-top: 18px; font-size: 35px; line-height: 1.3; color: #f0cfd3; text-wrap: balance; }}
-svg {{ display: block; margin: 6px 0 0 -36px; }}
+svg {{ display: block; margin: 6px -36px 0; }}
 ol {{ margin-top: 2px; }}
 li {{ display: grid; grid-template-columns: 220px 1fr; align-items: baseline; gap: 20px; padding: 13px 0; border-top: 2px solid rgba(255, 255, 255, 0.16); font-size: 32px; line-height: 1.25; }}
 li b {{ font-size: 36px; color: {MARK}; }}
