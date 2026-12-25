@@ -153,10 +153,10 @@
   "fr": {
    "kind": "Télécommande TV par Wi-Fi",
    "title": "Zapio — Télécommande TV Wi-Fi sur Android",
-   "description": "Télécommande perdue ? Zapio pilote votre téléviseur connecté par le Wi-Fi : Samsung, LG, Android TV, Google TV, Roku et Fire TV.",
+   "description": "Télécommande perdue ? Zapio pilote votre téléviseur connecté par le Wi-Fi : Samsung, LG, Philips, Panasonic, Vizio, Android TV, Google TV, Roku et Fire TV.",
    "h1": "Télécommande perdue ? Votre téléphone la remplace",
    "lead": "Zapio trouve votre téléviseur connecté sur le Wi-Fi de la maison. Acceptez une fois sur l’écran de la TV, et vous avez la main.",
-   "bref": "Zapio est une application Android qui remplace la télécommande d’un téléviseur connecté, par le Wi-Fi. Elle dépanne quand la télécommande est perdue, cassée ou sans piles, même si le téléphone n’a pas d’infrarouge. Elle fonctionne avec les téléviseurs Samsung (2016 et plus récents), LG, Android TV, Google TV et Roku, et avec Amazon Fire TV. Pas de publicité, pas de compte, pas d’abonnement : la télécommande de base est gratuite pour une TV, et un achat unique débloque le reste.",
+   "bref": "Zapio est une application Android qui remplace la télécommande d’un téléviseur connecté, par le Wi-Fi. Elle dépanne quand la télécommande est perdue, cassée ou sans piles, même si le téléphone n’a pas d’infrarouge. Elle fonctionne avec les téléviseurs Samsung (2016 et plus récents), LG, Philips, Panasonic, Vizio, Android TV, Google TV et Roku, et avec Amazon Fire TV. Pas de publicité, pas de compte, pas d’abonnement : la télécommande de base est gratuite pour une TV, et un achat unique débloque le reste.",
    "facts": [
     "Android",
     "33 langues",
@@ -168,12 +168,13 @@
      "Téléviseurs compatibles",
      "Samsung (Tizen, 2016 et plus récents)",
      "LG (webOS)",
+     "Philips (Titan OS, Saphi), Panasonic et Vizio",
      "Android TV et Google TV",
      "Roku et Amazon Fire TV"
     ],
     [
      "Inclus gratuitement, pour une TV",
-     "Pavé directionnel, OK, retour, accueil et menu",
+     "Pavé directionnel, OK, retour, accueil, menu et source",
      "Volume, sourdine et chaînes",
      "Retour haptique"
     ],
@@ -196,7 +197,7 @@
     ],
     [
      "Quels téléviseurs ne sont pas pris en charge ?",
-     "Vizio, Panasonic, Hisense VIDAA et les téléviseurs non connectés ne sont pas pris en charge."
+     "Les Hisense sous VIDAA, les téléviseurs sous TiVo et ceux qui ne se connectent pas à Internet ne sont pas pris en charge."
     ],
     [
      "Puis-je allumer la TV avec Zapio ?",
@@ -211,10 +212,10 @@
   "en": {
    "kind": "Wi-Fi TV remote",
    "title": "Zapio — Wi-Fi Smart TV Remote for Android",
-   "description": "Lost the remote? Zapio controls your smart TV over Wi-Fi: Samsung, LG, Android TV, Google TV, Roku and Fire TV.",
+   "description": "Lost the remote? Zapio controls your smart TV over Wi-Fi: Samsung, LG, Philips, Panasonic, Vizio, Android TV, Google TV, Roku and Fire TV.",
    "h1": "Lost the remote? Use your phone",
    "lead": "Zapio finds your smart TV on your home Wi-Fi. Accept once on the TV screen, and you are in control.",
-   "bref": "Zapio is an Android app that replaces the remote of a smart TV over Wi-Fi. It helps when the remote is lost, broken or out of batteries, even if the phone has no infrared. It works with Samsung (2016 and newer), LG, Android TV, Google TV and Roku TVs, and with Amazon Fire TV. No ads, no account, no subscription: the basic remote is free for one TV, and a one-time purchase unlocks the rest.",
+   "bref": "Zapio is an Android app that replaces the remote of a smart TV over Wi-Fi. It helps when the remote is lost, broken or out of batteries, even if the phone has no infrared. It works with Samsung (2016 and newer), LG, Philips, Panasonic, Vizio, Android TV, Google TV and Roku TVs, and with Amazon Fire TV. No ads, no account, no subscription: the basic remote is free for one TV, and a one-time purchase unlocks the rest.",
    "facts": [
     "Android",
     "33 languages",
@@ -226,12 +227,13 @@
      "Supported TVs",
      "Samsung (Tizen, 2016 and newer)",
      "LG (webOS)",
+     "Philips (Titan OS, Saphi), Panasonic and Vizio",
      "Android TV and Google TV",
      "Roku and Amazon Fire TV"
     ],
     [
      "Free for one TV",
-     "D-pad, OK, back, home and menu",
+     "D-pad, OK, back, home, menu and source",
      "Volume, mute and channels",
      "Haptic feedback"
     ],
@@ -254,7 +256,7 @@
     ],
     [
      "Which TVs are not supported?",
-     "Vizio, Panasonic, Hisense VIDAA and non-smart TVs are not supported."
+     "Hisense TVs with VIDAA, TVs with TiVo and non-smart TVs are not supported."
     ],
     [
      "Can Zapio turn my TV on?",

@@ -154,6 +154,117 @@
           ]
         },
         {
+          "id": "philips", "adresse": "tv-philips", "nom": "Philips",
+          "titre": "Télécommande Philips perdue ? Prenez votre téléphone | Zapio",
+          "description": "TV Philips sous Titan OS, Saphi ou Google TV : elle affiche un code, vous le tapez sur un téléphone Android, et il remplace la télécommande perdue.",
+          "h1": "Télécommande Philips perdue ? Un code suffit",
+          "intro": "Titan OS, Saphi, Google TV : la plupart des TV Philips affichent un code, vous le tapez sur votre téléphone Android, et il prend le relais. Pas besoin de l’ancienne télécommande.",
+          "etapes": [
+            ["Allumez la TV", "Appuyez sur son petit joystick. Il est le plus souvent sous l’écran, parfois derrière."],
+            ["Ouvrez Zapio", "Gardez le téléphone sur le même Wi-Fi que la TV. Zapio la trouve toute seule : touchez son nom."],
+            ["Tapez le code", "4 chiffres avec Titan OS, 6 caractères avec Google TV et Android TV. Il ne s’affiche qu’une fois. S’il n’y en a pas, la TV obéit tout de suite."]
+          ],
+          "sections": [
+            ["Quel système a votre Philips ?", [
+              "Son nom s’affiche au démarrage ou dans les réglages. Titan OS équipe des Philips depuis 2024, et toutes les Ambilight sorties en 2026. Les Ambilight plus anciennes sont presque toujours sous Google TV ou Android TV.",
+              "Zapio commande tous ces systèmes. Beaucoup de TV connectées Philips plus anciennes marchent aussi, parfois sans aucun code."
+            ]],
+            ["Zapio ne trouve pas la TV ?", [
+              "Vérifiez qu’elle est allumée, et que le téléphone n’est ni sur un réseau invité, ni sur les données mobiles. Vous pouvez aussi l’ajouter avec son adresse IP, affichée dans ses réglages réseau."
+            ]],
+            ["La TV cherche encore l’ancien Wi-Fi ?", [
+              "Après un déménagement ou un changement de box, un seul téléphone Android suffit pour la reconnecter, sans télécommande."
+            ], "wifi"]
+          ],
+          "faq": [
+            ["Quelles TV Philips fonctionnent avec Zapio ?", "Celles sous Titan OS, Saphi, Google TV ou Android TV et, aux États-Unis, celles sous Roku. Les Philips qui ne se connectent pas à Internet ne sont pas prises en charge."],
+            ["Puis-je ouvrir YouTube ou Netflix depuis le téléphone ?", "Avec Titan OS et Saphi, passez par l’écran d’accueil de la TV, avec les flèches et OK. Les raccourcis d’applications de Zapio Pro marchent avec Google TV et Android TV."],
+            ["Puis-je allumer la TV avec mon téléphone ?", "Oui, si la TV garde son réseau actif en veille. Sinon, utilisez son joystick."],
+            "infrarouge", "prix"
+          ],
+          "sources": [
+            ["Philips, sans télécommande", "https://tv-sound-monitors.philips.com/s/article/Comment-utiliser-le-t%C3%A9l%C3%A9viseur-Philips-sans-la-t%C3%A9l%C3%A9commande?language=fr"],
+            ["manuel Philips 9011, de 2026", "https://www.documents.philips.com/assets/20260612/2b7e6184e2cb4cd5968bb467001f4905.pdf"],
+            ["heise, sur Titan OS", "https://heise.de/-11223309"]
+          ]
+        },
+        {
+          "id": "vizio", "adresse": "tv-vizio", "nom": "Vizio et Onn",
+          "titre": "Télécommande Vizio perdue ? Prenez votre téléphone | Zapio",
+          "description": "TV Vizio depuis 2016, ou Onn sous Vizio OS : un code de 4 chiffres suffit pour la commander avec un téléphone Android. Et ce que fait son bouton.",
+          "h1": "Télécommande Vizio ou Onn perdue ? Quatre chiffres suffisent",
+          "intro": "Une TV Vizio de 2016 ou plus récente, ou une TV Onn sous Vizio OS, affiche un code de 4 chiffres. Vous le tapez sur votre téléphone Android, et il prend le relais. Pas besoin de l’ancienne télécommande.",
+          "etapes": [
+            ["Allumez la TV", "Appuyez sur son bouton : sous l’écran sur les modèles récents et sur les Onn, derrière la TV sur les plus anciens."],
+            ["Ouvrez Zapio", "Gardez le téléphone sur le même Wi-Fi que la TV. Zapio la trouve toute seule : touchez son nom."],
+            ["Tapez le code de 4 chiffres", "Il s’affiche sur la TV, une seule fois."]
+          ],
+          "sections": [
+            ["Ne gardez pas le doigt sur le bouton", [
+              "Sur les modèles récents, un appui court passe à la source suivante, et un appui de 3 secondes éteint la TV. Mais à 12 secondes, la TV revient aux réglages d’usine : relâchez avant.",
+              "Sur les modèles de 2019 et 2020, il y a trois commandes derrière la TV : marche, source (Input) et volume."
+            ]],
+            ["Allumer la TV avec le téléphone", [
+              "Les Vizio sont livrées en mode Éco. Sur la TV, choisissez Menu › Système › Mode d’allumage › Démarrage rapide (Quick Start) : un autre appareil peut alors l’allumer."
+            ]],
+            ["Votre Onn est sous Roku ou sous Vizio OS ?", [
+              "Les TV Onn de Walmart ont longtemps été sous Roku. Depuis novembre 2025, de nouveaux modèles sont sous Vizio OS. Zapio commande les deux : regardez le nom sur l’écran d’accueil. Pour Roku, il y a un réglage à vérifier."
+            ], "roku"],
+            ["La TV cherche encore l’ancien Wi-Fi ?", [
+              "Après un déménagement ou un changement de box, un seul téléphone Android suffit pour la reconnecter, sans télécommande."
+            ], "wifi"]
+          ],
+          "faq": [
+            ["Quelles TV Vizio fonctionnent avec Zapio ?", "Celles avec SmartCast ou Vizio OS, vendues depuis 2016, et les TV Onn sous Vizio OS. Les Vizio plus anciennes ne sont pas prises en charge."],
+            ["Faut-il un compte Vizio ?", "Non. Zapio parle directement à la TV, sur votre Wi-Fi, sans compte ni publicité."],
+            "infrarouge", "prix"
+          ],
+          "sources": [
+            ["manuel Vizio V-Series 2022", "https://cdn.vizio.com/user-manual/PDF/2022/TV/2022_V-Series_UM_EN.pdf"],
+            ["manuel Vizio V5-Series 2020", "https://cdn.vizio.com/user-manual/PDF/2020/TV/V5-Series_V435-H1_V435-H11_V555-H1_V555-H11_V585-H1_V585-H11_V705-H1_UM-ENG.pdf"],
+            ["manuel Onn sous Vizio OS", "https://onntvsupport.com/sites/default/files/products/docs/onn_Vizio_User_Manual.pdf"],
+            ["The Desk, sur les Onn", "https://thedesk.net/2025/11/walmart-begins-selling-onn-tv-powered-by-vizio-operating-system/"]
+          ]
+        },
+        {
+          "id": "panasonic", "adresse": "tv-panasonic", "nom": "Panasonic",
+          "titre": "Télécommande Panasonic perdue ? Prenez votre téléphone | Zapio",
+          "description": "Commandez une TV Panasonic VIERA avec un téléphone Android, par le Wi-Fi. Et comment ouvrir ses réglages sans télécommande, avec les boutons de la TV.",
+          "h1": "Télécommande Panasonic perdue ? Votre téléphone la remplace",
+          "intro": "Une TV connectée Panasonic VIERA obéit à un téléphone Android sur le même Wi-Fi. S’il faut d’abord changer un réglage, les boutons cachés derrière la TV suffisent.",
+          "etapes": [
+            ["Allumez la TV", "Ses boutons sont derrière, sur un côté. L’interrupteur général doit être sur marche. Si la TV reste en veille, gardez le doigt une seconde sur un bouton de chaîne."],
+            ["Ouvrez Zapio", "Gardez le téléphone sur le même Wi-Fi que la TV. Zapio la trouve toute seule : touchez son nom."],
+            ["Tapez le code, s’il y en a un", "Les modèles récents affichent 4 chiffres, une seule fois. Les plus anciens obéissent tout de suite."]
+          ],
+          "sections": [
+            ["La TV n’obéit pas ? Un réglage, sans télécommande", [
+              "Derrière la TV, gardez le doigt 3 secondes sur le bouton de source : le menu principal s’ouvre. Les boutons de chaîne montent et descendent, ceux du volume vont à gauche et à droite, et le bouton de source valide.",
+              "Ouvrez Réseau › TV Remote App, puis activez « TV Remote ». Si vous voyez « Powered On by Apps », activez-le aussi : le téléphone pourra allumer la TV.",
+              "C’est ce que décrit Panasonic pour des modèles de 2013 à 2020. Sur d’autres, les boutons peuvent changer."
+            ]],
+            ["Quelle Panasonic avez-vous ?", [
+              "Depuis 2024, la plupart des nouvelles Panasonic sont sous Fire TV ou Google TV. Zapio les commande aussi : suivez le guide de ce système.",
+              "Quelques modèles d’entrée de gamme sont sous TiVo : ceux-là ne sont pas pris en charge."
+            ]],
+            ["La TV cherche encore l’ancien Wi-Fi ?", [
+              "Après un déménagement ou un changement de box, un seul téléphone Android suffit pour la reconnecter, sans télécommande."
+            ], "wifi"]
+          ],
+          "faq": [
+            ["Quelles TV Panasonic fonctionnent avec Zapio ?", "La plupart des VIERA connectées vendues depuis 2011, et les Panasonic sous Fire TV, Google TV, Android TV ou Roku. Celles sous TiVo ne sont pas prises en charge."],
+            ["Puis-je écrire du texte depuis le téléphone ?", "Pas sur une VIERA. Utilisez le clavier affiché sur la TV, avec les flèches et OK."],
+            ["Puis-je allumer la TV avec mon téléphone ?", "Oui, sur les modèles qui ont « Powered On by Apps », une fois ce réglage activé. Sinon, utilisez les boutons de la TV."],
+            "infrarouge", "prix"
+          ],
+          "sources": [
+            ["manuel Panasonic HX900, de 2020", "https://panasonic.com/content/dam/Panasonic/nz/pdf-download/TH-49HX900Z-OIB.pdf"],
+            ["manuel Panasonic E30, de 2011", "https://www.panasonic.com/content/dam/Panasonic/support_manual/LCD_TV/English_03-other/TH-L42E30A_User_Manual_616463850_616463850_.pdf"],
+            ["manuel Panasonic AX800, sur « Powered On by Apps »", "https://manualsonline.com/manuals/mfg/panasonic/tx58ax800e.html?p=169"],
+            ["gamme Panasonic 2026", "https://www.panasonic.com/uk/corporate/news/articles/brighter-rooms-bigger-screens-smarter-choice-panasonic-launches-its-2026-european-tv-line-up-led-by-flagship-oled-and-advanced-mini-led.html"]
+          ]
+        },
+        {
           "id": "wifi", "adresse": "tv-wifi-sans-telecommande", "nom": "Changer le Wi-Fi sans télécommande",
           "titre": "Connecter sa télé au Wi-Fi sans télécommande | Zapio",
           "description": "Nouvelle box et télécommande perdue ? Un seul téléphone Android suffit : il remplace l’ancien Wi-Fi, la télé s’y connecte, et vous la commandez.",
@@ -170,7 +281,8 @@
               "Une fois la télé sur le nouveau Wi-Fi, arrêtez le partage et mettez votre téléphone sur ce même Wi-Fi. Zapio la retrouve."
             ]],
             ["Ce que votre télé va demander", [
-              "Android TV, Google TV et Fire TV : un code s’affiche à l’écran, vous le tapez sur le téléphone. Rien d’autre à faire.",
+              "Android TV, Google TV, Fire TV, Philips et Vizio : un code s’affiche à l’écran, vous le tapez sur le téléphone. Rien d’autre à faire.",
+              "Panasonic : les plus récentes affichent aussi un code. Les autres obéissent tout de suite.",
               "Samsung et LG : si ce téléphone a déjà commandé la télé, elle le reconnaît. Sinon, il faut l’accepter une fois à l’écran, avec un clavier d’ordinateur branché à la prise USB.",
               "Roku : les touches des autres applications sont bloquées tant que le réglage « Contrôle par applis mobiles » n’est pas sur « Activé ». S’il ne l’est pas, commencez avec l’application de Roku, sur un second téléphone."
             ]],
@@ -197,7 +309,7 @@
           "etapes": [
             ["Rallumez l’appareil", "Télé allumée, éteignez la box, la console ou la clé, rallumez-la, puis lancez une vidéo ou un jeu. Beaucoup de télés passent alors toutes seules sur la bonne prise."],
             ["Essayez le bouton de la télé", "Un appui court ouvre souvent un petit menu à l’écran. Cherchez « Source » ou « Entrée » : les appuis courts avancent, un appui long choisit."],
-            ["Prenez votre téléphone", "Ouvrez Zapio sur le même Wi-Fi que la télé. Touchez Accueil, puis cherchez la prise HDMI à l’écran, avec les flèches et OK."]
+            ["Prenez votre téléphone", "Ouvrez Zapio sur le même Wi-Fi que la télé. Touchez Source, puis choisissez la prise HDMI, sur le téléphone ou sur la télé. Pas de liste ? Touchez Accueil, puis cherchez la prise à l’écran, avec les flèches et OK."]
           ],
           "sections": [
             ["Où trouver HDMI à l’écran, télé par télé", [
@@ -214,15 +326,17 @@
               "Samsung : le petit joystick de certains modèles ouvre un menu où figure « Source ». Sur les plus récents, le bouton ne gère souvent que l’arrêt, les chaînes et le volume : passez au téléphone.",
               "Sony : avec trois boutons, appuyez plusieurs fois sur Marche/Arrêt jusqu’aux entrées, puis choisissez avec + et −. Avec un seul bouton, chaque appui avance et un appui long choisit.",
               "Philips : si c’est un joystick, un appui ouvre un menu où figure « Sources ».",
+              "Panasonic : appuyez plusieurs fois sur le bouton de source, derrière la télé, jusqu’à voir votre appareil. S’il n’y a qu’un bouton, un appui court ouvre un petit menu.",
+              "Vizio : sur les modèles récents, chaque appui court passe à la source suivante. Ne gardez pas le doigt dessus : un appui long éteint la télé.",
               "TCL, Hisense, Xiaomi : leurs pages d’aide ne le précisent pas. Essayez un appui court, télé allumée."
             ]],
             ["La première fois, la télé demande votre accord", [
-              "Android TV, Google TV et Fire TV : un code s’affiche à l’écran, vous le tapez sur le téléphone.",
+              "Android TV, Google TV, Fire TV, Philips et Vizio : un code s’affiche à l’écran, vous le tapez sur le téléphone. Les Panasonic récentes en affichent un aussi.",
               "Samsung et LG : le message ne s’affiche qu’une fois. Sans aucune télécommande, répondez avec un clavier d’ordinateur branché à la prise USB.",
               "Roku : rien à accepter, mais le réglage « Contrôle par applis mobiles » doit être sur « Activé ». Notre guide Roku explique comment faire."
             ]],
             ["La télé ne suit pas l’appareil ?", [
-              "Cette fonction s’appelle HDMI-CEC et doit être activée dans les paramètres de la télé. Chaque marque lui donne un nom : Anynet+ chez Samsung, SimpLink chez LG, BRAVIA Sync chez Sony, EasyLink chez Philips.",
+              "Cette fonction s’appelle HDMI-CEC et doit être activée dans les paramètres de la télé. Chaque marque lui donne un nom : Anynet+ chez Samsung, SimpLink chez LG, BRAVIA Sync chez Sony, EasyLink chez Philips, VIERA Link chez Panasonic.",
               "Vous pouvez l’activer avec Zapio. Ensuite, la télé passe toute seule sur l’appareil que vous allumez, même sans télécommande."
             ]],
             ["La télé n’est pas sur votre Wi-Fi ?", [
@@ -242,6 +356,8 @@
             ["Sony", "https://www.sony.fr/electronics/support/articles/00114153"],
             ["Sony, le bouton de la télé", "https://www.sony.fr/electronics/support/articles/00252977"],
             ["Philips", "https://tv-sound-monitors.philips.com/s/article/Comment-utiliser-le-t%C3%A9l%C3%A9viseur-Philips-sans-la-t%C3%A9l%C3%A9commande?language=fr"],
+            ["Panasonic", "https://panasonic.com/content/dam/Panasonic/nz/pdf-download/TH-49HX900Z-OIB.pdf"],
+            ["Vizio", "https://cdn.vizio.com/user-manual/PDF/2022/TV/2022_V-Series_UM_EN.pdf"],
             ["TCL", "https://support.tcl.com/en_US/how-to-change-inputs-gtv"],
             ["Panasonic, sur Fire TV", "https://help.na.panasonic.com/answers/how-to-switch-inputs-on-my-amazon-tv/"],
             ["Roku", "https://image.roku.com/c3VwcG9ydC1B/RokuTVUserGuide-15-0-CA.pdf"]
@@ -403,6 +519,120 @@
           ]
         },
         {
+          "id": "philips", "adresse": "philips-tv", "nom": "Philips",
+          "titre": "Lost your Philips TV remote? Use your phone | Zapio",
+          "description": "Philips TV with Titan OS, Saphi or Google TV: it shows a code, you type it on an Android phone, and the phone replaces the lost remote.",
+          "h1": "Lost your Philips TV remote? A code is enough",
+          "intro": "Titan OS, Saphi, Google TV: most Philips TVs show a code, you type it on your Android phone, and it takes over. You don’t need the old remote.",
+          "etapes": [
+            ["Turn the TV on", "Press its tiny joystick. It is usually under the screen, sometimes behind the TV."],
+            ["Open Zapio", "Keep the phone on the same Wi-Fi as the TV. Zapio finds it by itself: tap its name."],
+            ["Type the code", "4 digits with Titan OS, 6 characters with Google TV and Android TV. It appears only once. If there is no code, the TV obeys right away."]
+          ],
+          "sections": [
+            ["Which system does your Philips have?", [
+              "Its name shows at startup or in the settings. Titan OS has been on some Philips TVs since 2024, and on every Ambilight model released in 2026. Older Ambilight TVs almost always have Google TV or Android TV.",
+              "Zapio controls all of these systems. Many older Philips smart TVs work too, sometimes without any code."
+            ]],
+            ["A Philips Roku TV?", [
+              "In the US, many Philips TVs run Roku. There is no code to type, but there is one setting to check."
+            ], "roku"],
+            ["Zapio can’t find the TV?", [
+              "Check that it is on, and that the phone is not on a guest network or on mobile data. You can also add the TV with its IP address, shown in its network settings."
+            ]],
+            ["Is the TV still looking for your old Wi-Fi?", [
+              "After a move or a new router, one Android phone is enough to reconnect it, without a remote."
+            ], "wifi"]
+          ],
+          "faq": [
+            ["Which Philips TVs work with Zapio?", "The ones with Titan OS, Saphi, Google TV, Android TV or Roku. Philips TVs that don’t connect to the internet are not supported."],
+            ["Can I open YouTube or Netflix from the phone?", "With Titan OS and Saphi, use the home screen of the TV, with the arrows and OK. The app shortcuts of Zapio Pro work with Google TV, Android TV and Roku."],
+            ["Can I turn the TV on from my phone?", "Yes, if the TV keeps its network on in standby. Otherwise, use its joystick."],
+            "infrarouge", "prix"
+          ],
+          "sources": [
+            ["Philips, without the remote", "https://tv-sound-monitors.philips.com/s/article/How-to-use-the-Philips-TV-without-the-remote-control-1702548082333?language=en_US"],
+            ["Philips 9011 manual, 2026", "https://www.documents.philips.com/assets/20260612/2b7e6184e2cb4cd5968bb467001f4905.pdf"],
+            ["heise, about Titan OS", "https://heise.de/-11223309"]
+          ]
+        },
+        {
+          "id": "vizio", "adresse": "vizio-tv", "nom": "Vizio and Onn",
+          "titre": "Lost your Vizio or Onn TV remote? Use your phone | Zapio",
+          "description": "Vizio TV from 2016 onwards, or Onn with Vizio OS: a 4-digit code is enough to control it with an Android phone. And what the button on the TV does.",
+          "h1": "Lost your Vizio or Onn TV remote? Four digits are enough",
+          "intro": "A Vizio TV from 2016 onwards, or an Onn TV with Vizio OS, shows a 4-digit code. You type it on your Android phone, and it takes over. You don’t need the old remote.",
+          "etapes": [
+            ["Turn the TV on", "Press its button: under the screen on recent models and on Onn TVs, behind the TV on older ones."],
+            ["Open Zapio", "Keep the phone on the same Wi-Fi as the TV. Zapio finds it by itself: tap its name."],
+            ["Type the 4-digit code", "It appears on the TV, only once."]
+          ],
+          "sections": [
+            ["Don’t hold the button down", [
+              "On recent models, a short press goes to the next input, and holding for 3 seconds turns the TV off. But at 12 seconds, the TV goes back to its factory settings: let go before that.",
+              "Models from 2019 and 2020 have three controls behind the TV: Power, Input and Volume."
+            ]],
+            ["Turn the TV on from your phone", [
+              "Vizio TVs come in Eco Mode. On the TV, choose Menu › System › Power Mode › Quick Start: another device can then turn it on."
+            ]],
+            ["Does your Onn TV run Roku or Vizio OS?", [
+              "Walmart’s Onn TVs ran Roku for years. Since November 2025, new models run Vizio OS. Zapio controls both: look at the name on the home screen. With Roku, there is one setting to check."
+            ], "roku"],
+            ["Is the TV still looking for your old Wi-Fi?", [
+              "After a move or a new router, one Android phone is enough to reconnect it, without a remote."
+            ], "wifi"]
+          ],
+          "faq": [
+            ["Which Vizio TVs work with Zapio?", "The ones with SmartCast or Vizio OS, sold since 2016, and Onn TVs with Vizio OS. Older Vizio TVs are not supported."],
+            ["Do I need a Vizio account?", "No. Zapio talks directly to the TV, on your Wi-Fi, with no account and no ads."],
+            "infrarouge", "prix"
+          ],
+          "sources": [
+            ["Vizio V-Series manual, 2022", "https://cdn.vizio.com/user-manual/PDF/2022/TV/2022_V-Series_UM_EN.pdf"],
+            ["Vizio V5-Series manual, 2020", "https://cdn.vizio.com/user-manual/PDF/2020/TV/V5-Series_V435-H1_V435-H11_V555-H1_V555-H11_V585-H1_V585-H11_V705-H1_UM-ENG.pdf"],
+            ["Onn manual, with Vizio OS", "https://onntvsupport.com/sites/default/files/products/docs/onn_Vizio_User_Manual.pdf"],
+            ["The Desk, about Onn TVs", "https://thedesk.net/2025/11/walmart-begins-selling-onn-tv-powered-by-vizio-operating-system/"]
+          ]
+        },
+        {
+          "id": "panasonic", "adresse": "panasonic-tv", "nom": "Panasonic",
+          "titre": "Lost your Panasonic TV remote? Use your phone | Zapio",
+          "description": "Control a Panasonic VIERA smart TV with an Android phone, over Wi-Fi. And how to open its settings without a remote, with the buttons on the TV.",
+          "h1": "Lost your Panasonic TV remote? Your phone takes over",
+          "intro": "A Panasonic VIERA smart TV obeys an Android phone on the same Wi-Fi. If a setting has to be changed first, the buttons hidden behind the TV are enough.",
+          "etapes": [
+            ["Turn the TV on", "Its buttons are behind it, on one side. The power switch there must be on. If the TV stays in standby, hold a channel button for a second."],
+            ["Open Zapio", "Keep the phone on the same Wi-Fi as the TV. Zapio finds it by itself: tap its name."],
+            ["Type the code, if there is one", "Recent models show 4 digits, only once. Older ones obey right away."]
+          ],
+          "sections": [
+            ["The TV doesn’t obey? One setting, without a remote", [
+              "Behind the TV, hold the input button for 3 seconds: the main menu opens. The channel buttons move up and down, the volume buttons left and right, and the input button is OK.",
+              "Open Network › TV Remote App Settings, then turn on “TV Remote”. If you see “Powered On by Apps”, turn it on too: your phone can then turn the TV on.",
+              "This is how Panasonic describes it for models from 2013 to 2020. On others, the buttons may differ."
+            ]],
+            ["Which Panasonic do you have?", [
+              "Since 2024, most new Panasonic TVs run Fire TV or Google TV. Zapio controls them too: follow the guide for that system.",
+              "A few entry-level models run TiVo: those are not supported."
+            ]],
+            ["Is the TV still looking for your old Wi-Fi?", [
+              "After a move or a new router, one Android phone is enough to reconnect it, without a remote."
+            ], "wifi"]
+          ],
+          "faq": [
+            ["Which Panasonic TVs work with Zapio?", "Most VIERA smart TVs sold since 2011, and Panasonic TVs with Fire TV, Google TV, Android TV or Roku. The ones with TiVo are not supported."],
+            ["Can I type text from the phone?", "Not on a VIERA. Use the keyboard shown on the TV, with the arrows and OK."],
+            ["Can I turn the TV on from my phone?", "Yes, on models that have “Powered On by Apps”, once it is turned on. Otherwise, use the buttons on the TV."],
+            "infrarouge", "prix"
+          ],
+          "sources": [
+            ["Panasonic HX900 manual, 2020", "https://panasonic.com/content/dam/Panasonic/nz/pdf-download/TH-49HX900Z-OIB.pdf"],
+            ["Panasonic E30 manual, 2011", "https://www.panasonic.com/content/dam/Panasonic/support_manual/LCD_TV/English_03-other/TH-L42E30A_User_Manual_616463850_616463850_.pdf"],
+            ["Panasonic AX800 manual, about “Powered On by Apps”", "https://manualsonline.com/manuals/mfg/panasonic/tx58ax800e.html?p=169"],
+            ["Panasonic’s 2026 range", "https://www.panasonic.com/uk/corporate/news/articles/brighter-rooms-bigger-screens-smarter-choice-panasonic-launches-its-2026-european-tv-line-up-led-by-flagship-oled-and-advanced-mini-led.html"]
+          ]
+        },
+        {
           "id": "wifi", "adresse": "connect-tv-to-wifi-without-remote", "nom": "Change the Wi-Fi without a remote",
           "titre": "Connect a TV to Wi-Fi Without a Remote | Zapio",
           "description": "New router and a lost remote? One Android phone is enough: it stands in for your old Wi-Fi, the TV joins it, and you take control.",
@@ -419,7 +649,8 @@
               "Once the TV is on the new Wi-Fi, turn the hotspot off and put your phone on that same Wi-Fi. Zapio finds the TV again."
             ]],
             ["What your TV will ask", [
-              "Android TV, Google TV and Fire TV: a code appears on the screen, and you type it on the phone. That’s all.",
+              "Android TV, Google TV, Fire TV, Philips and Vizio: a code appears on the screen, and you type it on the phone. That’s all.",
+              "Panasonic: the more recent ones show a code too. The others respond right away.",
               "Samsung and LG: if this phone has already controlled the TV, the TV recognizes it. If not, you have to accept it once on the screen, with a computer keyboard plugged into the USB port.",
               "Roku: the buttons of other apps are blocked until the “Control by mobile apps” setting is on “Enabled”. If it isn’t, start with Roku’s own app, on a second phone."
             ]],
@@ -446,7 +677,7 @@
           "etapes": [
             ["Turn the device off and on", "With the TV on, turn the box, console or stick off, then back on, and start a video or a game. Many TVs then switch to the right input by themselves."],
             ["Try the button on the TV", "A short press often opens a small menu on the screen. Look for “Source” or “Input”: short presses move, a long press selects."],
-            ["Take your phone", "Open Zapio on the same Wi-Fi as the TV. Tap Home, then find the HDMI input on the screen with the arrows and OK."]
+            ["Take your phone", "Open Zapio on the same Wi-Fi as the TV. Tap Source, then choose the HDMI input, on the phone or on the TV. No list? Tap Home, then find the input on the screen with the arrows and OK."]
           ],
           "sections": [
             ["Where to find HDMI on the screen, TV by TV", [
@@ -463,15 +694,17 @@
               "Samsung: on some models, the small joystick opens a menu that includes “Source”. On the most recent ones, the button often handles only power, channels and volume: use your phone instead.",
               "Sony: with three buttons, press Power several times until you reach the inputs, then choose with + and −. With a single button, each press moves and a long press selects.",
               "Philips: if it is a joystick, one press opens a menu that includes “Sources”.",
+              "Panasonic: press the input button behind the TV several times, until you see your device. If there is only one button, a short press opens a small menu.",
+              "Vizio: on recent models, each short press goes to the next input. Don’t hold it: a long press turns the TV off.",
               "TCL, Hisense, Xiaomi: their help pages don’t say. Try a short press while the TV is on."
             ]],
             ["The first time, the TV asks for your permission", [
-              "Android TV, Google TV and Fire TV: a code appears on the screen, and you type it on the phone.",
+              "Android TV, Google TV, Fire TV, Philips and Vizio: a code appears on the screen, and you type it on the phone. Recent Panasonic TVs show one too.",
               "Samsung and LG: the message appears only once. Without any remote, answer it with a computer keyboard plugged into the USB port.",
               "Roku: nothing to accept, but the “Control by mobile apps” setting must be on “Enabled”. Our Roku guide shows how."
             ]],
             ["The TV doesn’t follow the device?", [
-              "This feature is called HDMI-CEC, and it has to be on in the TV’s settings. Each brand has its own name for it: Anynet+ on Samsung, SimpLink on LG, BRAVIA Sync on Sony, EasyLink on Philips.",
+              "This feature is called HDMI-CEC, and it has to be on in the TV’s settings. Each brand has its own name for it: Anynet+ on Samsung, SimpLink on LG, BRAVIA Sync on Sony, EasyLink on Philips, VIERA Link on Panasonic.",
               "You can turn it on with Zapio. After that, the TV switches by itself to the device you turn on, even without a remote."
             ]],
             ["Is the TV not on your Wi-Fi?", [
@@ -492,6 +725,8 @@
             ["LG, the button", "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008333-20155122684838/"],
             ["Sony", "https://www.sony.ca/en/electronics/support/articles/00114153"],
             ["Philips", "https://tv-sound-monitors.philips.com/s/article/How-to-use-the-Philips-TV-without-the-remote-control-1702548082333?language=en_US"],
+            ["Panasonic", "https://panasonic.com/content/dam/Panasonic/nz/pdf-download/TH-49HX900Z-OIB.pdf"],
+            ["Vizio", "https://cdn.vizio.com/user-manual/PDF/2022/TV/2022_V-Series_UM_EN.pdf"],
             ["TCL", "https://support.tcl.com/en_US/how-to-change-inputs-gtv"],
             ["Panasonic, about Fire TV", "https://help.na.panasonic.com/answers/how-to-switch-inputs-on-my-amazon-tv/"],
             ["Roku", "https://image.roku.com/c3VwcG9ydC1B/RokuTVUserGuide-15-0-CA.pdf"]

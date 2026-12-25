@@ -28,20 +28,20 @@
     "zapio": {
       "kind": "Ovládač na televízor cez Wi-Fi",
       "title": "Zapio: ovládač na televízor Smart TV pre Android",
-      "description": "Stratil sa ovládač? Zapio ovláda televízor Smart TV cez Wi-Fi: Samsung, LG, Android TV, Google TV, Roku aj Fire TV.",
+      "description": "Stratil sa ovládač? Zapio ovláda televízor Smart TV cez Wi-Fi: Samsung, LG, Philips, Panasonic, Android TV, Google TV, Roku aj Fire TV.",
       "h1": "Stratený ovládač? Použite telefón",
       "lead": "Zapio nájde váš Smart TV v domácej sieti Wi-Fi. Raz potvrďte na obrazovke televízora a môžete ovládať.",
-      "bref": "Zapio je aplikácia pre Android, ktorá nahrádza ovládač televízora Smart TV a funguje cez Wi-Fi. Hodí sa, keď sa ovládač stratí, pokazí alebo sa mu vybijú batérie, aj keď telefón nemá infraport. Funguje s televízormi Samsung (od roku 2016), LG, Android TV, Google TV a Roku a tiež s Amazon Fire TV. Bez reklám, bez účtu a bez predplatného: základný ovládač je zadarmo pre jeden televízor a jednorazový nákup odomkne zvyšok.",
+      "bref": "Zapio je aplikácia pre Android, ktorá nahrádza ovládač televízora Smart TV a funguje cez Wi-Fi. Hodí sa, keď sa ovládač stratí, pokazí alebo sa mu vybijú batérie, aj keď telefón nemá infraport. Funguje s televízormi Samsung (od roku 2016), LG, Philips, Panasonic, Android TV, Google TV a Roku a tiež s Amazon Fire TV. Bez reklám, bez účtu a bez predplatného: základný ovládač je zadarmo pre jeden televízor a jednorazový nákup odomkne zvyšok.",
       "facts": ["Android", "33 jazykov", "Bez infraportu", "Základný ovládač zadarmo pre jeden televízor"],
       "features": [
-        ["Podporované televízory", "Samsung (Tizen, od roku 2016)", "LG (webOS)", "Android TV a Google TV", "Roku a Amazon Fire TV"],
-        ["Zadarmo pre jeden televízor", "Šípky, OK, späť, domov a menu", "Hlasitosť, stlmenie a kanály", "Vibrácia pri stlačení"],
+        ["Podporované televízory", "Samsung (Tizen, od roku 2016)", "LG (webOS)", "Philips (Titan OS, Saphi), Panasonic a Vizio", "Android TV a Google TV", "Roku a Amazon Fire TV"],
+        ["Zadarmo pre jeden televízor", "Šípky, OK, späť, domov, menu a zdroj", "Hlasitosť, stlmenie a kanály", "Vibrácia pri stlačení"],
         ["V Zapio Pro", "Touchpad a klávesnica telefónu", "Skratky aplikácií a číselná klávesnica", "Viac televízorov"]
       ],
       "shots": ["Zapio: ovládač na obrazovke telefónu", "Zapio: automatické vyhľadanie televízora", "Zapio: režim touchpadu"],
       "faq": [
         ["Funguje Zapio bez infraportu?", "Áno. Zapio používa Wi-Fi. Telefón a televízor musia byť v rovnakej sieti."],
-        ["Ktoré televízory nie sú podporované?", "Vizio, Panasonic, Hisense so systémom VIDAA a televízory bez funkcií Smart TV."],
+        ["Ktoré televízory nie sú podporované?", "Hisense so systémom VIDAA, televízory so systémom TiVo a televízory bez funkcií Smart TV."],
         ["Dokáže Zapio televízor zapnúť?", "Iba vtedy, keď televízor v pohotovostnom režime udržiava sieť."],
         ["Je Zapio zadarmo?", "Základný ovládač je zadarmo pre jeden televízor. Jednorazový nákup odomkne Zapio Pro, bez predplatného."]
       ]
@@ -201,7 +201,7 @@
           "etapes": [
             ["Vypnite a zapnite zariadenie", "Pri zapnutom televízore vypnite set-top box, konzolu alebo stick, potom zariadenie znova zapnite a pustite video alebo hru. Mnohé televízory sa samy prepnú na správny vstup."],
             ["Vyskúšajte tlačidlo na televízore", "Krátke stlačenie často otvorí na obrazovke malú ponuku. Hľadajte „Zdroj“ alebo „Vstup“: krátkymi stlačeniami sa posúvate, dlhým vyberáte."],
-            ["Vezmite si telefón", "Otvorte Zapio na rovnakej Wi-Fi ako televízor. Ťuknite na Domov a na obrazovke nájdite vstup HDMI, šípkami a tlačidlom OK."]
+            ["Vezmite si telefón", "Otvorte Zapio na rovnakej Wi-Fi ako televízor. Ťuknite na Zdroj a vyberte vstup HDMI, v telefóne alebo na televízore. Zoznam sa neukázal? Ťuknite na Domov a na obrazovke nájdite vstup, šípkami a tlačidlom OK."]
           ],
           "sections": [
             ["Kde na obrazovke nájdete HDMI", [
@@ -216,14 +216,15 @@
               "Samsung: pri niektorých modeloch otvorí malý joystick ponuku, v ktorej je „Zdroj“. Pri najnovších dokáže tlačidlo často len vypnúť, meniť kanály a hlasitosť: použite telefón.",
               "Sony: pri troch tlačidlách stlačte niekoľkokrát tlačidlo napájania, kým sa nedostanete k vstupom, a potom vyberajte tlačidlami + a −. Pri jednom tlačidle sa krátkymi stlačeniami posúvate a dlhým vyberáte.",
               "Philips: ak je to joystick, jedno stlačenie otvorí ponuku, v ktorej sú zdroje.",
+              "Panasonic: stlačte niekoľkokrát tlačidlo vstupu za televízorom, kým sa neobjaví vaše zariadenie.",
               "TCL, Hisense, Xiaomi: ich stránky pomoci to neuvádzajú. Vyskúšajte krátke stlačenie pri zapnutom televízore."
             ]],
             ["Prvýkrát si televízor vypýta súhlas", [
-              "Android TV, Google TV a Fire TV: na obrazovke sa objaví kód, ktorý zadáte v telefóne.",
+              "Android TV, Google TV, Fire TV a Philips: na obrazovke sa objaví kód, ktorý zadáte v telefóne.",
               "Samsung a LG: správa sa objaví iba raz. Bez akéhokoľvek ovládača odpovedzte počítačovou klávesnicou zapojenou do portu USB."
             ]],
             ["Televízor sa neprepne sám?", [
-              "Táto funkcia sa volá HDMI-CEC a musí byť zapnutá v nastaveniach televízora. Každá značka ju volá inak: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips).",
+              "Táto funkcia sa volá HDMI-CEC a musí byť zapnutá v nastaveniach televízora. Každá značka ju volá inak: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips), VIERA Link (Panasonic).",
               "Môžete ju zapnúť pomocou Zapio. Televízor sa potom sám prepne na zariadenie, ktoré zapnete, aj bez ovládača."
             ]],
             ["Televízor nie je na vašej Wi-Fi?", [
@@ -258,7 +259,7 @@
         "nom": "Všetky značky",
         "lien": "Kde je tlačidlo na televízore, značku po značke",
         "titre": "Ako zapnúť televízor bez ovládača: kde je tlačidlo? | Zapio",
-        "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Xiaomi: nákres ukazuje, kde sa tlačidlo skrýva. Potom ovládač nahradí telefón s Androidom.",
+        "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Panasonic, Xiaomi: nákres ukazuje, kde sa tlačidlo skrýva. Potom ovládač nahradí telefón s Androidom.",
         "h1": "Ako zapnúť televízor bez ovládača: kde je tlačidlo?",
         "intro": "Takmer každý televízor má tlačidlo, iba dobre schované. Tu zistíte, kde ho nahmatať, značku po značke. Keď televízor beží, ovládač nahradí telefón s Androidom.",
         "places": ["Pod obrazovkou, v strede, za logom.", "Pod obrazovkou, vpravo.", "Na zadnej strane: pri okrajoch, potom dole."],
@@ -269,6 +270,7 @@
           "allumer-tcl": "Za logom, smeruje nadol",
           "allumer-hisense": "Za obrazovkou, a ak nie, tak pod ňou",
           "allumer-philips": "Malý joystick, naspodku alebo vzadu",
+          "allumer-panasonic": "Za televízorom, na jednej strane",
           "allumer-xiaomi": "Samotné logo alebo vzadu"
         },
         "etapes": [
@@ -279,7 +281,7 @@
         "sections": [
           ["Nikde žiadne tlačidlo?", [
             "Televízor môže zapnúť zariadenie pripojené cez HDMI. Pošlite video do Chromecastu alebo vložte zapnutú konzolu Nintendo Switch do doku: niektoré televízory sa tým samy zapnú.",
-            "V nastaveniach televízora musí byť zapnuté HDMI-CEC. Každá značka ho volá inak: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips)."
+            "V nastaveniach televízora musí byť zapnuté HDMI-CEC. Každá značka ho volá inak: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips), VIERA Link (Panasonic)."
           ]],
           ["Obrazovka zostáva čierna?", [
             "Nájdite malú kontrolku, zvyčajne dole na televízore. Ak nesvieti, zatlačte napájací kábel na oboch koncoch a potom skúste inú zásuvku, bez predlžovačky.",
@@ -291,7 +293,7 @@
         ],
         "faq": [
           ["Môžem televízor zapnúť telefónom?", "Áno, ak televízor už váš telefón pozná a v pohotovostnom režime udržiava sieť: stlačte v Zapio tlačidlo napájania. Prvýkrát použite tlačidlo na televízore."],
-          ["Ktoré televízory Zapio ovláda?", "Televízory Samsung od roku 2016, LG s webOS od roku 2014 a televízory s Google TV, Android TV, Roku alebo Fire TV. Vizio, Panasonic, Hisense s VIDAA a Philips s Titan OS nie sú podporované."],
+          ["Ktoré televízory Zapio ovláda?", "Televízory Samsung od roku 2016, LG s webOS od roku 2014, väčšinu televízorov Smart TV Philips a Panasonic, Vizio od roku 2016 a televízory s Google TV, Android TV, Roku alebo Fire TV. Hisense s VIDAA nie je podporovaný."],
           "infrarouge", "prix"
         ]
       }

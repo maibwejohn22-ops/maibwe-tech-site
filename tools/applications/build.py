@@ -992,8 +992,9 @@ def guide_page(slug: str, lg: str, p: dict) -> str:
 
 # ---------- Guides: where the button of a TV is, one page per brand (Zapio) ----------
 
-# What the TV shows once it is on, and the guide that goes on from there, when Zapio controls it.
-SYSTEM_GUIDES = {"google": "android", "roku": "roku", "firetv": "firetv"}
+# What the TV shows once it is on, and the guide that goes on from there, when Zapio controls it. « vizio » is
+# here for its help pages only: they stay out of the languages that have no guide for that brand.
+SYSTEM_GUIDES = {"google": "android", "roku": "roku", "firetv": "firetv", "titan": "philips", "viera": "panasonic", "vizio": "vizio"}
 
 
 def button_picture(ident: str) -> str:
