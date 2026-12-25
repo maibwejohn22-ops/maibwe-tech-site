@@ -262,6 +262,14 @@ const Affiche = (() => {
   const boutons = [$('imprimer'), $('enregistrer')];
   const icone = new Image();
 
+  /* Une langue sans page ici, comme l'allemand : l'affiche commence dans cette langue, avec celle de la page dessous. */
+  const page = document.documentElement.lang.slice(0, 2);
+  const sienne = langueDuTelephone(T.langues);
+  if (sienne && !document.querySelector(`link[hreflang="${sienne}"]`)) {
+    langue.value = sienne;
+    if (sienne.slice(0, 2) !== page) seconde.value = page;
+  }
+
   function dessiner() {
     const [nom, mot] = [reseau.value.trim(), cle.value.trim()];
     const long = new TextEncoder().encode(nom).length > 32; // La limite de la norme, en octets.

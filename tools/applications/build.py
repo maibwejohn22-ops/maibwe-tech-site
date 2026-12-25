@@ -58,7 +58,8 @@ Scripts: page.js (one-tap install, share) on every page, piano.js, sons.js or ph
 defi.js on the challenges, piano.js and jours.js on the 88 days, atelier.js on the workshop,
 heures.js with coucher.js on the bedtimes, and with sons.js and soirs.js on the seven evenings,
 airs.js wherever the piano teaches a song (to send what was played), and with air.js on the page of the tune,
-qr.js (a library) and affiche.js on the sign for guests, maison.js on the page its code opens.
+qr.js (a library) and affiche.js on the sign for guests, maison.js on the page its code opens, and
+langue.js on both.
 """
 from __future__ import annotations
 
@@ -1099,7 +1100,7 @@ def home_page(lg: str) -> str:
       </div>
     </section>
     {data_island({"langues": spoken(RECEIVED), "adresses": paths})}"""
-    return shell("zapio", lg, paths, t["titre"], t["description"], ld, main, "maison", share=house_picture("maison", lg, "-og"))
+    return shell("zapio", lg, paths, t["titre"], t["description"], ld, main, "langue maison", share=house_picture("maison", lg, "-og"))
 
 
 def sign_page(lg: str) -> str:
@@ -1173,7 +1174,7 @@ def sign_page(lg: str) -> str:
     </section>
 {guide_list('zapio', lg)}
     {data_island(data)}"""
-    return shell("zapio", lg, paths, t["titre"], t["description"], ld, main, "qr affiche", share=house_picture("affiche", lg, "-og"))
+    return shell("zapio", lg, paths, t["titre"], t["description"], ld, main, "qr langue affiche", share=house_picture("affiche", lg, "-og"))
 
 
 def sign_files() -> None:

@@ -11,18 +11,8 @@
   const { langues, adresses } = JSON.parse(document.getElementById('textes').textContent);
   const page = document.documentElement.lang.slice(0, 2);
 
-  function choisir() {
-    for (const l of navigator.languages ?? [navigator.language]) {
-      const [nom] = l.split('-');
-      const code = {
-        zh: /Hant|TW|HK|MO/.test(l) ? 'zh-Hant' : 'zh-Hans', no: 'nb', nn: 'nb', iw: 'he', in: 'id',
-      }[nom] ?? (langues[l] ? l : nom);
-      if (langues[code]) return code;
-    }
-    return origine === 'affiche' ? 'en' : page; // À la maison, on parle la langue de la première personne.
-  }
-
-  const langue = choisir();
+  /* Sans mots dans sa langue : l'anglais pour un invité ; à la maison, la langue de la première personne. */
+  const langue = langueDuTelephone(langues) ?? (origine === 'affiche' ? 'en' : page);
   const base = langue.slice(0, 2); // « es-ES » et « pt-PT » ont leurs mots, mais la page de « es » et de « pt ».
   if (adresses[base] && base !== page) {
     location.replace(adresses[base] + location.hash); // Toute la page existe dans cette langue.
