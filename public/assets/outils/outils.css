@@ -8,15 +8,13 @@
 .reglages { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 0 0 14px; }
 .reglages label { font-size: 14px; color: var(--muted); display: inline-flex; align-items: center; gap: 8px; min-width: 0; }
 .reglages select { max-width: 220px; min-width: 0; }
-.jeu button, .jeu select, .partage button, .histoires button {
+.jeu button, .jeu select, .histoires button {
   font: inherit; font-size: 16px; font-weight: 600; color: var(--text); min-height: 44px; padding: 0 14px;
   background: #171d30; border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 12px; cursor: pointer;
 }
-.jeu button:hover:enabled, .partage button:hover, .histoires button:hover { background: #222a43; }
+.jeu button:hover:enabled, .histoires button:hover { background: #222a43; }
 .jeu button:disabled { opacity: 0.4; cursor: default; }
-.jeu button:focus-visible, .jeu select:focus-visible, .jeu input:focus-visible, .partage button:focus-visible, .histoires button:focus-visible { outline: 3px solid var(--accent-ink); outline-offset: 2px; }
-.partage { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin: 14px 0 0; }
-.partage a { padding: 8px 0; font-weight: 600; }
+.jeu button:focus-visible, .jeu select:focus-visible, .jeu input:focus-visible, .histoires button:focus-visible { outline: 3px solid var(--accent-ink); outline-offset: 2px; }
 
 /* Piano */
 .octaves { display: inline-flex; gap: 8px; margin-left: auto; }

@@ -13,14 +13,15 @@
     python3 tools/applications/build.py --atelier  # also (re)create the sheets to print of the workshop: see atelier.py
     python3 tools/applications/build.py --sommeil  # also (re)create the bedtime chart and the sleep diary: see sommeil.py
     python3 tools/applications/build.py --air      # also (re)create the pictures of the tune sent by a link: see air.py
+    python3 tools/applications/build.py --bouton   # also (re)create the drawings of the button of the TV: see bouton.py
 
 Outputs (never edit them by hand, they are overwritten):
     public/<app>/index.html       https://johnmaibwe.com/<app>/      (fr-CA)
     public/en/<app>/index.html    https://johnmaibwe.com/en/<app>/   (en), the same in es/ and pt/
     public/es/index.html, pt/…    the front page of the languages that the home page does not speak
     public/<app>/<tool>/…         the online piano (pianova), sleep sounds (lunavo) and duplicate photos (kleara)
-    public/<app>/<guide>/…        how to do without a lost remote, one page per kind of TV (zapio), and how to
-                                  make room on a full phone (kleara)
+    public/<app>/<guide>/…        how to do without a lost remote, one page per kind of TV, and where the button
+                                  of a TV is, one page per brand (zapio); how to make room on a full phone (kleara)
     public/pianova/<keyboard>/    a piano keyboard to print; its PDF files (--pdf only)
     public/<app>/<challenge>/     31 small tasks to tick (pianova, kleara); the calendar to print (--defis only)
     public/pianova/<88 days>/     a piano that gains one key a day until Piano Day; the keyboard to colour
@@ -34,14 +35,16 @@ Outputs (never edit them by hand, they are overwritten):
     public/assets/outils/         sounds of the online tools (--sounds only), pictures of the
                                   printable keyboard (--pdf only), of the songs (--notes only), of the
                                   challenges (--defis only), of the 88 days (--jours only), of the
-                                  workshop (--atelier only), of the two sleep pages (--sommeil only)
-                                  and of the tune sent by a link (--air only)
+                                  workshop (--atelier only), of the two sleep pages (--sommeil only),
+                                  of the tune sent by a link (--air only) and of the button of the TV
+                                  (--bouton only)
     public/sitemap.xml            the block between the « applications » markers
 
 Texts come from apps.json (apps), outils.json (online tools) and guides.json (guides) for French and
 English, and from one file per added language (es.json, pt.json) with the same shape. The printable
-keyboard, the challenges, the 88 days, the workshop, the sleep pages and the tune sent by a link have
-their four languages in clavier.json, defis.json, jours.json, atelier.json, sommeil.json and air.json.
+keyboard, the challenges, the 88 days, the workshop, the sleep pages, the tune sent by a link and the
+button of the TV have their four languages in clavier.json, defis.json, jours.json, atelier.json,
+sommeil.json, air.json and bouton.json.
 Only state what the published app does. The visible FAQ and the FAQPage structured data share the same
 text, so they cannot drift apart. Styles: public/assets/applications/applications.css (every page) and
 public/assets/outils/outils.css (online tools).
@@ -64,6 +67,7 @@ from urllib.parse import quote
 
 import air
 import atelier
+import bouton
 import defis
 import feuilles
 import imprimer
@@ -97,6 +101,12 @@ for added in ("es", "pt"):
     for group, name in ((APPS, "apps"), (TOOLS, "outils"), (GUIDES, "guides")):
         for app_slug, translation in texts[name].items():
             group[app_slug][added] = translation
+BUTTON = json.loads((HERE / "bouton.json").read_text(encoding="utf-8"))
+for lg, texts in BUTTON.items():  # These guides join the others of Zapio.
+    for guide in texts["pages"]:
+        if len(guide["places"]) != len(bouton.PLACES[guide["id"]][1]):
+            raise SystemExit(f"bouton.json, {lg}, {guide['id']}: not as many « places » as numbers on the drawing")
+    GUIDES["zapio"][lg]["pages"] += texts["pages"]
 
 UI = {
     "fr": dict(lang="fr-CA", skip="Aller au contenu", home="/", name="Français", get="Disponible sur", brief="{}, en bref", feat="Ce que fait l’app",
@@ -235,21 +245,35 @@ def evenings_path(lg: str) -> str:
     return path(f"lunavo/{SLEEP[lg]['soirs']['adresse']}", lg)
 
 
-def guide_links(slug: str, lg: str, here: str = "") -> str:
-    """One link per guide of the app, except the page we are on."""
-    return "".join(f'<li><a href="{path(slug + "/" + p["adresse"], lg)}">{esc(p["nom"])}</a></li>'
-                   for p in GUIDES[slug][lg]["pages"] if p["id"] != here)
+def guide_path(slug: str, lg: str, ident: str) -> str:
+    """Address of a guide."""
+    page = next(p for p in GUIDES[slug][lg]["pages"] if p["id"] == ident)
+    return path(f"{slug}/{page['adresse']}", lg)
 
 
-def guide_list(slug: str, lg: str, ident: str = "guides") -> str:
-    """The section that lists every guide of the app, on the pages that are not guides."""
+def guide_links(slug: str, lg: str, here: str = "", places: bool = False) -> str:
+    """One link per guide of the app, except the page we are on. places: the guides that show where the
+    button of a TV is, instead of the others."""
+    return "".join(f'<li><a href="{guide_path(slug, lg, p["id"])}">{esc(p["nom"])}</a></li>'
+                   for p in GUIDES[slug][lg]["pages"] if p["id"] != here and ("places" in p) == places)
+
+
+def link_section(ident: str, title: str, links: str) -> str:
     return f"""
     <section aria-labelledby="{ident}">
       <div class="wrap">
-        <h2 id="{ident}">{esc(GUIDES[slug][lg]['titre_liens'])}</h2>
-        <ul class="liens" role="list">{guide_links(slug, lg)}</ul>
+        <h2 id="{ident}">{esc(title)}</h2>
+        <ul class="liens" role="list">{links}</ul>
       </div>
     </section>"""
+
+
+def guide_list(slug: str, lg: str, ident: str = "guides") -> str:
+    """What lists every guide of the app, on the pages that are not guides."""
+    lists = link_section(ident, GUIDES[slug][lg]["titre_liens"], guide_links(slug, lg))
+    if slug == "zapio":
+        lists += "\n" + link_section(f"{ident}-bouton", BUTTON[lg]["titre_liens"], guide_links(slug, lg, places=True))
+    return lists
 
 
 def play(app: dict, place: str) -> str:
@@ -740,7 +764,7 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
 
 def guide_page(slug: str, lg: str, p: dict) -> str:
     app, t = APPS[slug], GUIDES[slug][lg]
-    paths = {x: path(f"{slug}/{next(q for q in GUIDES[slug][x]['pages'] if q['id'] == p['id'])['adresse']}", x) for x in UI}
+    paths = {x: guide_path(slug, x, p["id"]) for x in UI}
     url, btn = SITE + paths[lg], button(slug, lg, f"{slug}-{p['id']}")
     faq = [t["faq_commune"][x] if isinstance(x, str) else x for x in p["faq"]]
     ld = [breadcrumbs([(app["name"], path(slug, lg)), (p["h1"], paths[lg])]), faq_ld(url, lg, faq)]
@@ -754,6 +778,10 @@ def guide_page(slug: str, lg: str, p: dict) -> str:
     if "vers" in p:  # the free tool or the challenge that goes with this guide
         to, name = beyond[p["vers"]]()
         more = f'\n        <p class="trial"><a href="{to}">{esc(name)}</a></p>'
+    if slug == "zapio":  # the first step is to turn the TV on
+        ident = f"allumer-{p['id']}" if f"allumer-{p['id']}" in bouton.PLACES else "allumer"
+        where = next(q for q in BUTTON[lg]["pages"] if q["id"] == ident)
+        more = f'\n        <p class="trial"><a href="{guide_path(slug, lg, ident)}">{esc(where["lien"])}</a></p>'
     main = f"""    <section class="outil" aria-labelledby="h1">
       <div class="wrap">
         <nav class="fil" aria-label="{TOOL_UI[lg]['trail']}"><a href="{path(slug, lg)}">{esc(app['name'])}</a></nav>
@@ -790,6 +818,128 @@ def guide_page(slug: str, lg: str, p: dict) -> str:
       </div>
     </section>"""
     return shell(slug, lg, paths, p["titre"], p["description"], ld, main)
+
+
+# ---------- Guides: where the button of a TV is, one page per brand (Zapio) ----------
+
+# What the TV shows once it is on, and the guide that goes on from there, when Zapio controls it.
+SYSTEM_GUIDES = {"google": "android", "roku": "roku", "firetv": "firetv"}
+
+
+def button_picture(ident: str) -> str:
+    """The TV from both sides. No words on it: the same picture serves every language."""
+    return f"{TOOL}/bouton/{ident}.jpg"
+
+
+def button_poster(lg: str) -> str:
+    """Every brand on one picture, to keep or to send."""
+    return f"{TOOL}/bouton/affiche-{lg}.jpg"
+
+
+def button_page(lg: str, p: dict) -> str:
+    """The TV is off and its remote is lost: where to feel for the button, then the phone takes over.
+    The first page of the list leads to the ones of the brands."""
+    app, t, b, hub = APPS["zapio"], GUIDES["zapio"][lg], BUTTON[lg], BUTTON[lg]["pages"][0]
+    paths = {x: guide_path("zapio", x, p["id"]) for x in UI}
+    url, btn = SITE + paths[lg], button("zapio", lg, f"zapio-{p['id']}")
+    faq = [t["faq_commune"][x] if isinstance(x, str) else x for x in p["faq"]]
+    trail = [(app["name"], path("zapio", lg))] + ([] if p is hub else [(hub["nom"], guide_path("zapio", lg, hub["id"]))])
+    crumbs = " › ".join(f'<a href="{to}">{esc(name)}</a>' for name, to in trail)
+    ld = [breadcrumbs([*trail, (p["h1"], paths[lg])]), faq_ld(url, lg, faq)]
+    places = "".join(f"\n            <li>{esc(x)}</li>" for x in p["places"])
+    steps = "".join(f'\n          <li class="card"><h3>{esc(a)}</h3><p>{esc(b)}</p></li>' for a, b in p["etapes"])
+
+    brands = systems = ""
+    if p is hub:
+        rows = "".join(f'\n            <li><a href="{guide_path("zapio", lg, q["id"])}"><span><strong>{esc(q["nom"])}</strong>{esc(p["marques"][q["id"]])}</span></a></li>'
+                       for q in b["pages"][1:])
+        brands = f"""
+        <h2 id="marques">{esc(b['marque'])}</h2>
+        <div class="marques">
+          <ul class="more" role="list">{rows}
+          </ul>
+          <img src="{button_poster(lg)}" width="{defis.TALL[0]}" height="{defis.TALL[1]}" alt="{esc(' '.join(b['affiche']))}" loading="lazy" decoding="async">
+        </div>"""
+    if "systemes" in p:
+        cards = ""
+        for ident in p["systemes"]:
+            name, words = b["systemes"][ident]
+            if ident in SYSTEM_GUIDES:
+                words = f'{esc(words)} <a href="{guide_path("zapio", lg, SYSTEM_GUIDES[ident])}" aria-label="{esc(b["guide"])} ({esc(name)})">{esc(b["guide"])}</a>'
+            else:
+                words = esc(words)
+            cards += f'\n          <article class="card"><h3>{esc(name)}</h3><p>{words}</p></article>'
+        systems = f"""
+    <section aria-labelledby="systemes">
+      <div class="wrap">
+        <h2 id="systemes">{esc(b['ecran'])}</h2>
+        <div class="systemes">{cards}
+        </div>
+      </div>
+    </section>
+"""
+    text = ""
+    for title, body, *guide in p["sections"]:
+        text += f"\n        <h2>{esc(title)}</h2>" + "".join(f"\n        <p>{esc(x)}</p>" for x in body)
+        if guide:
+            name = next(q["h1"] for q in t["pages"] if q["id"] == guide[0])
+            text += f'\n        <p class="trial"><a href="{guide_path("zapio", lg, guide[0])}">{esc(name)}</a></p>'
+    sources = ", ".join(f'<a href="{esc(to)}">{esc(name)}</a>' for name, to in p["sources"])
+    others = "" if p is hub else link_section("autres", b["autres"], guide_links("zapio", lg, p["id"], places=True)) + "\n"
+    main = f"""    <section class="outil" aria-labelledby="h1">
+      <div class="wrap">
+        <nav class="fil" aria-label="{TOOL_UI[lg]['trail']}">{crumbs}</nav>
+        <h1 id="h1">{esc(p['h1'])}</h1>
+        <p class="lead">{esc(p['intro'])}</p>
+        <div class="bouton">
+          <figure>
+            <img src="{button_picture(p['id'])}" width="{defis.WIDE[0]}" height="{defis.WIDE[1]}" alt="{esc(b['dessin'].format(tele=p['tele']))}" fetchpriority="high">
+            <figcaption>{esc(b['legende'])}</figcaption>
+          </figure>
+          <ol role="list">{places}
+          </ol>
+        </div>
+        <p class="partage">{esc(b['aide'])} <button type="button" data-partager="{esc(b['partage'].format(tele=p['tele']))}" data-copie="{TOOL_UI[lg]['copied']}">{esc(b['inviter'])}</button></p>{brands}
+        <h2 id="ensuite">{esc(b['ensuite'])}</h2>
+        <ol class="steps" role="list">{steps}
+        </ol>
+        <div class="suite">
+          <img src="{IMG}/zapio-icon.webp" width="64" height="64" alt="">
+          <p><strong>{esc(t['suite'])}</strong>{esc(t['suite_texte'])}</p>
+          {btn}
+        </div>
+      </div>
+    </section>
+{systems}
+    <section>
+      <div class="wrap texte guide">{text}
+      </div>
+    </section>
+
+    <section aria-labelledby="faq">
+      <div class="wrap">
+        <div class="faq">
+          <h2 id="faq">{UI[lg]['faq']}</h2>{questions(faq)}
+        </div>
+        <p class="again">{btn}</p>
+        <p class="note">{esc(b['sources'])} {sources}.</p>
+      </div>
+    </section>
+{others}{link_section("apres", b["apres"], guide_links("zapio", lg))}"""
+    return shell("zapio", lg, paths, p["titre"], p["description"], ld, main, share=button_picture(p["id"]))
+
+
+def button_files() -> None:
+    """The drawing of each brand, and the poster of them all in each language."""
+    icon = (PUBLIC / f"{IMG}/zapio-icon.webp".strip("/")).as_uri()
+    tasks = [(bouton.wide(ident, icon), button_picture(ident), defis.WIDE) for ident in bouton.PLACES]
+    for lg, t in BUTTON.items():
+        hub, *brands = t["pages"]
+        site = (SITE + path("zapio", lg)).split("//")[1].rstrip("/")  # short enough to be typed
+        rows = [(p["nom"], hub["marques"][p["id"]]) for p in brands]
+        tasks.append((bouton.tall(UI[lg]["lang"], *t["affiche"], rows, icon, site), button_poster(lg), defis.TALL))
+    with ThreadPoolExecutor(4) as pool:
+        list(pool.map(lambda task: feuilles.picture(task[0], PUBLIC / task[1].strip("/"), task[2]), tasks))
 
 
 # ---------- A piano keyboard to print (Pianova) ----------
@@ -1778,8 +1928,7 @@ def sitemap() -> None:
     pages = [{lg: UI[lg]["home"] for lg in FRONT}]
     pages += [{lg: path(s, lg) for lg in UI} for s in APPS]
     pages += [{lg: tool_path(s, lg, p.get("id")) for lg in UI} for s in TOOLS for p in TOOLS[s]["fr"]["pages"]]
-    pages += [{lg: path(f"{s}/{GUIDES[s][lg]['pages'][i]['adresse']}", lg) for lg in UI}
-              for s in GUIDES for i in range(len(GUIDES[s]["fr"]["pages"]))]
+    pages += [{lg: guide_path(s, lg, p["id"]) for lg in UI} for s in GUIDES for p in GUIDES[s]["fr"]["pages"]]
     pages.append({lg: keyboard_path(lg) for lg in UI})
     pages += [{lg: challenge_path(s, lg) for lg in UI} for s in CHALLENGES]
     pages += [{lg: tune_path(lg) for lg in UI}, {lg: days_path(lg) for lg in UI}, {lg: workshop_path(lg) for lg in UI}]
@@ -1788,6 +1937,7 @@ def sitemap() -> None:
     pictures |= {challenge_path(s, lg): SITE + challenge_picture(s, lg) for s in CHALLENGES for lg in UI}
     pictures |= {tune_path(lg): SITE + tune_picture(lg) for lg in UI} | {days_path(lg): SITE + days_picture(lg) for lg in UI} | {workshop_path(lg): SITE + workshop_picture(lg) for lg in UI}
     pictures |= {sleep_path(kind, lg): SITE + sleep_picture(kind, lg) for kind in ("coucher", "soirs") for lg in UI}
+    pictures |= {guide_path("zapio", lg, p["id"]): SITE + button_picture(p["id"]) for lg in UI for p in BUTTON[lg]["pages"]}
     rows = "".join(
         f"  <url><loc>{SITE + to}</loc><lastmod>{UPDATED}</lastmod><priority>0.8</priority>"
         + "".join(f'<xhtml:link rel="alternate" hreflang="{code}" href="{link}"/>' for code, link in alternates(paths).items())
@@ -1867,6 +2017,8 @@ def main() -> None:
         sleep_files()
     if "--air" in sys.argv:
         tune_files()
+    if "--bouton" in sys.argv:
+        button_files()
     for lg in FRONT:
         write(UI[lg]["home"], front(lg))
     for slug in APPS:
@@ -1878,7 +2030,7 @@ def main() -> None:
         write(path(f"{slug}/{p['adresse']}", lg), tool_page(slug, lg, p))
     guides = [(s, lg, p) for s in GUIDES for lg in UI for p in GUIDES[s][lg]["pages"]]
     for slug, lg, p in guides:
-        write(path(f"{slug}/{p['adresse']}", lg), guide_page(slug, lg, p))
+        write(guide_path(slug, lg, p["id"]), button_page(lg, p) if "places" in p else guide_page(slug, lg, p))
     for lg in UI:
         write(keyboard_path(lg), keyboard_page(lg))
         write(days_path(lg), days_page(lg))
