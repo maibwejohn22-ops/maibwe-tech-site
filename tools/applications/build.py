@@ -1006,9 +1006,11 @@ def button_poster(lg: str) -> str:
     return f"{TOOL}/bouton/affiche-{lg}.jpg"
 
 
-def brand_names() -> dict:
-    """The brands, in the order of the list. Their names are the same in every language."""
-    return {q["id"]: q["nom"] for q in BUTTON["en"]["pages"][1:]}
+def brand_rows(lg: str) -> list:
+    """The brands in the order of the list, and where their button is. Their names are the same in every
+    language, but a brand can be missing from the ones of countries that hardly sell it."""
+    places = BUTTON[lg]["pages"][0]["marques"]
+    return [(q["id"], q["nom"], places[q["id"]]) for q in BUTTON["en"]["pages"][1:] if q["id"] in places]
 
 
 def button_page(lg: str, p: dict) -> str:
@@ -1027,8 +1029,8 @@ def button_page(lg: str, p: dict) -> str:
     brands = systems = ""
     if p is hub:
         pages, rows = {q["id"] for q in b["pages"]}, ""
-        for ident, name in brand_names().items():
-            words = f"<span><strong>{esc(name)}</strong>{esc(p['marques'][ident])}</span>"
+        for ident, name, place in brand_rows(lg):
+            words = f"<span><strong>{esc(name)}</strong>{esc(place)}</span>"
             rows += f'\n            <li><a href="{guide_path("zapio", lg, ident)}">{words}</a></li>' if ident in pages else f"\n            <li>{words}</li>"
         brands = f"""
         <h2 id="marques">{esc(b['marque'])}</h2>
@@ -1105,7 +1107,7 @@ def button_files() -> None:
     tasks = [(bouton.wide(ident, icon), button_picture(ident), defis.WIDE) for ident in bouton.PLACES]
     for lg, t in BUTTON.items():
         site = (SITE + path("zapio", lg)).split("//")[1].rstrip("/")  # short enough to be typed
-        rows = [(name, t["pages"][0]["marques"][ident]) for ident, name in brand_names().items()]
+        rows = [(name, place) for _, name, place in brand_rows(lg)]
         tasks.append((bouton.tall(WORDS[lg]["lang"], *t["affiche"], rows, icon, site, "dir" in WORDS[lg]), button_poster(lg), defis.TALL))
     with ThreadPoolExecutor(4) as pool:
         list(pool.map(lambda task: feuilles.picture(task[0], PUBLIC / task[1].strip("/"), task[2]), tasks))
