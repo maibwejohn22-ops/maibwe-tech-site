@@ -784,5 +784,144 @@
         }
       ]
     }
+  },
+  "pagelo": {
+    "outil": "copie",
+    "fr": {
+      "lien": "Faire une copie sûre de sa pièce d’identité, en ligne",
+      "nom": "Copie sûre d’une pièce d’identité",
+      "suite": "Tous vos papiers en PDF, sur votre téléphone",
+      "suite_texte": "Contrats, reçus, factures : Pagelo trouve les bords, redresse la page et fait un seul PDF. Sans compte ni abonnement. Pour Android.",
+      "partage": "Fais une copie sûre de ta pièce d’identité sans l’envoyer sur Internet, c’est gratuit :",
+      "boutons": {
+        "recto": "Recto",
+        "verso": "Verso, seulement si on vous le demande",
+        "photographier": "Prendre une photo",
+        "choisir": "Choisir une photo",
+        "aide": "Vos photos restent sur votre appareil.",
+        "exemple": "Voir un exemple",
+        "coins": "Mettez les quatre points sur les coins du document.",
+        "coin": "Coin {} : déplacez-le avec les flèches",
+        "cacher": "Glissez sur ce que vous voulez cacher.",
+        "tourner": "Tourner",
+        "montrer": "Enlever le dernier cache",
+        "filigrane": "À écrire sur la copie",
+        "copie": "Copie",
+        "modele": "Dossier de location, agence X",
+        "date": "La date du jour s’ajoute toute seule.",
+        "genre": "Document",
+        "taille": "Taille",
+        "papier": "Papier",
+        "gris": "En noir et blanc",
+        "apercu": "Aperçu de la page",
+        "envoyer": "Envoyer le PDF",
+        "pdf": "Enregistrer le PDF",
+        "image": "Enregistrer en image"
+      },
+      "choix": {
+        "genre": {"85.6x54": "Carte ou permis", "125x88": "Passeport", "105x74": "Ancienne carte d’identité", "": "Autre format"},
+        "taille": {"agrandie": "Agrandie", "reelle": "Réelle"},
+        "papier": {"a4": "A4", "lettre": "Lettre"}
+      },
+      "textes": {
+        "illisible": "Ce navigateur n’ouvre pas cette photo (HEIC, par exemple). Prenez la photo ici, ou choisissez un fichier JPG.",
+        "enregistre": "La copie est dans vos téléchargements.",
+        "fichier": "copie-piece-identite",
+        "exemple": "Dossier de location"
+      },
+      "affiche": ["Une copie sûre de votre pièce d’identité", "Recto et verso sur une page", "Les données inutiles cachées", "Un filigrane avec la date", "Gratuit. Rien n’est envoyé sur Internet."],
+      "conseils": {
+        "titre": "Avant d’envoyer la copie",
+        "points": [
+          ["Demandez si la montrer suffit.", "Au Québec, la Commission d’accès à l’information rappelle que présenter une pièce d’identité suffit en général, et qu’il n’est d’ordinaire pas nécessaire d’en faire une copie.", "Lire sa fiche (PDF)", "https://cai.gouv.qc.ca/uploads/pdfs/CAI_FIC_Pieces_ID_Entreprises.pdf"],
+          ["Cachez ce qu’on ne vous demande pas.", "Le gouvernement des Pays-Bas conseille de cacher la photo, la signature et le numéro personnel, qui est souvent répété dans les lignes du bas. Une banque peut refuser une copie incomplète : demandez ce qui doit rester lisible.", "Lire ses conseils (en anglais)", "https://www.government.nl/faq/how-do-i-prevent-a-copy-of-my-id-being-used-for-fraudulent-activities"],
+          ["Écrivez pour qui et pour quoi.", "« Dossier de location, agence X » vaut mieux que « copie » : si le fichier circule, on voit d’où il vient, et il est plus difficile de s’en servir ailleurs."]
+        ]
+      },
+      "pages": [
+        {
+          "adresse": "copie-piece-identite",
+          "titre": "Carte d’identité recto verso sur une page, avec filigrane | Pagelo",
+          "description": "Mettez le recto et le verso sur une page PDF, cachez les données inutiles et ajoutez un filigrane daté. Gratuit, sans compte : rien n’est envoyé sur Internet.",
+          "h1": "Faites une copie sûre de votre pièce d’identité",
+          "intro": "Le recto et le verso sur une page, les données inutiles cachées, et un filigrane qui dit à qui vous l’envoyez. Vos photos ne quittent pas votre appareil.",
+          "faq": [
+            ["Ma pièce d’identité est-elle envoyée sur Internet ?", "Non. Votre navigateur redresse les photos et fait le PDF lui-même. Pour le vérifier, ouvrez cette page, coupez Internet, puis choisissez vos photos : l’outil marche encore."],
+            ["Peut-on retrouver ce que j’ai caché ?", "Non. Le cache remplace les points de l’image : il n’y a plus rien dessous. C’est différent d’un rectangle noir posé dans Word ou dans un PDF, que l’on peut parfois enlever."],
+            ["Un filigrane empêche-t-il toute fraude ?", "Non, aucun filigrane n’est infaillible. Il rend la copie plus difficile à réutiliser et montre à qui vous l’aviez donnée. Vérifiez toujours à qui vous envoyez le fichier."],
+            ["Comment mettre le recto et le verso d’une carte sur une seule page ?", "Ajoutez une photo de chaque côté. L’outil les redresse et les place l’un sous l’autre sur une page A4 ou Lettre. En taille réelle et imprimée à 100 %, une carte mesure 85,6 × 54 mm, comme l’originale."],
+            ["Quelle différence avec FiligraneFacile, le service public français ?", "FiligraneFacile ajoute un filigrane à un PDF ou à une image : vous lui envoyez le fichier, puis il l’efface. Il convient mieux à un PDF déjà fait. Ici, le fichier reste sur votre appareil, et vous pouvez aussi redresser une photo, cacher des données et réunir les deux côtés."]
+          ]
+        }
+      ]
+    },
+    "en": {
+      "lien": "Make a safe copy of your ID, online",
+      "nom": "Safe copy of an ID",
+      "suite": "All your papers as PDFs, on your phone",
+      "suite_texte": "Contracts, receipts, invoices: Pagelo finds the edges, straightens the page and makes a single PDF. No account, no subscription. For Android.",
+      "partage": "Make a safe copy of your ID without uploading it, it’s free:",
+      "boutons": {
+        "recto": "Front",
+        "verso": "Back, only if they ask for it",
+        "photographier": "Take a photo",
+        "choisir": "Choose a photo",
+        "aide": "Your photos stay on your device.",
+        "exemple": "See an example",
+        "coins": "Put the four points on the corners of the document.",
+        "coin": "Corner {}: move it with the arrow keys",
+        "cacher": "Drag over what you want to hide.",
+        "tourner": "Rotate",
+        "montrer": "Remove the last box",
+        "filigrane": "Write on the copy",
+        "copie": "Copy",
+        "modele": "Rental application, Agency X",
+        "date": "Today’s date is added for you.",
+        "genre": "Document",
+        "taille": "Size",
+        "papier": "Paper",
+        "gris": "Black and white",
+        "apercu": "Preview of the page",
+        "envoyer": "Send the PDF",
+        "pdf": "Save the PDF",
+        "image": "Save as a picture"
+      },
+      "choix": {
+        "genre": {"85.6x54": "ID card or licence", "125x88": "Passport", "": "Other size"},
+        "taille": {"agrandie": "Enlarged", "reelle": "Actual size"},
+        "papier": {"a4": "A4", "lettre": "Letter"}
+      },
+      "textes": {
+        "illisible": "This browser does not open this photo (HEIC, for example). Take the photo here, or choose a JPG file.",
+        "enregistre": "The copy is in your downloads.",
+        "fichier": "id-copy",
+        "exemple": "Rental application"
+      },
+      "affiche": ["A safe copy of your ID", "Front and back on one page", "What isn’t needed, hidden", "A watermark with the date", "Free. Nothing is uploaded."],
+      "conseils": {
+        "titre": "Before you send the copy",
+        "points": [
+          ["Ask if showing it is enough.", "When a landlord asks to see a driver’s licence to confirm your identity, the Privacy Commissioner of Canada says “they likely do not need to take a copy of those sensitive documents.”", "Read the page", "https://www.priv.gc.ca/en/privacy-topics/landlords-and-tenants/privacy-in-the-landlord-and-tenant-relationship/"],
+          ["Hide what they did not ask for.", "The Dutch government advises you to cover your photo, your signature and your national identification number, which is often repeated in the lines at the bottom. A bank may refuse an incomplete copy: ask what must stay readable.", "Read its advice", "https://www.government.nl/faq/how-do-i-prevent-a-copy-of-my-id-being-used-for-fraudulent-activities"],
+          ["Write who it is for, and why.", "“Rental application, Agency X” is better than “copy”: if the file gets around, people can see where it came from, and it is harder to use somewhere else."]
+        ]
+      },
+      "pages": [
+        {
+          "adresse": "id-card-copy",
+          "titre": "ID Card Front and Back on One Page, with Watermark | Pagelo",
+          "description": "Put the front and back of your ID on one PDF page, hide what isn’t needed and add a dated watermark. Free, no account: nothing is uploaded.",
+          "h1": "Make a safe copy of your ID",
+          "intro": "Front and back on one page, what isn’t needed hidden, and a watermark that says who it is for. Your photos never leave your device.",
+          "faq": [
+            ["Is my ID sent over the internet?", "No. Your browser straightens the photos and makes the PDF by itself. To check, open this page, turn off the internet, then choose your photos: the tool still works."],
+            ["Can someone recover what I hid?", "No. The box replaces the dots of the picture: nothing is left underneath. It is not like a black rectangle placed in Word or in a PDF, which can sometimes be removed."],
+            ["Does a watermark stop all fraud?", "No, no watermark is foolproof. It makes the copy harder to reuse and shows who you gave it to. Always check who you are sending the file to."],
+            ["How do I put the front and back of an ID card on one page?", "Add a photo of each side. The tool straightens them and places one below the other on an A4 or Letter page. In actual size and printed at 100%, a card measures 85.6 × 54 mm (3.37 × 2.13 in), like the original."],
+            ["Which documents can I use?", "ID cards, driver’s licences, residence permits, passports and most cards. Some countries restrict copies of certain documents, so check the rules where you live."]
+          ]
+        }
+      ]
+    }
   }
 }
