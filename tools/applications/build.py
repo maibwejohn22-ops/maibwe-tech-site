@@ -9,20 +9,22 @@
     python3 tools/applications/build.py --pdf      # also (re)create the printable keyboard: see imprimer.py
     python3 tools/applications/build.py --notes    # also (re)create the picture of each song: see feuilles.py
     python3 tools/applications/build.py --defis    # also (re)create the calendars of the 31-day challenges: see defis.py
+    python3 tools/applications/build.py --exemple  # also (re)create the pictures of the safe ID copy: see exemple.py
 
 Outputs (never edit them by hand, they are overwritten):
     public/<app>/index.html       https://johnmaibwe.com/<app>/      (fr-CA)
     public/en/<app>/index.html    https://johnmaibwe.com/en/<app>/   (en), the same in es/ and pt/
     public/es/index.html, pt/…    the front page of the languages that the home page does not speak
-    public/<app>/<tool>/…         the online piano (pianova), sleep sounds (lunavo) and duplicate photos (kleara)
+    public/<app>/<tool>/…         the online piano (pianova), sleep sounds (lunavo), duplicate photos (kleara)
+                                  and safe copy of an ID (pagelo)
     public/<app>/<guide>/…        how to do without a lost remote, one page per kind of TV (zapio), and how to
                                   make room on a full phone (kleara)
     public/pianova/<keyboard>/    a piano keyboard to print; its PDF files (--pdf only)
     public/<app>/<challenge>/     31 small tasks to tick (pianova, kleara); the calendar to print (--defis only)
     public/assets/applications/   icons, manifests; screenshots, share images (--images only)
     public/assets/outils/         sounds of the online tools (--sounds only), pictures of the
-                                  printable keyboard (--pdf only), of the songs (--notes only)
-                                  and of the challenges (--defis only)
+                                  printable keyboard (--pdf only), of the songs (--notes only),
+                                  of the challenges (--defis only) and of the ID copy (--exemple only)
     public/sitemap.xml            the block between the « applications » markers
 
 Texts come from apps.json (apps), outils.json (online tools) and guides.json (guides) for French and
@@ -31,8 +33,8 @@ keyboard and the challenges have their four languages in clavier.json and defis.
 the published app does. The visible FAQ and the FAQPage structured data share the same text,
 so they cannot drift apart. Styles: public/assets/applications/applications.css (every page) and
 public/assets/outils/outils.css (online tools).
-Scripts: page.js (one-tap install, share) on every page, piano.js, sons.js or photos.js on the tools,
-defi.js on the challenges.
+Scripts: page.js (one-tap install, share) on every page, piano.js, sons.js, photos.js or copie.js on the
+tools, defi.js on the challenges.
 """
 from __future__ import annotations
 
@@ -47,6 +49,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 import defis
+import exemple
 import feuilles
 import imprimer
 
@@ -432,7 +435,7 @@ def front(lg: str) -> str:
     return shell(None, lg, {x: UI[x]["home"] for x in FRONT}, t["title"], t["description"], ld, main)
 
 
-# ---------- Online tools: a piano (Pianova), sleep sounds (Lunavo), duplicate photos (Kleara) ----------
+# ---------- Online tools: a piano (Pianova), sleep sounds (Lunavo), duplicate photos (Kleara), ID copy (Pagelo) ----------
 
 SOLFEGE = {"fr": "Do Ré Mi Fa Sol La Si", "en": "Do Re Mi Fa Sol La Si", "es": "Do Re Mi Fa Sol La Si", "pt": "Dó Ré Mi Fá Sol Lá Si"}
 
@@ -589,6 +592,86 @@ def finder(slug: str, lg: str, p: dict) -> tuple[str, str, dict]:
           </div>""", "", t["textes"]
 
 
+def id_copy(slug: str, lg: str, p: dict) -> tuple[str, str, dict]:
+    """Two photos to straighten, the words to write across the copy, the page to save; and, below the tool,
+    what to do before sending the copy of an identity document, with the official advice."""
+    t = TOOLS[slug][lg]
+    b = {k: esc(x) for k, x in t["boutons"].items()}
+    corners = "".join(f'<button type="button" class="coin" aria-label="{b["coin"].format(i)}"></button>' for i in range(1, 5))
+    sides = "".join(f"""
+            <div class="cote" role="group" aria-labelledby="{side}">
+              <strong id="{side}">{b[side]}</strong>
+              <div class="reglages">
+                <button type="button" class="photographier premier">{b['photographier']}</button>
+                <button type="button" class="choisir premier">{b['choisir']}</button>
+                <input type="file" accept="image/*" hidden>
+              </div>
+              <div class="atelier" hidden>
+                <p class="aide">{b['coins']}</p>
+                <div class="photo">
+                  <canvas class="vue"></canvas>
+                  <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path fill-rule="evenodd"/></svg>
+                  {corners}
+                  <canvas class="loupe" width="220" height="220" hidden></canvas>
+                </div>
+                <p class="aide">{b['cacher']}</p>
+                <canvas class="plat"></canvas>
+                <div class="reglages">
+                  <button type="button" class="tourner">{b['tourner']}</button>
+                  <button type="button" class="montrer" hidden>{b['montrer']}</button>
+                </div>
+              </div>
+            </div>""" for side in ("recto", "verso"))
+    choices = "".join(f"""
+              <label>{b[name]} <select id="{name}">{"".join(f'<option value="{value}">{esc(x)}</option>' for value, x in options.items())}</select></label>"""
+                      for name, options in t["choix"].items())
+
+    def point(title: str, text: str, label: str = "", to: str = "") -> str:
+        source = f' <a href="{esc(to)}" rel="noopener">{esc(label)}</a>' if to else ""
+        return f"\n        <p><strong>{esc(title)}</strong> {esc(text)}{source}</p>"
+
+    return f"""<div class="cotes">{sides}
+          </div>
+          <p class="aide">{b['aide']} <button type="button" id="exemple">{b['exemple']}</button></p>
+          <p id="etat" role="status"></p>
+          <div id="reste" hidden>
+            <div class="reglages">
+              <label class="mots">{b['filigrane']} <input type="text" id="filigrane" value="{b['copie']}" maxlength="70" placeholder="{b['modele']}" autocomplete="off"></label>
+              <p class="aide">{b['date']}</p>{choices}
+              <label><input type="checkbox" id="gris"> {b['gris']}</label>
+            </div>
+            <canvas id="page" role="img" aria-label="{b['apercu']}"></canvas>
+            <div class="reglages" id="fin">
+              <button type="button" class="premier" id="envoyer" hidden>{b['envoyer']}</button>
+              <button type="button" class="premier" id="pdf">{b['pdf']}</button>
+              <button type="button" id="image">{b['image']}</button>
+            </div>
+          </div>""", f"""
+    <section aria-labelledby="conseils">
+      <div class="wrap texte">
+        <h2 id="conseils">{esc(t['conseils']['titre'])}</h2>{"".join(point(*x) for x in t['conseils']['points'])}
+      </div>
+    </section>
+""", t["textes"]
+
+
+def id_picture(lg: str, shape: str = "") -> str:
+    """The poster of the safe ID copy. shape: « -og » for the one that goes with the link."""
+    return f"{TOOL}/copie/{lg}{shape}.jpg"
+
+
+def id_pictures() -> None:
+    """Both sides of an imaginary card, as a phone would photograph them on a table, and the posters."""
+    app, icon = APPS["pagelo"], (PUBLIC / f"{IMG}/pagelo-icon.webp".strip("/")).as_uri()
+    jobs = [(exemple.photo(side), f"{TOOL}/copie/{side}.jpg", exemple.SIZE) for side in exemple.SIDES]
+    for lg in UI:
+        site = (SITE + tool_path("pagelo", lg)).split("//")[1].rstrip("/")
+        jobs += [(exemple.poster(UI[lg]["lang"], TOOLS["pagelo"][lg], app["accent"], icon, site, size), id_picture(lg, shape), size)
+                 for shape, size in (("", exemple.TALL), ("-og", exemple.WIDE))]
+    with ThreadPoolExecutor(4) as pool:
+        list(pool.map(lambda job: feuilles.picture(job[0], PUBLIC / job[1].strip("/"), job[2]), jobs))
+
+
 def tool_page(slug: str, lg: str, p: dict) -> str:
     app, t, u = APPS[slug], TOOLS[slug][lg], TOOL_UI[lg]
     ident = p.get("id")
@@ -603,7 +686,7 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
     ]
     if "faq" in p:
         ld.append(faq_ld(url, lg, p["faq"]))
-    player, reading, data = {"piano": piano, "sons": sleep, "photos": finder}[TOOLS[slug]["outil"]](slug, lg, p)
+    player, reading, data = {"piano": piano, "sons": sleep, "photos": finder, "copie": id_copy}[TOOLS[slug]["outil"]](slug, lg, p)
     credit = printable = ""
     if TOOLS[slug]["outil"] == "piano":
         credit, printable = CREDIT[lg], f' <a href="{keyboard_path(lg)}">{esc(KEYBOARD[lg]["nom"])} (PDF)</a>'
@@ -651,7 +734,8 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
     </section>
 {reading}{faq}{others}
     <script type="application/json" id="textes">{json.dumps(data, ensure_ascii=False).replace('</', '<' + chr(92) + '/')}</script>"""
-    return shell(slug, lg, paths, p["titre"], p["description"], ld, main, TOOLS[slug]["outil"], credit)
+    share = id_picture(lg, "-og") if TOOLS[slug]["outil"] == "copie" else ""
+    return shell(slug, lg, paths, p["titre"], p["description"], ld, main, TOOLS[slug]["outil"], credit, share)
 
 
 # ---------- Guides: the lost remote, one page per kind of TV (Zapio); the full phone (Kleara) ----------
@@ -993,6 +1077,8 @@ def main() -> None:
         song_pictures()
     if "--defis" in sys.argv:
         challenge_files()
+    if "--exemple" in sys.argv:
+        id_pictures()
     for lg in FRONT:
         write(UI[lg]["home"], front(lg))
     for slug in APPS:

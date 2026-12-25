@@ -372,6 +372,74 @@
           ]
         }
       ]
+    },
+    "pagelo": {
+      "lien": "Fazer uma cópia segura do seu documento, online",
+      "nom": "Cópia segura de um documento de identidade",
+      "suite": "Todos os seus papéis em PDF, no celular",
+      "suite_texte": "Contratos, recibos, notas: o Pagelo encontra as bordas, endireita a página e faz um único PDF. Sem conta e sem assinatura. Para Android.",
+      "partage": "Faça uma cópia segura do seu documento sem enviar nada pela internet, é grátis:",
+      "boutons": {
+        "recto": "Frente",
+        "verso": "Verso, só se pedirem",
+        "photographier": "Tirar uma foto",
+        "choisir": "Escolher uma foto",
+        "aide": "Suas fotos ficam no seu aparelho.",
+        "exemple": "Ver um exemplo",
+        "coins": "Coloque os quatro pontos nos cantos do documento.",
+        "coin": "Canto {}: mova com as setas",
+        "cacher": "Deslize sobre o que você quer esconder.",
+        "tourner": "Girar",
+        "montrer": "Tirar a última tarja",
+        "filigrane": "Texto sobre a cópia",
+        "copie": "Cópia",
+        "modele": "Cadastro de aluguel, imobiliária X",
+        "date": "A data de hoje entra sozinha.",
+        "genre": "Documento",
+        "taille": "Tamanho",
+        "papier": "Papel",
+        "gris": "Em preto e branco",
+        "apercu": "Prévia da página",
+        "envoyer": "Enviar o PDF",
+        "pdf": "Salvar o PDF",
+        "image": "Salvar como imagem"
+      },
+      "choix": {
+        "genre": {"85.6x54": "Nova identidade", "102x68": "RG antigo", "85x60": "CNH dobrada", "120x85": "CNH aberta", "125x88": "Passaporte", "": "Outro tamanho"},
+        "taille": {"agrandie": "Ampliado", "reelle": "Real"},
+        "papier": {"a4": "A4", "lettre": "Carta"}
+      },
+      "textes": {
+        "illisible": "Este navegador não abre esta foto (HEIC, por exemplo). Tire a foto aqui ou escolha um arquivo JPG.",
+        "enregistre": "A cópia está nos seus downloads.",
+        "fichier": "copia-documento",
+        "exemple": "Cadastro de aluguel"
+      },
+      "affiche": ["Uma cópia segura do seu documento", "Frente e verso em uma página", "Os dados desnecessários, escondidos", "Uma marca d’água com a data", "Grátis. Nada é enviado pela internet."],
+      "conseils": {
+        "titre": "Antes de enviar a cópia",
+        "points": [
+          ["Pergunte se basta mostrar.", "Em Portugal, a associação de consumidores DECO lembra que ninguém pode copiar o cartão de cidadão sem autorização do titular.", "Ler o artigo", "https://www.deco.proteste.pt/tecnologia/ciberseguranca/dicas/7-dicas-evitar-roubo-sua-identidade"],
+          ["Esconda o que não pediram.", "O governo dos Países Baixos aconselha cobrir a foto, a assinatura e o número pessoal, que muitas vezes se repete nas linhas de baixo. Um banco pode recusar uma cópia incompleta: pergunte o que precisa ficar legível.", "Ler os conselhos (em inglês)", "https://www.government.nl/faq/how-do-i-prevent-a-copy-of-my-id-being-used-for-fraudulent-activities"],
+          ["Escreva para quem e para quê.", "“Cadastro de aluguel, imobiliária X” é melhor que “cópia”: se o arquivo circular, dá para ver de onde veio, e fica mais difícil usá-lo em outro lugar."]
+        ]
+      },
+      "pages": [
+        {
+          "adresse": "copia-rg-cnh",
+          "titre": "RG ou CNH frente e verso em uma folha, com marca d’água | Pagelo",
+          "description": "Coloque a frente e o verso do RG ou da CNH em uma página PDF, esconda dados e adicione uma marca d’água com data. Grátis e sem conta: nada é enviado.",
+          "h1": "Faça uma cópia segura do seu RG ou da sua CNH",
+          "intro": "Frente e verso em uma página, os dados desnecessários escondidos e uma marca d’água que diz para quem é. Suas fotos não saem do seu aparelho.",
+          "faq": [
+            ["Meu documento é enviado pela internet?", "Não. Seu navegador endireita as fotos e faz o PDF sozinho. Para conferir, abra esta página, desligue a internet e escolha as fotos: a ferramenta continua funcionando."],
+            ["Alguém consegue recuperar o que eu escondi?", "Não. A tarja substitui os pontos da imagem: não sobra nada embaixo. É diferente de um retângulo preto colocado no Word ou em um PDF, que às vezes pode ser removido."],
+            ["A marca d’água evita todas as fraudes?", "Não, nenhuma marca d’água é infalível. Ela dificulta reutilizar a cópia e mostra para quem você a deu. Confira sempre para quem está enviando o arquivo."],
+            ["Como colocar frente e verso em uma única folha?", "Adicione uma foto de cada lado. A ferramenta endireita as duas e coloca uma embaixo da outra em uma página A4 ou Carta. Em tamanho real e impressa a 100%, uma carteira nova mede 85,6 × 54 mm e um RG antigo, 102 × 68 mm, como os originais."],
+            ["Quais documentos posso usar?", "RG, nova carteira de identidade, CNH, passaporte e quase qualquer cartão. Escolha o seu na lista “Documento” para que a cópia tenha as medidas certas."]
+          ]
+        }
+      ]
     }
   },
   "guides": {

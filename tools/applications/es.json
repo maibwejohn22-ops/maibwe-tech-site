@@ -372,6 +372,74 @@
           ]
         }
       ]
+    },
+    "pagelo": {
+      "lien": "Hacer una copia segura de tu documento de identidad, en línea",
+      "nom": "Copia segura de un documento de identidad",
+      "suite": "Todos tus papeles en PDF, en tu teléfono",
+      "suite_texte": "Contratos, recibos, facturas: Pagelo detecta los bordes, endereza la página y hace un solo PDF. Sin cuenta ni suscripción. Para Android.",
+      "partage": "Haz una copia segura de tu documento de identidad sin subirla a internet, es gratis:",
+      "boutons": {
+        "recto": "Frente",
+        "verso": "Reverso, solo si te lo piden",
+        "photographier": "Tomar una foto",
+        "choisir": "Elegir una foto",
+        "aide": "Tus fotos se quedan en tu dispositivo.",
+        "exemple": "Ver un ejemplo",
+        "coins": "Pon los cuatro puntos en las esquinas del documento.",
+        "coin": "Esquina {}: muévela con las flechas",
+        "cacher": "Desliza sobre lo que quieras ocultar.",
+        "tourner": "Girar",
+        "montrer": "Quitar el último recuadro",
+        "filigrane": "Texto sobre la copia",
+        "copie": "Copia",
+        "modele": "Solicitud de alquiler, agencia X",
+        "date": "La fecha de hoy se agrega sola.",
+        "genre": "Documento",
+        "taille": "Tamaño",
+        "papier": "Papel",
+        "gris": "En blanco y negro",
+        "apercu": "Vista previa de la página",
+        "envoyer": "Enviar el PDF",
+        "pdf": "Guardar el PDF",
+        "image": "Guardar como imagen"
+      },
+      "choix": {
+        "genre": {"85.6x54": "DNI, INE o licencia", "125x88": "Pasaporte", "": "Otro tamaño"},
+        "taille": {"agrandie": "Ampliado", "reelle": "Real"},
+        "papier": {"a4": "A4", "lettre": "Carta"}
+      },
+      "textes": {
+        "illisible": "Este navegador no abre esta foto (HEIC, por ejemplo). Toma la foto aquí o elige un archivo JPG.",
+        "enregistre": "La copia está en tus descargas.",
+        "fichier": "copia-documento",
+        "exemple": "Solicitud de alquiler"
+      },
+      "affiche": ["Una copia segura de tu documento de identidad", "Los dos lados en una página", "Los datos innecesarios, ocultos", "Una marca de agua con la fecha", "Gratis. No se sube nada a internet."],
+      "conseils": {
+        "titre": "Antes de enviar la copia",
+        "points": [
+          ["Envía un solo lado si no te piden los dos.", "En España, la OCU aconseja no mandar las dos caras del DNI si el trámite no lo exige, y enviar la copia en blanco y negro.", "Leer sus consejos", "https://www.ocu.org/consumo-familia/derechos-consumidor/noticias/compartir-dni-con-seguridad/"],
+          ["Oculta lo que no te piden.", "La OCU recomienda tapar las fechas de emisión y de validez, el número CAN, el IDESP y las líneas de abajo (código MRZ). Un banco puede rechazar una copia incompleta: pregunta qué debe quedar legible."],
+          ["Escribe para quién y para qué.", "«Solicitud de alquiler, agencia X» es mejor que «copia»: si el archivo circula, se ve de dónde salió, y es más difícil usarlo en otro lugar."]
+        ]
+      },
+      "pages": [
+        {
+          "adresse": "copia-dni-segura",
+          "titre": "DNI o INE por ambos lados en una hoja, con marca de agua | Pagelo",
+          "description": "Pon los dos lados de tu DNI, INE o cédula en una página PDF, oculta datos y agrega una marca de agua con fecha. Gratis y sin cuenta: no se sube nada.",
+          "h1": "Haz una copia segura de tu DNI, INE o cédula",
+          "intro": "Los dos lados en una página, los datos innecesarios ocultos y una marca de agua que dice para quién es. Tus fotos no salen de tu dispositivo.",
+          "faq": [
+            ["¿Mi documento se envía por internet?", "No. Tu navegador endereza las fotos y hace el PDF él mismo. Para comprobarlo, abre esta página, apaga internet y elige tus fotos: la herramienta sigue funcionando."],
+            ["¿Alguien puede recuperar lo que oculté?", "No. El recuadro reemplaza los puntos de la imagen: debajo no queda nada. No es como un rectángulo negro puesto en Word o en un PDF, que a veces se puede quitar."],
+            ["¿Una marca de agua evita todos los fraudes?", "No, ninguna marca de agua es infalible. Hace más difícil reutilizar la copia y muestra a quién se la diste. Comprueba siempre a quién le envías el archivo."],
+            ["¿Cómo pongo los dos lados de una tarjeta en una sola hoja?", "Agrega una foto de cada lado. La herramienta las endereza y coloca una debajo de la otra en una página A4 o Carta. En tamaño real e impresa al 100 %, una tarjeta mide 85,6 × 54 mm, como la original."],
+            ["¿Qué documentos puedo usar?", "DNI, INE, cédula, licencia de conducir, permiso de residencia, pasaporte y casi cualquier tarjeta. Algunos países limitan las copias de ciertos documentos: consulta las reglas de tu país."]
+          ]
+        }
+      ]
     }
   },
   "guides": {
