@@ -74,6 +74,7 @@ Zapio is an Android app that replaces the remote of a smart TV over Wi-Fi. It he
 
 - [Zapio on Google Play](https://play.google.com/store/apps/details?id=com.maibwetech.zapio)
 - [Lost the remote? Use your phone](https://johnmaibwe.com/en/zapio/): Lost the remote? Zapio controls your smart TV over Wi-Fi: Samsung, LG, Android TV, Google TV, Roku and Fire TV.
+- [Which app can control your TV?](https://johnmaibwe.com/en/zapio/which-tv-remote-app/): Samsung, LG, Roku, Fire TV, Google TV, TCL, Hisense, Vizio, Sony: the official remote app for each TV, what it asks for, and whether Zapio works too.
 - [Lost your Samsung TV remote? Use your phone](https://johnmaibwe.com/en/zapio/samsung-tv/): Control a Samsung smart TV with an Android phone over Wi-Fi. And how to choose “Allow” on the TV when you have no remote at all.
 - [Lost your LG TV remote? Use your phone](https://johnmaibwe.com/en/zapio/lg-tv/): Control an LG webOS TV with an Android phone over Wi-Fi. How to accept the connection without a remote, and what the button on the TV can do.
 - [Lost your Android TV or Google TV remote? A code is enough](https://johnmaibwe.com/en/zapio/android-tv-google-tv/): Sony, TCL, Philips, Xiaomi, Chromecast with Google TV: the TV shows a code, you type it on an Android phone. No remote needed.

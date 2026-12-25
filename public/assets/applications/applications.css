@@ -206,6 +206,21 @@ footer nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 12px 0; }
 .bouton ~ h2 { margin-top: 44px; }
 .systemes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 12px; }
 
+/* Guide: which app for which TV. The label says the answer in words, its color only repeats it. */
+.choix { display: grid; gap: 16px; margin: 28px 0 24px; }
+@media (min-width: 820px) { .choix { grid-template-columns: repeat(2, 1fr); } }
+.choix .card { scroll-margin-top: 16px; }
+.choix .card:target { border-color: var(--accent-ink); background: var(--card-hi); }
+.choix div { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; margin: 0 0 12px; }
+.choix h3 { margin: 0; font-size: 21px; }
+.choix span { padding: 2px 11px; border: 1px solid; border-radius: 999px; font-size: 14px; font-weight: 700; }
+.choix .oui { color: #86e3a8; }
+.choix .selon { color: #ffd98a; }
+.choix .non { color: var(--muted); }
+.choix p + p { margin-top: 10px; }
+.choix .vers { display: flex; flex-wrap: wrap; gap: 0 20px; }
+.choix .vers a { padding: 8px 0; font-weight: 600; }
+
 /* Scripts whose letters are joined or stacked: no tightened letters, more room between the lines. */
 :is(h1, h2, .btn small):is(:lang(ar), :lang(he), :lang(hi), :lang(th)) { letter-spacing: normal; }
 :is(h1, h2):is(:lang(ar), :lang(hi), :lang(th)) { line-height: 1.32; }
