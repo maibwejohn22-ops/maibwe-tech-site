@@ -1,6 +1,6 @@
 /* La page que Kleara envoie avec « Partager mon résultat ». Son adresse dit la place libérée, arrondie
-   vers le bas : c'est ce que montre l'aperçu du lien. L'application ajoute le nombre exact après le
-   « # », en mégaoctets. La page parle alors la langue du téléphone qui la reçoit. */
+   vers le bas : c'est ce que montre l'aperçu du lien. L'application ajoute après le « # », en mégaoctets,
+   le nombre qu'elle vient d'afficher. La page l'écrit, et parle la langue du téléphone qui la reçoit. */
 (() => {
   'use strict';
 
@@ -12,7 +12,7 @@
 
   const textes = JSON.parse(document.getElementById('textes').textContent);
   const mega = Number(/^#([1-9]\d*)$/.exec(location.hash)?.[1]);
-  if (!(mega >= textes.de && mega < textes.avant)) return; // Pas de nombre, ou pas celui de cette adresse.
+  if (!(mega >= textes.de && mega <= textes.avant)) return; // Pas de nombre, ou pas celui de cette adresse.
   const langue = langueDuTelephone(textes.langues) ?? document.documentElement.lang.slice(0, 2);
   if (!parlerLaLangue(langue, textes)) return;
 
