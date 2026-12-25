@@ -1,0 +1,254 @@
+{
+  "ui": {
+    "og": "pl_PL",
+    "name": "Polski",
+    "skip": "Przejdź do treści",
+    "get": "Pobierz z",
+    "brief": "{} w skrócie",
+    "feat": "Co potrafi aplikacja",
+    "shots": "Aplikacja na ekranie",
+    "faq": "Pytania i odpowiedzi",
+    "more": "Nasze inne aplikacje na Androida",
+    "privacy": "Prywatność",
+    "contact": "Kontakt",
+    "brand": "Strona główna Applications John Maibwe, po angielsku",
+    "made": "to aplikacja z Quebecu, którą tworzy",
+    "marks": "Google Play i Android to znaki towarowe Google LLC. Pozostałe znaki należą do ich właścicieli.",
+    "nav": "Strony aplikacji",
+    "trail": "Jesteś tutaj",
+    "copied": "Skopiowano link",
+    "others": "Inne języki"
+  },
+  "autres": {
+    "kleara": "Porządki w zdjęciach jednym ruchem",
+    "lunavo": "Dźwięki do snu",
+    "pianova": "Pianino z 88 klawiszami"
+  },
+  "apps": {
+    "zapio": {
+      "kind": "Pilot do telewizora przez Wi-Fi",
+      "title": "Zapio: pilot do telewizora Smart TV na Androida",
+      "description": "Zgubiony pilot? Zapio steruje telewizorem Smart TV przez Wi-Fi: Samsung, LG, Android TV, Google TV, Roku i Fire TV.",
+      "h1": "Zgubiony pilot? Użyj telefonu",
+      "lead": "Zapio znajdzie Twój telewizor Smart TV w domowym Wi-Fi. Zaakceptuj raz na ekranie telewizora i już nim sterujesz.",
+      "bref": "Zapio to aplikacja na Androida, która zastępuje pilota do telewizora Smart TV i działa przez Wi-Fi. Przydaje się, gdy pilot się zgubił, zepsuł albo ma wyczerpane baterie, nawet jeśli telefon nie ma podczerwieni. Działa z telewizorami Samsung (od 2016 roku), LG, Android TV, Google TV i Roku oraz z Amazon Fire TV. Bez reklam, bez konta i bez subskrypcji: podstawowy pilot jest darmowy dla jednego telewizora, a jednorazowy zakup odblokowuje resztę.",
+      "facts": ["Android", "33 języki", "Bez podczerwieni", "Podstawowy pilot za darmo dla jednego telewizora"],
+      "features": [
+        ["Obsługiwane telewizory", "Samsung (Tizen, od 2016 roku)", "LG (webOS)", "Android TV i Google TV", "Roku i Amazon Fire TV"],
+        ["Za darmo dla jednego telewizora", "Strzałki, OK, wstecz, ekran główny i menu", "Głośność, wyciszenie i kanały", "Wibracja przy naciśnięciu"],
+        ["W Zapio Pro", "Touchpad i klawiatura telefonu", "Skróty do aplikacji i klawiatura numeryczna", "Kilka telewizorów"]
+      ],
+      "shots": ["Zapio: pilot na ekranie telefonu", "Zapio: automatyczne wyszukiwanie telewizora", "Zapio: tryb touchpada"],
+      "faq": [
+        ["Czy Zapio działa bez podczerwieni?", "Tak. Zapio używa Wi-Fi. Telefon i telewizor muszą być w tej samej sieci."],
+        ["Które telewizory nie są obsługiwane?", "Vizio, Panasonic, Hisense z systemem VIDAA i telewizory bez funkcji Smart TV."],
+        ["Czy Zapio może włączyć telewizor?", "Tylko wtedy, gdy telewizor utrzymuje sieć w trybie czuwania."],
+        ["Czy Zapio jest darmowe?", "Podstawowy pilot jest darmowy dla jednego telewizora. Jednorazowy zakup odblokowuje Zapio Pro, bez subskrypcji."]
+      ]
+    }
+  },
+  "guides": {
+    "zapio": {
+      "titre_liens": "Zgubiony pilot? Wybierz swój telewizor",
+      "autres": "Masz inny telewizor?",
+      "suite": "Za darmo dla jednego telewizora",
+      "suite_texte": "Strzałki, OK, wstecz, ekran główny, głośność i kanały. Bez konta i bez reklam. Na Androida.",
+      "faq_commune": {
+        "prix": ["Czy Zapio jest darmowe?", "Podstawowy pilot jest darmowy dla jednego telewizora: strzałki, OK, wstecz, ekran główny, głośność i kanały. Jednorazowy zakup odblokowuje Zapio Pro (klawiatura, touchpad, skróty do aplikacji, kilka telewizorów), bez subskrypcji."],
+        "infrarouge": ["Czy telefon musi mieć podczerwień?", "Nie. Zapio używa Wi-Fi. Telefon i telewizor muszą być w tej samej sieci."],
+        "allumer": ["Czy mogę włączyć telewizor telefonem?", "Tak, jeśli telewizor utrzymuje sieć w trybie czuwania, jak większość nowszych modeli. W przeciwnym razie użyj przycisku na telewizorze."]
+      },
+      "etapes_commune": {
+        "ouvrir": ["Otwórz Zapio", "Telefon musi być w tej samej sieci Wi-Fi co telewizor. Zapio samo go znajdzie: dotknij jego nazwy."]
+      },
+      "pages": [
+        {
+          "id": "samsung",
+          "adresse": "telewizor-samsung-bez-pilota",
+          "nom": "Samsung",
+          "titre": "Zgubiony pilot do telewizora Samsung? Użyj telefonu | Zapio",
+          "description": "Steruj telewizorem Samsung Smart TV telefonem z Androidem, przez Wi-Fi. I sprawdź, jak wybrać „Zezwól” na telewizorze bez pilota.",
+          "h1": "Zgubiony pilot do telewizora Samsung? Użyj telefonu",
+          "intro": "Telewizorem Samsung Smart TV z 2016 roku lub nowszym można sterować telefonem z Androidem, bez podczerwieni. Wystarczy, że oba urządzenia są w tej samej sieci Wi-Fi.",
+          "etapes": [
+            ["Włącz telewizor", "Bez pilota naciśnij przycisk na telewizorze: na dole pośrodku lub po prawej, blisko czerwonej diody."],
+            "ouvrir",
+            ["Wybierz „Zezwól” na telewizorze", "Komunikat pojawia się tylko raz. Potem telewizor zna już Twój telefon."]
+          ],
+          "sections": [
+            ["Jak wybrać „Zezwól” bez żadnego pilota?", [
+              "Podłącz klawiaturę komputerową do portu USB telewizora, kablem albo małym odbiornikiem. Strzałki przesuwają zaznaczenie, a Enter zatwierdza.",
+              "Samsung zaznacza, że zależy to od modelu. Mysz nie wystarczy: w tych telewizorach działa tylko w przeglądarce Internet."
+            ]],
+            ["Wybrano „Odmów” przez pomyłkę?", [
+              "Na telewizorze otwórz Ustawienia › Ogólne › Menedżer urządzeń zewnętrznych › Menedżer połączeń urządzeń › Lista urządzeń. W nowszych modelach ten menedżer jest w sekcji Ustawienia › Połączenie. Usuń Zapio z listy i spróbuj ponownie."
+            ]],
+            ["Zapio nie znajduje telewizora?", [
+              "Sprawdź, czy telefon nie jest w sieci dla gości albo na danych komórkowych. Telewizor można też dodać po adresie IP, który widać w jego ustawieniach sieci."
+            ]]
+          ],
+          "faq": [
+            ["Które telewizory Samsung działają z Zapio?", "Telewizory Samsung Smart TV od 2016 roku, czyli te z systemem Tizen. Starsze modele nie są obsługiwane."],
+            "allumer", "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "lg",
+          "adresse": "telewizor-lg-bez-pilota",
+          "nom": "LG",
+          "titre": "Zgubiony pilot do telewizora LG? Użyj telefonu | Zapio",
+          "description": "Steruj telewizorem LG z webOS telefonem z Androidem. Jak zaakceptować połączenie bez pilota i co potrafi przycisk na telewizorze.",
+          "h1": "Zgubiony pilot do telewizora LG? Użyj telefonu",
+          "intro": "Telewizorem LG Smart TV z systemem webOS, sprzedawanym od 2014 roku, można sterować telefonem z Androidem w tej samej sieci Wi-Fi. Bez podczerwieni i bez pilota Magic.",
+          "etapes": [
+            ["Włącz telewizor", "Bez pilota naciśnij przycisk na telewizorze. Często jest pod ekranem, ale jego miejsce zależy od modelu."],
+            "ouvrir",
+            ["Wybierz „Akceptuj” na telewizorze", "Prośba pojawia się tylko raz. Potem telewizor zna już Twój telefon."]
+          ],
+          "sections": [
+            ["Jak zaakceptować bez żadnego pilota?", [
+              "Podłącz mysz lub klawiaturę komputerową do portu USB telewizora, kablem albo małym odbiornikiem, i wybierz „Akceptuj”.",
+              "LG obsługuje je w swoich telewizorach Smart TV, ale uprzedza, że na niektórych ekranach działanie może być ograniczone."
+            ]],
+            ["Co potrafi przycisk na telewizorze", [
+              "Jedno naciśnięcie otwiera na ekranie małe menu: wyłącz, zmień źródło, ustawienia. Kolejne naciśnięcia przesuwają po menu, a przytrzymanie dłużej niż sekundę wybiera.",
+              "W niektórych modelach przycisk można też przesuwać na boki, aby zmienić głośność, oraz w górę i w dół, aby zmienić kanał."
+            ]],
+            ["Zapio nie znajduje telewizora?", [
+              "Sprawdź, czy telefon nie jest w sieci dla gości albo na danych komórkowych. W niektórych modelach włącz też Ustawienia › Sieć › LG Connect Apps."
+            ]]
+          ],
+          "faq": [
+            ["Które telewizory LG działają z Zapio?", "Telewizory LG Smart TV z systemem webOS, od 2014 roku. Starsze modele nie są obsługiwane."],
+            "allumer", "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "android",
+          "adresse": "android-tv-bez-pilota",
+          "nom": "Android TV i Google TV",
+          "titre": "Zgubiony pilot do Android TV lub Google TV? | Zapio",
+          "description": "Sony, TCL, Philips, Xiaomi, Chromecast: telewizor pokazuje kod, a Ty wpisujesz go w telefonie z Androidem. Stary pilot nie jest potrzebny.",
+          "h1": "Zgubiony pilot do Android TV lub Google TV? Wystarczy kod",
+          "intro": "Sony, TCL, Philips, Xiaomi, Chromecast z Google TV: telewizor pokazuje kod, wpisujesz go w telefonie z Androidem i od tej chwili pilotem jest telefon. Stary pilot nie jest do tego potrzebny.",
+          "etapes": [
+            ["Włącz telewizor", "Użyj jego przycisku. Chromecast albo przystawka TV uruchamia się od razu po podłączeniu do prądu."],
+            "ouvrir",
+            ["Wpisz 6-znakowy kod", "Pojawia się na telewizorze tylko raz. Jeśli zostanie odrzucony, spróbuj ponownie: pojawi się nowy kod."]
+          ],
+          "sections": [
+            ["Urządzenie nie jest już we właściwej sieci Wi-Fi?", [
+              "Chromecast lub przystawka TV pamięta starą sieć. Włącz w telefonie hotspot o dokładnie tej samej nazwie i tym samym haśle co stare Wi-Fi: urządzenie połączy się z nim samo.",
+              "Potem otwórz Zapio w tym samym telefonie i wybierz nowe Wi-Fi w ustawieniach telewizora. Wystarczy jeden telefon.",
+              "Jeśli telewizor ma gniazdo sieciowe, kabel do routera też rozwiąże problem."
+            ]],
+            ["A Fire TV Stick?", [
+              "Zasada jest ta sama, tylko kod ma 4 cyfry. Podłącz Fire TV Stick, otwórz Zapio i wpisz kod, który pokaże telewizor."
+            ]],
+            ["Nie ma Twojej marki na liście?", [
+              "Liczy się system: szukaj napisu „Android TV” lub „Google TV” przy uruchamianiu albo w ustawieniach. Hisense z Google TV działa, a Hisense z VIDAA nie."
+            ]]
+          ],
+          "faq": [
+            ["Czy muszę zakładać konto?", "Nie. Zapio łączy się bezpośrednio z telewizorem w Twojej sieci Wi-Fi, bez konta i bez reklam."],
+            "allumer", "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "wifi",
+          "adresse": "telewizor-wifi-bez-pilota",
+          "nom": "Zmiana Wi-Fi bez pilota",
+          "titre": "Jak podłączyć telewizor do Wi-Fi bez pilota | Zapio",
+          "description": "Nowy router i zgubiony pilot? Wystarczy jeden telefon z Androidem: zastępuje stare Wi-Fi, telewizor się z nim łączy, a Ty przejmujesz sterowanie.",
+          "h1": "Jak podłączyć telewizor do Wi-Fi bez pilota, jednym telefonem",
+          "intro": "Telewizor wciąż szuka starego Wi-Fi, a bez pilota nie możesz mu wskazać nowego. Sposób: telefon przyjmuje nazwę starego Wi-Fi, telewizor łączy się z nim sam, a Zapio nim steruje.",
+          "etapes": [
+            ["Odtwórz stare Wi-Fi", "W ustawieniach telefonu z Androidem otwórz hotspot Wi-Fi. Nadaj mu dokładnie nazwę i hasło starego Wi-Fi, a potem go włącz."],
+            ["Uruchom telewizor ponownie", "Wyjmij wtyczkę z gniazdka, odczekaj minutę i podłącz ją znowu. Telewizor rozpozna nazwę sieci i połączy się sam."],
+            ["Otwórz Zapio", "Zapio w tym samym telefonie znajdzie telewizor: dotknij jego nazwy. Strzałkami otwórz ustawienia sieci telewizora i wybierz nowe Wi-Fi."]
+          ],
+          "sections": [
+            ["Dlaczego wystarczy jeden telefon", [
+              "Prawie wszędzie radzą użyć dwóch telefonów: jeden udostępnia sieć, drugi steruje telewizorem. Wiele aplikacji nie widzi bowiem telewizora, gdy hotspotem jest ten sam telefon. Zapio szuka także w tej sieci.",
+              "Gdy telewizor jest już w nowym Wi-Fi, wyłącz hotspot i połącz telefon z tą samą siecią. Zapio znów znajdzie telewizor."
+            ]],
+            ["O co poprosi telewizor", [
+              "Android TV, Google TV i Fire TV: na ekranie pojawia się kod, który wpisujesz w telefonie. To wszystko.",
+              "Samsung i LG: jeśli ten telefon już sterował telewizorem, telewizor go rozpozna. Jeśli nie, trzeba raz zaakceptować połączenie na ekranie, klawiaturą komputerową podłączoną do portu USB."
+            ]],
+            ["Telewizor się nie łączy?", [
+              "Sprawdź nazwę i hasło litera po literze: jedna wielka litera albo jedna spacja potrafi wszystko zablokować. Stare hasło często jest na naklejce pod starym routerem albo w zapisanych sieciach telefonu.",
+              "Jeśli ustawienia hotspotu na to pozwalają, wybierz pasmo 2,4 GHz i zabezpieczenie WPA2: starsze telewizory często nie znają innych."
+            ]],
+            ["Masz kabel sieciowy?", [
+              "Połącz telewizor z routerem: będzie w sieci bez żadnych sztuczek. Zapio go znajdzie, a Ty wybierzesz nowe Wi-Fi w jego ustawieniach."
+            ]]
+          ],
+          "faq": [
+            ["Czy hotspot zużywa mój internet?", "Samo sterowanie telewizorem nie zużywa danych: telefon i telewizor rozmawiają ze sobą bezpośrednio. Telewizor z dostępem do internetu może jednak pobierać aktualizacje. Jeśli masz limit, wyłącz na ten czas dane komórkowe."],
+            ["Czy potrzebuję starego hasła?", "Tak. Telewizor połączy się sam tylko wtedy, gdy nazwa i hasło są takie same jak wcześniej."],
+            "infrarouge", "prix"
+          ]
+        }
+      ]
+    }
+  },
+  "bouton": {
+    "titre_liens": "Telewizor jest wyłączony, a pilota brak? Znajdź przycisk",
+    "dessin": "Rysunek telewizora z przodu i z tyłu: numery pokazują, gdzie szukać przycisku",
+    "legende": "Telewizor z przodu, potem z tyłu. Dokładne miejsce zależy od modelu.",
+    "aide": "Pomagasz komuś na odległość?",
+    "inviter": "Wyślij tę stronę",
+    "partage": "Gdzie jest przycisk włączania telewizora? Tutaj:",
+    "ensuite": "Telewizor działa? Dalej wystarczy telefon",
+    "marque": "Znajdź swoją markę",
+    "apres": "Telewizor włączony? Poradnik dla Twojego systemu",
+    "sources": "Na podstawie oficjalnych stron pomocy (po angielsku):",
+    "affiche": ["Zgubiony pilot? Przycisk jest na telewizorze", "Poszukaj go tutaj, marka po marce."],
+    "pages": [
+      {
+        "id": "allumer",
+        "adresse": "wlaczyc-telewizor-bez-pilota",
+        "nom": "Wszystkie marki",
+        "lien": "Gdzie jest przycisk na telewizorze, marka po marce",
+        "titre": "Jak włączyć telewizor bez pilota: gdzie jest przycisk? | Zapio",
+        "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Xiaomi: rysunek pokazuje, gdzie ukryto przycisk. Potem telefon z Androidem zastępuje pilota.",
+        "h1": "Jak włączyć telewizor bez pilota: gdzie jest przycisk?",
+        "intro": "Prawie każdy telewizor ma przycisk, tylko dobrze ukryty. Oto gdzie go szukać palcem, marka po marce. Gdy telewizor już działa, telefon z Androidem zastąpi pilota.",
+        "places": ["Pod ekranem, pośrodku, za logo.", "Pod ekranem, po prawej stronie.", "Z tyłu telewizora: przy bokach, potem na dole."],
+        "marques": {
+          "allumer-samsung": "Pod ekranem, pośrodku lub po prawej",
+          "allumer-lg": "Pod logo albo z tyłu",
+          "allumer-sony": "Pod ekranem, na prawo od logo",
+          "allumer-tcl": "Za logo, skierowany w dół",
+          "allumer-hisense": "Za ekranem, a jeśli nie, to pod nim",
+          "allumer-philips": "Mały dżojstik, pod spodem albo z tyłu",
+          "allumer-xiaomi": "Samo logo albo z tyłu"
+        },
+        "etapes": [
+          ["Naciśnij raz", "Poczekaj kilka sekund. Nic? Naciśnij ponownie i przytrzymaj przez trzy sekundy: niektóre telewizory tego wymagają."],
+          "ouvrir",
+          ["Zaakceptuj raz", "Zależnie od telewizora wpisz kod w telefonie albo zaakceptuj komunikat na ekranie."]
+        ],
+        "sections": [
+          ["Nie ma żadnego przycisku?", [
+            "Telewizor może włączyć urządzenie podłączone przez HDMI. Wyślij film na Chromecasta albo włóż włączoną konsolę Nintendo Switch do stacji dokującej: niektóre telewizory włączą się wtedy same.",
+            "W ustawieniach telewizora musi być włączone HDMI-CEC. Każda marka nazywa je inaczej: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips)."
+          ]],
+          ["Ekran pozostaje czarny?", [
+            "Poszukaj małej diody, zwykle na dole telewizora. Jeśli nie świeci, dociśnij przewód zasilający z obu stron, a potem spróbuj innego gniazdka, bez listwy.",
+            "Odłącz też telewizor od prądu na pełną minutę, zanim spróbujesz ponownie."
+          ]],
+          ["Telewizor wciąż szuka starego Wi-Fi?", [
+            "Po przeprowadzce albo zmianie routera wystarczy jeden telefon z Androidem, aby połączyć go znowu, bez pilota."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["Czy mogę włączyć telewizor telefonem?", "Tak, jeśli telewizor zna już Twój telefon i utrzymuje sieć w trybie czuwania: naciśnij przycisk zasilania w Zapio. Za pierwszym razem użyj przycisku na telewizorze."],
+          ["Jakimi telewizorami steruje Zapio?", "Telewizorami Samsung od 2016 roku, LG z webOS od 2014 roku oraz telewizorami z Google TV, Android TV, Roku lub Fire TV. Vizio, Panasonic, Hisense z VIDAA i Philips z Titan OS nie są obsługiwane."],
+          "infrarouge", "prix"
+        ]
+      }
+    ]
+  }
+}

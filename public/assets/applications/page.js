@@ -42,10 +42,12 @@
   if (app && new Date() < new Date(2027, 0, 11)) {
     document.querySelectorAll('.cadeau').forEach((phrase) => { phrase.hidden = false; }); // Cartes au piano.
     const [page, texte] = {
+      fr: ['/cadeau/', 'Cadeau du Nouvel An\u00a0: {app} Pro est gratuit jusqu’au 10 janvier'],
       en: ['/en/gift/', 'New Year gift: {app} Pro is free until January 10'],
       es: ['/es/regalo/', 'Regalo de Año Nuevo: {app} Pro gratis hasta el 10 de enero'],
       pt: ['/pt/presente/', 'Presente de Ano Novo: {app} Pro grátis até 10 de janeiro'],
-    }[document.documentElement.lang.slice(0, 2)] ?? ['/cadeau/', 'Cadeau du Nouvel An\u00a0: {app} Pro est gratuit jusqu’au 10 janvier'];
+    }[document.documentElement.lang.slice(0, 2)] ?? [];
+    if (!page) return; // La page du cadeau n'existe pas dans cette langue.
     const bandeau = document.createElement('a');
     bandeau.className = 'bandeau';
     bandeau.href = page;
