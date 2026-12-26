@@ -1,6 +1,7 @@
 /* Online tools of the Android apps: the piano, the sleep sounds, the duplicate photos, the 31-day
    challenges, the 88 days of piano, the tune sent by a link, the 30-minute workshop, the bedtimes, the
-   seven evenings and the sign for guests (tools/applications/build.py). Comes on top of applications.css. */
+   seven evenings, the full-screen fireplace and the sign for guests (tools/applications/build.py). Comes
+   on top of applications.css. */
 [hidden] { display: none !important; }
 
 /* The tool */
@@ -391,3 +392,53 @@ details:has(.histoires) summary { padding: 12px 0; font-size: 20px; font-weight:
 .morceau figcaption { margin-top: 10px; color: var(--muted); font-size: 16px; }
 .morceau figcaption a { color: var(--accent-ink); }
 @media (min-width: 860px) { .morceau { grid-template-columns: minmax(0, 1fr) 360px; align-items: start; } }
+
+/* Full-screen fireplace and the other night scenes. Browsers of TVs are old: « inset », « aspect-ratio »
+   and « :is » would leave them without a picture. */
+.fige { overflow: hidden; }
+.feu { padding: 0; overflow: hidden; background: #0a0d18; }
+.feu .ecran { position: relative; padding-top: 56.25%; overflow: hidden; background: #000; }
+.feu #fixe, .feu #film, .feu #voile { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; }
+.feu #film { opacity: 0; transition: opacity 0.6s; }
+.feu #film.visible { opacity: 1; }
+.feu #voile { background: #000; opacity: 0; opacity: var(--ombre, 0); transition: opacity 0.6s; }
+.feu.soir #voile { opacity: 1; transition: opacity 60s linear; }
+.feu.nuit #voile { opacity: 1; transition: none; }
+.feu #heure { position: absolute; left: 5%; top: 7%; font-size: 8vmin; line-height: 1; font-weight: 300; color: rgba(255, 255, 255, 0.55); text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6); }
+.feu #plein {
+  position: absolute; left: 0; right: 0; bottom: 7%; margin: 0 auto; width: max-content; max-width: calc(100% - 20px); display: flex; align-items: center; min-height: 56px; padding: 6px 26px;
+  font-size: 18px; line-height: 1.2; text-align: left; color: #fff; background: rgba(9, 12, 24, 0.78); border: 1px solid rgba(255, 255, 255, 0.45); border-radius: 999px;
+}
+@media (max-width: 479px) { .feu #plein { min-height: 48px; padding: 6px 18px; font-size: 16px; } }
+.feu #plein:hover { background: rgba(30, 36, 60, 0.92); }
+.feu #plein svg { width: 24px; height: 24px; margin-right: 10px; flex: none; }
+.feu .commandes { padding: 14px 16px 16px; }
+.feu .commandes ul { list-style: none; margin: 0 0 16px; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); grid-gap: 10px; }
+@media (min-width: 720px) { .feu .commandes ul { grid-template-columns: repeat(6, 1fr); } }
+.feu .commandes li { min-width: 0; }
+.feu [data-scene] { display: flex; flex-direction: column; width: 100%; height: 100%; padding: 0 0 10px; overflow: hidden; font-size: 14px; line-height: 1.25; border-width: 2px; }
+.feu [data-scene] img { width: 100%; margin: 0 0 9px; }
+.feu [data-scene] span { width: 100%; padding: 0 6px; }
+.feu [data-scene][aria-pressed="true"] { border-color: #ffb45e; }
+@media (max-width: 359px) { .feu #plein { padding: 6px 14px; font-size: 15px; } .feu [data-scene] { font-size: 13px; } .feu [data-scene] span { padding: 0 3px; } }
+.feu .commandes .reglages { margin: 0; }
+.feu #son[aria-pressed="true"] { background: var(--accent); border-color: var(--accent-ink); color: #fff; }
+.feu #volume, .feu #clarte { width: 130px; height: 36px; margin: 0; accent-color: var(--accent); }
+.feu #horloge { width: 22px; height: 22px; margin: 0; accent-color: var(--accent); }
+.feu.plein { position: fixed; z-index: 50; top: 0; right: 0; bottom: 0; left: 0; border: 0; border-radius: 0; background: #000; }
+/* 2 % too large on every side: feu.js moves it slowly, for OLED screens. */
+.feu.plein .ecran { position: absolute; top: -2%; left: -2%; width: 104%; height: 104%; padding: 0; }
+.feu.plein #plein { display: none; }
+.feu.plein .commandes {
+  position: absolute; left: 0; right: 0; bottom: 0; padding: 64px 4% 22px; transition: opacity 0.4s;
+  background: linear-gradient(rgba(5, 7, 13, 0), rgba(5, 7, 13, 0.88) 45%);
+}
+.feu.plein .commandes ul { max-width: 1000px; margin: 0 auto 16px; grid-template-columns: repeat(6, 1fr); }
+.feu.plein .commandes .reglages { justify-content: center; }
+.feu.plein.repos, .feu.nuit { cursor: none; }
+.feu.plein.repos .commandes, .feu.plein.nuit .commandes { opacity: 0; pointer-events: none; }
+@media (min-width: 1600px) { .feu.plein .commandes { zoom: 1.5; } }
+@media (max-width: 719px), (max-height: 480px) { .feu.plein .commandes ul { grid-gap: 6px; } .feu.plein [data-scene] { padding: 0; justify-content: center; } .feu.plein [data-scene] img { margin: 0; } .feu.plein [data-scene] span { display: none; } }
+@media (max-aspect-ratio: 1/1) { .feu.plein #fixe, .feu.plein #film { object-fit: contain; } }
+.tele { list-style: none; margin: 0 0 20px; padding: 0; display: grid; grid-gap: 16px; }
+@media (min-width: 720px) { .tele { grid-template-columns: 1fr 1fr; } }

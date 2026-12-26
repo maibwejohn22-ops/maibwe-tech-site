@@ -123,6 +123,7 @@ Lunavo is an Android app with sounds to sleep, relax or focus: white, pink and b
 - [White noise for babies](https://johnmaibwe.com/en/lunavo/listen/white-noise-for-babies/): White noise for a baby, at a low level, that stops by itself after 30 minutes. With five rules taken from pediatricians’ advice. Free, no ads.
 - [What time should you go to bed?](https://johnmaibwe.com/en/lunavo/bedtime-calculator/): Pick an age and a wake-up time to see when the lights should go out, based on the recommended hours of sleep. Free bedtime chart to print.
 - [Seven evenings to better sleep](https://johnmaibwe.com/en/lunavo/seven-evenings/): One small change and one soft sound each evening, one note each morning: after a week, you know your sleep. Free sleep diary to print.
+- [Full-screen fireplace](https://johnmaibwe.com/en/lunavo/fireplace/): A crackling log fire, full screen on your TV or computer. Free, no ads, nothing to install. Rain, sea, stars, northern lights and a snowy cabin too.
 - Lunavo in other languages: [Français](https://johnmaibwe.com/lunavo/), [Español](https://johnmaibwe.com/es/lunavo/), [Português](https://johnmaibwe.com/pt/lunavo/)
 
 Key facts (December 2026):
