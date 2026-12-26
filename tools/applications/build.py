@@ -36,6 +36,8 @@ Outputs (never edit them by hand, they are overwritten):
     public/kleara/<workshop>/     a 30-minute session to run with a group; its sheets to print (--atelier only)
     public/lunavo/<bedtime>/      what time to go to bed, by age, and public/lunavo/<evenings>/, seven evenings to
                                   sleep better; the chart and the diary to print (--sommeil only)
+    public/lunavo/<fireplace>/    a fireplace and five other night scenes that fill the screen of a TV. Its films
+                                  and pictures are not made here: they come from tools/scenes of the app
     public/assets/applications/   icons, manifests; screenshots, share images (--images only)
     public/assets/outils/         sounds of the online tools (--sounds only), pictures of the
                                   printable keyboard (--pdf only), of the songs (--notes only), of the
@@ -56,7 +58,9 @@ sommeil.json, air.json and bouton.json. The guide that says which app goes with 
 « teles » holds, for each kind of TV, whether Zapio controls it and the guide that goes on from there.
 The sign for guests and the page its code opens are in maison.json;
 what they say in the language of each guest is in maison-langues.json. In the same way, the page that Kleara
-sends after a clean-up is in libere.json and libere-langues.json (words of the app itself).
+sends after a clean-up is in libere.json and libere-langues.json (words of the app itself). The full-screen
+fireplace is in feu.json: « sons » mixes the sounds of each scene, « court » is the short address that
+deploy/nginx.conf sends to the page.
 A language that only speaks about some apps has everything in one file, langues/<language>.json: its words for
 the page (« ui »), the other apps to list with a link to Google Play (« autres »), and « apps », « guides » and
 « bouton » with the same shape as above. Adding such a file adds its pages: then run --images and --bouton.
@@ -66,6 +70,7 @@ public/assets/outils/outils.css (online tools).
 Scripts: page.js (one-tap install, share) on every page, piano.js, sons.js or photos.js on the tools,
 defi.js on the challenges, piano.js and jours.js on the 88 days, atelier.js on the workshop,
 heures.js with coucher.js on the bedtimes, and with sons.js and soirs.js on the seven evenings,
+feu.js on the full-screen fireplace,
 airs.js wherever the piano teaches a song (to send what was played), and with air.js on the page of the tune,
 qr.js (a library) and affiche.js on the sign for guests, maison.js on the page its code opens, libere.js
 on the page that Kleara sends, and langue.js on all three.
@@ -115,6 +120,7 @@ DAY_LIST = DAYS.pop("jours")
 WORKSHOP = json.loads((HERE / "atelier.json").read_text(encoding="utf-8"))
 STEP_MINUTES, LENGTHS = WORKSHOP.pop("minutes"), WORKSHOP.pop("durees")
 SLEEP = json.loads((HERE / "sommeil.json").read_text(encoding="utf-8"))
+FIRE = json.loads((HERE / "feu.json").read_text(encoding="utf-8"))
 AGES, NAPS, WAKES, EVENING_SOUNDS = (SLEEP.pop(x) for x in ("ages", "siestes", "levers", "sons"))
 TUNE = json.loads((HERE / "air.json").read_text(encoding="utf-8"))
 HOUSE = json.loads((HERE / "maison.json").read_text(encoding="utf-8"))
@@ -310,6 +316,11 @@ def bedtime_path(lg: str) -> str:
 def evenings_path(lg: str) -> str:
     """Address of the seven evenings and their sleep diary."""
     return path(f"lunavo/{SLEEP[lg]['soirs']['adresse']}", lg)
+
+
+def fire_path(lg: str) -> str:
+    """Address of the full-screen fireplace."""
+    return path(f"lunavo/{FIRE[lg]['adresse']}", lg)
 
 
 def guide_path(slug: str, lg: str, ident: str) -> str:
@@ -513,6 +524,7 @@ def page(slug: str, lg: str) -> str:
     if slug == "lunavo":
         trial += "".join(f'\n          <p class="trial"><a href="{to}">{esc(SLEEP[lg][x]["nom"])}</a></p>'
                          for x, to in (("coucher", bedtime_path(lg)), ("soirs", evenings_path(lg))))
+        trial += f'\n          <p class="trial"><a href="{fire_path(lg)}">{esc(FIRE[lg]["nom"])}</a></p>'
     guides = guide_list(slug, lg) + "\n" if slug in GUIDES else ""
     # One paragraph that says what the app is, for whom and what is free: search engines and assistants
     # such as ChatGPT quote passages, not whole pages.
@@ -857,7 +869,8 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
         printable += f' <a href="{workshop_path(lg)}">{esc(WORKSHOP[lg]["nom"])}</a>'
     if slug == "lunavo":
         printable += (f' <a href="{evenings_path(lg)}">{esc(SLEEP[lg]["soirs"]["nom"])}</a>'
-                      f' <a href="{bedtime_path(lg)}">{esc(SLEEP[lg]["coucher"]["nom"])}</a>')
+                      f' <a href="{bedtime_path(lg)}">{esc(SLEEP[lg]["coucher"]["nom"])}</a>'
+                      f' <a href="{fire_path(lg)}">{esc(FIRE[lg]["nom"])}</a>')
     crumbs = " › ".join(f'<a href="{to}">{esc(name)}</a>' for name, to in trail)
     others = "".join(f'<li><a href="{tool_path(slug, lg, x["id"])}">{esc(x["nom"])}</a></li>'
                      for x in t["pages"] if x.get("id", ident) != ident)
@@ -2118,7 +2131,7 @@ def sleep_parts(kind: str, lg: str, place: str) -> dict:
     <section aria-labelledby="autres">
       <div class="wrap">
         <h2 id="autres">{esc(t['autres'])}</h2>
-        <ul class="liens" role="list"><li><a href="{sleep_path(other, lg)}">{esc(SLEEP[lg][other]["nom"])}</a></li>{sounds}</ul>
+        <ul class="liens" role="list"><li><a href="{sleep_path(other, lg)}">{esc(SLEEP[lg][other]["nom"])}</a></li><li><a href="{fire_path(lg)}">{esc(FIRE[lg]["nom"])}</a></li>{sounds}</ul>
       </div>
     </section>"""}
 
@@ -2401,6 +2414,104 @@ def sleep_files() -> None:
                     raise SystemExit(f"{sleep_pdf(kind, lg, paper)}: {found} pages instead of {pages}")
 
 
+# ---------- A fireplace that fills the screen of a TV (Lunavo) ----------
+
+FILMS = f"{TOOL}/feu"
+
+
+def fire_page(lg: str) -> str:
+    app, t, c = APPS["lunavo"], FIRE[lg], TOOL_UI[lg]
+    paths = {x: fire_path(x) for x in UI}
+    url, short = SITE + paths[lg], f"{SITE.split('//')[1]}/{t['court']}"
+    typed = lambda s: linked(s).replace("{court}", f'<strong class="uni">{short}</strong>')
+    faq = [(q, a.replace("{court}", short)) for q, a in t["faq"]]
+    films = [
+        {"@type": "VideoObject", "@id": f"{url}#{name}", "name": title, "description": t["description"], "contentUrl": f"{SITE}{FILMS}/{name}.mp4",
+         "thumbnailUrl": f"{SITE}{FILMS}/{name}.webp", "uploadDate": "2026-12-26T12:00:00-05:00", "duration": f"PT{seconds}S"}
+        for (name, title), seconds in zip(t["scenes"].items(), FIRE["secondes"])]
+    ld = [
+        {"@type": "WebApplication", "@id": url + "#outil", "name": t["h1"], "url": url, "description": t["description"],
+         "image": f"{SITE}{FILMS}/partage.jpg", "applicationCategory": app["category"], "operatingSystem": "Any",
+         "browserRequirements": "Requires JavaScript", "isAccessibleForFree": True, "inLanguage": UI[lg]["lang"], "publisher": PUBLISHER},
+        breadcrumbs([(app["name"], path("lunavo", lg)), (t["h1"], paths[lg])]), faq_ld(url, lg, faq), *films]
+    scenes = "".join(
+        f'\n              <li><button type="button" data-scene="{name}" aria-pressed="{str(name == "fire").lower()}">'
+        f'<img src="{FILMS}/{name}-carte.jpg" width="320" height="180" alt="" loading="lazy" decoding="async"><span>{esc(title)}</span></button></li>'
+        for name, title in t["scenes"].items())
+    ways = "".join(f'\n          <li class="card"><h3>{esc(title)}</h3><p>{typed(how)}</p></li>' for title, how in t["tele"]["liste"])
+    text = "".join(f"\n        <h2>{esc(title)}</h2>" + "".join(f"\n        <p>{typed(x)}</p>" for x in body) for title, body in t["lire"])
+    evening = [(evenings_path(lg), SLEEP[lg]["soirs"]["nom"]), (bedtime_path(lg), SLEEP[lg]["coucher"]["nom"])]
+    evening += [(tool_path("lunavo", lg, p.get("id")), p.get("nom") or p["h1"]) for p in TOOLS["lunavo"][lg]["pages"]]
+    others = "".join(f'<li><a href="{to}">{esc(name)}</a></li>' for to, name in evening)
+    data = {"sons": FIRE["sons"], "scenes": t["scenes"], "charge": t["charge"], "echec": t["echec"]}
+    main = f"""    <section class="outil" aria-labelledby="h1">
+      <div class="wrap">
+        <nav class="fil" aria-label="{c['trail']}"><a href="{path('lunavo', lg)}">{esc(app['name'])}</a></nav>
+        <h1 id="h1">{esc(t['h1'])}</h1>
+        <p class="lead">{esc(t['intro'])}</p>
+        <div class="jeu feu" id="scene">
+          <div class="ecran">
+            <img id="fixe" src="{FILMS}/fire-960.webp" srcset="{FILMS}/fire-960.webp 960w, {FILMS}/fire.webp 1920w" sizes="(min-width: 1080px) 1024px, 100vw" width="1920" height="1080" alt="{esc(t['scenes']['fire'])}" fetchpriority="high">
+            <video id="film" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+            <time id="heure" hidden></time>
+            <span id="voile"></span>
+            <button type="button" id="plein"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V5a1 1 0 0 1 1-1h4M15 4h4a1 1 0 0 1 1 1v4M20 15v4a1 1 0 0 1-1 1h-4M9 20H5a1 1 0 0 1-1-1v-4"/></svg>{esc(t['plein'])}</button>
+          </div>
+          <div class="commandes">
+            <ul role="list" aria-label="{esc(t['decors'])}">{scenes}
+            </ul>
+            <div class="reglages">
+              <button type="button" id="son" aria-pressed="false">{esc(t['son'])}</button>
+              <input type="range" id="volume" min="0" max="1" step="0.01" value="0.75" aria-label="{esc(t['volume'])}">
+              <label>{esc(t['minuterie'])} {minutes_list("minuterie", (0, 30, 60, 120, 180), 0, SLEEP[lg]["duree"], t["jamais"])}</label>
+              <label><input type="checkbox" id="horloge"> {esc(t['horloge'])}</label>
+              <button type="button" id="quitter" hidden>{esc(t['quitter'])}</button>
+              <span id="etat" role="status"></span>
+            </div>
+          </div>
+        </div>
+        <p class="partage"><button type="button" id="envoyer" data-partager="{esc(t['partage'])}" data-copie="{c['copied']}">{c['share']}</button></p>
+        <div class="suite">
+          <img src="{IMG}/lunavo-icon.webp" width="64" height="64" alt="">
+          <p><strong>{esc(t['suite'])}</strong>{esc(t['suite_texte'])}</p>
+          {button('lunavo', lg, 'lunavo-feu')}
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="tele">
+      <div class="wrap">
+        <h2 id="tele">{esc(t['tele']['titre'])}</h2>
+        <p class="intro">{typed(t['tele']['intro'])}</p>
+        <ul class="tele" role="list">{ways}
+        </ul>
+        <p>{esc(t['tele']['zapio'])} <a href="{path('zapio', lg)}">{esc(t['tele']['zapio_lien'])}</a></p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap texte guide">{text}
+      </div>
+    </section>
+
+    <section aria-labelledby="faq">
+      <div class="wrap">
+        <div class="faq">
+          <h2 id="faq">{UI[lg]['faq']}</h2>{questions(faq)}
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="autres">
+      <div class="wrap">
+        <h2 id="autres">{esc(t['autres'])}</h2>
+        <ul class="liens" role="list">{others}</ul>
+      </div>
+    </section>
+    <script type="application/json" id="textes">{json.dumps(data, ensure_ascii=False).replace('</', '<' + chr(92) + '/')}</script>"""
+    return shell("lunavo", lg, paths, t["titre"], t["description"], ld, main, "feu", share=f"{FILMS}/partage.jpg")
+
+
 def manifest(slug: str) -> str:
     """Lets Chrome (Android) open Google Play's install window on top of the page."""
     app = APPS[slug]
@@ -2423,6 +2534,7 @@ def addresses() -> list[dict]:
     pages += [{lg: challenge_path(s, lg) for lg in UI} for s in CHALLENGES]
     pages += [{lg: tune_path(lg) for lg in UI}, {lg: days_path(lg) for lg in UI}, {lg: workshop_path(lg) for lg in UI}]
     pages += [{lg: sleep_path(kind, lg) for lg in UI} for kind in ("coucher", "soirs")]
+    pages.append({lg: fire_path(lg) for lg in UI})
     pages += [{lg: sign_path(lg) for lg in UI}, {lg: home_path(lg) for lg in UI}]
     return pages
 
@@ -2441,6 +2553,7 @@ def sitemap() -> None:
     pictures |= {tune_path(lg): SITE + tune_picture(lg) for lg in UI} | {days_path(lg): SITE + days_picture(lg) for lg in UI} | {workshop_path(lg): SITE + workshop_picture(lg) for lg in UI}
     pictures |= {tool_path("lunavo", lg, "baby"): SITE + baby_picture(lg) for lg in UI}
     pictures |= {sleep_path(kind, lg): SITE + sleep_picture(kind, lg) for kind in ("coucher", "soirs") for lg in UI}
+    pictures |= {fire_path(lg): f"{SITE}{FILMS}/partage.jpg" for lg in UI}
     pictures |= {guide_path("zapio", lg, p["id"]): SITE + button_picture(p["id"]) for lg in BUTTON for p in BUTTON[lg]["pages"]}
     pictures |= {sign_path(lg): SITE + house_picture("affiche", lg) for lg in UI}
     rows = "".join(
@@ -2576,6 +2689,7 @@ def main() -> None:
         write(workshop_path(lg), workshop_page(lg))
         write(bedtime_path(lg), bedtime_page(lg))
         write(evenings_path(lg), evenings_page(lg))
+        write(fire_path(lg), fire_page(lg))
         write(sign_path(lg), sign_page(lg))
         write(home_path(lg), home_page(lg))
         for step in STEPS:

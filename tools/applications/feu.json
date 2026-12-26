@@ -1,0 +1,227 @@
+{
+  "sons": {
+    "fire": {"fire": 0.8},
+    "rain": {"rain": 0.8},
+    "ocean": {"ocean": 0.85},
+    "night": {"crickets": 0.65, "wind": 0.2},
+    "aurora": {"wind": 0.5},
+    "snow": {"wind": 0.5, "fire": 0.35}
+  },
+  "secondes": [16, 14, 12, 14, 16, 16],
+  "fr": {
+    "adresse": "feu-de-cheminee",
+    "court": "feu",
+    "nom": "Feu de cheminée plein écran, pour la télé",
+    "titre": "Feu de cheminée plein écran pour la télé, gratuit et sans pub",
+    "description": "Un feu de bois animé et son crépitement, en plein écran sur la télé ou l’ordinateur. Gratuit, sans pub, rien à installer. Aussi la pluie, la mer et la neige.",
+    "h1": "Feu de cheminée plein écran",
+    "intro": "Un feu de bois animé et son crépitement, pour la télé, l’ordinateur ou la tablette. Gratuit, sans pub, sans compte, rien à installer.",
+    "scenes": {
+      "fire": "Feu de cheminée",
+      "rain": "Pluie sur la vitre",
+      "ocean": "Mer au clair de lune",
+      "night": "Nuit étoilée",
+      "aurora": "Aurore boréale",
+      "snow": "Chalet sous la neige"
+    },
+    "decors": "Décor",
+    "plein": "Plein écran, avec le son",
+    "son": "Son",
+    "volume": "Volume",
+    "minuterie": "S’éteint après",
+    "jamais": "Jamais",
+    "horloge": "Afficher l’heure",
+    "quitter": "Quitter le plein écran",
+    "charge": "Le film arrive…",
+    "echec": "Le film n’arrive pas. Vérifiez la connexion, puis choisissez de nouveau le décor.",
+    "partage": "Un feu de cheminée plein écran pour la télé, gratuit et sans pub :",
+    "tele": {
+      "titre": "Mettre le feu de cheminée sur la télé",
+      "intro": "Choisissez ce que vous avez à la maison. L’adresse courte, facile à taper : {court}",
+      "liste": [
+        ["Télé avec un navigateur web", "C’est le cas de beaucoup de télés Samsung et LG. Ouvrez le navigateur web de la télé, tapez {court}, puis choisissez « Plein écran, avec le son »."],
+        ["Google TV, Android TV ou Chromecast", "Sur un ordinateur relié au même Wi-Fi, ouvrez cette page dans Chrome. En haut à droite, choisissez les trois points, puis « Caster, enregistrer et partager » et « Caster ». Choisissez la télé, puis « Plein écran, avec le son »."],
+        ["Ordinateur relié par un câble HDMI", "La télé montre l’écran de l’ordinateur. Ouvrez cette page, puis choisissez « Plein écran, avec le son »."],
+        ["iPhone ou iPad et télé AirPlay", "Reliez les deux au même Wi-Fi. Ouvrez le centre de contrôle, touchez « Recopie de l’écran » et choisissez la télé. Revenez à cette page et tournez l’appareil sur le côté."]
+      ],
+      "zapio": "La télécommande est introuvable ?",
+      "zapio_lien": "Zapio en fait une de votre téléphone, gratuitement"
+    },
+    "suite": "Le même crépitement, écran éteint",
+    "suite_texte": "Dans Lunavo, le feu, la pluie et la mer sont gratuits aussi. Ils jouent sans Internet, écran éteint, avec une minuterie de 15 minutes à 4 heures. Sans compte ni publicité. Pour Android.",
+    "lire": [
+      ["Un feu fait pour durer toute la soirée", ["Les flammes sont calculées image par image, puis le film tourne en boucle sans coupure visible. Rien ne vient l’interrompre : pas de pub au milieu, pas de question « êtes-vous toujours là ? ».", "Le film pèse environ 7 Mo sur la télé ou l’ordinateur, et 3 Mo sur un téléphone. Le son ajoute moins de 1 Mo. Tout est chargé une fois, puis tourne en boucle."]],
+      ["Et l’écran de la télé ?", ["Les flammes, la pluie et les vagues bougent sans arrêt. Sur une télé OLED, Sony conseille d’éviter les images fixes et claires, ainsi que les horloges ([conseils de Sony](https://www.sony.com/electronics/support/articles/00173479)). Pour une longue soirée, choisissez donc le feu ou la pluie plutôt que la lune, laissez l’heure cachée et réglez « S’éteint après »."]]
+    ],
+    "faq": [
+      ["Comment mettre un feu de cheminée sur la télé sans Netflix ni YouTube ?", "Ouvrez {court} dans le navigateur web de la télé, ou sur un ordinateur relié à la télé, puis choisissez « Plein écran, avec le son ». C’est gratuit, sans compte et sans pub."],
+      ["Peut-on couper le son et garder l’image ?", "Oui. Le bouton « Son » coupe le crépitement, et le feu continue. Le curseur règle le volume."],
+      ["L’écran va-t-il se mettre en veille ?", "En plein écran, la page demande à l’appareil de rester allumé, et la plupart des navigateurs récents l’acceptent. Si l’écran s’éteint quand même, allongez le délai de mise en veille dans les réglages de l’appareil."],
+      ["Peut-on s’en servir dans un café ou une salle d’attente ?", "Oui, gratuitement. Il n’y a pas de musique, seulement le crépitement et des bruits de nature créés pour Lunavo."],
+      ["Est-ce que le feu s’éteint tout seul ?", "Oui, si vous le voulez. Choisissez une durée dans « S’éteint après » : pendant la dernière minute, l’image devient noire et le son baisse doucement."]
+    ],
+    "autres": "Pour bien finir la soirée"
+  },
+  "en": {
+    "adresse": "fireplace",
+    "court": "fireplace",
+    "nom": "Full-screen fireplace for your TV",
+    "titre": "Full-screen fireplace for your TV, free and with no ads",
+    "description": "A crackling log fire, full screen on your TV or computer. Free, no ads, nothing to install. Rain, sea, stars, northern lights and a snowy cabin too.",
+    "h1": "Full-screen fireplace",
+    "intro": "A crackling log fire for your TV, computer or tablet. Free, no ads, no account, nothing to install.",
+    "scenes": {
+      "fire": "Fireplace",
+      "rain": "Rain on the window",
+      "ocean": "Moonlit sea",
+      "night": "Starry night",
+      "aurora": "Northern lights",
+      "snow": "Snowy cabin"
+    },
+    "decors": "Scene",
+    "plein": "Full screen, with sound",
+    "son": "Sound",
+    "volume": "Volume",
+    "minuterie": "Turn off after",
+    "jamais": "Never",
+    "horloge": "Show the time",
+    "quitter": "Leave full screen",
+    "charge": "Loading the film…",
+    "echec": "The film did not load. Check your connection, then choose the scene again.",
+    "partage": "A full-screen fireplace for your TV, free and with no ads:",
+    "tele": {
+      "titre": "Put the fireplace on your TV",
+      "intro": "Pick what you have at home. The short address, easy to type: {court}",
+      "liste": [
+        ["TV with a web browser", "Many Samsung and LG TVs have one. Open the web browser of the TV, type {court}, then choose “Full screen, with sound”."],
+        ["Google TV, Android TV or Chromecast", "On a computer on the same Wi-Fi, open this page in Chrome. At the top right, choose the three dots, then “Cast, save, and share” and “Cast…”. Choose the TV, then “Full screen, with sound”."],
+        ["Computer connected with an HDMI cable", "The TV shows the screen of the computer. Open this page, then choose “Full screen, with sound”."],
+        ["iPhone or iPad and an AirPlay TV", "Connect both to the same Wi-Fi. Open Control Center, tap “Screen Mirroring” and choose the TV. Come back to this page and turn the device on its side."]
+      ],
+      "zapio": "Can’t find the remote?",
+      "zapio_lien": "Zapio turns your phone into one, for free"
+    },
+    "suite": "The same crackle, with the screen off",
+    "suite_texte": "In Lunavo, the fire, the rain and the sea are free too. They play with no internet and the screen off, with a timer from 15 minutes to 4 hours. No account, no ads. For Android.",
+    "lire": [
+      ["A fire made to last all evening", ["The flames are computed frame by frame, then the film loops with no visible cut. Nothing interrupts it: no ad in the middle, no “are you still there?”.", "The film weighs about 7 MB on a TV or a computer, and 3 MB on a phone. The sound adds less than 1 MB. Everything loads once, then loops."]],
+      ["What about the TV screen?", ["The flames, the rain and the waves never stop moving. On an OLED TV, Sony advises against bright still pictures and clocks ([Sony’s advice](https://www.sony.com/electronics/support/articles/00173479)). For a long evening, choose the fire or the rain rather than the moon, keep the time hidden and set “Turn off after”."]]
+    ],
+    "faq": [
+      ["How do I put a fireplace on my TV without Netflix or YouTube?", "Open {court} in the web browser of the TV, or on a computer connected to the TV, then choose “Full screen, with sound”. It is free, with no account and no ads."],
+      ["Can I turn the sound off and keep the picture?", "Yes. The “Sound” button stops the crackle, and the fire goes on. The slider sets the volume."],
+      ["Will the screen go to sleep?", "In full screen, the page asks the device to stay awake, and most recent browsers accept. If the screen still turns off, set a longer sleep delay in the settings of the device."],
+      ["Can I use it in a café or a waiting room?", "Yes, for free. There is no music, only the crackle and sounds of nature made for Lunavo."],
+      ["Can the fire go out by itself?", "Yes, if you want. Choose a duration in “Turn off after”: during the last minute, the picture fades to black and the sound gently fades out."]
+    ],
+    "autres": "To end the evening well"
+  },
+  "es": {
+    "adresse": "chimenea",
+    "court": "chimenea",
+    "nom": "Chimenea en pantalla completa para la tele",
+    "titre": "Chimenea en pantalla completa para la tele, gratis y sin anuncios",
+    "description": "Un fuego de leña animado con su crepitar, en pantalla completa en la tele o la computadora. Gratis, sin anuncios ni instalación. También lluvia, mar y nieve.",
+    "h1": "Chimenea en pantalla completa",
+    "intro": "Un fuego de leña animado con su crepitar, para la tele, la computadora o la tableta. Gratis, sin anuncios, sin cuenta y sin instalar nada.",
+    "scenes": {
+      "fire": "Chimenea",
+      "rain": "Lluvia en la ventana",
+      "ocean": "Mar a la luz de la luna",
+      "night": "Noche estrellada",
+      "aurora": "Aurora boreal",
+      "snow": "Cabaña nevada"
+    },
+    "decors": "Escena",
+    "plein": "Pantalla completa, con sonido",
+    "son": "Sonido",
+    "volume": "Volumen",
+    "minuterie": "Se apaga después de",
+    "jamais": "Nunca",
+    "horloge": "Mostrar la hora",
+    "quitter": "Salir de la pantalla completa",
+    "charge": "El video está llegando…",
+    "echec": "El video no llega. Revisa la conexión y elige la escena otra vez.",
+    "partage": "Una chimenea en pantalla completa para la tele, gratis y sin anuncios:",
+    "tele": {
+      "titre": "Poner la chimenea en la tele",
+      "intro": "Elige lo que tienes en casa. La dirección corta, fácil de escribir: {court}",
+      "liste": [
+        ["Tele con navegador web", "Muchas teles Samsung y LG lo tienen. Abre el navegador web de la tele, escribe {court} y elige «Pantalla completa, con sonido»."],
+        ["Google TV, Android TV o Chromecast", "En una computadora conectada al mismo Wi-Fi, abre esta página en Chrome. Arriba a la derecha, elige los tres puntos, luego «Transmitir, guardar y compartir» y «Transmitir…». Elige la tele y después «Pantalla completa, con sonido»."],
+        ["Computadora conectada con un cable HDMI", "La tele muestra la pantalla de la computadora. Abre esta página y elige «Pantalla completa, con sonido»."],
+        ["iPhone o iPad y una tele con AirPlay", "Conecta los dos al mismo Wi-Fi. Abre el Centro de control, toca «Duplicar pantalla» y elige la tele. Vuelve a esta página y gira el dispositivo de lado."]
+      ],
+      "zapio": "¿No encuentras el control remoto?",
+      "zapio_lien": "Zapio convierte tu teléfono en uno, gratis"
+    },
+    "suite": "El mismo crepitar, con la pantalla apagada",
+    "suite_texte": "En Lunavo, el fuego, la lluvia y el mar también son gratis. Suenan sin internet y con la pantalla apagada, con un temporizador de 15 minutos a 4 horas. Sin cuenta ni anuncios. Para Android.",
+    "lire": [
+      ["Un fuego hecho para durar toda la noche", ["Las llamas se calculan imagen por imagen, y luego el video se repite sin cortes visibles. Nada lo interrumpe: ni un anuncio a la mitad, ni la pregunta «¿sigues ahí?».", "El video pesa unos 7 MB en la tele o la computadora, y 3 MB en un teléfono. El sonido añade menos de 1 MB. Todo se descarga una vez y luego se repite."]],
+      ["¿Y la pantalla de la tele?", ["Las llamas, la lluvia y las olas se mueven sin parar. En una tele OLED, Sony aconseja evitar las imágenes fijas y claras, y también los relojes ([consejos de Sony](https://www.sony.com/electronics/support/articles/00173479)). Para una noche larga, elige el fuego o la lluvia en lugar de la luna, deja la hora oculta y ajusta «Se apaga después de»."]]
+    ],
+    "faq": [
+      ["¿Cómo pongo una chimenea en la tele sin Netflix ni YouTube?", "Abre {court} en el navegador web de la tele, o en una computadora conectada a la tele, y elige «Pantalla completa, con sonido». Es gratis, sin cuenta y sin anuncios."],
+      ["¿Puedo quitar el sonido y dejar la imagen?", "Sí. El botón «Sonido» apaga el crepitar y el fuego sigue. El control deslizante ajusta el volumen."],
+      ["¿Se va a apagar la pantalla?", "En pantalla completa, la página le pide al dispositivo que siga encendido, y la mayoría de los navegadores recientes lo aceptan. Si la pantalla se apaga de todos modos, alarga el tiempo de suspensión en los ajustes del dispositivo."],
+      ["¿Se puede usar en un café o en una sala de espera?", "Sí, gratis. No hay música, solo el crepitar y sonidos de la naturaleza creados para Lunavo."],
+      ["¿El fuego se puede apagar solo?", "Sí, si quieres. Elige una duración en «Se apaga después de»: durante el último minuto, la imagen se vuelve negra y el sonido baja poco a poco."]
+    ],
+    "autres": "Para terminar bien la noche"
+  },
+  "pt": {
+    "adresse": "lareira",
+    "court": "lareira",
+    "nom": "Lareira em tela cheia para a TV",
+    "titre": "Lareira em tela cheia para a TV, grátis e sem anúncios",
+    "description": "Uma lareira animada com o estalar da lenha, em tela cheia na TV ou no computador. Grátis, sem anúncios, sem instalar nada. Também chuva, mar e neve.",
+    "h1": "Lareira em tela cheia",
+    "intro": "Uma lareira animada com o estalar da lenha, para a TV, o computador ou o tablet. Grátis, sem anúncios, sem conta e sem instalar nada.",
+    "scenes": {
+      "fire": "Lareira",
+      "rain": "Chuva na janela",
+      "ocean": "Mar ao luar",
+      "night": "Noite estrelada",
+      "aurora": "Aurora boreal",
+      "snow": "Cabana na neve"
+    },
+    "decors": "Cena",
+    "plein": "Tela cheia, com som",
+    "son": "Som",
+    "volume": "Volume",
+    "minuterie": "Apagar depois de",
+    "jamais": "Nunca",
+    "horloge": "Mostrar a hora",
+    "quitter": "Sair da tela cheia",
+    "charge": "O vídeo está chegando…",
+    "echec": "O vídeo não chegou. Verifique a conexão e escolha a cena de novo.",
+    "partage": "Uma lareira em tela cheia para a TV, grátis e sem anúncios:",
+    "tele": {
+      "titre": "Colocar a lareira na TV",
+      "intro": "Escolha o que você tem em casa. O endereço curto, fácil de digitar: {court}",
+      "liste": [
+        ["TV com navegador", "Muitas TVs Samsung e LG têm um. Abra o navegador da TV, digite {court} e escolha “Tela cheia, com som”."],
+        ["Google TV, Android TV ou Chromecast", "Em um computador ligado ao mesmo Wi-Fi, abra esta página no Chrome. No canto superior direito, escolha os três pontos, depois “Transmitir, salvar e compartilhar” e “Transmitir…”. Escolha a TV e depois “Tela cheia, com som”."],
+        ["Computador ligado com um cabo HDMI", "A TV mostra a tela do computador. Abra esta página e escolha “Tela cheia, com som”."],
+        ["iPhone ou iPad e uma TV com AirPlay", "Conecte os dois ao mesmo Wi-Fi. Abra a Central de Controle, toque em “Espelhamento de Tela” e escolha a TV. Volte para esta página e vire o aparelho de lado."]
+      ],
+      "zapio": "Não encontra o controle remoto?",
+      "zapio_lien": "O Zapio transforma seu celular em um, grátis"
+    },
+    "suite": "O mesmo estalar, com a tela apagada",
+    "suite_texte": "No Lunavo, o fogo, a chuva e o mar também são grátis. Eles tocam sem internet e com a tela apagada, com um timer de 15 minutos a 4 horas. Sem conta e sem anúncios. Para Android.",
+    "lire": [
+      ["Um fogo feito para durar a noite toda", ["As chamas são calculadas quadro a quadro, e depois o vídeo se repete sem corte visível. Nada interrompe: nenhum anúncio no meio, nenhuma pergunta “você ainda está aí?”.", "O vídeo pesa cerca de 7 MB na TV ou no computador, e 3 MB no celular. O som acrescenta menos de 1 MB. Tudo é carregado uma vez e depois se repete."]],
+      ["E a tela da TV?", ["As chamas, a chuva e as ondas se mexem sem parar. Em uma TV OLED, a Sony aconselha evitar imagens fixas e claras, e também relógios ([conselhos da Sony](https://www.sony.com/electronics/support/articles/00173479)). Para uma noite longa, escolha o fogo ou a chuva em vez da lua, deixe a hora escondida e ajuste “Apagar depois de”."]]
+    ],
+    "faq": [
+      ["Como colocar uma lareira na TV sem Netflix nem YouTube?", "Abra {court} no navegador da TV, ou em um computador ligado à TV, e escolha “Tela cheia, com som”. É grátis, sem conta e sem anúncios."],
+      ["Dá para tirar o som e deixar a imagem?", "Sim. O botão “Som” desliga o estalar, e o fogo continua. O controle deslizante ajusta o volume."],
+      ["A tela vai entrar em repouso?", "Em tela cheia, a página pede ao aparelho para ficar ligado, e a maioria dos navegadores recentes aceita. Se a tela apagar mesmo assim, aumente o tempo de suspensão nas configurações do aparelho."],
+      ["Posso usar em um café ou em uma sala de espera?", "Sim, de graça. Não há música, só o estalar da lenha e sons da natureza criados para o Lunavo."],
+      ["O fogo pode se apagar sozinho?", "Sim, se você quiser. Escolha uma duração em “Apagar depois de”: no último minuto, a imagem fica preta e o som diminui aos poucos."]
+    ],
+    "autres": "Para terminar bem a noite"
+  }
+}

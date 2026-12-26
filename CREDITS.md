@@ -47,5 +47,7 @@ et `playfair-latin-ext.woff2`, tirés de Google Fonts, sous la même licence.
   L'attribution est **obligatoire** : elle est au bas des pages du piano, ne pas l'enlever.
 - `public/assets/outils/sons/` : sons créés par le générateur de l'application Lunavo
   (`tools/synth_sounds.py` de son dépôt), sans enregistrement ni extrait extérieur.
+- `public/assets/outils/feu/` : films et images du feu de cheminée et des cinq autres décors, calculés par
+  `tools/scenes` du même dépôt, sans photo ni film extérieur.
 - Icônes des sons : [Material Design Icons](https://pictogrammers.com/library/mdi/), licence Apache 2.0.
 - Mélodies : airs du domaine public.
