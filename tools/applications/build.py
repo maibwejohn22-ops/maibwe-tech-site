@@ -25,6 +25,7 @@ Outputs (never edit them by hand, they are overwritten):
     public/<app>/<tool>/…         the online piano (pianova), sleep sounds (lunavo) and duplicate photos (kleara)
     public/<app>/<guide>/…        how to do without a lost remote, one page per kind of TV, and where the button
                                   of a TV is, one page per brand (zapio); how to make room on a full phone (kleara)
+    public/<app>/<comparison>/    our app next to better known ones, below its online tool (lunavo, pianova, kleara)
     public/pianova/<keyboard>/    a piano keyboard to print; its PDF files (--pdf only)
     public/<app>/<challenge>/     31 small tasks to tick (pianova, kleara); the calendar to print (--defis only)
     public/pianova/<88 days>/     a piano that gains one key a day until Piano Day; the keyboard to colour
@@ -56,6 +57,8 @@ keyboard, the challenges, the 88 days, the workshop, the sleep pages, the tune s
 button of the TV have their four languages in clavier.json, defis.json, jours.json, atelier.json,
 sommeil.json, air.json and bouton.json. The guide that says which app goes with which TV is in choix.json:
 « teles » holds, for each kind of TV, whether Zapio controls it and the guide that goes on from there.
+The pages that compare an app with others are in comparer.json. A row of « applications » is: name, official
+page (empty for our app), systems, then one text per column. Read those pages again before changing the date.
 The sign for guests and the page its code opens are in maison.json;
 what they say in the language of each guest is in maison-langues.json. In the same way, the page that Kleara
 sends after a clean-up is in libere.json and libere-langues.json (words of the app itself). The full-screen
@@ -154,6 +157,7 @@ for lg in ("fr", "en", "es", "pt"):  # And this one comes first: it leads to the
     if {row[0] for row in CHOICE[lg]["page"]["teles"]} != set(CHOICE["teles"]):
         raise SystemExit(f"choix.json, {lg}: not the same TVs as in « teles »")
     GUIDES["zapio"][lg]["pages"].insert(0, CHOICE[lg]["page"])
+COMPARE = json.loads((HERE / "comparer.json").read_text(encoding="utf-8"))
 
 UI = {
     "fr": dict(lang="fr-CA", skip="Aller au contenu", home="/", name="Français", others="Autres langues", get="Disponible sur", brief="{}, en bref", feat="Ce que fait l’app",
@@ -325,6 +329,17 @@ def evenings_path(lg: str) -> str:
 def fire_path(lg: str) -> str:
     """Address of the full-screen fireplace."""
     return path(f"lunavo/{FIRE[lg]['adresse']}", lg)
+
+
+def compare_path(slug: str, lg: str) -> str:
+    """Address of the page that puts an app next to others."""
+    return path(f"{slug}/{COMPARE[lg]['pages'][slug]['adresse']}", lg)
+
+
+def compare_link(slug: str, lg: str) -> str:
+    """The link to that page, for the apps and the languages that have one."""
+    p = COMPARE.get(lg, {"pages": {}})["pages"].get(slug)
+    return f'<a href="{compare_path(slug, lg)}">{esc(p["nom"])}</a>' if p else ""
 
 
 def guide_path(slug: str, lg: str, ident: str) -> str:
@@ -532,13 +547,13 @@ def page(slug: str, lg: str) -> str:
     guides = guide_list(slug, lg) + "\n" if slug in GUIDES else ""
     # One paragraph that says what the app is, for whom and what is free: search engines and assistants
     # such as ChatGPT quote passages, not whole pages.
-    brief = ""
+    brief, compared = "", compare_link(slug, lg)
     if "bref" in t:
         brief = f"""
     <section aria-labelledby="bref">
       <div class="wrap">
         <h2 id="bref">{esc(u['brief'].format(app['name']))}</h2>
-        <p class="lead">{esc(t['bref'])}</p>
+        <p class="lead">{esc(t['bref'])}</p>{f'{chr(10)}        <p class="trial">{compared}</p>' if compared else ""}
       </div>
     </section>
 """
@@ -846,6 +861,18 @@ def finder(slug: str, lg: str, p: dict) -> tuple[str, str, dict]:
           </div>""", "", t["textes"]
 
 
+# How each online tool is drawn, and its scripts.
+PLAYERS = {"piano": (piano, "airs piano"), "sons": (sleep, "sons"), "photos": (finder, "photos")}
+
+
+def other_tools(slug: str, lg: str, here: str | None = None) -> str:
+    """What follows an online tool: its other pages, except the one we are on, then the guides of the app."""
+    t = TOOLS[slug][lg]
+    links = "".join(f'<li><a href="{tool_path(slug, lg, x["id"])}">{esc(x["nom"])}</a></li>'
+                    for x in t["pages"] if x.get("id", here) != here)
+    return (link_section("autres", t["autres"], links) if links else "") + (guide_list(slug, lg) if slug in GUIDES else "")
+
+
 def tool_page(slug: str, lg: str, p: dict) -> str:
     app, t, u = APPS[slug], TOOLS[slug][lg], TOOL_UI[lg]
     ident = p.get("id")
@@ -860,7 +887,8 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
     ]
     if "faq" in p:
         ld.append(faq_ld(url, lg, p["faq"]))
-    player, reading, data = {"piano": piano, "sons": sleep, "photos": finder}[TOOLS[slug]["outil"]](slug, lg, p)
+    draw, scripts = PLAYERS[TOOLS[slug]["outil"]]
+    player, reading, data = draw(slug, lg, p)
     credit = printable = ""
     if TOOLS[slug]["outil"] == "piano":
         credit = CREDIT[lg]
@@ -875,19 +903,8 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
         printable += (f' <a href="{evenings_path(lg)}">{esc(SLEEP[lg]["soirs"]["nom"])}</a>'
                       f' <a href="{bedtime_path(lg)}">{esc(SLEEP[lg]["coucher"]["nom"])}</a>'
                       f' <a href="{fire_path(lg)}">{esc(FIRE[lg]["nom"])}</a>')
+    printable += f" {compare_link(slug, lg)}".rstrip()
     crumbs = " › ".join(f'<a href="{to}">{esc(name)}</a>' for name, to in trail)
-    others = "".join(f'<li><a href="{tool_path(slug, lg, x["id"])}">{esc(x["nom"])}</a></li>'
-                     for x in t["pages"] if x.get("id", ident) != ident)
-    if others:
-        others = f"""
-    <section aria-labelledby="autres">
-      <div class="wrap">
-        <h2 id="autres">{esc(t['autres'])}</h2>
-        <ul class="liens" role="list">{others}</ul>
-      </div>
-    </section>"""
-    if slug in GUIDES:
-        others += guide_list(slug, lg)
     faq = f"""
     <section aria-labelledby="faq">
       <div class="wrap">
@@ -915,11 +932,82 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
         </div>
       </div>
     </section>
-{reading}{faq}{others}
-    <script type="application/json" id="textes">{json.dumps(data, ensure_ascii=False).replace('</', '<' + chr(92) + '/')}</script>"""
-    scripts = {"piano": "airs piano"}.get(TOOLS[slug]["outil"], TOOLS[slug]["outil"])
+{reading}{faq}{other_tools(slug, lg, ident)}
+    {data_island(data)}"""
     share = baby_picture(lg, "-og") if "regles" in p else ""
     return shell(slug, lg, paths, p["titre"], p["description"], ld, main, scripts, credit, share)
+
+
+def compare_page(slug: str, lg: str) -> str:
+    """Our app next to the ones people leave, or hesitate about: what each one costs, shows and needs. The
+    online tool of the app comes first, so that the answer can be tried at once."""
+    app, t, u = APPS[slug], TOOLS[slug][lg], TOOL_UI[lg]
+    words, p = COMPARE[lg]["mots"], COMPARE[lg]["pages"][slug]
+    paths = {x: compare_path(slug, x) for x in UI}
+    url, btn = SITE + paths[lg], button(slug, lg, f"{slug}-comparer")
+    trail = [(app["name"], path(slug, lg)), (t["nom"], tool_path(slug, lg))]
+    ld = [breadcrumbs([*trail, (p["h1"], paths[lg])]), faq_ld(url, lg, p["faq"])]
+    draw, scripts = PLAYERS[TOOLS[slug]["outil"]]
+    player, _, data = draw(slug, lg, t["pages"][0])
+    crumbs = " › ".join(f'<a href="{to}">{esc(name)}</a>' for name, to in trail)
+    columns = p["colonnes"]
+    head = "".join(f'<th scope="col" role="columnheader">{esc(x)}</th>' for x in columns)
+    rows = ""
+    for name, to, systems, *cells in p["applications"]:
+        if len(cells) != len(columns) - 1:
+            raise SystemExit(f"comparer.json, {lg}, {slug}, {name}: not one text per column")
+        kind, label = ("", "") if to else (' class="notre"', f" <em>{esc(words['notre'])}</em>")
+        rows += (f'\n            <tr role="row"{kind}><th scope="row" role="rowheader"><a href="{esc(to or path(slug, lg))}">{esc(name)}</a>'
+                 f"{label}<small>{esc(systems)}</small></th>"
+                 + "".join(f'<td role="cell" data-colonne="{esc(x)}">{esc(cell)}</td>' for x, cell in zip(columns[1:], cells)) + "</tr>")
+    main = f"""    <section class="outil" aria-labelledby="h1">
+      <div class="wrap">
+        <nav class="fil" aria-label="{u['trail']}">{crumbs}</nav>
+        <h1 id="h1">{esc(p['h1'])}</h1>
+        <p class="lead">{esc(p['intro'])}</p>
+        <p class="trial"><a href="#comparer">{esc(words['voir'])}</a></p>
+        <div class="jeu {TOOLS[slug]['outil']}">
+          {player}
+        </div>
+        <p class="partage"><button type="button" data-partager="{esc(p['partage'])}" data-copie="{u['copied']}">{u['share']}</button></p>
+        <div class="suite">
+          <img src="{IMG}/{slug}-icon.webp" width="64" height="64" alt="">
+          <p><strong>{esc(t['suite'])}</strong>{esc(t['suite_texte'])}</p>
+          {btn}
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="comparer">
+      <div class="wrap">
+        <h2 id="comparer">{esc(p['comparer'])}</h2>
+        <p class="intro">{esc(p['franc'])}</p>
+        <table class="comparer" role="table" aria-labelledby="comparer">
+          <thead role="rowgroup"><tr role="row">{head}</tr></thead>
+          <tbody role="rowgroup">{rows}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap texte guide">{reading(slug, lg, p["sections"])}
+      </div>
+    </section>
+
+    <section aria-labelledby="faq">
+      <div class="wrap">
+        <div class="faq">
+          <h2 id="faq">{WORDS[lg]['faq']}</h2>{questions(p['faq'])}
+        </div>
+        <p class="again">{btn}</p>
+        <p class="note">{linked(p['note'])}</p>
+      </div>
+    </section>
+{other_tools(slug, lg)}
+    {data_island(data)}"""
+    credit = CREDIT[lg] if TOOLS[slug]["outil"] == "piano" else ""
+    return shell(slug, lg, paths, p["titre"], p["description"], ld, main, scripts, credit)
 
 
 # ---------- Guides: the lost remote, one page per kind of TV (Zapio); the full phone (Kleara) ----------
@@ -934,7 +1022,7 @@ def reading(slug: str, lg: str, sections: list) -> str:
     """The text of a guide. A section can end with the name of the guide that goes on from there."""
     text = ""
     for title, body, *guide in sections:
-        text += f"\n        <h2>{one_piece(title)}</h2>" + "".join(f"\n        <p>{esc(x)}</p>" for x in body)
+        text += f"\n        <h2>{one_piece(title)}</h2>" + "".join(f"\n        <p>{linked(x)}</p>" for x in body)
         if guide:
             name = next(q["h1"] for q in GUIDES[slug][lg]["pages"] if q["id"] == guide[0])
             text += f'\n        <p class="trial"><a href="{guide_path(slug, lg, guide[0])}">{one_piece(name)}</a></p>'
@@ -2542,6 +2630,7 @@ def addresses() -> list[dict]:
     pages += [{lg: tune_path(lg) for lg in UI}, {lg: days_path(lg) for lg in UI}, {lg: workshop_path(lg) for lg in UI}]
     pages += [{lg: sleep_path(kind, lg) for lg in UI} for kind in ("coucher", "soirs")]
     pages.append({lg: fire_path(lg) for lg in FIRE})
+    pages += [{lg: compare_path(s, lg) for lg in UI} for s in COMPARE["fr"]["pages"]]
     pages += [{lg: sign_path(lg) for lg in UI}, {lg: home_path(lg) for lg in UI}]
     return pages
 
@@ -2702,6 +2791,8 @@ def main() -> None:
             write(freed_path(step, lg), freed_page(step, lg))
         for slug in CHALLENGES:
             write(challenge_path(slug, lg), challenge_page(slug, lg))
+        for slug in COMPARE[lg]["pages"]:
+            write(compare_path(slug, lg), compare_page(slug, lg))
     for lg in FIRE:
         write(fire_path(lg), fire_page(lg))
     sitemap()

@@ -224,3 +224,23 @@ footer nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 12px 0; }
 /* Scripts whose letters are joined or stacked: no tightened letters, more room between the lines. */
 :is(h1, h2, .btn small):is(:lang(ar), :lang(he), :lang(hi), :lang(th)) { letter-spacing: normal; }
 :is(h1, h2):is(:lang(ar), :lang(hi), :lang(th)) { line-height: 1.32; }
+
+/* Our app next to others: a table, and on a phone one card per app, where each text says its column. */
+.outil .lead + .trial { margin: -14px 0 16px; }
+.comparer { width: 100%; border-collapse: collapse; font-size: 16px; }
+.comparer th, .comparer td { padding: 16px 14px; text-align: start; vertical-align: top; border-bottom: 1px solid var(--line); }
+.comparer thead th { padding-block: 0 10px; font-size: 14px; font-weight: 600; color: var(--muted); }
+.comparer td { color: #d3daea; }
+.comparer tbody th { min-width: 230px; font-size: 18px; }
+.comparer em { display: inline-block; margin-inline-start: 6px; font-size: 13px; font-style: normal; font-weight: 600; color: var(--accent-ink); }
+.comparer small { display: block; margin-top: 2px; font-size: 14px; font-weight: 400; color: var(--muted); }
+.comparer .notre { background: var(--card-hi); }
+@media (max-width: 799px) {
+  .comparer, .comparer tbody { display: grid; gap: 14px; }
+  .comparer thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); }
+  .comparer tr { display: grid; gap: 8px; padding: 18px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+  .comparer th, .comparer td { padding: 0; border: 0; }
+  .comparer tbody th { margin-bottom: 6px; font-size: 20px; }
+  .comparer td { display: grid; grid-template-columns: 6.5em 1fr; gap: 12px; }
+  .comparer td::before { content: attr(data-colonne); color: var(--muted); }
+}
