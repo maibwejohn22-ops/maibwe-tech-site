@@ -22,7 +22,7 @@
      ["Noice", "https://play.google.com/store/apps/details?id=com.github.ashutoshgngwr.noice", "Android", "Gratuit : 31 sons. Les autres : un abonnement.", "Non", "Avec l’abonnement", "Beaucoup de mélanges, avec Internet"],
      ["White Noise Lite", "https://play.google.com/store/apps/details?id=com.tmsoft.whitenoise.lite", "Android, iPhone", "Gratuit. Version complète payante.", "Oui", "Oui", "Un grand choix, si la publicité ne vous gêne pas"],
      ["myNoise", "https://play.google.com/store/apps/details?id=com.mynoise.mynoise", "Android, iPhone", "Un seul achat. Essai de 14 jours sur Android.", "Non", "Oui", "Régler un paysage sonore dans ses moindres détails"],
-     ["BetterSleep", "https://www.bettersleep.com/support/en/articles/15602562-is-bettersleep-free", "Android, iPhone", "Abonnement, ou achat à vie. Essai gratuit au début.", "Non précisé", "Oui, pour les sons", "Les histoires, les méditations et le suivi du sommeil"]
+     ["BetterSleep", "https://www.bettersleep.com/support/en/articles/15602562-is-bettersleep-free", "Android, iPhone", "Abonnement, ou achat à vie. Essai gratuit au début.", "Non", "Oui, pour les sons", "Les histoires, les méditations et le suivi du sommeil"]
     ],
     "sections": [
      ["Laquelle choisir ?", [
@@ -159,7 +159,7 @@
      ["Noice", "https://play.google.com/store/apps/details?id=com.github.ashutoshgngwr.noice", "Android", "Free: 31 sounds. The others: a subscription.", "No", "With the subscription", "Lots of mixes, while online"],
      ["White Noise Lite", "https://play.google.com/store/apps/details?id=com.tmsoft.whitenoise.lite", "Android, iPhone", "Free. Paid full version.", "Yes", "Yes", "A wide choice, if ads don’t bother you"],
      ["myNoise", "https://play.google.com/store/apps/details?id=com.mynoise.mynoise", "Android, iPhone", "One purchase. 14-day trial on Android.", "No", "Yes", "Tuning a soundscape down to the last detail"],
-     ["BetterSleep", "https://www.bettersleep.com/support/en/articles/15602562-is-bettersleep-free", "Android, iPhone", "Subscription, or a lifetime purchase. Free trial at the start.", "Not stated", "Yes, for sounds", "Stories, meditations and sleep tracking"]
+     ["BetterSleep", "https://www.bettersleep.com/support/en/articles/15602562-is-bettersleep-free", "Android, iPhone", "Subscription, or a lifetime purchase. Free trial at the start.", "No", "Yes, for sounds", "Stories, meditations and sleep tracking"]
     ],
     "sections": [
      ["Which one should you choose?", [
@@ -296,7 +296,7 @@
      ["Noice", "https://play.google.com/store/apps/details?id=com.github.ashutoshgngwr.noice", "Android", "Gratis: 31 sonidos. Los demás: una suscripción.", "No", "Con la suscripción", "Muchas mezclas, con internet"],
      ["White Noise Lite", "https://play.google.com/store/apps/details?id=com.tmsoft.whitenoise.lite", "Android, iPhone", "Gratis. Versión completa de pago.", "Sí", "Sí", "Mucha variedad, si no te molestan los anuncios"],
      ["myNoise", "https://play.google.com/store/apps/details?id=com.mynoise.mynoise", "Android, iPhone", "Un solo pago. Prueba de 14 días en Android.", "No", "Sí", "Ajustar un paisaje sonoro hasta el último detalle"],
-     ["BetterSleep", "https://www.bettersleep.com/support/en/articles/15602562-is-bettersleep-free", "Android, iPhone", "Suscripción o compra de por vida. Prueba gratis al principio.", "No lo indica", "Sí, los sonidos", "Las historias, las meditaciones y el seguimiento del sueño"]
+     ["BetterSleep", "https://www.bettersleep.com/support/en/articles/15602562-is-bettersleep-free", "Android, iPhone", "Suscripción o compra de por vida. Prueba gratis al principio.", "No", "Sí, los sonidos", "Las historias, las meditaciones y el seguimiento del sueño"]
     ],
     "sections": [
      ["¿Cuál elegir?", [
@@ -433,7 +433,7 @@
      ["Noice", "https://play.google.com/store/apps/details?id=com.github.ashutoshgngwr.noice", "Android", "Grátis: 31 sons. Os outros: uma assinatura.", "Não", "Com a assinatura", "Muitas misturas, com internet"],
      ["White Noise Lite", "https://play.google.com/store/apps/details?id=com.tmsoft.whitenoise.lite", "Android, iPhone", "Grátis. Versão completa paga.", "Sim", "Sim", "Muita variedade, se os anúncios não incomodam"],
      ["myNoise", "https://play.google.com/store/apps/details?id=com.mynoise.mynoise", "Android, iPhone", "Uma única compra. Teste de 14 dias no Android.", "Não", "Sim", "Ajustar uma paisagem sonora nos mínimos detalhes"],
-     ["BetterSleep", "https://www.bettersleep.com/support/en/articles/15602562-is-bettersleep-free", "Android, iPhone", "Assinatura ou compra vitalícia. Teste grátis no começo.", "Não informado", "Sim, os sons", "Histórias, meditações e monitoramento do sono"]
+     ["BetterSleep", "https://www.bettersleep.com/support/en/articles/15602562-is-bettersleep-free", "Android, iPhone", "Assinatura ou compra vitalícia. Teste grátis no começo.", "Não", "Sim, os sons", "Histórias, meditações e monitoramento do sono"]
     ],
     "sections": [
      ["Qual escolher?", [
