@@ -225,7 +225,8 @@
             <div class="reglages">
               <button type="button" id="son" aria-pressed="false">Lyd</button>
               <input type="range" id="volume" min="0" max="1" step="0.01" value="0.75" aria-label="Lydstyrke">
-              <label>Sluk efter <select id="minuterie"><option value="0" selected>Aldrig</option><option value="30">30 min.</option><option value="60">1 time</option><option value="120">2 timer</option><option value="180">3 timer</option></select></label>
+              <label>Lysstyrke <input type="range" id="clarte" min="0.2" max="1" step="0.05" value="1" autocomplete="off"></label>
+              <label>Sluk efter <select autocomplete="off" id="minuterie"><option value="0" selected>Aldrig</option><option value="30">30 min.</option><option value="60">1 time</option><option value="120">2 timer</option><option value="180">3 timer</option></select></label>
               <label><input type="checkbox" id="horloge"> Vis klokken</label>
               <button type="button" id="quitter" hidden>Luk fuld skærm</button>
               <span id="etat" role="status"></span>
@@ -261,7 +262,7 @@
         <p>Flammerne er beregnet billede for billede, og så kører filmen i ring uden synlige klip. Intet afbryder den: ingen reklame midt i det hele, intet ”Ser du stadig med?”.</p>
         <p>Filmen fylder cirka 7 MB på et tv eller en computer og 3 MB på en telefon. Lyden lægger mindre end 1 MB til. Det hele hentes én gang og kører så i ring.</p>
         <h2>Kan en pejs give indbrænding på et OLED-tv?</h2>
-        <p>Risikoen for indbrænding kommer mest fra det, der ikke bevæger sig: brændet, et logo, et ur. Her er der intet logo, og i fuld skærm flytter hele billedet sig meget langsomt. Sony fraråder også lyse stillbilleder på OLED-tv (<a href="https://www.sony.dk/electronics/support/articles/00173479">råd fra Sony</a>). Vælg derfor hellere ilden eller regnen end månen til en lang aften, lad klokken være skjult, og indstil ”Sluk efter”.</p>
+        <p>Risikoen for indbrænding kommer mest fra det, der ikke bevæger sig: brændet, et logo, et ur. Her er der intet logo, og i fuld skærm flytter hele billedet sig meget langsomt. Sony fraråder også lyse stillbilleder på OLED-tv (<a href="https://www.sony.dk/electronics/support/articles/00173479">råd fra Sony</a>). Vælg derfor hellere ilden eller regnen end månen til en lang aften, skru ned for ”Lysstyrke”, lad klokken være skjult, og indstil ”Sluk efter”.</p>
       </div>
     </section>
 

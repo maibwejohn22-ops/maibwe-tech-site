@@ -225,7 +225,8 @@
             <div class="reglages">
               <button type="button" id="son" aria-pressed="false">Son</button>
               <input type="range" id="volume" min="0" max="1" step="0.01" value="0.75" aria-label="Volume">
-              <label>S’éteint après <select id="minuterie"><option value="0" selected>Jamais</option><option value="30">30 min</option><option value="60">1 heure</option><option value="120">2 heures</option><option value="180">3 heures</option></select></label>
+              <label>Luminosité <input type="range" id="clarte" min="0.2" max="1" step="0.05" value="1" autocomplete="off"></label>
+              <label>S’éteint après <select autocomplete="off" id="minuterie"><option value="0" selected>Jamais</option><option value="30">30 min</option><option value="60">1 heure</option><option value="120">2 heures</option><option value="180">3 heures</option></select></label>
               <label><input type="checkbox" id="horloge"> Afficher l’heure</label>
               <button type="button" id="quitter" hidden>Quitter le plein écran</button>
               <span id="etat" role="status"></span>
@@ -261,7 +262,7 @@
         <p>Les flammes sont calculées image par image, puis le film tourne en boucle sans coupure visible. Rien ne vient l’interrompre : pas de pub au milieu, pas de question « êtes-vous toujours là ? ».</p>
         <p>Le film pèse environ 7 Mo sur la télé ou l’ordinateur, et 3 Mo sur un téléphone. Le son ajoute moins de 1 Mo. Tout est chargé une fois, puis tourne en boucle.</p>
         <h2>Un feu de cheminée peut-il marquer une télé OLED ?</h2>
-        <p>Le risque de marque, ou « burn-in », vient surtout de ce qui ne bouge pas : les bûches, un logo, une horloge. Ici, il n’y a pas de logo et, en plein écran, toute l’image se déplace très lentement. Sony conseille aussi d’éviter les images fixes et claires sur une télé OLED (<a href="https://www.sony.fr/electronics/support/articles/00173479">conseils de Sony</a>). Pour une longue soirée, choisissez donc le feu ou la pluie plutôt que la lune, laissez l’heure cachée et réglez « S’éteint après ».</p>
+        <p>Le risque de marque, ou « burn-in », vient surtout de ce qui ne bouge pas : les bûches, un logo, une horloge. Ici, il n’y a pas de logo et, en plein écran, toute l’image se déplace très lentement. Sony conseille aussi d’éviter les images fixes et claires sur une télé OLED (<a href="https://www.sony.fr/electronics/support/articles/00173479">conseils de Sony</a>). Pour une longue soirée, choisissez donc le feu ou la pluie plutôt que la lune, baissez « Luminosité », laissez l’heure cachée et réglez « S’éteint après ».</p>
       </div>
     </section>
 

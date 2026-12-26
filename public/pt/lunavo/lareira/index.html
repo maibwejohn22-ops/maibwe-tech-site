@@ -225,7 +225,8 @@
             <div class="reglages">
               <button type="button" id="son" aria-pressed="false">Som</button>
               <input type="range" id="volume" min="0" max="1" step="0.01" value="0.75" aria-label="Volume">
-              <label>Apagar depois de <select id="minuterie"><option value="0" selected>Nunca</option><option value="30">30 min</option><option value="60">1 hora</option><option value="120">2 horas</option><option value="180">3 horas</option></select></label>
+              <label>Brilho <input type="range" id="clarte" min="0.2" max="1" step="0.05" value="1" autocomplete="off"></label>
+              <label>Apagar depois de <select autocomplete="off" id="minuterie"><option value="0" selected>Nunca</option><option value="30">30 min</option><option value="60">1 hora</option><option value="120">2 horas</option><option value="180">3 horas</option></select></label>
               <label><input type="checkbox" id="horloge"> Mostrar a hora</label>
               <button type="button" id="quitter" hidden>Sair da tela cheia</button>
               <span id="etat" role="status"></span>
@@ -261,7 +262,7 @@
         <p>As chamas são calculadas quadro a quadro, e depois o vídeo se repete sem corte visível. Nada interrompe: nenhum anúncio no meio, nenhuma pergunta “você ainda está aí?”.</p>
         <p>O vídeo pesa cerca de 7 MB na TV ou no computador, e 3 MB no celular. O som acrescenta menos de 1 MB. Tudo é carregado uma vez e depois se repete.</p>
         <h2>Um vídeo de lareira pode causar burn-in em uma TV OLED?</h2>
-        <p>O risco de burn-in vem principalmente do que não se mexe: a lenha, um logotipo, um relógio. Aqui não há logotipo e, em tela cheia, a imagem inteira se desloca bem devagar. A Sony também aconselha evitar imagens fixas e claras em uma TV OLED (<a href="https://www.sony.com.br/electronics/support/articles/00173479">conselhos da Sony</a>). Para uma noite longa, escolha o fogo ou a chuva em vez da lua, deixe a hora escondida e ajuste “Apagar depois de”.</p>
+        <p>O risco de burn-in vem principalmente do que não se mexe: a lenha, um logotipo, um relógio. Aqui não há logotipo e, em tela cheia, a imagem inteira se desloca bem devagar. A Sony também aconselha evitar imagens fixas e claras em uma TV OLED (<a href="https://www.sony.com.br/electronics/support/articles/00173479">conselhos da Sony</a>). Para uma noite longa, escolha o fogo ou a chuva em vez da lua, diminua “Brilho”, deixe a hora escondida e ajuste “Apagar depois de”.</p>
       </div>
     </section>
 

@@ -2453,6 +2453,8 @@ def fire_page(lg: str) -> str:
         evening += [(tool_path("lunavo", lg, p.get("id")), p.get("nom") or p["h1"]) for p in TOOLS["lunavo"][lg]["pages"]]
         others = "\n" + link_section("autres", t["autres"], "".join(f'<li><a href="{to}">{esc(name)}</a></li>' for to, name in evening))
     durations = t["duree"] if "duree" in t else SLEEP[lg]["duree"]
+    # A browser that gives the menu its last choice back would promise a timer that is not running.
+    timer = minutes_list("minuterie", (0, 30, 60, 120, 180), 0, durations, t["jamais"]).replace("<select", '<select autocomplete="off"')
     data = {"sons": FIRE_SOUNDS, "scenes": names, "charge": t["charge"], "echec": t["echec"]}
     main = f"""    <section class="outil" aria-labelledby="h1">
       <div class="wrap">
@@ -2473,7 +2475,8 @@ def fire_page(lg: str) -> str:
             <div class="reglages">
               <button type="button" id="son" aria-pressed="false">{esc(t['son'])}</button>
               <input type="range" id="volume" min="0" max="1" step="0.01" value="0.75" aria-label="{esc(t['volume'])}">
-              <label>{esc(t['minuterie'])} {minutes_list("minuterie", (0, 30, 60, 120, 180), 0, durations, t["jamais"])}</label>
+              <label>{esc(t['clarte'])} <input type="range" id="clarte" min="0.2" max="1" step="0.05" value="1" autocomplete="off"></label>
+              <label>{esc(t['minuterie'])} {timer}</label>
               <label><input type="checkbox" id="horloge"> {esc(t['horloge'])}</label>
               <button type="button" id="quitter" hidden>{esc(t['quitter'])}</button>
               <span id="etat" role="status"></span>

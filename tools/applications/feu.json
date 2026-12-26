@@ -28,6 +28,7 @@
     "plein": "Plein écran, avec le son",
     "son": "Son",
     "volume": "Volume",
+    "clarte": "Luminosité",
     "minuterie": "S’éteint après",
     "jamais": "Jamais",
     "horloge": "Afficher l’heure",
@@ -51,7 +52,7 @@
     "suite_texte": "Dans Lunavo, le feu, la pluie et la mer sont gratuits aussi. Ils jouent sans Internet, écran éteint, avec une minuterie de 15 minutes à 4 heures. Sans compte ni publicité. Pour Android.",
     "lire": [
       ["Un feu fait pour durer toute la soirée", ["Les flammes sont calculées image par image, puis le film tourne en boucle sans coupure visible. Rien ne vient l’interrompre : pas de pub au milieu, pas de question « êtes-vous toujours là ? ».", "Le film pèse environ 7 Mo sur la télé ou l’ordinateur, et 3 Mo sur un téléphone. Le son ajoute moins de 1 Mo. Tout est chargé une fois, puis tourne en boucle."]],
-      ["Un feu de cheminée peut-il marquer une télé OLED ?", ["Le risque de marque, ou « burn-in », vient surtout de ce qui ne bouge pas : les bûches, un logo, une horloge. Ici, il n’y a pas de logo et, en plein écran, toute l’image se déplace très lentement. Sony conseille aussi d’éviter les images fixes et claires sur une télé OLED ([conseils de Sony](https://www.sony.fr/electronics/support/articles/00173479)). Pour une longue soirée, choisissez donc le feu ou la pluie plutôt que la lune, laissez l’heure cachée et réglez « S’éteint après »."]]
+      ["Un feu de cheminée peut-il marquer une télé OLED ?", ["Le risque de marque, ou « burn-in », vient surtout de ce qui ne bouge pas : les bûches, un logo, une horloge. Ici, il n’y a pas de logo et, en plein écran, toute l’image se déplace très lentement. Sony conseille aussi d’éviter les images fixes et claires sur une télé OLED ([conseils de Sony](https://www.sony.fr/electronics/support/articles/00173479)). Pour une longue soirée, choisissez donc le feu ou la pluie plutôt que la lune, baissez « Luminosité », laissez l’heure cachée et réglez « S’éteint après »."]]
     ],
     "faq": [
       ["Comment mettre un feu de cheminée sur la télé sans Netflix ni YouTube ?", "Ouvrez {court} dans le navigateur web de la télé, ou sur un ordinateur relié à la télé, puis choisissez « Plein écran, avec le son ». C’est gratuit, sans compte et sans pub."],
@@ -82,6 +83,7 @@
     "plein": "Full screen, with sound",
     "son": "Sound",
     "volume": "Volume",
+    "clarte": "Brightness",
     "minuterie": "Turn off after",
     "jamais": "Never",
     "horloge": "Show the time",
@@ -105,7 +107,7 @@
     "suite_texte": "In Lunavo, the fire, the rain and the sea are free too. They play with no internet and the screen off, with a timer from 15 minutes to 4 hours. No account, no ads. For Android.",
     "lire": [
       ["A fire made to last all evening", ["The flames are computed frame by frame, then the film loops with no visible cut. Nothing interrupts it: no ad in the middle, no “are you still there?”.", "The film weighs about 7 MB on a TV or a computer, and 3 MB on a phone. The sound adds less than 1 MB. Everything loads once, then loops."]],
-      ["Can a fireplace video cause burn-in on an OLED TV?", ["The risk of burn-in comes mostly from what does not move: the logs, a logo, a clock. Here there is no logo, and in full screen the whole picture moves very slowly. Sony also advises against bright still pictures on an OLED TV ([Sony’s advice](https://www.sony.com/electronics/support/articles/00173479)). For a long evening, choose the fire or the rain rather than the moon, keep the time hidden and set “Turn off after”."]]
+      ["Can a fireplace video cause burn-in on an OLED TV?", ["The risk of burn-in comes mostly from what does not move: the logs, a logo, a clock. Here there is no logo, and in full screen the whole picture moves very slowly. Sony also advises against bright still pictures on an OLED TV ([Sony’s advice](https://www.sony.com/electronics/support/articles/00173479)). For a long evening, choose the fire or the rain rather than the moon, lower “Brightness”, keep the time hidden and set “Turn off after”."]]
     ],
     "faq": [
       ["How do I put a fireplace on my TV without Netflix or YouTube?", "Open {court} in the web browser of the TV, or on a computer connected to the TV, then choose “Full screen, with sound”. It is free, with no account and no ads."],
@@ -136,6 +138,7 @@
     "plein": "Pantalla completa, con sonido",
     "son": "Sonido",
     "volume": "Volumen",
+    "clarte": "Brillo",
     "minuterie": "Se apaga después de",
     "jamais": "Nunca",
     "horloge": "Mostrar la hora",
@@ -159,7 +162,7 @@
     "suite_texte": "En Lunavo, el fuego, la lluvia y el mar también son gratis. Suenan sin internet y con la pantalla apagada, con un temporizador de 15 minutos a 4 horas. Sin cuenta ni anuncios. Para Android.",
     "lire": [
       ["Un fuego hecho para durar toda la noche", ["Las llamas se calculan imagen por imagen, y luego el video se repite sin cortes visibles. Nada lo interrumpe: ni un anuncio a la mitad, ni la pregunta «¿sigues ahí?».", "El video pesa unos 7 MB en la tele o la computadora, y 3 MB en un teléfono. El sonido añade menos de 1 MB. Todo se descarga una vez y luego se repite."]],
-      ["¿Un video de chimenea puede quemar una pantalla OLED?", ["El riesgo de quemado viene sobre todo de lo que no se mueve: los troncos, un logo, un reloj. Aquí no hay logo y, a pantalla completa, toda la imagen se desplaza muy despacio. Sony también aconseja evitar las imágenes fijas y claras en una tele OLED ([consejos de Sony](https://www.sony.es/electronics/support/articles/00173479)). Para una noche larga, elige el fuego o la lluvia en lugar de la luna, deja la hora oculta y ajusta «Se apaga después de»."]]
+      ["¿Un video de chimenea puede quemar una pantalla OLED?", ["El riesgo de quemado viene sobre todo de lo que no se mueve: los troncos, un logo, un reloj. Aquí no hay logo y, a pantalla completa, toda la imagen se desplaza muy despacio. Sony también aconseja evitar las imágenes fijas y claras en una tele OLED ([consejos de Sony](https://www.sony.es/electronics/support/articles/00173479)). Para una noche larga, elige el fuego o la lluvia en lugar de la luna, baja «Brillo», deja la hora oculta y ajusta «Se apaga después de»."]]
     ],
     "faq": [
       ["¿Cómo pongo una chimenea en la tele sin Netflix ni YouTube?", "Abre {court} en el navegador web de la tele, o en una computadora conectada a la tele, y elige «Pantalla completa, con sonido». Es gratis, sin cuenta y sin anuncios."],
@@ -190,6 +193,7 @@
     "plein": "Tela cheia, com som",
     "son": "Som",
     "volume": "Volume",
+    "clarte": "Brilho",
     "minuterie": "Apagar depois de",
     "jamais": "Nunca",
     "horloge": "Mostrar a hora",
@@ -213,7 +217,7 @@
     "suite_texte": "No Lunavo, o fogo, a chuva e o mar também são grátis. Eles tocam sem internet e com a tela apagada, com um timer de 15 minutos a 4 horas. Sem conta e sem anúncios. Para Android.",
     "lire": [
       ["Um fogo feito para durar a noite toda", ["As chamas são calculadas quadro a quadro, e depois o vídeo se repete sem corte visível. Nada interrompe: nenhum anúncio no meio, nenhuma pergunta “você ainda está aí?”.", "O vídeo pesa cerca de 7 MB na TV ou no computador, e 3 MB no celular. O som acrescenta menos de 1 MB. Tudo é carregado uma vez e depois se repete."]],
-      ["Um vídeo de lareira pode causar burn-in em uma TV OLED?", ["O risco de burn-in vem principalmente do que não se mexe: a lenha, um logotipo, um relógio. Aqui não há logotipo e, em tela cheia, a imagem inteira se desloca bem devagar. A Sony também aconselha evitar imagens fixas e claras em uma TV OLED ([conselhos da Sony](https://www.sony.com.br/electronics/support/articles/00173479)). Para uma noite longa, escolha o fogo ou a chuva em vez da lua, deixe a hora escondida e ajuste “Apagar depois de”."]]
+      ["Um vídeo de lareira pode causar burn-in em uma TV OLED?", ["O risco de burn-in vem principalmente do que não se mexe: a lenha, um logotipo, um relógio. Aqui não há logotipo e, em tela cheia, a imagem inteira se desloca bem devagar. A Sony também aconselha evitar imagens fixas e claras em uma TV OLED ([conselhos da Sony](https://www.sony.com.br/electronics/support/articles/00173479)). Para uma noite longa, escolha o fogo ou a chuva em vez da lua, diminua “Brilho”, deixe a hora escondida e ajuste “Apagar depois de”."]]
     ],
     "faq": [
       ["Como colocar uma lareira na TV sem Netflix nem YouTube?", "Abra {court} no navegador da TV, ou em um computador ligado à TV, e escolha “Tela cheia, com som”. É grátis, sem conta e sem anúncios."],

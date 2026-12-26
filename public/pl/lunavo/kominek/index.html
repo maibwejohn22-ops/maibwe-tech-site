@@ -225,7 +225,8 @@
             <div class="reglages">
               <button type="button" id="son" aria-pressed="false">Dźwięk</button>
               <input type="range" id="volume" min="0" max="1" step="0.01" value="0.75" aria-label="Głośność">
-              <label>Wyłącz po <select id="minuterie"><option value="0" selected>Nigdy</option><option value="30">30 min</option><option value="60">1 godz.</option><option value="120">2 godz.</option><option value="180">3 godz.</option></select></label>
+              <label>Jasność <input type="range" id="clarte" min="0.2" max="1" step="0.05" value="1" autocomplete="off"></label>
+              <label>Wyłącz po <select autocomplete="off" id="minuterie"><option value="0" selected>Nigdy</option><option value="30">30 min</option><option value="60">1 godz.</option><option value="120">2 godz.</option><option value="180">3 godz.</option></select></label>
               <label><input type="checkbox" id="horloge"> Pokaż godzinę</label>
               <button type="button" id="quitter" hidden>Zamknij pełny ekran</button>
               <span id="etat" role="status"></span>
@@ -261,7 +262,7 @@
         <p>Płomienie są obliczane klatka po klatce, a potem film odtwarza się w pętli bez widocznego cięcia. Nic go nie przerywa: ani reklama w środku, ani pytanie „Czy nadal oglądasz?”.</p>
         <p>Film ma około 7 MB na telewizorze lub komputerze i 3 MB na telefonie. Dźwięk dodaje mniej niż 1 MB. Wszystko wczytuje się raz, a potem gra w pętli.</p>
         <h2>Czy kominek może wypalić ekran OLED?</h2>
-        <p>Ryzyko wypalenia dotyczy przede wszystkim tego, co się nie rusza: polan, logo, zegara. Tutaj nie ma logo, a na pełnym ekranie cały obraz bardzo powoli się przesuwa. Sony radzi też unikać jasnych, nieruchomych obrazów na telewizorach OLED (<a href="https://www.sony.pl/electronics/support/articles/00173479">porady Sony</a>). Na długi wieczór wybierz więc ogień lub deszcz zamiast księżyca, nie pokazuj godziny i ustaw „Wyłącz po”.</p>
+        <p>Ryzyko wypalenia dotyczy przede wszystkim tego, co się nie rusza: polan, logo, zegara. Tutaj nie ma logo, a na pełnym ekranie cały obraz bardzo powoli się przesuwa. Sony radzi też unikać jasnych, nieruchomych obrazów na telewizorach OLED (<a href="https://www.sony.pl/electronics/support/articles/00173479">porady Sony</a>). Na długi wieczór wybierz więc ogień lub deszcz zamiast księżyca, zmniejsz „Jasność”, nie pokazuj godziny i ustaw „Wyłącz po”.</p>
       </div>
     </section>
 

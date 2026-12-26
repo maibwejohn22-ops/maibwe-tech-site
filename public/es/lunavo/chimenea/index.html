@@ -225,7 +225,8 @@
             <div class="reglages">
               <button type="button" id="son" aria-pressed="false">Sonido</button>
               <input type="range" id="volume" min="0" max="1" step="0.01" value="0.75" aria-label="Volumen">
-              <label>Se apaga después de <select id="minuterie"><option value="0" selected>Nunca</option><option value="30">30 min</option><option value="60">1 hora</option><option value="120">2 horas</option><option value="180">3 horas</option></select></label>
+              <label>Brillo <input type="range" id="clarte" min="0.2" max="1" step="0.05" value="1" autocomplete="off"></label>
+              <label>Se apaga después de <select autocomplete="off" id="minuterie"><option value="0" selected>Nunca</option><option value="30">30 min</option><option value="60">1 hora</option><option value="120">2 horas</option><option value="180">3 horas</option></select></label>
               <label><input type="checkbox" id="horloge"> Mostrar la hora</label>
               <button type="button" id="quitter" hidden>Salir de la pantalla completa</button>
               <span id="etat" role="status"></span>
@@ -261,7 +262,7 @@
         <p>Las llamas se calculan imagen por imagen, y luego el video se repite sin cortes visibles. Nada lo interrumpe: ni un anuncio a la mitad, ni la pregunta «¿sigues ahí?».</p>
         <p>El video pesa unos 7 MB en la tele o la computadora, y 3 MB en un teléfono. El sonido añade menos de 1 MB. Todo se descarga una vez y luego se repite.</p>
         <h2>¿Un video de chimenea puede quemar una pantalla OLED?</h2>
-        <p>El riesgo de quemado viene sobre todo de lo que no se mueve: los troncos, un logo, un reloj. Aquí no hay logo y, a pantalla completa, toda la imagen se desplaza muy despacio. Sony también aconseja evitar las imágenes fijas y claras en una tele OLED (<a href="https://www.sony.es/electronics/support/articles/00173479">consejos de Sony</a>). Para una noche larga, elige el fuego o la lluvia en lugar de la luna, deja la hora oculta y ajusta «Se apaga después de».</p>
+        <p>El riesgo de quemado viene sobre todo de lo que no se mueve: los troncos, un logo, un reloj. Aquí no hay logo y, a pantalla completa, toda la imagen se desplaza muy despacio. Sony también aconseja evitar las imágenes fijas y claras en una tele OLED (<a href="https://www.sony.es/electronics/support/articles/00173479">consejos de Sony</a>). Para una noche larga, elige el fuego o la lluvia en lugar de la luna, baja «Brillo», deja la hora oculta y ajusta «Se apaga después de».</p>
       </div>
     </section>
 

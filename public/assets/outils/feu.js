@@ -248,6 +248,7 @@
     if (!sounding) sound(true);
     master.gain.setTargetAtTime(loudness(), ctx.currentTime, 0.05);
   });
+  $('clarte').addEventListener('input', () => stage.style.setProperty('--ombre', 1 - $('clarte').value));
   $('minuterie').addEventListener('change', setTimer);
   $('horloge').addEventListener('change', showTime);
   choices.forEach((one) => one.addEventListener('click', () => choose(one.dataset.scene, true)));

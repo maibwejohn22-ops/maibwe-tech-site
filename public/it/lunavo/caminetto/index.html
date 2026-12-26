@@ -225,7 +225,8 @@
             <div class="reglages">
               <button type="button" id="son" aria-pressed="false">Audio</button>
               <input type="range" id="volume" min="0" max="1" step="0.01" value="0.75" aria-label="Volume">
-              <label>Spegni dopo <select id="minuterie"><option value="0" selected>Mai</option><option value="30">30 min</option><option value="60">1 ora</option><option value="120">2 ore</option><option value="180">3 ore</option></select></label>
+              <label>Luminosità <input type="range" id="clarte" min="0.2" max="1" step="0.05" value="1" autocomplete="off"></label>
+              <label>Spegni dopo <select autocomplete="off" id="minuterie"><option value="0" selected>Mai</option><option value="30">30 min</option><option value="60">1 ora</option><option value="120">2 ore</option><option value="180">3 ore</option></select></label>
               <label><input type="checkbox" id="horloge"> Mostra l’ora</label>
               <button type="button" id="quitter" hidden>Esci da schermo intero</button>
               <span id="etat" role="status"></span>
@@ -261,7 +262,7 @@
         <p>Le fiamme sono calcolate immagine per immagine, poi il video ricomincia da capo senza stacchi visibili. Niente lo interrompe: nessuna pubblicità nel mezzo, nessun «Stai ancora guardando?».</p>
         <p>Il video pesa circa 7 MB sulla TV o sul computer e 3 MB sul telefono. L’audio aggiunge meno di 1 MB. Tutto si carica una volta sola, poi si ripete.</p>
         <h2>Un video del caminetto può causare il burn-in su una TV OLED?</h2>
-        <p>Il rischio di burn-in viene soprattutto da ciò che non si muove: i ceppi, un logo, un orologio. Qui non c’è nessun logo e, a schermo intero, tutta l’immagine si sposta molto lentamente. Sony consiglia anche di evitare le immagini fisse e luminose sulle TV OLED (<a href="https://www.sony.it/electronics/support/articles/00173479">i consigli di Sony</a>). Per una lunga serata scegli quindi il fuoco o la pioggia invece della luna, lascia nascosta l’ora e imposta «Spegni dopo».</p>
+        <p>Il rischio di burn-in viene soprattutto da ciò che non si muove: i ceppi, un logo, un orologio. Qui non c’è nessun logo e, a schermo intero, tutta l’immagine si sposta molto lentamente. Sony consiglia anche di evitare le immagini fisse e luminose sulle TV OLED (<a href="https://www.sony.it/electronics/support/articles/00173479">i consigli di Sony</a>). Per una lunga serata scegli quindi il fuoco o la pioggia invece della luna, abbassa «Luminosità», lascia nascosta l’ora e imposta «Spegni dopo».</p>
       </div>
     </section>
 

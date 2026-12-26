@@ -225,7 +225,8 @@
             <div class="reglages">
               <button type="button" id="son" aria-pressed="false">Ljud</button>
               <input type="range" id="volume" min="0" max="1" step="0.01" value="0.75" aria-label="Volym">
-              <label>Stäng av efter <select id="minuterie"><option value="0" selected>Aldrig</option><option value="30">30 min</option><option value="60">1 timme</option><option value="120">2 timmar</option><option value="180">3 timmar</option></select></label>
+              <label>Ljusstyrka <input type="range" id="clarte" min="0.2" max="1" step="0.05" value="1" autocomplete="off"></label>
+              <label>Stäng av efter <select autocomplete="off" id="minuterie"><option value="0" selected>Aldrig</option><option value="30">30 min</option><option value="60">1 timme</option><option value="120">2 timmar</option><option value="180">3 timmar</option></select></label>
               <label><input type="checkbox" id="horloge"> Visa klockan</label>
               <button type="button" id="quitter" hidden>Avsluta helskärm</button>
               <span id="etat" role="status"></span>
@@ -261,7 +262,7 @@
         <p>Lågorna är beräknade bild för bild, och sedan går filmen runt utan synliga klipp. Inget avbryter den: ingen reklam mitt i, inget ”Tittar du fortfarande?”.</p>
         <p>Filmen är ungefär 7 MB på en tv eller dator och 3 MB på en telefon. Ljudet lägger till mindre än 1 MB. Allt laddas en gång och går sedan runt.</p>
         <h2>Kan en brasa ge inbränning på en OLED-tv?</h2>
-        <p>Risken för inbränning kommer mest från det som inte rör sig: vedträna, en logotyp, en klocka. Här finns ingen logotyp, och i helskärm flyttar sig hela bilden mycket långsamt. Sony avråder också från ljusa stillbilder på OLED-tv (<a href="https://www.sony.se/electronics/support/articles/00173479">råd från Sony</a>). Välj därför hellre elden eller regnet än månen för en lång kväll, låt klockan vara dold och ställ in ”Stäng av efter”.</p>
+        <p>Risken för inbränning kommer mest från det som inte rör sig: vedträna, en logotyp, en klocka. Här finns ingen logotyp, och i helskärm flyttar sig hela bilden mycket långsamt. Sony avråder också från ljusa stillbilder på OLED-tv (<a href="https://www.sony.se/electronics/support/articles/00173479">råd från Sony</a>). Välj därför hellre elden eller regnet än månen för en lång kväll, sänk ”Ljusstyrka”, låt klockan vara dold och ställ in ”Stäng av efter”.</p>
       </div>
     </section>
 

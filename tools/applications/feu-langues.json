@@ -35,6 +35,7 @@
     "plein": "Vollbild mit Ton",
     "son": "Ton",
     "volume": "Lautstärke",
+    "clarte": "Helligkeit",
     "minuterie": "Ausschalten nach",
     "duree": ["{h} Std. {m} Min.", "{h} Stunden", "{h} Stunde", "{m} Min."],
     "jamais": "Nie",
@@ -60,7 +61,7 @@
     "suite_texte": "In Lunavo sind Feuer, Regen und Meer ebenfalls kostenlos. Sie spielen ohne Internet und bei ausgeschaltetem Bildschirm, mit einem Timer von 15 Minuten bis 4 Stunden. Ohne Konto, ohne Werbung. Für Android.",
     "lire": [
       ["Ein Feuer für den ganzen Abend", ["Die Flammen sind Bild für Bild berechnet, danach läuft der Film in einer Schleife ohne sichtbaren Schnitt. Nichts unterbricht ihn: keine Werbung mittendrin, keine Frage „Schaust du noch?“.", "Der Film ist auf dem Fernseher oder Computer etwa 7 MB groß, auf dem Handy 3 MB. Der Ton braucht weniger als 1 MB. Alles wird einmal geladen und läuft dann in der Schleife weiter."]],
-      ["Kann sich ein Kaminfeuer auf dem OLED-Fernseher einbrennen?", ["Kritisch ist vor allem, was sich nicht bewegt: Holzscheite, ein Logo, eine Uhr ([Netzwelt erklärt es genauer](https://www.netzwelt.de/news/261475-kaminfeuer-fernseher-diesen-fehler-sollten-oled-besitzer-vermeiden.html)). Hier gibt es kein Logo, und im Vollbild wandert das ganze Bild sehr langsam. Sony rät bei OLED-Fernsehern auch von hellen Standbildern ab ([Tipps von Sony](https://www.sony.de/electronics/support/articles/00173479)). Nimm für einen langen Abend also lieber das Feuer oder den Regen als den Mond, lass die Uhrzeit ausgeblendet und stell „Ausschalten nach“ ein."]]
+      ["Kann sich ein Kaminfeuer auf dem OLED-Fernseher einbrennen?", ["Kritisch ist vor allem, was sich nicht bewegt: Holzscheite, ein Logo, eine Uhr ([Netzwelt erklärt es genauer](https://www.netzwelt.de/news/261475-kaminfeuer-fernseher-diesen-fehler-sollten-oled-besitzer-vermeiden.html)). Hier gibt es kein Logo, und im Vollbild wandert das ganze Bild sehr langsam. Sony rät bei OLED-Fernsehern auch von hellen Standbildern ab ([Tipps von Sony](https://www.sony.de/electronics/support/articles/00173479)). Nimm für einen langen Abend also lieber das Feuer oder den Regen als den Mond, verringere „Helligkeit“, lass die Uhrzeit ausgeblendet und stell „Ausschalten nach“ ein."]]
     ],
     "faq": [
       ["Wie bekomme ich ein Kaminfeuer ohne Netflix oder YouTube auf den Fernseher?", "Öffne {court} im Webbrowser des Fernsehers oder auf einem Computer, der mit dem Fernseher verbunden ist, und wähle „Vollbild mit Ton“. Das ist kostenlos, ohne Konto und ohne Werbung."],
@@ -106,6 +107,7 @@
     "plein": "Schermo intero con audio",
     "son": "Audio",
     "volume": "Volume",
+    "clarte": "Luminosità",
     "minuterie": "Spegni dopo",
     "duree": ["{h} h {m} min", "{h} ore", "{h} ora", "{m} min"],
     "jamais": "Mai",
@@ -131,7 +133,7 @@
     "suite_texte": "In Lunavo anche il fuoco, la pioggia e il mare sono gratis. Suonano senza Internet e a schermo spento, con un timer da 15 minuti a 4 ore. Senza account e senza pubblicità. Per Android.",
     "lire": [
       ["Un fuoco che dura tutta la sera", ["Le fiamme sono calcolate immagine per immagine, poi il video ricomincia da capo senza stacchi visibili. Niente lo interrompe: nessuna pubblicità nel mezzo, nessun «Stai ancora guardando?».", "Il video pesa circa 7 MB sulla TV o sul computer e 3 MB sul telefono. L’audio aggiunge meno di 1 MB. Tutto si carica una volta sola, poi si ripete."]],
-      ["Un video del caminetto può causare il burn-in su una TV OLED?", ["Il rischio di burn-in viene soprattutto da ciò che non si muove: i ceppi, un logo, un orologio. Qui non c’è nessun logo e, a schermo intero, tutta l’immagine si sposta molto lentamente. Sony consiglia anche di evitare le immagini fisse e luminose sulle TV OLED ([i consigli di Sony](https://www.sony.it/electronics/support/articles/00173479)). Per una lunga serata scegli quindi il fuoco o la pioggia invece della luna, lascia nascosta l’ora e imposta «Spegni dopo»."]]
+      ["Un video del caminetto può causare il burn-in su una TV OLED?", ["Il rischio di burn-in viene soprattutto da ciò che non si muove: i ceppi, un logo, un orologio. Qui non c’è nessun logo e, a schermo intero, tutta l’immagine si sposta molto lentamente. Sony consiglia anche di evitare le immagini fisse e luminose sulle TV OLED ([i consigli di Sony](https://www.sony.it/electronics/support/articles/00173479)). Per una lunga serata scegli quindi il fuoco o la pioggia invece della luna, abbassa «Luminosità», lascia nascosta l’ora e imposta «Spegni dopo»."]]
     ],
     "faq": [
       ["Come si mette un caminetto sulla TV senza Netflix né YouTube?", "Apri {court} nel browser web della TV, o su un computer collegato alla TV, poi scegli «Schermo intero con audio». È gratis, senza account e senza pubblicità."],
@@ -161,6 +163,7 @@
     "plein": "Volledig scherm met geluid",
     "son": "Geluid",
     "volume": "Volume",
+    "clarte": "Helderheid",
     "minuterie": "Uitzetten na",
     "duree": ["{h} u {m} min", "{h} uur", "{h} uur", "{m} min"],
     "jamais": "Nooit",
@@ -186,7 +189,7 @@
     "suite_texte": "In Lunavo zijn het vuur, de regen en de zee ook gratis. Ze spelen zonder internet en met het scherm uit, met een timer van 15 minuten tot 4 uur. Zonder account en zonder reclame. Voor Android.",
     "lire": [
       ["Een vuur dat de hele avond blijft branden", ["De vlammen zijn beeld voor beeld berekend, daarna begint de film steeds opnieuw zonder zichtbare overgang. Niets onderbreekt hem: geen reclame tussendoor, geen „Kijk je nog?”.", "De film is op een tv of computer ongeveer 7 MB groot en op een telefoon 3 MB. Het geluid is minder dan 1 MB extra. Alles wordt één keer geladen en blijft daarna draaien."]],
-      ["Kan een haardvuur inbranden op een oled-tv?", ["Het risico op inbranden komt vooral van wat niet beweegt: de houtblokken, een logo, een klok. Hier is geen logo, en op volledig scherm schuift het hele beeld heel langzaam op. Sony raadt voor oled-tv’s ook heldere, stilstaande beelden af ([advies van Sony](https://www.sony.nl/electronics/support/articles/00173479)). Kies voor een lange avond dus liever het vuur of de regen dan de maan, laat de tijd verborgen en stel „Uitzetten na” in."]]
+      ["Kan een haardvuur inbranden op een oled-tv?", ["Het risico op inbranden komt vooral van wat niet beweegt: de houtblokken, een logo, een klok. Hier is geen logo, en op volledig scherm schuift het hele beeld heel langzaam op. Sony raadt voor oled-tv’s ook heldere, stilstaande beelden af ([advies van Sony](https://www.sony.nl/electronics/support/articles/00173479)). Kies voor een lange avond dus liever het vuur of de regen dan de maan, zet „Helderheid” lager, laat de tijd verborgen en stel „Uitzetten na” in."]]
     ],
     "faq": [
       ["Hoe zet ik een haardvuur op tv zonder Netflix of YouTube?", "Open {court} in de webbrowser van de tv, of op een computer die op de tv is aangesloten, en kies „Volledig scherm met geluid”. Het is gratis, zonder account en zonder reclame."],
@@ -216,6 +219,7 @@
     "plein": "Pełny ekran z dźwiękiem",
     "son": "Dźwięk",
     "volume": "Głośność",
+    "clarte": "Jasność",
     "minuterie": "Wyłącz po",
     "duree": ["{h} godz. {m} min", "{h} godz.", "{h} godz.", "{m} min"],
     "jamais": "Nigdy",
@@ -241,7 +245,7 @@
     "suite_texte": "W Lunavo ogień, deszcz i morze też są za darmo. Grają bez internetu i przy wyłączonym ekranie, z wyłącznikiem czasowym od 15 minut do 4 godzin. Bez konta i bez reklam. Na Androida.",
     "lire": [
       ["Ogień, który pali się cały wieczór", ["Płomienie są obliczane klatka po klatce, a potem film odtwarza się w pętli bez widocznego cięcia. Nic go nie przerywa: ani reklama w środku, ani pytanie „Czy nadal oglądasz?”.", "Film ma około 7 MB na telewizorze lub komputerze i 3 MB na telefonie. Dźwięk dodaje mniej niż 1 MB. Wszystko wczytuje się raz, a potem gra w pętli."]],
-      ["Czy kominek może wypalić ekran OLED?", ["Ryzyko wypalenia dotyczy przede wszystkim tego, co się nie rusza: polan, logo, zegara. Tutaj nie ma logo, a na pełnym ekranie cały obraz bardzo powoli się przesuwa. Sony radzi też unikać jasnych, nieruchomych obrazów na telewizorach OLED ([porady Sony](https://www.sony.pl/electronics/support/articles/00173479)). Na długi wieczór wybierz więc ogień lub deszcz zamiast księżyca, nie pokazuj godziny i ustaw „Wyłącz po”."]]
+      ["Czy kominek może wypalić ekran OLED?", ["Ryzyko wypalenia dotyczy przede wszystkim tego, co się nie rusza: polan, logo, zegara. Tutaj nie ma logo, a na pełnym ekranie cały obraz bardzo powoli się przesuwa. Sony radzi też unikać jasnych, nieruchomych obrazów na telewizorach OLED ([porady Sony](https://www.sony.pl/electronics/support/articles/00173479)). Na długi wieczór wybierz więc ogień lub deszcz zamiast księżyca, zmniejsz „Jasność”, nie pokazuj godziny i ustaw „Wyłącz po”."]]
     ],
     "faq": [
       ["Jak włączyć kominek na telewizorze bez Netflixa i YouTube’a?", "Otwórz {court} w przeglądarce telewizora albo na komputerze podłączonym do telewizora, a potem wybierz „Pełny ekran z dźwiękiem”. Za darmo, bez konta i bez reklam."],
@@ -287,6 +291,7 @@
     "plein": "Fuld skærm med lyd",
     "son": "Lyd",
     "volume": "Lydstyrke",
+    "clarte": "Lysstyrke",
     "minuterie": "Sluk efter",
     "duree": ["{h} t. {m} min.", "{h} timer", "{h} time", "{m} min."],
     "jamais": "Aldrig",
@@ -312,7 +317,7 @@
     "suite_texte": "I Lunavo er ilden, regnen og havet også gratis. De spiller uden internet og med slukket skærm, med en timer fra 15 minutter til 4 timer. Uden konto og uden reklamer. Til Android.",
     "lire": [
       ["En ild, der varer hele aftenen", ["Flammerne er beregnet billede for billede, og så kører filmen i ring uden synlige klip. Intet afbryder den: ingen reklame midt i det hele, intet ”Ser du stadig med?”.", "Filmen fylder cirka 7 MB på et tv eller en computer og 3 MB på en telefon. Lyden lægger mindre end 1 MB til. Det hele hentes én gang og kører så i ring."]],
-      ["Kan en pejs give indbrænding på et OLED-tv?", ["Risikoen for indbrænding kommer mest fra det, der ikke bevæger sig: brændet, et logo, et ur. Her er der intet logo, og i fuld skærm flytter hele billedet sig meget langsomt. Sony fraråder også lyse stillbilleder på OLED-tv ([råd fra Sony](https://www.sony.dk/electronics/support/articles/00173479)). Vælg derfor hellere ilden eller regnen end månen til en lang aften, lad klokken være skjult, og indstil ”Sluk efter”."]]
+      ["Kan en pejs give indbrænding på et OLED-tv?", ["Risikoen for indbrænding kommer mest fra det, der ikke bevæger sig: brændet, et logo, et ur. Her er der intet logo, og i fuld skærm flytter hele billedet sig meget langsomt. Sony fraråder også lyse stillbilleder på OLED-tv ([råd fra Sony](https://www.sony.dk/electronics/support/articles/00173479)). Vælg derfor hellere ilden eller regnen end månen til en lang aften, skru ned for ”Lysstyrke”, lad klokken være skjult, og indstil ”Sluk efter”."]]
     ],
     "faq": [
       ["Hvordan får jeg en pejs på tv’et uden Netflix eller YouTube?", "Åbn {court} i tv’ets webbrowser eller på en computer, der er sluttet til tv’et, og vælg ”Fuld skærm med lyd”. Det er gratis, uden konto og uden reklamer."],
@@ -358,6 +363,7 @@
     "plein": "Helskärm med ljud",
     "son": "Ljud",
     "volume": "Volym",
+    "clarte": "Ljusstyrka",
     "minuterie": "Stäng av efter",
     "duree": ["{h} tim {m} min", "{h} timmar", "{h} timme", "{m} min"],
     "jamais": "Aldrig",
@@ -383,7 +389,7 @@
     "suite_texte": "I Lunavo är elden, regnet och havet också gratis. De spelas utan internet och med skärmen av, med en timer från 15 minuter till 4 timmar. Utan konto och utan reklam. För Android.",
     "lire": [
       ["En brasa som räcker hela kvällen", ["Lågorna är beräknade bild för bild, och sedan går filmen runt utan synliga klipp. Inget avbryter den: ingen reklam mitt i, inget ”Tittar du fortfarande?”.", "Filmen är ungefär 7 MB på en tv eller dator och 3 MB på en telefon. Ljudet lägger till mindre än 1 MB. Allt laddas en gång och går sedan runt."]],
-      ["Kan en brasa ge inbränning på en OLED-tv?", ["Risken för inbränning kommer mest från det som inte rör sig: vedträna, en logotyp, en klocka. Här finns ingen logotyp, och i helskärm flyttar sig hela bilden mycket långsamt. Sony avråder också från ljusa stillbilder på OLED-tv ([råd från Sony](https://www.sony.se/electronics/support/articles/00173479)). Välj därför hellre elden eller regnet än månen för en lång kväll, låt klockan vara dold och ställ in ”Stäng av efter”."]]
+      ["Kan en brasa ge inbränning på en OLED-tv?", ["Risken för inbränning kommer mest från det som inte rör sig: vedträna, en logotyp, en klocka. Här finns ingen logotyp, och i helskärm flyttar sig hela bilden mycket långsamt. Sony avråder också från ljusa stillbilder på OLED-tv ([råd från Sony](https://www.sony.se/electronics/support/articles/00173479)). Välj därför hellre elden eller regnet än månen för en lång kväll, sänk ”Ljusstyrka”, låt klockan vara dold och ställ in ”Stäng av efter”."]]
     ],
     "faq": [
       ["Hur får jag en brasa på tv:n utan Netflix eller YouTube?", "Öppna {court} i tv:ns webbläsare, eller på en dator som är ansluten till tv:n, och välj ”Helskärm med ljud”. Det är gratis, utan konto och utan reklam."],
@@ -429,6 +435,7 @@
     "plein": "Fullskjerm med lyd",
     "son": "Lyd",
     "volume": "Volum",
+    "clarte": "Lysstyrke",
     "minuterie": "Slå av etter",
     "duree": ["{h} t {m} min", "{h} timer", "{h} time", "{m} min"],
     "jamais": "Aldri",
@@ -454,7 +461,7 @@
     "suite_texte": "I Lunavo er bålet, regnet og havet også gratis. De spilles av uten nett og med skjermen av, med en timer fra 15 minutter til 4 timer. Uten konto og uten reklame. For Android.",
     "lire": [
       ["Et bål som varer hele kvelden", ["Flammene er beregnet bilde for bilde, og så går filmen i ring uten synlige klipp. Ingenting avbryter den: ingen reklame midt i, ingen «Ser du fortsatt på?».", "Filmen er på rundt 7 MB på en TV eller datamaskin og 3 MB på en telefon. Lyden legger til mindre enn 1 MB. Alt lastes inn én gang og går så i ring."]],
-      ["Kan et peisbål gi innbrenning på en OLED-TV?", ["Risikoen for innbrenning kommer mest fra det som ikke beveger seg: vedkubbene, en logo, en klokke. Her er det ingen logo, og i fullskjerm flytter hele bildet seg svært langsomt. Sony fraråder også lyse stillbilder på OLED-TV-er ([råd fra Sony](https://www.sony.no/electronics/support/articles/00173479)). Velg derfor heller peisen eller regnet enn månen når kvelden blir lang, la klokken være skjult, og still inn «Slå av etter»."]]
+      ["Kan et peisbål gi innbrenning på en OLED-TV?", ["Risikoen for innbrenning kommer mest fra det som ikke beveger seg: vedkubbene, en logo, en klokke. Her er det ingen logo, og i fullskjerm flytter hele bildet seg svært langsomt. Sony fraråder også lyse stillbilder på OLED-TV-er ([råd fra Sony](https://www.sony.no/electronics/support/articles/00173479)). Velg derfor heller peisen eller regnet enn månen når kvelden blir lang, senk «Lysstyrke», la klokken være skjult, og still inn «Slå av etter»."]]
     ],
     "faq": [
       ["Hvordan får jeg en peis på TV-en uten Netflix eller YouTube?", "Åpne {court} i nettleseren på TV-en, eller på en datamaskin som er koblet til TV-en, og velg «Fullskjerm med lyd». Det er gratis, uten konto og uten reklame."],

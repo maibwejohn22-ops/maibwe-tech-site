@@ -225,7 +225,8 @@
             <div class="reglages">
               <button type="button" id="son" aria-pressed="false">Sound</button>
               <input type="range" id="volume" min="0" max="1" step="0.01" value="0.75" aria-label="Volume">
-              <label>Turn off after <select id="minuterie"><option value="0" selected>Never</option><option value="30">30 min</option><option value="60">1 hour</option><option value="120">2 hours</option><option value="180">3 hours</option></select></label>
+              <label>Brightness <input type="range" id="clarte" min="0.2" max="1" step="0.05" value="1" autocomplete="off"></label>
+              <label>Turn off after <select autocomplete="off" id="minuterie"><option value="0" selected>Never</option><option value="30">30 min</option><option value="60">1 hour</option><option value="120">2 hours</option><option value="180">3 hours</option></select></label>
               <label><input type="checkbox" id="horloge"> Show the time</label>
               <button type="button" id="quitter" hidden>Leave full screen</button>
               <span id="etat" role="status"></span>
@@ -261,7 +262,7 @@
         <p>The flames are computed frame by frame, then the film loops with no visible cut. Nothing interrupts it: no ad in the middle, no “are you still there?”.</p>
         <p>The film weighs about 7 MB on a TV or a computer, and 3 MB on a phone. The sound adds less than 1 MB. Everything loads once, then loops.</p>
         <h2>Can a fireplace video cause burn-in on an OLED TV?</h2>
-        <p>The risk of burn-in comes mostly from what does not move: the logs, a logo, a clock. Here there is no logo, and in full screen the whole picture moves very slowly. Sony also advises against bright still pictures on an OLED TV (<a href="https://www.sony.com/electronics/support/articles/00173479">Sony’s advice</a>). For a long evening, choose the fire or the rain rather than the moon, keep the time hidden and set “Turn off after”.</p>
+        <p>The risk of burn-in comes mostly from what does not move: the logs, a logo, a clock. Here there is no logo, and in full screen the whole picture moves very slowly. Sony also advises against bright still pictures on an OLED TV (<a href="https://www.sony.com/electronics/support/articles/00173479">Sony’s advice</a>). For a long evening, choose the fire or the rain rather than the moon, lower “Brightness”, keep the time hidden and set “Turn off after”.</p>
       </div>
     </section>
 
