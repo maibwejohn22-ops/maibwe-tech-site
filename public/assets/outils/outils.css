@@ -420,7 +420,7 @@ details:has(.histoires) summary { padding: 12px 0; font-size: 20px; font-weight:
 .feu [data-scene] img { width: 100%; margin: 0 0 9px; }
 .feu [data-scene] span { width: 100%; padding: 0 6px; }
 .feu [data-scene][aria-pressed="true"] { border-color: #ffb45e; }
-@media (max-width: 359px) { .feu [data-scene] { font-size: 13px; } .feu [data-scene] span { padding: 0 2px; } }
+@media (max-width: 359px) { .feu #plein { padding: 6px 14px; font-size: 15px; } .feu [data-scene] { font-size: 13px; } .feu [data-scene] span { padding: 0 3px; } }
 .feu .commandes .reglages { margin: 0; }
 .feu #son[aria-pressed="true"] { background: var(--accent); border-color: var(--accent-ink); color: #fff; }
 .feu #volume { width: 130px; height: 36px; margin: 0; accent-color: var(--accent); }
