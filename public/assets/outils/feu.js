@@ -151,6 +151,7 @@
   }
 
   function tick() {
+    drift();
     showTime();
     if (!end) return;
     const left = (end - Date.now()) / 1000;
@@ -165,7 +166,17 @@
     }
   }
 
-  /* L'heure change un peu de place à chaque minute, pour ménager l'écran. */
+  /* En plein écran, l'image dépasse un peu de chaque côté. Elle va et vient très lentement, d'un pixel
+     toutes les dix secondes environ : sur une télé OLED, les bûches ne restent pas au même endroit. */
+  const frame = stage.querySelector('.ecran');
+  const sway = (minutes) => Math.abs((Date.now() / 60000 / minutes) % 2 - 1) * 2 - 1; // De 1 à -1, puis retour.
+  function drift() {
+    const x = Math.round(sway(11) * innerWidth * 0.015);
+    const y = Math.round(sway(7) * innerHeight * 0.015);
+    frame.style.transform = is('plein') ? `translate(${x}px, ${y}px)` : '';
+  }
+
+  /* L'heure change un peu de place à chaque minute, pour la même raison. */
   function showTime() {
     $('heure').hidden = !$('horloge').checked;
     if ($('heure').hidden) return;
@@ -199,6 +210,7 @@
     stage.classList.add('plein');
     document.documentElement.classList.add('fige');
     $('quitter').hidden = false;
+    drift();
     sound(true);
     play();
     stayAwake();
@@ -210,6 +222,7 @@
     stage.classList.remove('plein');
     document.documentElement.classList.remove('fige');
     $('quitter').hidden = true;
+    drift();
     if (lock) lock.release();
     lock = null;
     rest();
