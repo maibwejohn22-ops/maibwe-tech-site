@@ -1,0 +1,550 @@
+{
+ "fr": {
+  "mots": {
+   "notre": "notre application",
+   "voir": "Voir les applications côte à côte"
+  },
+  "pages": {
+   "lunavo": {
+    "adresse": "bettersleep-alternative-gratuite",
+    "nom": "BetterSleep est devenue payante : par quoi la remplacer ?",
+    "titre": "Alternative gratuite à BetterSleep (Relax Melodies) | Lunavo",
+    "description": "BetterSleep, l’ancienne Relax Melodies, demande un abonnement depuis 2025. Écoutez des sons gratuits tout de suite et comparez six applications.",
+    "h1": "BetterSleep est devenue payante. Par quoi la remplacer ?",
+    "intro": "BetterSleep, l’ancienne Relax Melodies, demande un abonnement depuis 2025. Pour retrouver gratuitement la pluie, les vagues ou le bruit blanc, touchez un son. Sur Android, Lunavo les joue écran éteint. Sur un iPhone, les « Sons en arrière-plan » sont déjà là.",
+    "partage": "BetterSleep est devenue payante. Ces sons-là sont gratuits :",
+    "comparer": "Six applications côte à côte",
+    "franc": "Nous faisons Lunavo. Pour les autres, nous avons lu leur page officielle le 26 décembre 2026 : touchez un nom pour vérifier.",
+    "colonnes": ["Application", "Prix", "Publicité", "Sans Internet", "Surtout pour"],
+    "applications": [
+     ["Lunavo", "", "Android", "Gratuit : 8 sons, mélanges de 3. Les 24 sons : un seul achat.", "Non", "Oui", "La pluie, les vagues ou le bruit blanc, sans compte"],
+     ["Sons en arrière-plan", "https://support.apple.com/fr-ca/109346", "iPhone, iPad", "Gratuit, déjà dans l’appareil.", "Non", "Non précisé", "Un seul son, sans rien installer"],
+     ["Noice", "https://play.google.com/store/apps/details?id=com.github.ashutoshgngwr.noice", "Android", "Gratuit : 31 sons. Les autres : un abonnement.", "Non", "Avec l’abonnement", "Beaucoup de mélanges, avec Internet"],
+     ["White Noise Lite", "https://play.google.com/store/apps/details?id=com.tmsoft.whitenoise.lite", "Android, iPhone", "Gratuit. Version complète payante.", "Oui", "Oui", "Un grand choix, si la publicité ne vous gêne pas"],
+     ["myNoise", "https://play.google.com/store/apps/details?id=com.mynoise.mynoise", "Android, iPhone", "Un seul achat. Essai de 14 jours sur Android.", "Non", "Oui", "Régler un paysage sonore dans ses moindres détails"],
+     ["BetterSleep", "https://www.bettersleep.com/support/en/articles/15602562-is-bettersleep-free", "Android, iPhone", "Abonnement, ou achat à vie. Essai gratuit au début.", "Non précisé", "Oui, pour les sons", "Les histoires, les méditations et le suivi du sommeil"]
+    ],
+    "sections": [
+     ["Laquelle choisir ?", [
+      "Vous écoutiez surtout la pluie, les vagues ou un bruit blanc, sur un téléphone Android : essayez [Lunavo](/lunavo/). Dans ce tableau, c’est la seule application Android à la fois gratuite, sans publicité et utilisable sans Internet.",
+      "Sur un iPhone, ouvrez Réglages, Accessibilité, Audiovisuel, puis « Sons en arrière-plan ». C’est gratuit, et le son continue quand l’écran est verrouillé.",
+      "Vous teniez aux histoires, aux méditations ou au suivi du sommeil ? Lunavo n’en a pas. BetterSleep les a, avec un abonnement. [Calm](https://support.calm.com/hc/en-us/articles/360044707294-What-Free-Content-is-Available-on-the-Calm-App) en laisse une partie gratuite, dont huit séances pour dormir."
+     ]],
+     ["Refaire votre mélange", [
+      "Tant que vous pouvez ouvrir vos mélanges, notez les sons et leur volume. Refaites-les en haut de cette page : touchez chaque son, réglez-le, puis touchez « Envoyer ce mélange ».",
+      "Envoyez-vous le lien. Il rouvre les mêmes sons, au même volume, sur un autre téléphone ou un ordinateur, sans compte."
+     ]],
+     ["Avant de partir, arrêtez l’abonnement", [
+      "Supprimer l’application ne suffit pas : l’abonnement continue. Sur Android, ouvrez Google Play, puis vos abonnements, touchez BetterSleep et « Annuler l’abonnement ». Sur un iPhone, ouvrez Réglages, touchez votre nom, « Abonnements », BetterSleep, puis « Annuler l’abonnement ».",
+      "Sur un iPhone, pour ne pas payer après un essai gratuit, faites-le au moins 24 heures avant la fin. Les étapes officielles : [Google Play](https://support.google.com/googleplay/answer/7018481?hl=fr), [Apple](https://support.apple.com/fr-ca/118428)."
+     ]]
+    ],
+    "faq": [
+     ["BetterSleep est-elle encore gratuite ?", "Non. Selon son aide officielle, elle est passée à l’abonnement en 2025 : un essai gratuit pour les nouveaux, puis un abonnement au mois ou à l’année, ou un achat à vie. Sans cela, il ne reste qu’un très petit choix de contenus."],
+     ["Relax Melodies et BetterSleep, est-ce la même application ?", "Oui. Relax Melodies a pris le nom de BetterSleep le 30 novembre 2021."],
+     ["Quelle application de sons est gratuite, sans publicité et sans Internet ?", "Sur Android, Lunavo : huit sons (pluie, vagues, bruit blanc, bruit brun, vent, grillons, feu de camp, ventilateur), des mélanges de trois sons et une minuterie de 15 minutes à 4 heures, sans compte."],
+     ["Qu’est-ce qui est payant dans Lunavo ?", "Les 16 autres sons et les mélanges de plus de trois sons. Un seul achat les débloque, sans abonnement."],
+     ["Peut-on importer ses mélanges de BetterSleep ?", "Non, Lunavo ne les importe pas. Notez vos sons et leur volume, refaites le mélange sur cette page et gardez son lien."],
+     ["Le son continue-t-il quand l’écran s’éteint ?", "Dans l’application Lunavo, oui. Sur cette page, pas toujours : un navigateur peut couper le son."]
+    ],
+    "note": "Vérifié le 26 décembre 2026. Les prix et les conditions peuvent changer : la page officielle de chaque application fait foi. Changement de nom de Relax Melodies : [communiqué de 2021](https://www.globenewswire.com/news-release/2021/11/30/2343201/0/en/Relax-Melodies-rebrands-to-BetterSleep-on-its-path-to-become-the-leader-in-digital-sleep.html)."
+   },
+   "pianova": {
+    "adresse": "simply-piano-gratuit",
+    "nom": "Simply Piano est-elle gratuite ? Six applications comparées",
+    "titre": "Simply Piano est-elle gratuite ? Six applications comparées",
+    "description": "Ce que Simply Piano donne gratuitement, ce qui demande un abonnement, et cinq autres applications de piano. Avec un piano à essayer tout de suite.",
+    "h1": "Simply Piano est-elle gratuite ? Six applications comparées",
+    "intro": "En partie : le premier cours et quelques morceaux. Le reste demande un abonnement, et un piano ou un clavier pour les leçons principales. Vous n’avez pas de piano ? Jouez tout de suite sur celui-ci, sans rien installer.",
+    "partage": "Simply Piano est-elle gratuite ? Six applications de piano comparées :",
+    "comparer": "Six applications côte à côte",
+    "franc": "Nous faisons Pianova. Pour les autres, nous avons lu leur page officielle le 26 décembre 2026 : touchez un nom pour vérifier.",
+    "colonnes": ["Application", "Prix", "Publicité", "Faut-il un piano ?", "Surtout pour"],
+    "applications": [
+     ["Pianova", "", "Android", "Gratuit : le piano à queue et 5 morceaux. Les 24 morceaux : un seul achat.", "Non", "Non, l’écran suffit", "Jouer un premier air, sans Internet ni compte"],
+     ["GarageBand", "https://apps.apple.com/app/garageband/id408709785", "iPhone, iPad", "Gratuit.", "Aucune indiquée", "Non, l’écran suffit", "Enregistrer et mélanger plusieurs instruments"],
+     ["Perfect Piano", "https://play.google.com/store/apps/details?id=com.gamestar.perfectpiano", "Android", "Gratuit, avec des achats.", "Oui", "Non, l’écran suffit", "Choisir parmi des milliers de partitions"],
+     ["Synthesia", "https://synthesiagame.com/unlock", "PC, Mac, iPad, Android", "Gratuit : plus de 20 morceaux. Les 150 morceaux : un seul achat.", "Aucune indiquée", "Un clavier relié, de préférence", "Voir défiler ses propres fichiers MIDI"],
+     ["flowkey", "https://help.flowkey.com/en/articles/4466337-which-subscription-plans-are-available", "Android, iPhone, web", "Gratuit : quelques leçons et quelques morceaux. La suite : un abonnement.", "Aucune indiquée", "Oui, ou un clavier", "Suivre des leçons sur son propre piano"],
+     ["Simply Piano", "https://piano-help.hellosimply.com/en/articles/11056528-what-can-i-access-for-free-in-simply-piano", "Android, iPhone", "Gratuit : le premier cours et quelques morceaux. La suite : un abonnement.", "Aucune indiquée", "Oui, ou un clavier, pour les leçons principales", "Suivre des leçons guidées, depuis le tout début"]
+    ],
+    "sections": [
+     ["Laquelle choisir ?", [
+      "Vous n’avez pas de piano, mais un téléphone Android : essayez [Pianova](/pianova/). Les touches s’allument, la chanson attend la bonne note, et cinq morceaux sont gratuits, sans publicité.",
+      "Vous avez un piano ou un clavier, et vous voulez de vraies leçons : Simply Piano et flowkey sont faites pour cela. Commencez par leur partie gratuite avant de payer.",
+      "Vous avez un clavier relié et des partitions en fichier MIDI : Synthesia les fait défiler, et se paie une seule fois. Sur un iPhone, GarageBand est gratuite et met un clavier sur l’écran."
+     ]],
+     ["Ce qu’on apprend sans piano", [
+      "Sur un écran, on apprend le nom des notes, la place des touches et un premier air. On n’apprend pas la force du toucher ni la position des mains : pour cela, il faut un vrai clavier.",
+      "Deux aides gratuites : un [clavier à imprimer](/pianova/clavier-a-imprimer/) pour placer ses doigts, et [88 jours de piano](/pianova/88-jours-de-piano/), une touche de plus chaque jour."
+     ]],
+     ["Essai gratuit : notez la date", [
+      "L’abonnement de Simply Piano commence par un essai gratuit de 7 jours, puis se renouvelle tout seul. Supprimer l’application ne l’arrête pas. Pour ne pas payer, arrêtez-le au moins 24 heures avant la fin : [les étapes officielles](https://piano-help.hellosimply.com/en/articles/2636337-turn-off-the-subscription-renewal-for-simply-piano)."
+     ]]
+    ],
+    "faq": [
+     ["Simply Piano est-elle gratuite ?", "En partie. Le téléchargement, le premier cours et quelques morceaux sont gratuits. Tout le reste demande un abonnement, avec un essai gratuit de 7 jours."],
+     ["Faut-il un vrai piano pour Simply Piano ?", "Oui, un piano ou un clavier, pour les leçons principales. Elle a aussi des cours à suivre sur l’écran pour ceux qui n’en ont pas."],
+     ["flowkey est-elle gratuite ?", "En partie : un compte gratuit donne quelques leçons et quelques morceaux. Le reste se paie par un abonnement, au mois ou à l’année. Il n’y a pas d’achat à vie."],
+     ["Quelle application de piano n’a ni publicité ni abonnement ?", "Sur Android, Pianova : 88 touches, un piano à queue et 5 morceaux gratuits, sans compte et sans Internet. Un seul achat débloque les 24 morceaux et les 6 instruments."],
+     ["Peut-on apprendre le piano sans piano ?", "Un premier air et le nom des notes, oui. Pour la force du toucher et la position des mains, il faut un vrai clavier."]
+    ],
+    "note": "Vérifié le 26 décembre 2026. Les prix et les conditions peuvent changer : la page officielle de chaque application fait foi. « Aucune indiquée » veut dire que sa page n’annonce pas de publicité."
+   },
+   "kleara": {
+    "adresse": "swipewipe-alternative-android",
+    "nom": "Swipewipe est-elle gratuite ? Six façons de trier ses photos",
+    "titre": "Alternative à Swipewipe sur Android, sans publicité | Kleara",
+    "description": "Swipewipe est-elle gratuite ? Six applications pour trier ses photos, leur prix et leurs publicités. Et un outil qui trouve vos doublons tout de suite.",
+    "h1": "Swipewipe est-elle gratuite ? Six façons de trier ses photos",
+    "intro": "Le téléchargement, oui. Ensuite, sa page Google Play annonce des publicités, et sa page App Store un abonnement à la semaine ou à l’année. Commencez ici, sans rien installer : choisissez vos photos, et l’outil trouve celles qui sont en double. Rien n’est envoyé.",
+    "partage": "Trier ses photos en glissant le doigt, six applications comparées :",
+    "comparer": "Six applications côte à côte",
+    "franc": "Nous faisons Kleara. Pour les autres, nous avons lu leur page officielle le 26 décembre 2026 : touchez un nom pour vérifier.",
+    "colonnes": ["Application", "Prix", "Publicité", "Surtout pour"],
+    "applications": [
+     ["Kleara", "", "Android", "Gratuit : les 500 premières photos triées. La suite : un seul achat.", "Non", "Trier mois par mois, et vider captures d’écran, rafales et grosses vidéos"],
+     ["PhotoSwooper", "https://f-droid.org/fr/packages/com.example.photoswooper/", "Android, par F-Droid", "Gratuit, avec un code source ouvert.", "Non", "Trier en glissant sans rien payer, si vous savez installer depuis F-Droid"],
+     ["Files by Google", "https://play.google.com/store/apps/details?id=com.google.android.apps.nbu.files", "Android", "Gratuit.", "Non", "Trouver les fichiers en double et les vieilles photos des messageries"],
+     ["Doublons, dans Photos", "https://support.apple.com/fr-ca/102260", "iPhone, iPad", "Gratuit, déjà dans l’appareil.", "Non", "Retrouver les photos en double, à partir d’iOS 16"],
+     ["Slidebox", "https://apps.apple.com/app/slidebox-photo-cleaner-app/id984305203", "Android, iPhone", "Téléchargement gratuit. Abonnement, ou achat à vie.", "Oui, sur iPhone", "Ranger les photos dans des albums"],
+     ["Swipewipe", "https://play.google.com/store/apps/details?id=com.afternoonproducts.swipewipe", "Android, iPhone", "Téléchargement gratuit. Abonnement à la semaine ou à l’année.", "Oui, sur Android", "Trier en glissant sur un iPhone comme sur Android"]
+    ],
+    "sections": [
+     ["Laquelle choisir ?", [
+      "Votre téléphone Android déborde de photos : essayez [Kleara](/kleara/). Elle les montre mois par mois et met à part les captures d’écran, les rafales et les grosses vidéos. À gauche pour supprimer, à droite pour garder.",
+      "Vous voulez une application entièrement gratuite : PhotoSwooper l’est. Elle s’installe depuis F-Droid, un autre magasin d’applications.",
+      "Vous cherchez surtout des fichiers inutiles : Files by Google les trouve, sans publicité. Sur un iPhone, ouvrez Photos, puis l’album « Doublons », dans « Utilitaires »."
+     ]],
+     ["Avant de supprimer vos photos", [
+      "À partir d’Android 11, une photo supprimée avec Kleara reste 30 jours dans la corbeille : vous pouvez la reprendre, mais la place ne revient qu’après. [Photos supprimées, mais toujours pas de place](/kleara/photos-supprimees-stockage-plein/) explique comment vider cette corbeille.",
+      "Le plus rapide pour commencer : [supprimer toutes ses captures d’écran](/kleara/supprimer-captures-ecran/)."
+     ]],
+     ["Arrêter un abonnement", [
+      "Supprimer l’application ne suffit pas : l’abonnement continue. Sur Android, ouvrez Google Play, puis vos abonnements, touchez l’application et « Annuler l’abonnement ». Sur un iPhone, ouvrez Réglages, touchez votre nom, « Abonnements », l’application, puis « Annuler l’abonnement ».",
+      "Les étapes officielles : [Google Play](https://support.google.com/googleplay/answer/7018481?hl=fr), [Apple](https://support.apple.com/fr-ca/118428)."
+     ]]
+    ],
+    "faq": [
+     ["Swipewipe est-elle gratuite ?", "Le téléchargement, oui. Sa page Google Play annonce des publicités et des achats intégrés. Sa page App Store liste des abonnements, à la semaine ou à l’année."],
+     ["Quelle application trie les photos sans publicité ni abonnement ?", "Sur Android, Kleara : les 500 premières photos sont gratuites, puis un seul achat débloque la suite. PhotoSwooper est entièrement gratuite et s’installe depuis F-Droid."],
+     ["Mes photos sont-elles envoyées sur Internet ?", "Ni par Kleara, ni par l’outil de cette page : tout se passe sur votre appareil."],
+     ["Peut-on récupérer une photo supprimée ?", "Avec Kleara, oui, pendant 30 jours à partir d’Android 11 : elle attend dans la corbeille de votre application de photos. Avant Android 11, il n’y a pas de corbeille, et Kleara vous prévient."],
+     ["Kleara existe-t-elle sur iPhone ?", "Pas encore. Sur un iPhone, commencez par l’album « Doublons » de Photos : il se remplit quand l’appareil est verrouillé et branché."]
+    ],
+    "note": "Vérifié le 26 décembre 2026. Les prix et les conditions peuvent changer : la page officielle de chaque application fait foi."
+   }
+  }
+ },
+ "en": {
+  "mots": {
+   "notre": "our app",
+   "voir": "See the apps side by side"
+  },
+  "pages": {
+   "lunavo": {
+    "adresse": "bettersleep-alternative",
+    "nom": "BetterSleep is now paid: what can replace it?",
+    "titre": "Free BetterSleep (Relax Melodies) alternative | Lunavo",
+    "description": "BetterSleep, formerly Relax Melodies, has needed a subscription since 2025. Play free sounds right here and compare six apps side by side.",
+    "h1": "BetterSleep is now paid. What can replace it?",
+    "intro": "BetterSleep, formerly Relax Melodies, has needed a subscription since 2025. To get rain, waves or white noise back for free, tap a sound. On Android, Lunavo plays them with the screen off. On an iPhone, Background Sounds is already there.",
+    "partage": "BetterSleep is now paid. These sounds are free:",
+    "comparer": "Six apps side by side",
+    "franc": "We make Lunavo. For the others, we read their official page on December 26, 2026: tap a name to check.",
+    "colonnes": ["App", "Price", "Ads", "Offline", "Best for"],
+    "applications": [
+     ["Lunavo", "", "Android", "Free: 8 sounds, mixes of 3. All 24 sounds: one purchase.", "No", "Yes", "Rain, waves or white noise, without an account"],
+     ["Background Sounds", "https://support.apple.com/en-us/109346", "iPhone, iPad", "Free, already on the device.", "No", "Not stated", "A single sound, with nothing to install"],
+     ["Noice", "https://play.google.com/store/apps/details?id=com.github.ashutoshgngwr.noice", "Android", "Free: 31 sounds. The others: a subscription.", "No", "With the subscription", "Lots of mixes, while online"],
+     ["White Noise Lite", "https://play.google.com/store/apps/details?id=com.tmsoft.whitenoise.lite", "Android, iPhone", "Free. Paid full version.", "Yes", "Yes", "A wide choice, if ads don’t bother you"],
+     ["myNoise", "https://play.google.com/store/apps/details?id=com.mynoise.mynoise", "Android, iPhone", "One purchase. 14-day trial on Android.", "No", "Yes", "Tuning a soundscape down to the last detail"],
+     ["BetterSleep", "https://www.bettersleep.com/support/en/articles/15602562-is-bettersleep-free", "Android, iPhone", "Subscription, or a lifetime purchase. Free trial at the start.", "Not stated", "Yes, for sounds", "Stories, meditations and sleep tracking"]
+    ],
+    "sections": [
+     ["Which one should you choose?", [
+      "If you mostly played rain, waves or white noise on an Android phone, try [Lunavo](/en/lunavo/). In this table, it is the only Android app that is free, has no ads and works offline, all at once.",
+      "On an iPhone, open Settings, Accessibility, Audio & Visual, then Background Sounds. It is free, and the sound goes on when the screen is locked.",
+      "Did you love the stories, the meditations or the sleep tracker? Lunavo has none of them. BetterSleep does, with a subscription. [Calm](https://support.calm.com/hc/en-us/articles/360044707294-What-Free-Content-is-Available-on-the-Calm-App) keeps some of them free, including eight sleep sessions."
+     ]],
+     ["Rebuild your mix", [
+      "While you can still open your mixes, write down the sounds and their volume. Rebuild them at the top of this page: tap each sound, set its volume, then tap “Send this mix”.",
+      "Send the link to yourself. It opens the same sounds, at the same volume, on another phone or a computer, without an account."
+     ]],
+     ["Before you leave, cancel the subscription", [
+      "Deleting the app is not enough: the subscription goes on. On Android, open Google Play, go to your subscriptions, tap BetterSleep, then “Cancel subscription”. On an iPhone, open Settings, tap your name, “Subscriptions”, BetterSleep, then “Cancel Subscription”.",
+      "On an iPhone, to avoid paying after a free trial, do it at least 24 hours before it ends. The official steps: [Google Play](https://support.google.com/googleplay/answer/7018481?hl=en), [Apple](https://support.apple.com/en-us/118428)."
+     ]]
+    ],
+    "faq": [
+     ["Is BetterSleep still free?", "No. According to its own help page, it moved to a subscription in 2025: a free trial for new users, then a monthly or yearly subscription, or a lifetime purchase. Without one, only a very limited selection of content is left."],
+     ["Are Relax Melodies and BetterSleep the same app?", "Yes. Relax Melodies took the name BetterSleep on November 30, 2021."],
+     ["Which sleep sounds app is free, has no ads and works offline?", "On Android, Lunavo: eight sounds (rain, waves, white noise, brown noise, wind, crickets, campfire, fan), mixes of three sounds and a timer from 15 minutes to 4 hours, without an account."],
+     ["What do you pay for in Lunavo?", "The 16 other sounds, and mixes of more than three sounds. One purchase unlocks them, without a subscription."],
+     ["Can I import my BetterSleep mixes?", "No, Lunavo does not import them. Write down your sounds and their volume, rebuild the mix on this page and keep its link."],
+     ["Does the sound go on when the screen turns off?", "In the Lunavo app, yes. On this page, not always: a browser can cut the sound."]
+    ],
+    "note": "Checked on December 26, 2026. Prices and terms can change: the official page of each app is the one to trust. New name of Relax Melodies: [2021 announcement](https://www.globenewswire.com/news-release/2021/11/30/2343201/0/en/Relax-Melodies-rebrands-to-BetterSleep-on-its-path-to-become-the-leader-in-digital-sleep.html)."
+   },
+   "pianova": {
+    "adresse": "is-simply-piano-free",
+    "nom": "Is Simply Piano free? Six piano apps compared",
+    "titre": "Is Simply Piano free? Six piano apps compared | Pianova",
+    "description": "What Simply Piano gives for free, what needs a subscription, and five other piano apps. With a piano to play right away, in your browser.",
+    "h1": "Is Simply Piano free? Six piano apps compared",
+    "intro": "In part: the first course and some songs. The rest needs a subscription, and a piano or keyboard for the main lessons. No piano at home? Play this one right away, with nothing to install.",
+    "partage": "Is Simply Piano free? Six piano apps compared:",
+    "comparer": "Six apps side by side",
+    "franc": "We make Pianova. For the others, we read their official page on December 26, 2026: tap a name to check.",
+    "colonnes": ["App", "Price", "Ads", "Piano needed?", "Best for"],
+    "applications": [
+     ["Pianova", "", "Android", "Free: the grand piano and 5 songs. All 24 songs: one purchase.", "No", "No, the screen is enough", "Playing a first tune, offline and without an account"],
+     ["GarageBand", "https://apps.apple.com/app/garageband/id408709785", "iPhone, iPad", "Free.", "None listed", "No, the screen is enough", "Recording and mixing several instruments"],
+     ["Perfect Piano", "https://play.google.com/store/apps/details?id=com.gamestar.perfectpiano", "Android", "Free, with purchases.", "Yes", "No, the screen is enough", "Choosing from thousands of scores"],
+     ["Synthesia", "https://synthesiagame.com/unlock", "PC, Mac, iPad, Android", "Free: more than 20 songs. All 150 songs: one purchase.", "None listed", "A connected keyboard, ideally", "Watching your own MIDI files scroll by"],
+     ["flowkey", "https://help.flowkey.com/en/articles/4466337-which-subscription-plans-are-available", "Android, iPhone, web", "Free: a few lessons and songs. The rest: a subscription.", "None listed", "Yes, or a keyboard", "Taking lessons on your own piano"],
+     ["Simply Piano", "https://piano-help.hellosimply.com/en/articles/11056528-what-can-i-access-for-free-in-simply-piano", "Android, iPhone", "Free: the first course and some songs. The rest: a subscription.", "None listed", "Yes, or a keyboard, for the main lessons", "Guided lessons, from the very beginning"]
+    ],
+    "sections": [
+     ["Which one should you choose?", [
+      "No piano, but an Android phone: try [Pianova](/en/pianova/). The keys light up, the song waits for the right note, and five songs are free, without ads.",
+      "You have a piano or a keyboard and want real lessons: Simply Piano and flowkey are made for that. Start with their free part before you pay.",
+      "You have a connected keyboard and scores as MIDI files: Synthesia scrolls them, and you pay only once. On an iPhone, GarageBand is free and puts a keyboard on the screen."
+     ]],
+     ["What you can learn without a piano", [
+      "On a screen, you learn the names of the notes, where the keys are and a first tune. You do not learn how hard to press or how to hold your hands: for that, you need a real keyboard.",
+      "Two free helpers: a [printable keyboard](/en/pianova/printable-keyboard/) to place your fingers, and [88 days of piano](/en/pianova/88-days-of-piano/), one new key every day."
+     ]],
+     ["Free trial: write the date down", [
+      "The Simply Piano subscription starts with a 7-day free trial, then renews by itself. Deleting the app does not stop it. To avoid paying, turn it off at least 24 hours before the end: [the official steps](https://piano-help.hellosimply.com/en/articles/2636337-turn-off-the-subscription-renewal-for-simply-piano)."
+     ]]
+    ],
+    "faq": [
+     ["Is Simply Piano free?", "In part. The download, the first course and some songs are free. Everything else needs a subscription, with a 7-day free trial."],
+     ["Do you need a real piano for Simply Piano?", "Yes, a piano or a keyboard, for the main lessons. It also has courses to follow on the screen for people who have neither."],
+     ["Is flowkey free?", "In part: a free account gives a few lessons and songs. The rest is a subscription, monthly or yearly. There is no lifetime purchase."],
+     ["Which piano app has no ads and no subscription?", "On Android, Pianova: 88 keys, a grand piano and 5 songs for free, offline and without an account. One purchase unlocks all 24 songs and 6 instruments."],
+     ["Can you learn piano without a piano?", "A first tune and the names of the notes, yes. For how hard to press and how to hold your hands, you need a real keyboard."]
+    ],
+    "note": "Checked on December 26, 2026. Prices and terms can change: the official page of each app is the one to trust. “None listed” means that its page does not mention ads."
+   },
+   "kleara": {
+    "adresse": "swipewipe-alternative-android",
+    "nom": "Is Swipewipe free? Six ways to clean up your photos",
+    "titre": "Swipewipe alternative for Android, without ads | Kleara",
+    "description": "Is Swipewipe free? Six apps to clean up your photos, what they cost and whether they show ads. And a tool that finds your duplicates right away.",
+    "h1": "Is Swipewipe free? Six ways to clean up your photos",
+    "intro": "The download is. After that, its Google Play page mentions ads, and its App Store page a weekly or yearly subscription. Start here, with nothing to install: choose your photos, and the tool finds the duplicates. Nothing is uploaded.",
+    "partage": "Cleaning up photos with a swipe, six apps compared:",
+    "comparer": "Six apps side by side",
+    "franc": "We make Kleara. For the others, we read their official page on December 26, 2026: tap a name to check.",
+    "colonnes": ["App", "Price", "Ads", "Best for"],
+    "applications": [
+     ["Kleara", "", "Android", "Free: the first 500 photos you sort. After that: one purchase.", "No", "Sorting month by month, and clearing screenshots, bursts and large videos"],
+     ["PhotoSwooper", "https://f-droid.org/en/packages/com.example.photoswooper/", "Android, through F-Droid", "Free and open source.", "No", "Swiping without paying anything, if you know how to install from F-Droid"],
+     ["Files by Google", "https://play.google.com/store/apps/details?id=com.google.android.apps.nbu.files", "Android", "Free.", "No", "Finding duplicate files and old photos from chat apps"],
+     ["Duplicates, in Photos", "https://support.apple.com/en-us/102260", "iPhone, iPad", "Free, already on the device.", "No", "Finding duplicate photos, from iOS 16"],
+     ["Slidebox", "https://apps.apple.com/app/slidebox-photo-cleaner-app/id984305203", "Android, iPhone", "Free download. Subscription, or a lifetime purchase.", "Yes, on iPhone", "Sorting photos into albums"],
+     ["Swipewipe", "https://play.google.com/store/apps/details?id=com.afternoonproducts.swipewipe", "Android, iPhone", "Free download. Weekly or yearly subscription.", "Yes, on Android", "Swiping on an iPhone as well as on Android"]
+    ],
+    "sections": [
+     ["Which one should you choose?", [
+      "Your Android phone is overflowing with photos: try [Kleara](/en/kleara/). It shows them month by month and sets aside screenshots, bursts and large videos. Left to delete, right to keep.",
+      "You want an app that is entirely free: PhotoSwooper is. You install it from F-Droid, another app store.",
+      "You mostly want to find useless files: Files by Google does that, without ads. On an iPhone, open Photos, then the Duplicates album, under Utilities."
+     ]],
+     ["Before you delete your photos", [
+      "From Android 11 on, a photo deleted with Kleara stays 30 days in the trash: you can take it back, but the space only returns afterwards. [Deleted photos, but still no space](/en/kleara/deleted-photos-storage-still-full/) explains how to empty that trash.",
+      "The quickest way to start: [delete all your screenshots](/en/kleara/delete-all-screenshots/)."
+     ]],
+     ["Stopping a subscription", [
+      "Deleting the app is not enough: the subscription goes on. On Android, open Google Play, go to your subscriptions, tap the app, then “Cancel subscription”. On an iPhone, open Settings, tap your name, “Subscriptions”, the app, then “Cancel Subscription”.",
+      "The official steps: [Google Play](https://support.google.com/googleplay/answer/7018481?hl=en), [Apple](https://support.apple.com/en-us/118428)."
+     ]]
+    ],
+    "faq": [
+     ["Is Swipewipe free?", "The download is. Its Google Play page mentions ads and in-app purchases. Its App Store page lists subscriptions, weekly or yearly."],
+     ["Which app cleans up photos without ads or a subscription?", "On Android, Kleara: the first 500 photos are free, then one purchase unlocks the rest. PhotoSwooper is entirely free and installs from F-Droid."],
+     ["Are my photos sent over the Internet?", "Not by Kleara, and not by the tool on this page: everything happens on your device."],
+     ["Can I get a deleted photo back?", "With Kleara, yes, for 30 days from Android 11 on: it waits in the trash of your photo app. Before Android 11 there is no trash, and Kleara warns you."],
+     ["Is Kleara on iPhone?", "Not yet. On an iPhone, start with the Duplicates album in Photos: it fills up while the device is locked and charging."]
+    ],
+    "note": "Checked on December 26, 2026. Prices and terms can change: the official page of each app is the one to trust."
+   }
+  }
+ },
+ "es": {
+  "mots": {
+   "notre": "nuestra app",
+   "voir": "Ver las apps una al lado de la otra"
+  },
+  "pages": {
+   "lunavo": {
+    "adresse": "alternativa-gratis-a-bettersleep",
+    "nom": "BetterSleep ahora es de pago: ¿qué usar en su lugar?",
+    "titre": "Alternativa gratis a BetterSleep (Relax Melodies) | Lunavo",
+    "description": "BetterSleep, antes Relax Melodies, pide una suscripción desde 2025. Escucha sonidos gratis aquí mismo y compara seis apps.",
+    "h1": "BetterSleep ahora es de pago. ¿Qué usar en su lugar?",
+    "intro": "BetterSleep, antes Relax Melodies, pide una suscripción desde 2025. Para volver a tener gratis la lluvia, las olas o el ruido blanco, toca un sonido. En Android, Lunavo los reproduce con la pantalla apagada. En un iPhone, los «Sonidos de fondo» ya vienen incluidos.",
+    "partage": "BetterSleep ahora es de pago. Estos sonidos son gratis:",
+    "comparer": "Seis apps, una al lado de la otra",
+    "franc": "Nosotros hacemos Lunavo. De las demás leímos la página oficial el 26 de diciembre de 2026: toca un nombre para comprobarlo.",
+    "colonnes": ["App", "Precio", "Anuncios", "Sin internet", "Ideal para"],
+    "applications": [
+     ["Lunavo", "", "Android", "Gratis: 8 sonidos, mezclas de 3. Los 24 sonidos: un solo pago.", "No", "Sí", "La lluvia, las olas o el ruido blanco, sin cuenta"],
+     ["Sonidos de fondo", "https://support.apple.com/es-mx/109346", "iPhone, iPad", "Gratis, ya viene en el equipo.", "No", "No lo indica", "Un solo sonido, sin instalar nada"],
+     ["Noice", "https://play.google.com/store/apps/details?id=com.github.ashutoshgngwr.noice", "Android", "Gratis: 31 sonidos. Los demás: una suscripción.", "No", "Con la suscripción", "Muchas mezclas, con internet"],
+     ["White Noise Lite", "https://play.google.com/store/apps/details?id=com.tmsoft.whitenoise.lite", "Android, iPhone", "Gratis. Versión completa de pago.", "Sí", "Sí", "Mucha variedad, si no te molestan los anuncios"],
+     ["myNoise", "https://play.google.com/store/apps/details?id=com.mynoise.mynoise", "Android, iPhone", "Un solo pago. Prueba de 14 días en Android.", "No", "Sí", "Ajustar un paisaje sonoro hasta el último detalle"],
+     ["BetterSleep", "https://www.bettersleep.com/support/en/articles/15602562-is-bettersleep-free", "Android, iPhone", "Suscripción o compra de por vida. Prueba gratis al principio.", "No lo indica", "Sí, los sonidos", "Las historias, las meditaciones y el seguimiento del sueño"]
+    ],
+    "sections": [
+     ["¿Cuál elegir?", [
+      "Si escuchabas sobre todo lluvia, olas o ruido blanco en un teléfono Android, prueba [Lunavo](/es/lunavo/). En esta tabla es la única app de Android que es gratis, no tiene anuncios y funciona sin internet, todo a la vez.",
+      "En un iPhone, abre Configuración, Accesibilidad, Audio y visual, y luego «Sonidos de fondo». Es gratis, y el sonido sigue con la pantalla bloqueada.",
+      "¿Te gustaban las historias, las meditaciones o el seguimiento del sueño? Lunavo no los tiene. BetterSleep sí, con una suscripción. [Calm](https://support.calm.com/hc/en-us/articles/360044707294-What-Free-Content-is-Available-on-the-Calm-App) deja una parte gratis, con ocho sesiones para dormir."
+     ]],
+     ["Vuelve a hacer tu mezcla", [
+      "Mientras puedas abrir tus mezclas, anota los sonidos y su volumen. Hazlas de nuevo al principio de esta página: toca cada sonido, ajusta su volumen y luego toca «Enviar esta mezcla».",
+      "Envíate el enlace. Abre los mismos sonidos, al mismo volumen, en otro teléfono o en una computadora, sin cuenta."
+     ]],
+     ["Antes de irte, cancela la suscripción", [
+      "Borrar la app no basta: la suscripción sigue. En Android, abre Google Play, entra en tus suscripciones, toca BetterSleep y luego «Cancelar suscripción». En un iPhone, abre Configuración, toca tu nombre, «Suscripciones», BetterSleep y luego «Cancelar suscripción».",
+      "En un iPhone, para no pagar después de una prueba gratis, hazlo al menos 24 horas antes de que termine. Los pasos oficiales: [Google Play](https://support.google.com/googleplay/answer/7018481?hl=es-419), [Apple](https://support.apple.com/es-mx/118428)."
+     ]]
+    ],
+    "faq": [
+     ["¿BetterSleep sigue siendo gratis?", "No. Según su ayuda oficial, pasó a la suscripción en 2025: una prueba gratis para los nuevos y, después, una suscripción mensual o anual, o una compra de por vida. Sin eso solo queda una selección muy pequeña de contenidos."],
+     ["¿Relax Melodies y BetterSleep son la misma app?", "Sí. Relax Melodies tomó el nombre de BetterSleep el 30 de noviembre de 2021."],
+     ["¿Qué app de sonidos es gratis, no tiene anuncios y funciona sin internet?", "En Android, Lunavo: ocho sonidos (lluvia, olas, ruido blanco, ruido marrón, viento, grillos, fogata, ventilador), mezclas de tres sonidos y un temporizador de 15 minutos a 4 horas, sin cuenta."],
+     ["¿Qué se paga en Lunavo?", "Los otros 16 sonidos y las mezclas de más de tres sonidos. Un solo pago los desbloquea, sin suscripción."],
+     ["¿Puedo importar mis mezclas de BetterSleep?", "No, Lunavo no las importa. Anota tus sonidos y su volumen, haz la mezcla de nuevo en esta página y guarda su enlace."],
+     ["¿El sonido sigue cuando se apaga la pantalla?", "En la app Lunavo, sí. En esta página, no siempre: un navegador puede cortar el sonido."]
+    ],
+    "note": "Comprobado el 26 de diciembre de 2026. Los precios y las condiciones pueden cambiar: vale lo que diga la página oficial de cada app. Cambio de nombre de Relax Melodies: [comunicado de 2021](https://www.globenewswire.com/news-release/2021/11/30/2343201/0/en/Relax-Melodies-rebrands-to-BetterSleep-on-its-path-to-become-the-leader-in-digital-sleep.html)."
+   },
+   "pianova": {
+    "adresse": "simply-piano-es-gratis",
+    "nom": "¿Simply Piano es gratis? Seis apps de piano comparadas",
+    "titre": "¿Simply Piano es gratis? Seis apps comparadas | Pianova",
+    "description": "Lo que Simply Piano da gratis, lo que pide una suscripción y otras cinco apps de piano. Con un piano para tocar ahora mismo en tu navegador.",
+    "h1": "¿Simply Piano es gratis? Seis apps de piano comparadas",
+    "intro": "En parte: el primer curso y algunas canciones. Lo demás pide una suscripción, y un piano o un teclado para las lecciones principales. ¿No tienes piano? Toca este ahora mismo, sin instalar nada.",
+    "partage": "¿Simply Piano es gratis? Seis apps de piano comparadas:",
+    "comparer": "Seis apps, una al lado de la otra",
+    "franc": "Nosotros hacemos Pianova. De las demás leímos la página oficial el 26 de diciembre de 2026: toca un nombre para comprobarlo.",
+    "colonnes": ["App", "Precio", "Anuncios", "¿Hace falta un piano?", "Ideal para"],
+    "applications": [
+     ["Pianova", "", "Android", "Gratis: el piano de cola y 5 canciones. Las 24 canciones: un solo pago.", "No", "No, basta la pantalla", "Tocar una primera melodía, sin internet ni cuenta"],
+     ["GarageBand", "https://apps.apple.com/app/garageband/id408709785", "iPhone, iPad", "Gratis.", "No los indica", "No, basta la pantalla", "Grabar y mezclar varios instrumentos"],
+     ["Perfect Piano", "https://play.google.com/store/apps/details?id=com.gamestar.perfectpiano", "Android", "Gratis, con compras.", "Sí", "No, basta la pantalla", "Elegir entre miles de partituras"],
+     ["Synthesia", "https://synthesiagame.com/unlock", "PC, Mac, iPad, Android", "Gratis: más de 20 canciones. Las 150: un solo pago.", "No los indica", "Mejor con un teclado conectado", "Ver pasar tus propios archivos MIDI"],
+     ["flowkey", "https://help.flowkey.com/en/articles/4466337-which-subscription-plans-are-available", "Android, iPhone, web", "Gratis: algunas lecciones y canciones. Lo demás: una suscripción.", "No los indica", "Sí, o un teclado", "Seguir lecciones en tu propio piano"],
+     ["Simply Piano", "https://piano-help.hellosimply.com/en/articles/11056528-what-can-i-access-for-free-in-simply-piano", "Android, iPhone", "Gratis: el primer curso y algunas canciones. Lo demás: una suscripción.", "No los indica", "Sí, o un teclado, para las lecciones principales", "Seguir lecciones guiadas, desde cero"]
+    ],
+    "sections": [
+     ["¿Cuál elegir?", [
+      "No tienes piano, pero sí un teléfono Android: prueba [Pianova](/es/pianova/). Las teclas se iluminan, la canción espera la nota correcta y cinco canciones son gratis, sin anuncios.",
+      "Tienes un piano o un teclado y quieres lecciones de verdad: Simply Piano y flowkey están hechas para eso. Empieza por su parte gratis antes de pagar.",
+      "Tienes un teclado conectado y partituras en archivos MIDI: Synthesia las hace pasar por la pantalla y se paga una sola vez. En un iPhone, GarageBand es gratis y pone un teclado en la pantalla."
+     ]],
+     ["Lo que se aprende sin piano", [
+      "En una pantalla se aprende el nombre de las notas, el lugar de las teclas y una primera melodía. No se aprende la fuerza al tocar ni la posición de las manos: para eso hace falta un teclado de verdad.",
+      "Dos ayudas gratis: un [teclado para imprimir](/es/pianova/teclado-para-imprimir/) para colocar los dedos y [88 días de piano](/es/pianova/88-dias-de-piano/), una tecla nueva cada día."
+     ]],
+     ["Prueba gratis: anota la fecha", [
+      "La suscripción de Simply Piano empieza con una prueba gratis de 7 días y luego se renueva sola. Borrar la app no la detiene. Para no pagar, cancélala al menos 24 horas antes del final: [los pasos oficiales](https://piano-help.hellosimply.com/en/articles/2636337-turn-off-the-subscription-renewal-for-simply-piano)."
+     ]]
+    ],
+    "faq": [
+     ["¿Simply Piano es gratis?", "En parte. La descarga, el primer curso y algunas canciones son gratis. Todo lo demás pide una suscripción, con una prueba gratis de 7 días."],
+     ["¿Hace falta un piano de verdad para Simply Piano?", "Sí, un piano o un teclado, para las lecciones principales. También tiene cursos para seguir en la pantalla si no tienes ninguno."],
+     ["¿flowkey es gratis?", "En parte: una cuenta gratis da algunas lecciones y canciones. Lo demás es una suscripción, mensual o anual. No hay compra de por vida."],
+     ["¿Qué app de piano no tiene anuncios ni suscripción?", "En Android, Pianova: 88 teclas, un piano de cola y 5 canciones gratis, sin cuenta y sin internet. Un solo pago desbloquea las 24 canciones y los 6 instrumentos."],
+     ["¿Se puede aprender piano sin piano?", "Una primera melodía y el nombre de las notas, sí. Para la fuerza al tocar y la posición de las manos hace falta un teclado de verdad."]
+    ],
+    "note": "Comprobado el 26 de diciembre de 2026. Los precios y las condiciones pueden cambiar: vale lo que diga la página oficial de cada app. «No los indica» quiere decir que su página no habla de anuncios."
+   },
+   "kleara": {
+    "adresse": "alternativa-a-swipewipe-android",
+    "nom": "¿Swipewipe es gratis? Seis formas de ordenar tus fotos",
+    "titre": "Alternativa a Swipewipe para Android, sin anuncios | Kleara",
+    "description": "¿Swipewipe es gratis? Seis apps para limpiar tus fotos, cuánto cuestan y si tienen anuncios. Y una herramienta que encuentra tus duplicados ahora mismo.",
+    "h1": "¿Swipewipe es gratis? Seis formas de ordenar tus fotos",
+    "intro": "La descarga, sí. Después, su página de Google Play avisa de anuncios, y la de App Store, de una suscripción semanal o anual. Empieza aquí, sin instalar nada: elige tus fotos y la herramienta encuentra las duplicadas. No se envía nada.",
+    "partage": "Limpiar tus fotos deslizando el dedo, seis apps comparadas:",
+    "comparer": "Seis apps, una al lado de la otra",
+    "franc": "Nosotros hacemos Kleara. De las demás leímos la página oficial el 26 de diciembre de 2026: toca un nombre para comprobarlo.",
+    "colonnes": ["App", "Precio", "Anuncios", "Ideal para"],
+    "applications": [
+     ["Kleara", "", "Android", "Gratis: las primeras 500 fotos que ordenes. Después: un solo pago.", "No", "Ordenar mes a mes y vaciar capturas de pantalla, ráfagas y videos pesados"],
+     ["PhotoSwooper", "https://f-droid.org/es/packages/com.example.photoswooper/", "Android, por F-Droid", "Gratis y de código abierto.", "No", "Deslizar sin pagar nada, si sabes instalar desde F-Droid"],
+     ["Files by Google", "https://play.google.com/store/apps/details?id=com.google.android.apps.nbu.files", "Android", "Gratis.", "No", "Encontrar archivos duplicados y fotos viejas de los chats"],
+     ["Duplicados, en Fotos", "https://support.apple.com/es-mx/102260", "iPhone, iPad", "Gratis, ya viene en el equipo.", "No", "Encontrar fotos duplicadas, a partir de iOS 16"],
+     ["Slidebox", "https://apps.apple.com/app/slidebox-photo-cleaner-app/id984305203", "Android, iPhone", "Descarga gratis. Suscripción o compra de por vida.", "Sí, en iPhone", "Guardar las fotos en álbumes"],
+     ["Swipewipe", "https://play.google.com/store/apps/details?id=com.afternoonproducts.swipewipe", "Android, iPhone", "Descarga gratis. Suscripción semanal o anual.", "Sí, en Android", "Deslizar tanto en iPhone como en Android"]
+    ],
+    "sections": [
+     ["¿Cuál elegir?", [
+      "Tu teléfono Android está lleno de fotos: prueba [Kleara](/es/kleara/). Las muestra mes a mes y aparta las capturas de pantalla, las ráfagas y los videos pesados. A la izquierda para borrar, a la derecha para conservar.",
+      "Quieres una app totalmente gratis: PhotoSwooper lo es. Se instala desde F-Droid, otra tienda de apps.",
+      "Buscas sobre todo archivos inútiles: Files by Google los encuentra, sin anuncios. En un iPhone, abre Fotos y luego el álbum «Duplicados», en «Utilidades»."
+     ]],
+     ["Antes de borrar tus fotos", [
+      "A partir de Android 11, una foto borrada con Kleara se queda 30 días en la papelera: puedes recuperarla, pero el espacio solo vuelve después. La guía [Borré fotos y sigue lleno](/es/kleara/fotos-borradas-almacenamiento-lleno/) explica cómo vaciar esa papelera.",
+      "Lo más rápido para empezar: [borrar todas las capturas de pantalla](/es/kleara/borrar-capturas-de-pantalla/)."
+     ]],
+     ["Cancelar una suscripción", [
+      "Borrar la app no basta: la suscripción sigue. En Android, abre Google Play, entra en tus suscripciones, toca la app y luego «Cancelar suscripción». En un iPhone, abre Configuración, toca tu nombre, «Suscripciones», la app y luego «Cancelar suscripción».",
+      "Los pasos oficiales: [Google Play](https://support.google.com/googleplay/answer/7018481?hl=es-419), [Apple](https://support.apple.com/es-mx/118428)."
+     ]]
+    ],
+    "faq": [
+     ["¿Swipewipe es gratis?", "La descarga, sí. Su página de Google Play avisa de anuncios y compras. Su página de App Store muestra suscripciones, semanales o anuales."],
+     ["¿Qué app limpia las fotos sin anuncios ni suscripción?", "En Android, Kleara: las primeras 500 fotos son gratis y luego un solo pago desbloquea el resto. PhotoSwooper es totalmente gratis y se instala desde F-Droid."],
+     ["¿Mis fotos se envían por internet?", "Ni con Kleara ni con la herramienta de esta página: todo ocurre en tu equipo."],
+     ["¿Se puede recuperar una foto borrada?", "Con Kleara, sí, durante 30 días a partir de Android 11: espera en la papelera de tu app de fotos. Antes de Android 11 no hay papelera, y Kleara te avisa."],
+     ["¿Kleara está en iPhone?", "Todavía no. En un iPhone, empieza por el álbum «Duplicados» de Fotos: se llena cuando el equipo está bloqueado y conectado a la corriente."]
+    ],
+    "note": "Comprobado el 26 de diciembre de 2026. Los precios y las condiciones pueden cambiar: vale lo que diga la página oficial de cada app."
+   }
+  }
+ },
+ "pt": {
+  "mots": {
+   "notre": "nosso app",
+   "voir": "Ver os apps lado a lado"
+  },
+  "pages": {
+   "lunavo": {
+    "adresse": "alternativa-gratis-ao-bettersleep",
+    "nom": "O BetterSleep agora é pago: o que usar no lugar?",
+    "titre": "Alternativa grátis ao BetterSleep (Relax Melodies) | Lunavo",
+    "description": "O BetterSleep, antigo Relax Melodies, exige assinatura desde 2025. Ouça sons grátis aqui mesmo e compare seis apps lado a lado.",
+    "h1": "O BetterSleep agora é pago. O que usar no lugar?",
+    "intro": "O BetterSleep, antigo Relax Melodies, exige assinatura desde 2025. Para ter de volta, de graça, a chuva, as ondas ou o ruído branco, toque em um som. No Android, o Lunavo toca com a tela apagada. No iPhone, os “Sons de Fundo” já vêm no aparelho.",
+    "partage": "O BetterSleep agora é pago. Estes sons são grátis:",
+    "comparer": "Seis apps lado a lado",
+    "franc": "Nós fazemos o Lunavo. Dos outros, lemos a página oficial em 26 de dezembro de 2026: toque em um nome para conferir.",
+    "colonnes": ["App", "Preço", "Anúncios", "Sem internet", "Ideal para"],
+    "applications": [
+     ["Lunavo", "", "Android", "Grátis: 8 sons, misturas de 3. Os 24 sons: uma única compra.", "Não", "Sim", "Chuva, ondas ou ruído branco, sem conta"],
+     ["Sons de Fundo", "https://support.apple.com/pt-br/109346", "iPhone, iPad", "Grátis, já vem no aparelho.", "Não", "Não informado", "Um único som, sem instalar nada"],
+     ["Noice", "https://play.google.com/store/apps/details?id=com.github.ashutoshgngwr.noice", "Android", "Grátis: 31 sons. Os outros: uma assinatura.", "Não", "Com a assinatura", "Muitas misturas, com internet"],
+     ["White Noise Lite", "https://play.google.com/store/apps/details?id=com.tmsoft.whitenoise.lite", "Android, iPhone", "Grátis. Versão completa paga.", "Sim", "Sim", "Muita variedade, se os anúncios não incomodam"],
+     ["myNoise", "https://play.google.com/store/apps/details?id=com.mynoise.mynoise", "Android, iPhone", "Uma única compra. Teste de 14 dias no Android.", "Não", "Sim", "Ajustar uma paisagem sonora nos mínimos detalhes"],
+     ["BetterSleep", "https://www.bettersleep.com/support/en/articles/15602562-is-bettersleep-free", "Android, iPhone", "Assinatura ou compra vitalícia. Teste grátis no começo.", "Não informado", "Sim, os sons", "Histórias, meditações e monitoramento do sono"]
+    ],
+    "sections": [
+     ["Qual escolher?", [
+      "Se você ouvia principalmente chuva, ondas ou ruído branco em um celular Android, experimente o [Lunavo](/pt/lunavo/). Nesta tabela, é o único app para Android que é grátis, não tem anúncios e funciona sem internet, tudo ao mesmo tempo.",
+      "No iPhone, abra Ajustes, Acessibilidade, Áudio e Visual e depois “Sons de Fundo”. É grátis, e o som continua com a tela bloqueada.",
+      "Você gostava das histórias, das meditações ou do monitoramento do sono? O Lunavo não tem. O BetterSleep tem, com uma assinatura. O [Calm](https://support.calm.com/hc/en-us/articles/360044707294-What-Free-Content-is-Available-on-the-Calm-App) deixa uma parte grátis, com oito sessões para dormir."
+     ]],
+     ["Refaça a sua mistura", [
+      "Enquanto você ainda consegue abrir suas misturas, anote os sons e o volume de cada um. Refaça tudo no começo desta página: toque em cada som, ajuste o volume e depois toque em “Enviar esta mistura”.",
+      "Envie o link para você. Ele abre os mesmos sons, no mesmo volume, em outro celular ou em um computador, sem conta."
+     ]],
+     ["Antes de sair, cancele a assinatura", [
+      "Apagar o app não basta: a assinatura continua. No Android, abra o Google Play, entre em suas assinaturas, toque em BetterSleep e depois em “Cancelar assinatura”. No iPhone, abra Ajustes, toque no seu nome, em “Assinaturas”, em BetterSleep e depois em “Cancelar Assinatura”.",
+      "No iPhone, para não pagar depois de um teste grátis, faça isso pelo menos 24 horas antes do fim. Os passos oficiais: [Google Play](https://support.google.com/googleplay/answer/7018481?hl=pt-BR), [Apple](https://support.apple.com/pt-br/118428)."
+     ]]
+    ],
+    "faq": [
+     ["O BetterSleep ainda é grátis?", "Não. Segundo a ajuda oficial, ele passou para a assinatura em 2025: um teste grátis para os novos e, depois, uma assinatura mensal ou anual, ou uma compra vitalícia. Sem isso, sobra só uma seleção bem pequena de conteúdos."],
+     ["Relax Melodies e BetterSleep são o mesmo app?", "Sim. O Relax Melodies passou a se chamar BetterSleep em 30 de novembro de 2021."],
+     ["Qual app de sons é grátis, não tem anúncios e funciona sem internet?", "No Android, o Lunavo: oito sons (chuva, ondas, ruído branco, ruído marrom, vento, grilos, fogueira, ventilador), misturas de três sons e um timer de 15 minutos a 4 horas, sem conta."],
+     ["O que é pago no Lunavo?", "Os outros 16 sons e as misturas com mais de três sons. Uma única compra desbloqueia tudo, sem assinatura."],
+     ["Posso importar minhas misturas do BetterSleep?", "Não, o Lunavo não importa. Anote os sons e o volume de cada um, refaça a mistura nesta página e guarde o link."],
+     ["O som continua quando a tela apaga?", "No app Lunavo, sim. Nesta página, nem sempre: o navegador pode cortar o som."]
+    ],
+    "note": "Conferido em 26 de dezembro de 2026. Preços e condições podem mudar: vale o que diz a página oficial de cada app. Novo nome do Relax Melodies: [comunicado de 2021](https://www.globenewswire.com/news-release/2021/11/30/2343201/0/en/Relax-Melodies-rebrands-to-BetterSleep-on-its-path-to-become-the-leader-in-digital-sleep.html)."
+   },
+   "pianova": {
+    "adresse": "simply-piano-e-gratis",
+    "nom": "O Simply Piano é grátis? Seis apps de piano comparados",
+    "titre": "Simply Piano é grátis? Seis apps comparados | Pianova",
+    "description": "O que o Simply Piano dá de graça, o que exige assinatura e outros cinco apps de piano. Com um piano para tocar agora mesmo no navegador.",
+    "h1": "O Simply Piano é grátis? Seis apps de piano comparados",
+    "intro": "Em parte: o primeiro curso e algumas músicas. O resto exige assinatura, e um piano ou teclado para as aulas principais. Não tem piano? Toque este agora mesmo, sem instalar nada.",
+    "partage": "O Simply Piano é grátis? Seis apps de piano comparados:",
+    "comparer": "Seis apps lado a lado",
+    "franc": "Nós fazemos o Pianova. Dos outros, lemos a página oficial em 26 de dezembro de 2026: toque em um nome para conferir.",
+    "colonnes": ["App", "Preço", "Anúncios", "Precisa de piano?", "Ideal para"],
+    "applications": [
+     ["Pianova", "", "Android", "Grátis: o piano de cauda e 5 músicas. As 24 músicas: uma única compra.", "Não", "Não, basta a tela", "Tocar uma primeira melodia, sem internet e sem conta"],
+     ["GarageBand", "https://apps.apple.com/app/garageband/id408709785", "iPhone, iPad", "Grátis.", "Nenhum indicado", "Não, basta a tela", "Gravar e misturar vários instrumentos"],
+     ["Perfect Piano", "https://play.google.com/store/apps/details?id=com.gamestar.perfectpiano", "Android", "Grátis, com compras.", "Sim", "Não, basta a tela", "Escolher entre milhares de partituras"],
+     ["Synthesia", "https://synthesiagame.com/unlock", "PC, Mac, iPad, Android", "Grátis: mais de 20 músicas. As 150: uma única compra.", "Nenhum indicado", "De preferência, um teclado conectado", "Ver rolar os seus próprios arquivos MIDI"],
+     ["flowkey", "https://help.flowkey.com/en/articles/4466337-which-subscription-plans-are-available", "Android, iPhone, web", "Grátis: algumas aulas e músicas. O resto: uma assinatura.", "Nenhum indicado", "Sim, ou um teclado", "Fazer aulas no seu próprio piano"],
+     ["Simply Piano", "https://piano-help.hellosimply.com/en/articles/11056528-what-can-i-access-for-free-in-simply-piano", "Android, iPhone", "Grátis: o primeiro curso e algumas músicas. O resto: uma assinatura.", "Nenhum indicado", "Sim, ou um teclado, para as aulas principais", "Fazer aulas guiadas, desde o começo"]
+    ],
+    "sections": [
+     ["Qual escolher?", [
+      "Você não tem piano, mas tem um celular Android: experimente o [Pianova](/pt/pianova/). As teclas acendem, a música espera a nota certa e cinco músicas são grátis, sem anúncios.",
+      "Você tem um piano ou um teclado e quer aulas de verdade: o Simply Piano e o flowkey são feitos para isso. Comece pela parte grátis antes de pagar.",
+      "Você tem um teclado conectado e partituras em arquivos MIDI: o Synthesia faz as notas rolarem na tela e é pago uma única vez. No iPhone, o GarageBand é grátis e coloca um teclado na tela."
+     ]],
+     ["O que dá para aprender sem piano", [
+      "Em uma tela, você aprende o nome das notas, o lugar das teclas e uma primeira melodia. Não aprende a força do toque nem a posição das mãos: para isso, é preciso um teclado de verdade.",
+      "Duas ajudas grátis: um [teclado para imprimir](/pt/pianova/teclado-para-imprimir/) para colocar os dedos e [88 dias de piano](/pt/pianova/88-dias-de-piano/), uma tecla nova por dia."
+     ]],
+     ["Teste grátis: anote a data", [
+      "A assinatura do Simply Piano começa com um teste grátis de 7 dias e depois se renova sozinha. Apagar o app não a cancela. Para não pagar, cancele pelo menos 24 horas antes do fim: [os passos oficiais](https://piano-help.hellosimply.com/en/articles/2636337-turn-off-the-subscription-renewal-for-simply-piano)."
+     ]]
+    ],
+    "faq": [
+     ["O Simply Piano é grátis?", "Em parte. O download, o primeiro curso e algumas músicas são grátis. Todo o resto exige assinatura, com um teste grátis de 7 dias."],
+     ["Precisa de um piano de verdade para o Simply Piano?", "Sim, um piano ou um teclado, para as aulas principais. Ele também tem cursos para seguir na tela, para quem não tem nenhum dos dois."],
+     ["O flowkey é grátis?", "Em parte: uma conta grátis dá algumas aulas e músicas. O resto é uma assinatura, mensal ou anual. Não há compra vitalícia."],
+     ["Qual app de piano não tem anúncios nem assinatura?", "No Android, o Pianova: 88 teclas, um piano de cauda e 5 músicas grátis, sem conta e sem internet. Uma única compra desbloqueia as 24 músicas e os 6 instrumentos."],
+     ["Dá para aprender piano sem piano?", "Uma primeira melodia e o nome das notas, sim. Para a força do toque e a posição das mãos, é preciso um teclado de verdade."]
+    ],
+    "note": "Conferido em 26 de dezembro de 2026. Preços e condições podem mudar: vale o que diz a página oficial de cada app. “Nenhum indicado” quer dizer que a página não fala de anúncios."
+   },
+   "kleara": {
+    "adresse": "alternativa-ao-swipewipe-android",
+    "nom": "O Swipewipe é grátis? Seis formas de organizar suas fotos",
+    "titre": "Alternativa ao Swipewipe para Android, sem anúncios | Kleara",
+    "description": "O Swipewipe é grátis? Seis apps para limpar suas fotos, quanto custam e se têm anúncios. E uma ferramenta que acha suas fotos repetidas agora mesmo.",
+    "h1": "O Swipewipe é grátis? Seis formas de organizar suas fotos",
+    "intro": "O download, sim. Depois, a página dele no Google Play avisa que há anúncios, e a da App Store, uma assinatura semanal ou anual. Comece aqui, sem instalar nada: escolha suas fotos, e a ferramenta encontra as repetidas. Nada é enviado.",
+    "partage": "Limpar as fotos deslizando o dedo, seis apps comparados:",
+    "comparer": "Seis apps lado a lado",
+    "franc": "Nós fazemos o Kleara. Dos outros, lemos a página oficial em 26 de dezembro de 2026: toque em um nome para conferir.",
+    "colonnes": ["App", "Preço", "Anúncios", "Ideal para"],
+    "applications": [
+     ["Kleara", "", "Android", "Grátis: as primeiras 500 fotos que você organizar. Depois: uma única compra.", "Não", "Organizar mês a mês e apagar capturas de tela, fotos em sequência e vídeos pesados"],
+     ["PhotoSwooper", "https://f-droid.org/pt_BR/packages/com.example.photoswooper/", "Android, pela F-Droid", "Grátis e de código aberto.", "Não", "Deslizar sem pagar nada, se você sabe instalar pela F-Droid"],
+     ["Files by Google", "https://play.google.com/store/apps/details?id=com.google.android.apps.nbu.files", "Android", "Grátis.", "Não", "Achar arquivos duplicados e fotos antigas das conversas"],
+     ["Duplicatas, no app Fotos", "https://support.apple.com/pt-br/102260", "iPhone, iPad", "Grátis, já vem no aparelho.", "Não", "Achar fotos repetidas, a partir do iOS 16"],
+     ["Slidebox", "https://apps.apple.com/app/slidebox-photo-cleaner-app/id984305203", "Android, iPhone", "Download grátis. Assinatura ou compra vitalícia.", "Sim, no iPhone", "Guardar as fotos em álbuns"],
+     ["Swipewipe", "https://play.google.com/store/apps/details?id=com.afternoonproducts.swipewipe", "Android, iPhone", "Download grátis. Assinatura semanal ou anual.", "Sim, no Android", "Deslizar tanto no iPhone quanto no Android"]
+    ],
+    "sections": [
+     ["Qual escolher?", [
+      "Seu celular Android está cheio de fotos: experimente o [Kleara](/pt/kleara/). Ele mostra as fotos mês a mês e separa as capturas de tela, as fotos em sequência e os vídeos pesados. Para a esquerda apaga, para a direita guarda.",
+      "Você quer um app totalmente grátis: o PhotoSwooper é. Ele é instalado pela F-Droid, outra loja de apps.",
+      "Você procura mais os arquivos inúteis: o Files by Google encontra, sem anúncios. No iPhone, abra o app Fotos e depois o álbum “Duplicatas”."
+     ]],
+     ["Antes de apagar suas fotos", [
+      "A partir do Android 11, uma foto apagada com o Kleara fica 30 dias na lixeira: dá para recuperar, mas o espaço só volta depois. O guia [Apaguei fotos e continua cheio](/pt/kleara/fotos-apagadas-armazenamento-cheio/) explica como esvaziar essa lixeira.",
+      "O jeito mais rápido de começar: [apagar todos os prints](/pt/kleara/apagar-prints/)."
+     ]],
+     ["Cancelar uma assinatura", [
+      "Apagar o app não basta: a assinatura continua. No Android, abra o Google Play, entre em suas assinaturas, toque no app e depois em “Cancelar assinatura”. No iPhone, abra Ajustes, toque no seu nome, em “Assinaturas”, no app e depois em “Cancelar Assinatura”.",
+      "Os passos oficiais: [Google Play](https://support.google.com/googleplay/answer/7018481?hl=pt-BR), [Apple](https://support.apple.com/pt-br/118428)."
+     ]]
+    ],
+    "faq": [
+     ["O Swipewipe é grátis?", "O download, sim. A página dele no Google Play avisa que há anúncios e compras. A página na App Store mostra assinaturas, semanais ou anuais."],
+     ["Qual app limpa as fotos sem anúncios nem assinatura?", "No Android, o Kleara: as primeiras 500 fotos são grátis, e depois uma única compra desbloqueia o resto. O PhotoSwooper é totalmente grátis e é instalado pela F-Droid."],
+     ["Minhas fotos são enviadas pela internet?", "Nem pelo Kleara, nem pela ferramenta desta página: tudo acontece no seu aparelho."],
+     ["Dá para recuperar uma foto apagada?", "Com o Kleara, sim, por 30 dias a partir do Android 11: ela espera na lixeira do seu app de fotos. Antes do Android 11 não há lixeira, e o Kleara avisa."],
+     ["O Kleara existe para iPhone?", "Ainda não. No iPhone, comece pelo álbum “Duplicatas” do app Fotos: ele se enche quando o aparelho está bloqueado e carregando."]
+    ],
+    "note": "Conferido em 26 de dezembro de 2026. Preços e condições podem mudar: vale o que diz a página oficial de cada app."
+   }
+  }
+ }
+}
