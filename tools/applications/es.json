@@ -557,7 +557,7 @@
             ]],
             ["¿Zapio no encuentra la TV?", [
               "Revisa que el teléfono no esté en una red de invitados ni usando datos móviles. También puedes agregar la TV por su dirección IP, que aparece en los ajustes de red de la TV."
-            ]]
+            ], "introuvable"]
           ],
           "faq": [
             ["¿Qué TV Samsung funcionan con Zapio?", "Las Smart TV Samsung desde 2016, las que usan Tizen. Los modelos anteriores no son compatibles."],
@@ -590,7 +590,7 @@
             ]],
             ["¿Zapio no encuentra la TV?", [
               "Revisa que el teléfono no esté en una red de invitados ni usando datos móviles. En algunos modelos, activa también Configuración › Red › LG Connect Apps."
-            ]]
+            ], "introuvable"]
           ],
           "faq": [
             ["¿Qué TV LG funcionan con Zapio?", "Las Smart TV LG con webOS, desde 2014. Los modelos anteriores no son compatibles."],
@@ -683,7 +683,7 @@
             ]],
             ["¿Zapio no encuentra el Fire TV?", [
               "Revisa que el teléfono no esté en una red de invitados ni usando datos móviles, y que el Fire TV no esté en reposo."
-            ]]
+            ], "introuvable"]
           ],
           "faq": [
             ["¿Qué aparatos funcionan con Zapio?", "Fire TV Stick, Fire TV Cube y los televisores Fire TV."],
@@ -712,7 +712,7 @@
             ]],
             ["¿Zapio no encuentra la TV?", [
               "Revisa que esté encendida y que el teléfono no esté en una red de invitados ni usando datos móviles. También puedes agregarla con su dirección IP, que aparece en sus ajustes de red."
-            ]],
+            ], "introuvable"],
             ["¿La TV todavía busca el Wi-Fi anterior?", [
               "Después de una mudanza o de cambiar de router, basta un solo teléfono Android para volver a conectarla, sin control remoto."
             ], "wifi"]
@@ -846,6 +846,60 @@
             ["¿Necesito la contraseña anterior?", "Sí. La TV solo se conecta sola si el nombre y la contraseña son los mismos que antes."],
             "infrarouge",
             "prix"
+          ]
+        },
+        {
+          "id": "introuvable",
+          "adresse": "telefono-no-encuentra-la-tv",
+          "nom": "El teléfono no encuentra la TV",
+          "titre": "¿El teléfono no encuentra la TV? Qué revisar | Zapio",
+          "description": "¿Tu app de control remoto no ve la TV? VPN, red de invitados, Wi-Fi de hotel, dos routers: qué revisar, en orden, y el ajuste de cada marca.",
+          "h1": "¿El teléfono no encuentra la TV? Qué revisar, en orden",
+          "intro": "Una app de control remoto se comunica con la TV por Wi-Fi. Si el teléfono y la TV no están en la misma red, o si algo los separa, la app no ve nada. Estos consejos sirven para Zapio y para las demás apps que usan el Wi-Fi.",
+          "etapes": [
+            ["Enciende la TV", "Usa su botón si perdiste el control remoto. En reposo, una TV puede apagar su Wi-Fi, y entonces ninguna app la ve."],
+            ["Pon los dos en el mismo Wi-Fi", "El mismo nombre de red en el teléfono y en la TV. Ni la red de invitados ni los datos móviles."],
+            ["Desactiva la VPN y busca otra vez", "Una VPN puede ocultarle la TV al teléfono. Google y Roku también aconsejan desactivarla. Después, toca «Buscar» en Zapio."]
+          ],
+          "sections": [
+            ["En un hotel, una residencia o una oficina", [
+              "Estas redes Wi-Fi suelen separar unos aparatos de otros, por seguridad. El teléfono y la TV tienen internet, pero no pueden comunicarse entre sí. Ninguna app puede cambiarlo.",
+              "La solución: activa la zona Wi-Fi (hotspot) de tu teléfono y conecta a ella la TV, el stick o el TV Box. Zapio también busca la TV en esa red. Muchas otras apps, incluida la de Roku, necesitan un segundo teléfono. Y si la TV ya no tiene control remoto, hay un truco para conectarla."
+            ], "wifi"],
+            ["En casa: ¿dos nombres de Wi-Fi o dos routers?", [
+              "Algunos routers muestran dos nombres, uno para la banda de 2,4 GHz y otro para la de 5 GHz. Elige el mismo en los dos aparatos: lo aconseja Roku, y LG pide la banda de 2,4 GHz para su propia app.",
+              "Un router agregado detrás del de tu proveedor puede crear una segunda red. Conecta el teléfono y la TV a la misma.",
+              "En los ajustes del router, el «aislamiento de punto de acceso» («AP isolation») separa los aparatos, como en un hotel. Desactívalo."
+            ]],
+            ["El ajuste de la TV, marca por marca", [
+              "Roku: Configuración › Sistema › Configuración avanzada del sistema › Control mediante apps móviles, en «Activado» (Enabled).",
+              "LG, en algunos modelos: Configuración › Red › LG Connect Apps.",
+              "Panasonic VIERA: Red › TV Remote App y luego «TV Remote».",
+              "Samsung: si alguna vez elegiste «Denegar», quita Zapio en Configuración (o Ajustes) › General › Administrador de dispositivos externos › Administrador de conexión de dispositivos › Lista de dispositivos. En los modelos recientes, este administrador está en Configuración › Conexión.",
+              "Android TV, Google TV, Fire TV, Philips y Vizio: no hay nada que cambiar. Basta con que la TV esté encendida y en tu Wi-Fi."
+            ]],
+            ["Dale a Zapio la dirección de la TV", [
+              "Una TV puede responder aunque la búsqueda no la vea. En sus ajustes de red, anota su dirección IP: cuatro números separados por puntos, como 192.168.1.42. Sin control remoto, la página de ajustes de tu router suele mostrar la misma dirección, en la lista de aparatos conectados.",
+              "En Zapio, toca «Añadir por dirección IP», escríbela y toca «Conectar»."
+            ]],
+            ["¿Sigue sin aparecer?", [
+              "Desenchufa la TV dos minutos, como aconseja Philips, y reinicia el router. Cuando la TV esté otra vez en el Wi-Fi, busca de nuevo.",
+              "Algunas TV no funcionan con Zapio: las Samsung anteriores a 2016, las LG anteriores a 2014, las Hisense con VIDAA y las que no tienen ni Wi-Fi ni puerto de red."
+            ], "choix"]
+          ],
+          "faq": [
+            ["Zapio encontraba la TV ayer y hoy no. ¿Qué pasó?", "Tal vez tu router le dio una dirección nueva a la TV. Deja Zapio en pantalla un momento: busca la TV por su cuenta en su dirección nueva. Si la TV está en reposo, enciéndela con su botón."],
+            ["¿Y con un iPhone?", "Zapio es para Android. Con otra app, mira en Configuración (o Ajustes) › Privacidad y seguridad › Red local: si la app está desactivada ahí, no puede encontrar la TV."],
+            "infrarouge",
+            "prix"
+          ],
+          "sources": [
+            ["Google", "https://support.google.com/chromecast/answer/3249268?hl=es"],
+            ["Roku", "https://support.roku.com/en-us/article/connect-your-phone-to-a-roku-tv-system-or-streaming-player"],
+            ["LG", "https://www.lg.com/us/support/help-library/how-to-set-up-the-lg-thinq-app-on-your-lg-smart-tv--20152745625356"],
+            ["Philips", "https://tv-sound-monitors.philips.com/s/article/What-to-do-if-the-Philips-Smart-app-cannot-be-connected-to-the-TV-1655991868051?language=en_US"],
+            ["Panasonic", "https://av.jpn.support.panasonic.com/support/global/cs/tv/vremote2/ios/index.html"],
+            ["Apple", "https://support.apple.com/es-lamr/102229"]
           ]
         },
         {
