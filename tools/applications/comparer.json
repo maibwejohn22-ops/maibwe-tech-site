@@ -133,6 +133,52 @@
      ["Kleara existe-t-elle sur iPhone ?", "Pas encore. Sur un iPhone, commencez par l’album « Doublons » de Photos : il se remplit quand l’appareil est verrouillé et branché."]
     ],
     "note": "Vérifié le 26 décembre 2026. Les prix et les conditions peuvent changer : la page officielle de chaque application fait foi."
+   },
+   "pagelo": {
+    "adresse": "microsoft-lens-alternative",
+    "nom": "Microsoft Lens ne numérise plus : par quoi la remplacer ?",
+    "titre": "Microsoft Lens arrêtée : sept alternatives comparées | Pagelo",
+    "description": "Microsoft Lens ne numérise plus depuis le 9 mars 2026. Retrouvez vos anciens documents, comparez sept applications et scannez ici, sans rien installer.",
+    "h1": "Microsoft Lens ne numérise plus. Par quoi la remplacer ?",
+    "intro": "Depuis le 9 mars 2026, l’application de Microsoft, qui s’appelait avant Office Lens, ne fait plus de nouvelles numérisations. Commencez ici, sans rien installer : photographiez votre feuille, l’outil la redresse et en fait un PDF. Rien n’est envoyé.",
+    "partage": "Microsoft Lens ne numérise plus. Un outil gratuit et sept applications pour la remplacer :",
+    "comparer": "Sept applications côte à côte",
+    "franc": "Nous faisons Pagelo. Pour les autres, nous avons lu leur page officielle le 28 décembre 2026 : touchez un nom pour vérifier.",
+    "colonnes": ["Application", "Prix", "Compte", "Où va le PDF", "Surtout pour"],
+    "applications": [
+     ["Pagelo", "", "Android", "Gratuit : les 3 premiers documents. La suite : un seul achat.", "Non", "Sur le téléphone, et dans Téléchargements si vous l’enregistrez", "Garder ses papiers au même endroit et les retrouver par les mots qu’ils contiennent"],
+     ["FairScan", "https://play.google.com/store/apps/details?id=org.fairscan.app", "Android", "Gratuit, avec un code source ouvert.", "Non", "Dans le dossier de votre choix", "Scanner sans rien payer ni rien envoyer, avec un texte qui se cherche"],
+     ["Files by Google", "https://support.google.com/files/answer/15598575?hl=fr", "Android", "Gratuit.", "Non précisé", "Sur le téléphone, dans Téléchargements", "Un scan rapide, si l’application est déjà sur votre téléphone"],
+     ["Google Drive", "https://support.google.com/drive/answer/3145835?hl=fr", "Android, iPhone", "Gratuit jusqu’à 15 Go, avec Gmail et Photos.", "Google", "En ligne, dans votre Google Drive", "Une classe ou une équipe qui travaille déjà avec Google"],
+     ["OneDrive", "https://support.microsoft.com/fr-fr/lens/retirement-of-microsoft-lens", "Android, iPhone", "Gratuit jusqu’à 5 Go.", "Microsoft", "En ligne, dans votre OneDrive, pas sur le téléphone", "Une école ou un bureau qui a déjà Microsoft 365 : c’est elle que Microsoft conseille"],
+     ["Adobe Scan", "https://www.adobe.com/devnet-docs/adobescan/android/en/", "Android, iPhone", "Gratuit, avec un abonnement pour certaines fonctions.", "Conseillé, obligatoire pour l’abonnement", "En ligne, chez Adobe, avec un compte", "Les personnes qui se servent déjà d’Acrobat"],
+     ["Notes", "https://support.apple.com/fr-ca/108963", "iPhone, iPad", "Gratuit, déjà dans l’appareil.", "Non précisé", "Dans une note, ou dans Fichiers", "Un iPhone ou un iPad, sans rien installer"]
+    ],
+    "sections": [
+     ["Retrouver vos anciennes numérisations", [
+      "Gardez l’application, et ne vous déconnectez pas. Vos anciens documents s’ouvrent encore tant que Microsoft Lens reste sur l’appareil, avec le dernier compte utilisé : c’est [ce que dit Microsoft](https://support.microsoft.com/fr-fr/lens/retirement-of-microsoft-lens). Elle n’est plus dans les magasins depuis le 9 février 2026 : si vous l’effacez, vous pourriez ne pas la retrouver.",
+      "Avant de changer de téléphone, ouvrez les documents qui comptent et enregistrez-les ailleurs."
+     ]],
+     ["Laquelle choisir ?", [
+      "Sur un téléphone Android, sans rien payer : FairScan. Elle n’a ni publicité ni compte, et elle lit le texte. Files by Google scanne aussi, et le texte de ses PDF se cherche.",
+      "Votre école ou votre bureau a Microsoft 365 : OneDrive. Touchez « + », puis « Numériser la photo ». Le PDF va en ligne : Microsoft précise que OneDrive ne l’enregistre pas sur l’appareil.",
+      "Sur un iPhone ou un iPad : Notes ou Fichiers, déjà installées. Dans Fichiers, touchez « … », puis « Scanner des documents » (« Numériser des documents » au Québec).",
+      "Vous scannez souvent, et vous voulez tout garder au même endroit sans compte : essayez [Pagelo](/pagelo/). Un document se retrouve par les mots qu’il contient, le texte se copie, et plusieurs photos deviennent un seul PDF. Les trois premiers documents sont gratuits."
+     ]],
+     ["Pour une école, une université ou une bibliothèque", [
+      "Vos consignes parlent encore de Microsoft Lens ou d’Office Lens ? Elles ne marchent plus. Vous pouvez donner à la place l’adresse de [l’outil en ligne](/pagelo/scanner-un-document/) : un navigateur suffit, sur un téléphone, une tablette ou un ordinateur, sans compte ni application. Les photos restent sur l’appareil.",
+      "Il convient aux devoirs écrits à la main : les pages deviennent un seul PDF, prêt pour Moodle, Teams ou Google Classroom."
+     ]]
+    ],
+    "faq": [
+     ["Microsoft Lens marche-t-elle encore ?", "Elle s’ouvre encore si elle est restée sur l’appareil, et elle montre vos anciens documents. Mais elle ne numérise plus depuis le 9 mars 2026, et elle n’est plus dans les magasins depuis le 9 février 2026."],
+     ["Office Lens et Microsoft Lens, est-ce la même application ?", "Oui. Office Lens est l’ancien nom de Microsoft Lens."],
+     ["Par quoi Microsoft la remplace-t-elle ?", "Par l’application OneDrive : touchez « + », puis « Numériser la photo ». Il faut un compte Microsoft, et le PDF va en ligne, pas sur l’appareil."],
+     ["Peut-on scanner un tableau blanc ?", "Oui. OneDrive a un mode pour les tableaux blancs. L’outil de cette page redresse aussi la photo d’un tableau : touchez la page, puis placez les quatre points sur ses coins."],
+     ["Mes documents passent-ils par Internet ?", "Pas avec l’outil de cette page, ni avec Pagelo ou FairScan : tout se fait sur l’appareil. Avec Google Drive et OneDrive, le PDF est rangé en ligne."],
+     ["Pagelo existe-t-elle sur iPhone ?", "Pas encore. Sur un iPhone, servez-vous de Notes, de Fichiers, ou de l’outil de cette page."]
+    ],
+    "note": "Vérifié le 28 décembre 2026. Les prix et les conditions peuvent changer : la page officielle de chaque application fait foi. « Non précisé » veut dire que sa page n’en parle pas. Pagelo n’a aucun lien avec Microsoft."
    }
   }
  },
@@ -270,6 +316,52 @@
      ["Is Kleara on iPhone?", "Not yet. On an iPhone, start with the Duplicates album in Photos: it fills up while the device is locked and charging."]
     ],
     "note": "Checked on December 26, 2026. Prices and terms can change: the official page of each app is the one to trust."
+   },
+   "pagelo": {
+    "adresse": "microsoft-lens-alternative",
+    "nom": "Microsoft Lens no longer scans: what can replace it?",
+    "titre": "Microsoft Lens is gone: seven alternatives compared | Pagelo",
+    "description": "Microsoft Lens stopped scanning on March 9, 2026. Find your old scans, compare seven apps, and scan your papers to PDF right here, with nothing to install.",
+    "h1": "Microsoft Lens no longer scans. What can replace it?",
+    "intro": "Since March 9, 2026, Microsoft’s app, once called Office Lens, can’t make new scans. Start right here, with nothing to install: take a photo of your page, and the tool straightens it and turns it into a PDF. Nothing is uploaded.",
+    "partage": "Microsoft Lens no longer scans. A free tool, and seven apps that can replace it:",
+    "comparer": "Seven apps side by side",
+    "franc": "We make Pagelo. For the others, we read their official page on December 28, 2026: tap a name to check.",
+    "colonnes": ["App", "Price", "Account", "Where the PDF goes", "Best for"],
+    "applications": [
+     ["Pagelo", "", "Android", "Free: the first 3 documents. After that: one purchase.", "No", "On the phone, and in Downloads if you save it", "Keeping your papers in one place and finding them by the words inside"],
+     ["FairScan", "https://play.google.com/store/apps/details?id=org.fairscan.app", "Android", "Free and open source.", "No", "In the folder you choose", "Scanning without paying or uploading anything, with text you can search"],
+     ["Files by Google", "https://support.google.com/files/answer/15598575?hl=en", "Android", "Free.", "Not stated", "On the phone, in Downloads", "A quick scan, if the app is already on your phone"],
+     ["Google Drive", "https://support.google.com/drive/answer/3145835?hl=en", "Android, iPhone", "Free up to 15 GB, shared with Gmail and Photos.", "Google", "Online, in your Google Drive", "A class or a team that already works with Google"],
+     ["OneDrive", "https://support.microsoft.com/en-us/lens/", "Android, iPhone", "Free up to 5 GB.", "Microsoft", "Online, in your OneDrive, not on the phone", "A school or an office that already has Microsoft 365: it is the one Microsoft recommends"],
+     ["Adobe Scan", "https://www.adobe.com/devnet-docs/adobescan/android/en/", "Android, iPhone", "Free, with a subscription for some features.", "Recommended, required for the subscription", "Online, with Adobe, if you have an account", "People who already use Acrobat"],
+     ["Notes", "https://support.apple.com/en-us/108963", "iPhone, iPad", "Free, already on the device.", "Not stated", "In a note, or in Files", "An iPhone or an iPad, with nothing to install"]
+    ],
+    "sections": [
+     ["Find your old scans", [
+      "Keep the app, and stay signed in. Your earlier scans still open as long as Microsoft Lens stays on the device, with the last account you used: that is [what Microsoft says](https://support.microsoft.com/en-us/lens/). It left the app stores on February 9, 2026: if you delete it, you might not get it back.",
+      "Before you change phones, open the scans that matter and save them somewhere else."
+     ]],
+     ["Which one should you choose?", [
+      "On an Android phone, without paying anything: FairScan. It has no ads and no account, and it reads the text. Files by Google scans too, and you can search the text of its PDFs.",
+      "Your school or office has Microsoft 365: OneDrive. Tap “+”, then “Scan photo”. The PDF goes online: Microsoft says OneDrive can’t save it on the device.",
+      "On an iPhone or an iPad: Notes or Files, already installed. In Files, tap “…”, then “Scan Documents”.",
+      "You scan often, and want everything in one place without an account: try [Pagelo](/en/pagelo/). You find a document by the words inside it, you can copy the text, and several photos become one PDF. The first three documents are free."
+     ]],
+     ["For a school, a university or a library", [
+      "Do your instructions still mention Microsoft Lens or Office Lens? They no longer work. You can give the address of [the online scanner](/en/pagelo/scan-document-online/) instead: a browser is enough, on a phone, a tablet or a computer, with no account and no app. The photos stay on the device.",
+      "It suits handwritten homework: the pages become one PDF, ready for Moodle, Teams or Google Classroom."
+     ]]
+    ],
+    "faq": [
+     ["Does Microsoft Lens still work?", "It still opens if it stayed on the device, and it shows your earlier scans. But it has made no new scans since March 9, 2026, and it left the app stores on February 9, 2026."],
+     ["Are Office Lens and Microsoft Lens the same app?", "Yes. Office Lens is the former name of Microsoft Lens."],
+     ["What does Microsoft replace it with?", "With the OneDrive app: tap “+”, then “Scan photo”. You need a Microsoft account, and the PDF goes online, not on the device."],
+     ["Can I scan a whiteboard?", "Yes. OneDrive has a mode for whiteboards. The tool on this page can straighten the photo of a board too: tap the page, then put the four points on its corners."],
+     ["Are my documents uploaded?", "Not by the tool on this page, nor by Pagelo or FairScan: everything is done on the device. With Google Drive and OneDrive, the PDF is kept online."],
+     ["Is Pagelo on iPhone?", "Not yet. On an iPhone, use Notes, Files, or the tool on this page."]
+    ],
+    "note": "Checked on December 28, 2026. Prices and terms can change: the official page of each app is the one to trust. “Not stated” means that its page doesn’t say. Pagelo has no connection with Microsoft."
    }
   }
  },
@@ -407,6 +499,52 @@
      ["¿Kleara está en iPhone?", "Todavía no. En un iPhone, empieza por el álbum «Duplicados» de Fotos: se llena cuando el equipo está bloqueado y conectado a la corriente."]
     ],
     "note": "Comprobado el 26 de diciembre de 2026. Los precios y las condiciones pueden cambiar: vale lo que diga la página oficial de cada app."
+   },
+   "pagelo": {
+    "adresse": "alternativa-a-microsoft-lens",
+    "nom": "Microsoft Lens ya no escanea: ¿con qué reemplazarla?",
+    "titre": "Microsoft Lens ya no escanea: siete alternativas | Pagelo",
+    "description": "Microsoft Lens no escanea desde el 9 de marzo de 2026. Recupera tus documentos anteriores, compara siete apps y escanea aquí mismo, sin instalar nada.",
+    "h1": "Microsoft Lens ya no escanea. ¿Con qué reemplazarla?",
+    "intro": "Desde el 9 de marzo de 2026, la app de Microsoft, que antes se llamaba Office Lens, ya no hace escaneos nuevos. Empieza aquí, sin instalar nada: toma una foto de tu hoja, y la herramienta la endereza y la convierte en PDF. No se envía nada.",
+    "partage": "Microsoft Lens ya no escanea. Una herramienta gratis y siete apps para reemplazarla:",
+    "comparer": "Siete apps, una al lado de la otra",
+    "franc": "Nosotros hacemos Pagelo. De las demás leímos la página oficial el 28 de diciembre de 2026: toca un nombre para comprobarlo.",
+    "colonnes": ["App", "Precio", "Cuenta", "Dónde queda el PDF", "Ideal para"],
+    "applications": [
+     ["Pagelo", "", "Android", "Gratis: los 3 primeros documentos. Después: un solo pago.", "No", "En el teléfono, y en Descargas si lo guardas", "Tener tus papeles en un solo lugar y encontrarlos por las palabras que contienen"],
+     ["FairScan", "https://play.google.com/store/apps/details?id=org.fairscan.app", "Android", "Gratis y de código abierto.", "No", "En la carpeta que elijas", "Escanear sin pagar ni enviar nada, con un texto que se puede buscar"],
+     ["Files by Google", "https://support.google.com/files/answer/15598575?hl=es", "Android", "Gratis.", "No lo dice", "En el teléfono, en Descargas", "Un escaneo rápido, si ya tienes la app en el teléfono"],
+     ["Google Drive", "https://support.google.com/drive/answer/3145835?hl=es", "Android, iPhone", "Gratis hasta 15 GB, junto con Gmail y Fotos.", "De Google", "En línea, en tu Google Drive", "Una clase o un equipo que ya trabaja con Google"],
+     ["OneDrive", "https://support.microsoft.com/es-es/lens/retirement-of-microsoft-lens", "Android, iPhone", "Gratis hasta 5 GB.", "De Microsoft", "En línea, en tu OneDrive, no en el teléfono", "Una escuela o una oficina que ya tiene Microsoft 365: es la que recomienda Microsoft"],
+     ["Adobe Scan", "https://www.adobe.com/devnet-docs/adobescan/android/en/", "Android, iPhone", "Gratis, con suscripción para algunas funciones.", "Recomendada, obligatoria para la suscripción", "En línea, con Adobe, si tienes cuenta", "Quienes ya usan Acrobat"],
+     ["Notas", "https://support.apple.com/es-lamr/108963", "iPhone, iPad", "Gratis, ya viene en el equipo.", "No lo dice", "En una nota o en Archivos", "Un iPhone o un iPad, sin instalar nada"]
+    ],
+    "sections": [
+     ["Recupera tus escaneos anteriores", [
+      "Conserva la app y no cierres la sesión. Tus documentos anteriores se abren mientras Microsoft Lens siga en el equipo, con la última cuenta que usaste: es [lo que dice Microsoft](https://support.microsoft.com/es-es/lens/retirement-of-microsoft-lens). Ya no está en las tiendas desde el 9 de febrero de 2026: si la borras, quizá no puedas recuperarla.",
+      "Antes de cambiar de teléfono, abre los documentos importantes y guárdalos en otro lugar."
+     ]],
+     ["¿Cuál elegir?", [
+      "En un teléfono Android, sin pagar nada: FairScan. No tiene anuncios ni cuenta, y lee el texto. Files by Google también escanea, y puedes buscar en el texto de sus PDF.",
+      "Tu escuela o tu oficina tiene Microsoft 365: OneDrive. Toca «+» y luego «Escanear foto». El PDF queda en línea: Microsoft aclara que OneDrive no lo guarda en el equipo.",
+      "En un iPhone o un iPad: Notas o Archivos, que ya vienen instaladas. En Archivos, toca «…» y luego «Escanear documentos».",
+      "Escaneas seguido y quieres tenerlo todo en un solo lugar, sin cuenta: prueba [Pagelo](/es/pagelo/). Encuentras un documento por las palabras que contiene, copias el texto y varias fotos forman un solo PDF. Los tres primeros documentos son gratis."
+     ]],
+     ["Para una escuela, una universidad o una biblioteca", [
+      "¿Tus instrucciones todavía hablan de Microsoft Lens o de Office Lens? Ya no funcionan. En su lugar, puedes dar la dirección de [la herramienta en línea](/es/pagelo/escanear-documento/): basta un navegador, en un teléfono, una tableta o una computadora, sin cuenta ni aplicación. Las fotos se quedan en el equipo.",
+      "Va bien para las tareas escritas a mano: las hojas forman un solo PDF, listo para Moodle, Teams o Google Classroom."
+     ]]
+    ],
+    "faq": [
+     ["¿Microsoft Lens todavía funciona?", "Se abre si sigue en el equipo, y muestra tus documentos anteriores. Pero no hace escaneos nuevos desde el 9 de marzo de 2026, y no está en las tiendas desde el 9 de febrero de 2026."],
+     ["¿Office Lens y Microsoft Lens son la misma app?", "Sí. Office Lens es el nombre anterior de Microsoft Lens."],
+     ["¿Con qué la reemplaza Microsoft?", "Con la app OneDrive: toca «+» y luego «Escanear foto». Hace falta una cuenta de Microsoft, y el PDF queda en línea, no en el equipo."],
+     ["¿Se puede escanear una pizarra?", "Sí. OneDrive tiene un modo para pizarras. La herramienta de esta página también endereza la foto de una pizarra: toca la página y pon los cuatro puntos en sus esquinas."],
+     ["¿Mis documentos pasan por internet?", "Con la herramienta de esta página, no, y tampoco con Pagelo o FairScan: todo se hace en el equipo. Con Google Drive y OneDrive, el PDF queda guardado en línea."],
+     ["¿Pagelo está en iPhone?", "Todavía no. En un iPhone, usa Notas, Archivos o la herramienta de esta página."]
+    ],
+    "note": "Comprobado el 28 de diciembre de 2026. Los precios y las condiciones pueden cambiar: vale lo que diga la página oficial de cada app. «No lo dice» significa que su página no habla de eso. Pagelo no tiene ninguna relación con Microsoft."
    }
   }
  },
@@ -544,6 +682,52 @@
      ["O Kleara existe para iPhone?", "Ainda não. No iPhone, comece pelo álbum “Duplicatas” do app Fotos: ele se enche quando o aparelho está bloqueado e carregando."]
     ],
     "note": "Conferido em 26 de dezembro de 2026. Preços e condições podem mudar: vale o que diz a página oficial de cada app."
+   },
+   "pagelo": {
+    "adresse": "alternativa-ao-microsoft-lens",
+    "nom": "O Microsoft Lens não digitaliza mais: o que usar no lugar?",
+    "titre": "Microsoft Lens não digitaliza mais: 7 alternativas | Pagelo",
+    "description": "O Microsoft Lens não digitaliza desde 9 de março de 2026. Encontre seus documentos antigos, compare sete apps e digitalize aqui, sem instalar nada.",
+    "h1": "O Microsoft Lens não digitaliza mais. O que usar no lugar?",
+    "intro": "Desde 9 de março de 2026, o app da Microsoft, que antes se chamava Office Lens, não faz mais novas digitalizações. Comece aqui, sem instalar nada: tire uma foto da folha, e a ferramenta a endireita e a transforma em PDF. Nada é enviado.",
+    "partage": "O Microsoft Lens não digitaliza mais. Uma ferramenta grátis e sete apps para usar no lugar:",
+    "comparer": "Sete apps lado a lado",
+    "franc": "Nós fazemos o Pagelo. Dos outros, lemos a página oficial em 28 de dezembro de 2026: toque em um nome para conferir.",
+    "colonnes": ["App", "Preço", "Conta", "Onde fica o PDF", "Ideal para"],
+    "applications": [
+     ["Pagelo", "", "Android", "Grátis: os 3 primeiros documentos. Depois: uma única compra.", "Não", "No celular, e em Downloads se você salvar", "Guardar seus papéis em um só lugar e achá-los pelas palavras que eles contêm"],
+     ["FairScan", "https://play.google.com/store/apps/details?id=org.fairscan.app", "Android", "Grátis e de código aberto.", "Não", "Na pasta que você escolher", "Digitalizar sem pagar nem enviar nada, com um texto que dá para pesquisar"],
+     ["Files by Google", "https://support.google.com/files/answer/15598575?hl=pt-BR", "Android", "Grátis.", "Não informa", "No celular, em Downloads", "Uma digitalização rápida, se o app já está no seu celular"],
+     ["Google Drive", "https://support.google.com/drive/answer/3145835?hl=pt-BR", "Android, iPhone", "Grátis até 15 GB, junto com o Gmail e o Fotos.", "Do Google", "Online, no seu Google Drive", "Uma turma ou uma equipe que já trabalha com o Google"],
+     ["OneDrive", "https://support.microsoft.com/pt-br/lens/retirement-of-microsoft-lens", "Android, iPhone", "Grátis até 5 GB.", "Da Microsoft", "Online, no seu OneDrive, não no celular", "Uma escola ou um escritório que já tem o Microsoft 365: é o app que a Microsoft recomenda"],
+     ["Adobe Scan", "https://www.adobe.com/devnet-docs/adobescan/android/en/", "Android, iPhone", "Grátis, com assinatura para algumas funções.", "Recomendada, obrigatória para a assinatura", "Online, com a Adobe, se você tem conta", "Quem já usa o Acrobat"],
+     ["Notas", "https://support.apple.com/pt-br/108963", "iPhone, iPad", "Grátis, já vem no aparelho.", "Não informa", "Em uma nota ou no app Arquivos", "Um iPhone ou um iPad, sem instalar nada"]
+    ],
+    "sections": [
+     ["Encontre suas digitalizações antigas", [
+      "Guarde o app e não saia da conta. Seus documentos antigos ainda abrem enquanto o Microsoft Lens estiver no aparelho, com a última conta usada: é [o que diz a Microsoft](https://support.microsoft.com/pt-br/lens/retirement-of-microsoft-lens). Ele saiu das lojas em 9 de fevereiro de 2026: se você apagar, talvez não consiga instalar de novo.",
+      "Antes de trocar de celular, abra os documentos importantes e salve-os em outro lugar."
+     ]],
+     ["Qual escolher?", [
+      "Em um celular Android, sem pagar nada: o FairScan. Ele não tem anúncios nem conta, e lê o texto. O Files by Google também digitaliza, e dá para pesquisar no texto dos PDFs dele.",
+      "Sua escola ou seu escritório tem o Microsoft 365: o OneDrive. Toque em “+” e depois em “Digitalizar fotografia”. O PDF fica online: a Microsoft avisa que o OneDrive não o salva no aparelho.",
+      "Em um iPhone ou um iPad: Notas ou Arquivos, que já vêm instalados. Em Arquivos, toque em “…” e depois em “Escanear Documentos”.",
+      "Você digitaliza sempre e quer tudo em um só lugar, sem conta: experimente o [Pagelo](/pt/pagelo/). Você acha um documento pelas palavras que ele contém, copia o texto, e várias fotos viram um único PDF. Os três primeiros documentos são grátis."
+     ]],
+     ["Para uma escola, uma universidade ou uma biblioteca", [
+      "Suas instruções ainda falam do Microsoft Lens ou do Office Lens? Elas não funcionam mais. No lugar, você pode passar o endereço da [ferramenta online](/pt/pagelo/digitalizar-documento/): basta um navegador, no celular, no tablet ou no computador, sem conta e sem aplicativo. As fotos ficam no aparelho.",
+      "Ela serve para trabalhos escritos à mão: as folhas viram um único PDF, pronto para o Moodle, o Teams ou o Google Sala de Aula."
+     ]]
+    ],
+    "faq": [
+     ["O Microsoft Lens ainda funciona?", "Ele ainda abre se ficou no aparelho, e mostra seus documentos antigos. Mas não digitaliza mais desde 9 de março de 2026, e saiu das lojas em 9 de fevereiro de 2026."],
+     ["Office Lens e Microsoft Lens são o mesmo app?", "Sim. Office Lens é o nome antigo do Microsoft Lens."],
+     ["O que a Microsoft indica no lugar?", "O app OneDrive: toque em “+” e depois em “Digitalizar fotografia”. É preciso ter uma conta da Microsoft, e o PDF fica online, não no aparelho."],
+     ["Dá para digitalizar um quadro branco?", "Dá. O OneDrive tem um modo para quadros brancos. A ferramenta desta página também endireita a foto de um quadro: toque na página e coloque os quatro pontos nos cantos dele."],
+     ["Meus documentos passam pela internet?", "Com a ferramenta desta página, não, nem com o Pagelo ou o FairScan: tudo é feito no aparelho. Com o Google Drive e o OneDrive, o PDF fica guardado online."],
+     ["O Pagelo existe para iPhone?", "Ainda não. No iPhone, use Notas, Arquivos ou a ferramenta desta página."]
+    ],
+    "note": "Conferido em 28 de dezembro de 2026. Preços e condições podem mudar: vale o que diz a página oficial de cada app. “Não informa” quer dizer que a página dele não fala disso. O Pagelo não tem nenhuma ligação com a Microsoft."
    }
   }
  }
