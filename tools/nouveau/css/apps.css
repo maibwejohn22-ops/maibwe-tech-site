@@ -308,10 +308,12 @@
   }
 }
 
-/* Short desktop windows (680–820 px tall): tighter card so the whole card fits the stage. */
+/* Short desktop windows (680–820 px tall): tighter card and intro so both fit the stage. */
 @media (min-width: 900px) and (min-height: 680px) and (max-height: 820px) {
   #apps.apps--rail { --apps-phone: clamp(120px, calc((100svh - var(--header-h) - 368px) / 2.17), 270px); }
   #apps.apps--rail .apps__stage { padding-block: 12px 44px; }
+  #apps.apps--rail .apps__intro { gap: var(--s-4); }
+  #apps.apps--rail .apps__title { font-size: min(var(--fs-display), 7svh); }
   #apps.apps--rail .apps__card { padding-top: var(--s-3); }
   #apps.apps--rail .apps__name { margin-top: var(--s-2); }
   #apps.apps--rail .apps__kind { display: none; }

@@ -53,7 +53,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent-ink); o
 .btn:hover { filter: brightness(1.12); }
 .btn svg { width: 22px; height: 22px; flex: none; }
 .btn small { display: block; font-size: 11px; font-weight: 600; opacity: 0.85; letter-spacing: 0.02em; }
-.btn span { display: grid; line-height: 1.15; text-align: left; }
+.btn span { display: grid; line-height: 1.15; text-align: start; }
 
 /* Hero */
 .hero { padding: 48px 0 32px; }
@@ -79,7 +79,7 @@ h2 { font-size: clamp(26px, 3.6vw, 38px); line-height: 1.12; letter-spacing: -0.
 h3 { font-size: 19px; line-height: 1.3; margin: 0 0 8px; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
 .card p { margin: 0; color: var(--muted); }
-.card ul { margin: 0; padding-left: 18px; color: var(--muted); }
+.card ul { margin: 0; padding: 0; padding-inline-start: 18px; color: var(--muted); }
 .card li { margin: 4px 0; }
 .tag { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-ink); border: 1px solid rgba(157, 184, 255, 0.4); border-radius: 999px; padding: 1px 8px; margin-left: 6px; vertical-align: 2px; }
 
@@ -115,9 +115,9 @@ h3 { font-size: 19px; line-height: 1.3; margin: 0 0 8px; }
 
 .faq { max-width: 820px; }
 .faq details { border-bottom: 1px solid var(--line); padding: 4px 0; }
-.faq summary { cursor: pointer; list-style: none; padding: 16px 36px 16px 0; font-weight: 700; font-size: 18px; position: relative; }
+.faq summary { cursor: pointer; list-style: none; padding: 16px 0; padding-inline-end: 36px; font-weight: 700; font-size: 18px; position: relative; }
 .faq summary::-webkit-details-marker { display: none; }
-.faq summary::after { content: "+"; position: absolute; right: 4px; top: 12px; font-size: 24px; color: var(--accent-ink); font-weight: 400; }
+.faq summary::after { content: "+"; position: absolute; inset-inline-end: 4px; top: 12px; font-size: 24px; color: var(--accent-ink); font-weight: 400; }
 .faq details[open] summary::after { content: "−"; }
 .faq details p { margin: 0 0 18px; color: var(--muted); }
 
@@ -176,3 +176,96 @@ footer nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 12px 0; }
 .guide h2 { font-size: clamp(22px, 2.6vw, 28px); margin: 36px 0 8px; }
 .guide h2:first-child { margin-top: 0; }
 .uni { white-space: nowrap; }
+.partage { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin: 14px 0 0; }
+.partage a { padding: 8px 0; font-weight: 600; }
+.partage button {
+  font: inherit; font-size: 16px; font-weight: 600; color: var(--text); min-height: 44px; padding: 0 14px;
+  background: #171d30; border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 12px; cursor: pointer;
+}
+.partage button:hover { background: #222a43; }
+.partage button:focus-visible { outline: 3px solid var(--accent-ink); outline-offset: 2px; }
+
+/* Guides: where the button of a TV is. The numbers are the ones of the drawing. */
+.bouton { display: grid; gap: 18px 28px; }
+.bouton figure { margin: 0; min-width: 0; }
+.bouton img, .marques > img { border: 1px solid var(--line); border-radius: var(--radius); }
+.bouton figcaption { margin-top: 8px; font-size: 14px; color: var(--muted); }
+.bouton ol { list-style: none; margin: 0; padding: 0; display: grid; align-content: center; gap: 14px; counter-reset: endroit; }
+.bouton li { counter-increment: endroit; display: grid; grid-template-columns: 34px 1fr; gap: 12px; }
+.bouton li::before {
+  content: counter(endroit); display: grid; place-items: center; width: 34px; height: 34px; margin-top: -3px;
+  border-radius: 50%; background: #ffd23d; color: #2a0f12; font-weight: 800;
+}
+.marques { display: grid; gap: 20px 28px; margin: 18px 0 0; }
+.marques li > span { padding: 14px; color: var(--muted); background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+@media (min-width: 900px) {
+  .bouton { grid-template-columns: 3fr 2fr; }
+  .marques { grid-template-columns: 1fr 380px; align-items: center; }
+  .marques .more { grid-template-columns: 1fr; }
+}
+.bouton ~ h2 { margin-top: 44px; }
+.systemes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 12px; }
+
+/* Guide: which app for which TV. The label says the answer in words, its color only repeats it. */
+.choix { display: grid; gap: 16px; margin: 28px 0 24px; }
+@media (min-width: 820px) { .choix { grid-template-columns: repeat(2, 1fr); } }
+.choix .card { scroll-margin-top: 16px; }
+.choix .card:target { border-color: var(--accent-ink); background: var(--card-hi); }
+.choix div { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; margin: 0 0 12px; }
+.choix h3 { margin: 0; font-size: 21px; }
+.choix span { padding: 2px 11px; border: 1px solid; border-radius: 999px; font-size: 14px; font-weight: 700; }
+.choix .oui { color: #86e3a8; }
+.choix .selon { color: #ffd98a; }
+.choix .non { color: var(--muted); }
+.choix p + p { margin-top: 10px; }
+.choix .vers { display: flex; flex-wrap: wrap; gap: 0 20px; }
+.choix .vers a { padding: 8px 0; font-weight: 600; }
+
+/* Scripts whose letters are joined or stacked: no tightened letters, more room between the lines. */
+:is(h1, h2, .btn small):is(:lang(ar), :lang(he), :lang(hi), :lang(th)) { letter-spacing: normal; }
+:is(h1, h2):is(:lang(ar), :lang(hi), :lang(th)) { line-height: 1.32; }
+
+/* Our app next to others: a table, and on a phone one card per app, where each text says its column. */
+.outil .lead + .trial { margin: -14px 0 16px; }
+.comparer { width: 100%; border-collapse: collapse; font-size: 16px; }
+.comparer th, .comparer td { padding: 16px 14px; text-align: start; vertical-align: top; border-bottom: 1px solid var(--line); }
+.comparer thead th { padding-block: 0 10px; font-size: 14px; font-weight: 600; color: var(--muted); }
+.comparer td { color: #d3daea; }
+.comparer tbody th { min-width: 230px; font-size: 18px; }
+.comparer em { display: inline-block; margin-inline-start: 6px; font-size: 13px; font-style: normal; font-weight: 600; color: var(--accent-ink); }
+.comparer small { display: block; margin-top: 2px; font-size: 14px; font-weight: 400; color: var(--muted); }
+.comparer .notre { background: var(--card-hi); }
+@media (max-width: 799px) {
+  .comparer, .comparer tbody { display: grid; gap: 14px; }
+  .comparer thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); }
+  .comparer tr { display: grid; gap: 8px; padding: 18px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+  .comparer th, .comparer td { padding: 0; border: 0; }
+  .comparer tbody th { margin-bottom: 6px; font-size: 20px; }
+  .comparer td { display: grid; grid-template-columns: 6.5em 1fr; gap: 12px; }
+  .comparer td::before { content: attr(data-colonne); color: var(--muted); }
+}
+
+/* Press page: the facts and the wide picture side by side, then the screenshots. Each picture opens the large file. */
+.presse-regles { margin: 28px 0 0; }
+.presse-regles h2 { font-size: 20px; line-height: 1.25; letter-spacing: 0; margin: 0 0 8px; }
+.presse { padding: 44px 0; border-top: 1px solid var(--line); scroll-margin-top: 0; }
+.presse h2 { font-size: clamp(22px, 3vw, 32px); margin: 0; }
+.presse .app-id img { flex: none; }
+.presse-fiche { display: grid; gap: 28px 36px; align-items: start; }
+.presse-fiche > * { min-width: 0; margin: 0; }
+.presse-fiche p { margin: 0; color: #d3daea; }
+.presse-fiche dl { margin: 20px 0 0; border-top: 1px solid var(--line); }
+.presse-fiche dl div { display: grid; grid-template-columns: 7em 1fr; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.presse-fiche dt { color: var(--muted); }
+.presse-fiche dd { margin: 0; }
+.presse-fiche .vers { display: flex; flex-wrap: wrap; gap: 0 22px; margin: 14px 0 0; }
+.presse-fiche .vers a { padding: 10px 0; font-weight: 600; }
+.presse img { transition: opacity 0.15s; }
+.presse a:hover img { opacity: 0.85; }
+.presse figure img, .presse-captures img { width: 100%; border: 1px solid var(--line); border-radius: 14px; }
+.presse figcaption { margin-top: 8px; font-size: 14px; color: var(--muted); }
+.presse-captures { display: grid; grid-template-columns: repeat(3, minmax(0, 220px)); gap: 12px; margin: 28px 0 0; }
+.presse-captures.large { grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+.presse .note { margin: 10px 0 0; }
+@media (min-width: 640px) { .presse-captures { gap: 20px; } }
+@media (min-width: 900px) { .presse-fiche { grid-template-columns: 1fr 1fr; } }

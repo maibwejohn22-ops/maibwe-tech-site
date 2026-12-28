@@ -88,6 +88,7 @@
     tile.setAttribute('aria-pressed', on);
     slider(tile).hidden = !on;
     $('arreter').disabled = playing.size === 0;
+    offer();
   }
 
   /* ---------- Minuterie ---------- */
@@ -114,18 +115,88 @@
       return;
     }
     [...playing.keys()].forEach(stop);
-    $('minuterie').value = '0';
+    $('minuterie').value = [...$('minuterie').options].find((option) => option.defaultSelected)?.value ?? '0';
     $('etat').textContent = T.fini;
   }
   setInterval(tick, 1000);
+
+  /* ---------- Un mélange dans un lien ---------- */
+  /* Après le « # » de l'adresse : mix=rain70-brown40&min=30. Pour chaque son, son nom et la place de
+     son curseur, de 0 à 100 ; puis la minuterie, et parfois le nom du mélange (nom=). L'application
+     Lunavo peut écrire les mêmes liens : ne pas changer cette écriture. */
+  const names = (sounds) => sounds.map((tile) => tile.textContent).join(' + ');
+  const usual = $('recu-titre')?.textContent;
+
+  /* Les boutons « Envoyer ce mélange » et « Écouter ». La page des sept soirs ne les a pas. */
+  function offer() {
+    if (!$('envoyer')) return;
+    const sounds = tiles.filter((tile) => playing.has(tile));
+    $('ecouter').hidden = sounds.length > 0;
+    $('envoyer').hidden = sounds.length === 0;
+    if (!sounds.length) return;
+    const mix = sounds.map((tile) => tile.dataset.son + Math.round(slider(tile).value * 100)).join('-');
+    const minutes = $('minuterie').value;
+    $('envoyer').textContent = T.envoyer[sounds.length > 1 ? 1 : 0];
+    $('envoyer').dataset.partager = T.envoi.replace('{m}', names(sounds));
+    $('envoyer').dataset.adresse = `${location.pathname}#mix=${mix}${minutes === '0' ? '' : `&min=${minutes}`}`;
+  }
+
+  function read(link) {
+    const asked = new URLSearchParams(link.slice(1));
+    const levels = new Map(); // son → place du curseur, de 0 à 1
+    for (const sound of (asked.get('mix') ?? '').split('-')) {
+      const [, name, place] = sound.match(/^([a-z]+)(\d{1,3})$/) ?? [];
+      if (name) levels.set(name, Math.min(place, 100) / 100);
+    }
+    return { levels, minutes: asked.get('min'), title: asked.get('nom')?.trim().slice(0, 40) };
+  }
+
+  function play({ levels, minutes }) {
+    [...playing.keys()].forEach(stop);
+    if ([...$('minuterie').options].some((option) => option.value === minutes)) $('minuterie').value = minutes;
+    for (const tile of tiles.filter((one) => levels.has(one.dataset.son))) {
+      slider(tile).value = levels.get(tile.dataset.son);
+      start(tile);
+    }
+  }
+
+  /* Le mélange du lien, ou celui de la page. Un navigateur n'a pas le droit de jouer un son sans un
+     geste de la personne : le mélange attend donc derrière le bouton « Écouter ». */
+  function receive(link) {
+    const mix = read(link);
+    const here = tiles.filter((tile) => mix.levels.has(tile.dataset.son));
+    const elsewhere = Object.keys(T.dans_app).filter((name) => mix.levels.has(name)).map((name) => T.dans_app[name]);
+    if (!here.length && !elsewhere.length) return;
+    $('recu-titre').textContent = mix.title || usual;
+    $('recu-sons').textContent = names(here);
+    $('recu-app').textContent = elsewhere.length ? T.seulement.replace('{m}', elsewhere.join(' + ')) : '';
+    $('ecouter').disabled = !here.length;
+    $('ecouter').onclick = () => play(mix);
+    $('recu').hidden = false;
+  }
 
   /* ---------- Boutons ---------- */
   for (const tile of tiles) {
     tile.addEventListener('click', () => (playing.has(tile) ? stop(tile) : start(tile)));
     slider(tile).addEventListener('input', () => {
       playing.get(tile)?.gain.gain.setTargetAtTime(level(tile), ctx.currentTime, 0.05);
+      offer();
     });
   }
   $('arreter').addEventListener('click', () => [...playing.keys()].forEach(stop));
-  $('minuterie').addEventListener('change', () => { if (playing.size) setTimer(); });
+  $('minuterie').addEventListener('change', () => {
+    if (playing.size) setTimer();
+    offer();
+  });
+  if ($('recu')) {
+    for (const ready of document.querySelectorAll('.melanges a')) {
+      ready.addEventListener('click', (event) => {
+        event.preventDefault();
+        play(read(ready.hash));
+      });
+    }
+    const open = () => receive(/[#&]mix=/.test(location.hash) ? location.hash : $('recu').dataset.mix ?? '');
+    addEventListener('hashchange', open);
+    open();
+  }
 })();

@@ -1,0 +1,300 @@
+{
+  "ui": {
+    "og": "nl_NL",
+    "name": "Nederlands",
+    "skip": "Naar de inhoud",
+    "get": "Ontdek het op",
+    "brief": "{} in het kort",
+    "feat": "Wat de app kan",
+    "shots": "De app in beeld",
+    "faq": "Vragen en antwoorden",
+    "more": "Onze andere apps voor Android",
+    "privacy": "Privacy",
+    "contact": "Contact",
+    "brand": "Startpagina van Applications John Maibwe, in het Engels",
+    "made": "is een app uit Québec, gemaakt door",
+    "marks": "Google Play en Android zijn handelsmerken van Google LLC. De overige merken zijn van hun eigenaren.",
+    "nav": "Pagina’s van de app",
+    "trail": "Je bent hier",
+    "copied": "Link gekopieerd",
+    "others": "Andere talen"
+  },
+  "autres": {
+    "kleara": "Foto’s opruimen met één veeg",
+    "lunavo": "Slaapgeluiden",
+    "pianova": "Piano met 88 toetsen"
+  },
+  "apps": {
+    "zapio": {
+      "kind": "Afstandsbediening voor je tv via wifi",
+      "title": "Zapio: afstandsbediening voor smart-tv op Android",
+      "description": "Afstandsbediening kwijt? Zapio bedient je smart-tv via wifi: Samsung, LG, Android TV, Google TV, Roku en Fire TV.",
+      "h1": "Afstandsbediening kwijt? Gebruik je telefoon",
+      "lead": "Zapio vindt je smart-tv op je wifi thuis. Accepteer één keer op het tv-scherm en je kunt hem bedienen.",
+      "bref": "Zapio is een app voor Android die de afstandsbediening van je smart-tv vervangt en via wifi werkt. Handig als de afstandsbediening kwijt of kapot is of als de batterijen leeg zijn, ook als je telefoon geen infrarood heeft. Werkt met tv’s van Samsung (vanaf 2016) en LG, met Android TV, Google TV en Roku, en met Amazon Fire TV. Geen advertenties, geen account en geen abonnement: de basisbediening is gratis voor één tv, de rest ontgrendel je met één aankoop.",
+      "facts": ["Android", "33 talen", "Geen infrarood nodig", "Basisbediening gratis voor één tv"],
+      "features": [
+        ["Ondersteunde tv’s", "Samsung (Tizen, vanaf 2016)", "LG (webOS)", "Android TV en Google TV", "Roku en Amazon Fire TV"],
+        ["Gratis voor één tv", "Pijlen, OK, terug, home en menu", "Volume, dempen en zenders", "Trilling bij elke druk"],
+        ["In Zapio Pro", "Touchpad en het toetsenbord van je telefoon", "Snelkoppelingen naar apps en cijfertoetsen", "Meerdere tv’s"]
+      ],
+      "shots": ["Zapio: de afstandsbediening op het scherm van de telefoon", "Zapio: automatisch zoeken naar de tv", "Zapio: de touchpadmodus"],
+      "faq": [
+        ["Werkt Zapio zonder infrarood?", "Ja. Zapio gebruikt wifi. Je telefoon en je tv moeten op hetzelfde netwerk zitten."],
+        ["Welke tv’s worden niet ondersteund?", "Vizio, Panasonic, Hisense met VIDAA en tv’s zonder smart-functies."],
+        ["Kan Zapio de tv aanzetten?", "Alleen als de tv het netwerk in stand-by actief houdt."],
+        ["Is Zapio gratis?", "De basisbediening is gratis voor één tv. Met één aankoop ontgrendel je Zapio Pro, zonder abonnement."]
+      ]
+    }
+  },
+  "guides": {
+    "zapio": {
+      "titre_liens": "Afstandsbediening kwijt? Kies je tv",
+      "autres": "Heb je een andere tv?",
+      "suite": "Gratis voor één tv",
+      "suite_texte": "Pijlen, OK, terug, home, volume en zenders. Geen account en geen advertenties. Voor Android.",
+      "faq_commune": {
+        "prix": ["Is Zapio gratis?", "De basisbediening is gratis voor één tv: pijlen, OK, terug, home, volume en zenders. Met één aankoop ontgrendel je Zapio Pro (toetsenbord, touchpad, snelkoppelingen naar apps, meerdere tv’s), zonder abonnement."],
+        "infrarouge": ["Heeft mijn telefoon infrarood nodig?", "Nee. Zapio gebruikt wifi. Je telefoon en je tv moeten op hetzelfde netwerk zitten."],
+        "allumer": ["Kan ik de tv aanzetten met mijn telefoon?", "Ja, als de tv het netwerk in stand-by actief houdt, zoals de meeste nieuwere modellen. Gebruik anders de knop op de tv."]
+      },
+      "etapes_commune": {
+        "ouvrir": ["Open Zapio", "Je telefoon moet op hetzelfde wifinetwerk zitten als de tv. Zapio vindt de tv vanzelf: tik op de naam."]
+      },
+      "pages": [
+        {
+          "id": "samsung",
+          "adresse": "samsung-tv-zonder-afstandsbediening",
+          "nom": "Samsung",
+          "titre": "Samsung-afstandsbediening kwijt? Gebruik je telefoon | Zapio",
+          "description": "Bedien je Samsung-smart-tv met een Android-telefoon, via wifi. En lees hoe je op de tv „Toestaan” kiest zonder afstandsbediening.",
+          "h1": "Afstandsbediening van je Samsung-tv kwijt? Gebruik je telefoon",
+          "intro": "Een Samsung-smart-tv uit 2016 of later kun je bedienen met een Android-telefoon, zonder infrarood. Het is genoeg dat beide op hetzelfde wifinetwerk zitten.",
+          "etapes": [
+            ["Zet de tv aan", "Zonder afstandsbediening druk je op de knop van de tv: onderaan in het midden of rechts, bij het rode lampje."],
+            "ouvrir",
+            ["Kies „Toestaan” op de tv", "De melding verschijnt maar één keer. Daarna kent de tv je telefoon."]
+          ],
+          "sections": [
+            ["Hoe kies je „Toestaan” zonder afstandsbediening?", [
+              "Sluit een computertoetsenbord aan op de usb-poort van de tv, met een kabel of een kleine ontvanger. Met de pijlen verplaats je de selectie, met Enter bevestig je.",
+              "Volgens Samsung hangt dit af van het model. Een muis is niet genoeg: die werkt op deze tv’s alleen in de browser Internet."
+            ]],
+            ["Per ongeluk „Weigeren” gekozen?", [
+              "Open op de tv Instellingen › Algemeen › Beheer externe apparaten › Beheer apparaatverbinding › Apparatenlijst. Bij nieuwere modellen staat dit beheer onder Instellingen › Verbinding. Verwijder Zapio uit de lijst en probeer het opnieuw."
+            ]],
+            ["Vindt Zapio de tv niet?", [
+              "Controleer of je telefoon niet op een gastnetwerk of op mobiele data zit. Je kunt de tv ook toevoegen met het IP-adres, dat je in de netwerkinstellingen van de tv ziet."
+            ]]
+          ],
+          "faq": [
+            ["Welke Samsung-tv’s werken met Zapio?", "Samsung-smart-tv’s vanaf 2016, dus de modellen met Tizen. Oudere modellen worden niet ondersteund."],
+            "allumer", "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "lg",
+          "adresse": "lg-tv-zonder-afstandsbediening",
+          "nom": "LG",
+          "titre": "LG-afstandsbediening kwijt? Gebruik je telefoon | Zapio",
+          "description": "Bedien je LG-tv met webOS met een Android-telefoon. Zo accepteer je de verbinding zonder afstandsbediening, en dit kan de knop op de tv.",
+          "h1": "Afstandsbediening van je LG-tv kwijt? Gebruik je telefoon",
+          "intro": "Een LG-smart-tv met webOS, verkocht sinds 2014, kun je bedienen met een Android-telefoon op hetzelfde wifinetwerk. Zonder infrarood en zonder Magic Remote.",
+          "etapes": [
+            ["Zet de tv aan", "Zonder afstandsbediening druk je op de knop van de tv. Die zit vaak onder het scherm, maar de plek hangt af van het model."],
+            "ouvrir",
+            ["Kies „Accepteren” op de tv", "De vraag verschijnt maar één keer. Daarna kent de tv je telefoon."]
+          ],
+          "sections": [
+            ["Hoe accepteer je zonder afstandsbediening?", [
+              "Sluit een muis of een computertoetsenbord aan op de usb-poort van de tv, met een kabel of een kleine ontvanger, en kies „Accepteren”.",
+              "LG ondersteunt ze op zijn smart-tv’s, maar waarschuwt dat ze op sommige schermen beperkt kunnen werken."
+            ]],
+            ["Wat de knop op de tv kan", [
+              "Eén druk opent een klein menu op het scherm: uitzetten, bron wijzigen, instellingen. Met meer drukken ga je door het menu, en langer dan een seconde drukken kiest.",
+              "Bij sommige modellen beweegt de knop ook opzij, voor het volume, en omhoog en omlaag, voor de zenders."
+            ]],
+            ["Vindt Zapio de tv niet?", [
+              "Controleer of je telefoon niet op een gastnetwerk of op mobiele data zit. Zet bij sommige modellen ook Instellingen › Netwerk › LG Connect Apps aan."
+            ]]
+          ],
+          "faq": [
+            ["Welke LG-tv’s werken met Zapio?", "LG-smart-tv’s met webOS, vanaf 2014. Oudere modellen worden niet ondersteund."],
+            "allumer", "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "android",
+          "adresse": "android-tv-zonder-afstandsbediening",
+          "nom": "Android TV en Google TV",
+          "titre": "Afstandsbediening van Android TV of Google TV kwijt? | Zapio",
+          "description": "Sony, TCL, Philips, Xiaomi, Chromecast: de tv toont een code en jij typt die op je Android-telefoon. De oude afstandsbediening is niet nodig.",
+          "h1": "Afstandsbediening van Android TV of Google TV kwijt? Een code is genoeg",
+          "intro": "Sony, TCL, Philips, Xiaomi, Chromecast met Google TV: de tv toont een code, je typt die op je Android-telefoon en vanaf dan is je telefoon de afstandsbediening. De oude is daarvoor niet nodig.",
+          "etapes": [
+            ["Zet de tv aan", "Gebruik de knop op de tv. Een Chromecast of tv-stick start vanzelf zodra je hem in het stopcontact steekt."],
+            "ouvrir",
+            ["Typ de code van 6 tekens", "Die verschijnt maar één keer op de tv. Wordt hij geweigerd, probeer het dan opnieuw: er komt een nieuwe code."]
+          ],
+          "sections": [
+            ["Zit het apparaat niet meer op de juiste wifi?", [
+              "Een Chromecast of tv-stick onthoudt het oude netwerk. Zet op je telefoon een hotspot aan met precies dezelfde naam en hetzelfde wachtwoord als de oude wifi: het apparaat maakt er vanzelf verbinding mee.",
+              "Open daarna Zapio op dezelfde telefoon en kies de nieuwe wifi in de instellingen van de tv. Eén telefoon is genoeg.",
+              "Heeft de tv een netwerkaansluiting, dan lost een kabel naar de router het ook op."
+            ]],
+            ["En de Fire TV Stick?", [
+              "Het principe is hetzelfde, alleen heeft de code 4 cijfers. Sluit de Fire TV Stick aan, open Zapio en typ de code die de tv toont."
+            ]],
+            ["Staat je merk er niet bij?", [
+              "Het gaat om het systeem: zoek „Android TV” of „Google TV” bij het opstarten of in de instellingen. Hisense met Google TV werkt, Hisense met VIDAA niet."
+            ]]
+          ],
+          "faq": [
+            ["Moet ik een account maken?", "Nee. Zapio maakt rechtstreeks verbinding met de tv op je eigen wifi, zonder account en zonder advertenties."],
+            "allumer", "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "wifi",
+          "adresse": "tv-wifi-zonder-afstandsbediening",
+          "nom": "Nieuwe wifi zonder afstandsbediening",
+          "titre": "Tv verbinden met wifi zonder afstandsbediening | Zapio",
+          "description": "Nieuwe router en afstandsbediening kwijt? Eén Android-telefoon is genoeg: hij vervangt de oude wifi, de tv maakt verbinding en jij bedient hem weer.",
+          "h1": "Tv verbinden met wifi zonder afstandsbediening, met één telefoon",
+          "intro": "De tv blijft de oude wifi zoeken, en zonder afstandsbediening kun je de nieuwe niet kiezen. De oplossing: je telefoon neemt de naam van de oude wifi over, de tv maakt er vanzelf verbinding mee en Zapio bedient hem.",
+          "etapes": [
+            ["Zet de oude wifi terug", "Open in de instellingen van je Android-telefoon de wifi-hotspot. Geef hem precies de naam en het wachtwoord van de oude wifi en zet hem aan."],
+            ["Start de tv opnieuw", "Trek de stekker van de tv uit het stopcontact, wacht een minuut en steek hem er weer in. De tv herkent de naam van het netwerk en maakt vanzelf verbinding."],
+            ["Open Zapio", "Zapio vindt de tv op dezelfde telefoon: tik op de naam. Open met de pijlen de netwerkinstellingen van de tv en kies de nieuwe wifi."]
+          ],
+          "sections": [
+            ["Waarom één telefoon genoeg is", [
+              "Bijna overal raden ze twee telefoons aan: de ene deelt het netwerk, de andere bedient de tv. Veel apps zien de tv namelijk niet als dezelfde telefoon de hotspot is. Zapio zoekt ook op dat netwerk.",
+              "Zit de tv op de nieuwe wifi, zet dan de hotspot uit en verbind je telefoon met hetzelfde netwerk. Zapio vindt de tv weer."
+            ]],
+            ["Wat de tv je vraagt", [
+              "Android TV, Google TV en Fire TV: er verschijnt een code op het scherm, die je op je telefoon typt. Meer is het niet.",
+              "Samsung en LG: heeft deze telefoon de tv al eens bediend, dan herkent de tv hem. Zo niet, dan moet je één keer accepteren op het scherm, met een computertoetsenbord in de usb-poort."
+            ]],
+            ["Maakt de tv geen verbinding?", [
+              "Controleer de naam en het wachtwoord letter voor letter: één hoofdletter of spatie kan alles tegenhouden. Het oude wachtwoord staat vaak op de sticker onder de oude router of bij de opgeslagen netwerken van je telefoon.",
+              "Kan het in de instellingen van de hotspot, kies dan de 2,4GHz-band en WPA2-beveiliging: oudere tv’s kennen vaak niets anders."
+            ]],
+            ["Heb je een netwerkkabel?", [
+              "Verbind de tv met de router: hij zit dan zonder trucs op het netwerk. Zapio vindt hem en jij kiest de nieuwe wifi in de instellingen."
+            ]]
+          ],
+          "faq": [
+            ["Verbruikt de hotspot mijn data?", "De tv bedienen kost geen data: telefoon en tv praten rechtstreeks met elkaar. Een tv met internet kan wel updates downloaden. Heb je een datalimiet, zet dan zolang je mobiele data uit."],
+            ["Heb ik het oude wachtwoord nodig?", "Ja. De tv maakt alleen vanzelf verbinding als de naam en het wachtwoord hetzelfde zijn als eerst."],
+            "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "hdmi",
+          "adresse": "tv-op-hdmi-zetten-zonder-afstandsbediening",
+          "nom": "Naar HDMI zonder afstandsbediening",
+          "titre": "Tv op HDMI zetten zonder afstandsbediening: 3 manieren | Zapio",
+          "description": "Decoder, console of stick aangesloten, maar geen afstandsbediening? Het apparaat zelf, de knop op de tv of je Android-telefoon kan de bron wijzigen.",
+          "h1": "Tv op HDMI zetten zonder afstandsbediening",
+          "intro": "De decoder of console is al aangesloten, maar de tv toont iets anders en de afstandsbediening is weg. Dit zijn drie manieren. Probeer ze in deze volgorde.",
+          "etapes": [
+            ["Zet het apparaat uit en weer aan", "Laat de tv aan staan. Zet de decoder, console of stick uit en weer aan, en start een video of game. Veel tv’s gaan dan vanzelf naar de juiste ingang."],
+            ["Probeer de knop op de tv", "Een korte druk opent vaak een klein menu op het scherm. Zoek „Bron” of „Ingang”: met korte drukken ga je verder, lang drukken kiest."],
+            ["Pak je telefoon", "Open Zapio op dezelfde wifi als de tv. Tik op Home en zoek de HDMI-ingang op het scherm, met de pijlen en OK."]
+          ],
+          "sections": [
+            ["Waar vind je HDMI op het scherm", [
+              "Samsung: startscherm, pijl naar links en dan de lijst met verbonden apparaten. Op modellen van 2016 tot en met 2021: startscherm en dan „Bron”.",
+              "LG: open „Home Hub” vanaf het startscherm. Daar staan de ingangen en de apparaten. Zoek op iets oudere modellen naar „Home Dashboard”.",
+              "Android TV (Sony, TCL, Philips, Xiaomi): het pictogram van de ingangen staat rechtsboven op het startscherm. Open bij Google TV de instellingen en zoek de ingangen.",
+              "Tv met ingebouwde Fire TV: startscherm, dan instellingen en ingangen.",
+              "Terug naar de zenders? Kies „TV” in dezelfde lijst."
+            ]],
+            ["Wat de knop op de tv kan", [
+              "LG: één druk opent een menu waarin je de ingang kunt wijzigen. Met meer drukken ga je verder, en langer dan een seconde drukken kiest.",
+              "Samsung: op sommige modellen opent de kleine joystick een menu met „Bron”. Op de nieuwste doet de knop vaak alleen uitzetten, zenders en volume: gebruik dan je telefoon.",
+              "Sony: met drie knoppen druk je een paar keer op de aan-uitknop tot je bij de ingangen bent, en kies je met + en −. Met één knop ga je met korte drukken verder, en lang drukken kiest.",
+              "Philips: is het een joystick, dan opent één druk een menu met de bronnen.",
+              "TCL, Hisense, Xiaomi: hun hulppagina’s zeggen er niets over. Probeer een korte druk terwijl de tv aan staat."
+            ]],
+            ["De eerste keer vraagt de tv om toestemming", [
+              "Android TV, Google TV en Fire TV: er verschijnt een code op het scherm, die je op je telefoon typt.",
+              "Samsung en LG: de melding verschijnt maar één keer. Heb je geen enkele afstandsbediening, antwoord dan met een computertoetsenbord in de usb-poort."
+            ]],
+            ["Gaat de tv niet vanzelf mee?", [
+              "Deze functie heet HDMI-CEC en moet aan staan in de instellingen van de tv. Elk merk noemt het anders: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips).",
+              "Je zet het aan met Zapio. Daarna gaat de tv vanzelf naar het apparaat dat je aanzet, ook zonder afstandsbediening."
+            ]],
+            ["Zit de tv niet op je wifi?", [
+              "Zapio werkt via wifi. Zoekt de tv nog naar het oude netwerk, dan is één Android-telefoon genoeg om hem weer te verbinden."
+            ], "wifi"]
+          ],
+          "faq": [
+            ["HDMI 1 of HDMI 2: hoe weet ik welke?", "Het nummer staat naast de aansluiting, achter op of aan de zijkant van de tv. Op het scherm tonen veel tv’s ook de naam van het apparaat."],
+            ["En een oudere tv zonder wifi?", "Die kan Zapio niet bedienen. Zoek aan de zijkant of achterop een knop „Source”, „Input” of „AV”: zulke tv’s hebben er vaak een."],
+            "infrarouge", "prix"
+          ]
+        }
+      ]
+    }
+  },
+  "bouton": {
+    "titre_liens": "Staat de tv uit en is de afstandsbediening weg? Vind de knop",
+    "dessin": "Tekening van een tv van voren en van achteren: de cijfers laten zien waar je de knop zoekt",
+    "legende": "De tv van voren, daarna van achteren. De precieze plek hangt af van het model.",
+    "aide": "Help je iemand op afstand?",
+    "inviter": "Deze pagina sturen",
+    "partage": "Waar zit de aan-knop van de tv? Hier:",
+    "ensuite": "Doet de tv het? Dan is je telefoon genoeg",
+    "marque": "Zoek je merk",
+    "apres": "Staat de tv aan? De uitleg voor jouw systeem",
+    "sources": "Op basis van de officiële hulppagina’s (in het Engels):",
+    "affiche": ["Afstandsbediening kwijt? De knop zit op de tv", "Zoek hem hier, merk voor merk."],
+    "pages": [
+      {
+        "id": "allumer",
+        "adresse": "tv-aanzetten-zonder-afstandsbediening",
+        "nom": "Alle merken",
+        "lien": "Waar de knop op de tv zit, merk voor merk",
+        "titre": "Tv aanzetten zonder afstandsbediening: waar zit de knop? | Zapio",
+        "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Xiaomi: de tekening laat zien waar de knop verstopt zit. Daarna vervangt een Android-telefoon de afstandsbediening.",
+        "h1": "Tv aanzetten zonder afstandsbediening: waar zit de knop?",
+        "intro": "Bijna elke tv heeft een knop, alleen goed verstopt. Hier lees je waar je hem met je vinger zoekt, merk voor merk. Doet de tv het, dan vervangt een Android-telefoon de afstandsbediening.",
+        "places": ["Onder het scherm, in het midden, achter het logo.", "Onder het scherm, aan de rechterkant.", "Achter op de tv: bij de zijkanten, daarna onderaan."],
+        "marques": {
+          "allumer-samsung": "Onder het scherm, in het midden of rechts",
+          "allumer-lg": "Onder het logo of achterop",
+          "allumer-sony": "Onder het scherm, rechts van het logo",
+          "allumer-tcl": "Achter het logo, naar beneden gericht",
+          "allumer-hisense": "Achter het scherm, en anders eronder",
+          "allumer-philips": "Een kleine joystick, onderop of achterop",
+          "allumer-xiaomi": "Het logo zelf of achterop"
+        },
+        "etapes": [
+          ["Druk één keer", "Wacht een paar seconden. Niets? Druk opnieuw en houd drie seconden vast: sommige tv’s vragen dat."],
+          "ouvrir",
+          ["Accepteer één keer", "Typ de code op je telefoon of accepteer de melding op het scherm, afhankelijk van de tv."]
+        ],
+        "sections": [
+          ["Helemaal geen knop?", [
+            "Een apparaat op de HDMI-poort kan de tv aanzetten. Stuur een video naar een Chromecast of zet een ingeschakelde Nintendo Switch in de dock: sommige tv’s gaan dan vanzelf aan.",
+            "In de instellingen van de tv moet HDMI-CEC aan staan. Elk merk noemt het anders: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips)."
+          ]],
+          ["Blijft het scherm zwart?", [
+            "Zoek het kleine lampje, meestal onder aan de tv. Brandt het niet, druk dan de stroomkabel aan beide kanten goed vast en probeer een ander stopcontact, zonder stekkerdoos.",
+            "Haal de tv ook een volle minuut van de stroom voordat je het opnieuw probeert."
+          ]],
+          ["Blijft de tv de oude wifi zoeken?", [
+            "Na een verhuizing of een nieuwe router is één Android-telefoon genoeg om de tv weer te verbinden, zonder afstandsbediening."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["Kan ik de tv aanzetten met mijn telefoon?", "Ja, als de tv je telefoon al kent en het netwerk in stand-by actief houdt: druk op de aan-uitknop in Zapio. Gebruik de eerste keer de knop op de tv."],
+          ["Welke tv’s bedient Zapio?", "Tv’s van Samsung vanaf 2016 en van LG met webOS vanaf 2014, en tv’s met Google TV, Android TV, Roku of Fire TV. Vizio, Panasonic, Hisense met VIDAA en Philips met Titan OS worden niet ondersteund."],
+          "infrarouge", "prix"
+        ]
+      }
+    ]
+  }
+}
