@@ -17,6 +17,7 @@
     python3 tools/applications/build.py --bebe     # also (re)create the rules of the white noise for babies: see bebe.py
     python3 tools/applications/build.py --affiche  # also (re)create the pictures of the sign for guests: see affiche.py
     python3 tools/applications/build.py --exemple  # also (re)create the pictures of the safe ID copy: see exemple.py
+    PRESSE=<folder> python3 tools/applications/build.py --presse   # also (re)create the pictures of the press page
 
 Outputs (never edit them by hand, they are overwritten):
     public/<app>/index.html       https://johnmaibwe.com/<app>/      (fr-CA)
@@ -41,7 +42,9 @@ Outputs (never edit them by hand, they are overwritten):
                                   sleep better; the chart and the diary to print (--sommeil only)
     public/lunavo/<fireplace>/    a fireplace and five other night scenes that fill the screen of a TV. Its films
                                   and pictures are not made here: they come from tools/scenes of the app
+    public/<press>/               large pictures and short facts about five apps, for people who write about them
     public/assets/applications/   icons, manifests; screenshots, share images (--images only)
+    public/assets/presse/         the pictures of the press page (--presse only)
     public/assets/outils/         sounds of the online tools (--sounds only), pictures of the
                                   printable keyboard (--pdf only), of the songs (--notes only), of the
                                   challenges (--defis only), of the 88 days (--jours only), of the
@@ -67,6 +70,9 @@ sends after a clean-up is in libere.json and libere-langues.json (words of the a
 fireplace is in feu.json: « sons » mixes the sounds of each scene, « court » is the short address that
 deploy/nginx.conf sends to the page. feu-langues.json holds the languages in which it is the only page of
 Lunavo; « ui » is there for those that have no page at all elsewhere.
+The press page is in presse.json: « textes » holds what an app does not already say in that language in the
+files above. Its pictures come from a folder, PRESSE: <app>/icone.png, then <app>/<language>/entete.png
+(1600 × 900) and the screenshots 1.jpg to 3.jpg, the ones of the published version of the app.
 A language that only speaks about some apps has everything in one file, langues/<language>.json: its words for
 the page (« ui »), the other apps to list with a link to Google Play (« autres »), and « apps », « guides » and
 « bouton » with the same shape as above. Adding such a file adds its pages: then run --images and --bouton.
@@ -161,6 +167,9 @@ for lg in ("fr", "en", "es", "pt"):  # And this one comes first: it leads to the
         raise SystemExit(f"choix.json, {lg}: not the same TVs as in « teles »")
     GUIDES["zapio"][lg]["pages"].insert(0, CHOICE[lg]["page"])
 COMPARE = json.loads((HERE / "comparer.json").read_text(encoding="utf-8"))
+PRESS = json.loads((HERE / "presse.json").read_text(encoding="utf-8"))
+PRESS_APPS = PRESS.pop("applications")
+PRESS_PICTURES = "/assets/presse"
 
 UI = {
     "fr": dict(lang="fr-CA", skip="Aller au contenu", home="/", name="Français", others="Autres langues", get="Disponible sur", brief="{}, en bref", feat="Ce que fait l’app",
@@ -334,6 +343,11 @@ def fire_path(lg: str) -> str:
     return path(f"lunavo/{FIRE[lg]['adresse']}", lg)
 
 
+def press_path(lg: str) -> str:
+    """Address of the press page. Messages to editors give it: never change it."""
+    return path(PRESS[lg]["adresse"], lg)
+
+
 def compare_path(slug: str, lg: str) -> str:
     """Address of the page that puts an app next to others."""
     return path(f"{slug}/{COMPARE[lg]['pages'][slug]['adresse']}", lg)
@@ -425,7 +439,7 @@ def shell(slug: str | None, lg: str, paths: dict, title: str, description: str, 
     top = UI if lg in UI else ("en",)  # The bar has no room for every language: the footer lists the others.
     nav = "".join(
         f'<a href="{to}" hreflang="{UI[x]["lang"]}" lang="{x}" aria-label="{UI[x]["name"]} ({x.upper()})">{x.upper()}</a>'
-        for x, to in (paths if app else homes).items() if x != lg and x in top)
+        for x, to in (paths if set(UI) <= set(paths) else homes).items() if x != lg and x in top)
     others = "".join(f'\n        <a href="{to}" hreflang="{WORDS[x]["lang"]}" lang="{x}">{WORDS[x]["name"]}</a>'
                      for x, to in paths.items() if x != lg)
     others = f'\n      <nav aria-label="{u["others"]}">{others}\n      </nav>' if set(paths) - set(UI) else ""
@@ -2691,6 +2705,106 @@ def fire_page(lg: str) -> str:
     return shell("lunavo", lg, paths, t["titre"], t["description"], ld, main, "feu", share=f"{FILMS}/partage.jpg")
 
 
+# ---------- Press page: what a person who writes about our apps looks for ----------
+
+def press_picture(slug: str, lg: str, name: str) -> str:
+    """One of the pictures of an app, in the language of the page when the app has it."""
+    return f"{PRESS_PICTURES}/{slug}-{lg if lg in PRESS_APPS[slug].get('images', PRESS) else 'en'}{name}"
+
+
+def press_app(slug: str, lg: str) -> str:
+    """One app: what it is, its price, and its pictures, each one leading to the large file."""
+    t, app, ours = PRESS[lg], PRESS_APPS[slug], APPS.get(slug)
+    own = t["textes"].get(slug) or ours[lg]
+    (w, h), foreign = app["capture"], lg not in app.get("images", PRESS)
+    price = f"{app.get('prix', 0):.2f}" if lg == "en" else f"{app.get('prix', 0):.2f}".replace(".", ",")
+    facts = own.get("faits") or [t["appareils"], t["prix"].format(price), t["langues"]]
+    stores = app.get("magasins") or {"Google Play": play(ours, "presse")}
+    pages = app.get("page") or app_paths(slug)
+    page_lg = lg if lg in pages else "en"
+    name = t["noms"][slug].split(",")[0]
+    links = [(to, store, ' rel="noopener"') for store, to in stores.items()]
+    links.append((pages[page_lg], t["page"].format(name) + ("" if page_lg == lg else f" ({t['anglais']})"), "" if page_lg == lg else ' hreflang="en"'))
+    links.append((f"{PRESS_PICTURES}/{slug}-icone.png", t["icone"], ""))
+    note = f" ({t['anglais']})" if foreign else ""
+    thumb = 720 if w > h else 540
+    shots = "".join(f'\n          <a href="{press_picture(slug, lg, f"-{i}.jpg")}"><img src="{press_picture(slug, lg, f"-{i}.webp")}" width="{thumb}" height="{round(thumb * h / w)}" alt="{esc(alt)}" loading="lazy" decoding="async"></a>'
+                    for i, alt in enumerate(own["shots"], 1))
+    return f"""
+    <section class="presse" id="{slug}" aria-labelledby="{slug}-nom" style="--accent:{ours['accent'] if ours else app['accent']}">
+      <div class="wrap">
+        <div class="app-id"><img src="{PRESS_PICTURES}/{slug}-icone.png" width="64" height="64" alt="" loading="lazy"><h2 id="{slug}-nom">{esc(t['noms'][slug])}</h2></div>
+        <div class="presse-fiche">
+          <div>
+            <p>{esc(own['bref'])}</p>
+            <dl>{''.join(f'<div><dt>{esc(k)}</dt><dd>{esc(v)}</dd></div>' for k, v in zip(t['faits'], facts))}</dl>
+            <p class="vers">{''.join(f'<a href="{esc(to)}"{more}>{esc(label)}</a>' for to, label, more in links)}</p>
+          </div>
+          <figure><a href="{press_picture(slug, lg, '.jpg')}"><img src="{press_picture(slug, lg, '.webp')}" width="960" height="540" alt="{esc(t['entete'] + (' : ' if lg == 'fr' else ': ') + name)}" loading="lazy" decoding="async"></a>
+            <figcaption>{esc(t['entete'])}, 1600 × 900 px{esc(note)}</figcaption></figure>
+        </div>
+        <div class="presse-captures{' large' if w > h else ''}">{shots}
+        </div>
+        <p class="note">{esc(t['captures'])}, {w} × {h} px{esc(note)}</p>
+      </div>
+    </section>"""
+
+
+def press_page(lg: str) -> str:
+    t, paths = PRESS[lg], {x: press_path(x) for x in WORDS if x in PRESS}
+    url = SITE + paths[lg]
+    others = "".join(f'<li><a href="{to}" hreflang="{WORDS[x]["lang"]}" lang="{x}">{WORDS[x]["name"]}</a></li>' for x, to in paths.items() if x != lg)
+    anchors = "".join(f'<li><a href="#{s}">{esc(t["noms"][s].split(",")[0])}</a></li>' for s in PRESS_APPS)
+    (use, use_text, same), (who, who_text), (write_us, question, spoken_here) = t["images"], t["qui"], t["contact"]
+    main = f"""    <section class="outil" aria-labelledby="h1">
+      <div class="wrap">
+        <h1 id="h1">{esc(t['h1'])}</h1>
+        <p class="lead">{esc(t['lead'])}</p>
+        <ul class="liens" role="list">{anchors}</ul>
+        <div class="grid presse-regles">
+          <article class="card" id="images"><h2>{esc(use)}</h2><p>{esc(use_text)}</p></article>
+          <article class="card"><h2>{esc(who)}</h2><p>{esc(who_text)}</p></article>
+          <article class="card"><h2>{esc(write_us)}</h2><p>{esc(question)} <a href="mailto:john@johnmaibwe.com">john@johnmaibwe.com</a>, {esc(spoken_here)}</p></article>
+        </div>
+      </div>
+    </section>
+{''.join(press_app(s, lg) for s in PRESS_APPS)}
+
+    <section aria-labelledby="langues">
+      <div class="wrap">
+        <h2 id="langues">{esc(same.rstrip(' :'))}</h2>
+        <ul class="liens" role="list">{others}</ul>
+      </div>
+    </section>"""
+    credit = "Applications John Maibwe"
+    ld = [{"@type": "CollectionPage", "@id": url, "url": url, "name": t["h1"], "description": t["description"], "inLanguage": WORDS[lg]["lang"], "publisher": PUBLISHER}]
+    ld += [{"@type": "ImageObject", "contentUrl": SITE + press_picture(s, lg, ".jpg"), "name": t["noms"][s], "license": url + "#images", "acquireLicensePage": url + "#images",
+            "creditText": credit, "copyrightNotice": credit, "creator": {"@type": "Organization", "name": credit}} for s in PRESS_APPS]
+    return shell(None, lg, paths, t["title"], t["description"], ld, main)
+
+
+def press_files() -> None:
+    import os
+    from PIL import Image
+    source, out = Path(os.environ["PRESSE"]), PUBLIC / PRESS_PICTURES.strip("/")
+    out.mkdir(parents=True, exist_ok=True)
+
+    def both(picture: Path, name: str, size: tuple[int, int], width: int) -> None:
+        """The large file to publish, and the small one that the page shows."""
+        im = Image.open(picture).convert("RGB")
+        if im.size != size:
+            raise SystemExit(f"{picture}: {im.size}, not {size}")
+        im.save(out / f"{name}.jpg", quality=80, optimize=True, progressive=True, subsampling=0)
+        im.resize((width, round(width * im.height / im.width)), Image.LANCZOS).save(out / f"{name}.webp", quality=78, method=6)
+
+    for slug, app in PRESS_APPS.items():
+        Image.open(source / slug / "icone.png").convert("RGB").resize((512, 512), Image.LANCZOS).save(out / f"{slug}-icone.png")
+        for lg in app.get("images", PRESS):
+            both(source / slug / lg / "entete.png", f"{slug}-{lg}", (1600, 900), 960)
+            for i in (1, 2, 3):
+                both(source / slug / lg / f"{i}.jpg", f"{slug}-{lg}-{i}", tuple(app["capture"]), 720 if app["capture"][0] > app["capture"][1] else 540)
+
+
 def manifest(slug: str) -> str:
     """Lets Chrome (Android) open Google Play's install window on top of the page."""
     app = APPS[slug]
@@ -2716,6 +2830,7 @@ def addresses() -> list[dict]:
     pages.append({lg: fire_path(lg) for lg in FIRE})
     pages += [{lg: compare_path(s, lg) for lg in UI} for s in COMPARE["fr"]["pages"]]
     pages += [{lg: sign_path(lg) for lg in UI}, {lg: home_path(lg) for lg in UI}]
+    pages.append({lg: press_path(lg) for lg in WORDS if lg in PRESS})
     return pages
 
 
@@ -2851,6 +2966,8 @@ def main() -> None:
         freed_files()
     if "--exemple" in sys.argv:
         id_pictures()
+    if "--presse" in sys.argv:
+        press_files()
     for lg in FRONT:
         write(UI[lg]["home"], front(lg))
     for slug in APPS:
@@ -2881,6 +2998,8 @@ def main() -> None:
             write(compare_path(slug, lg), compare_page(slug, lg))
     for lg in FIRE:
         write(fire_path(lg), fire_page(lg))
+    for lg in PRESS:
+        write(press_path(lg), press_page(lg))
     sitemap()
     assistants()
     print(f"{len(FRONT)} front pages, {sum(len(app_paths(s)) for s in APPS)} app pages, {len(tools)} tool pages, {len(guides)} guides")
