@@ -58,6 +58,10 @@ maibwe-tech-site/
 │                            # piano en ligne (/pianova/jouer/) et sons pour dormir (/lunavo/ecouter/) : outils.json ;
 │                            # guides « télécommande perdue » par marque de télé (/zapio/tv-samsung/…) : guides.json ;
 │                            # quelle application pour quelle télé (/zapio/quelle-application-telecommande-tv/) : choix.json ;
+│                            # « Simply Piano est-elle gratuite ? » et deux pages du même genre (/pianova/simply-piano-gratuit/…) :
+│                            # comparer.json, à relire avec les sites officiels avant d’en changer la date ;
+│                            # feu de cheminée plein écran (/lunavo/feu-de-cheminee/, à taper /feu sur une télé) : feu.json,
+│                            # et sept autres langues (/de/lunavo/kaminfeuer/…) : feu-langues.json ;
 │                            # clavier de piano à imprimer (/pianova/clavier-a-imprimer/) : clavier.json + imprimer.py ;
 │                            # espagnol et portugais, mêmes textes dans la même forme : es.json, pt.json ;
 │                            # Zapio dans 16 autres langues (une page et six guides) : langues/

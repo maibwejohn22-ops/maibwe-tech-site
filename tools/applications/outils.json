@@ -411,7 +411,7 @@
         {
           "adresse": "ecouter/bruit-de-feu-de-cheminee",
           "id": "fire",
-          "nom": "Feu de cheminée",
+          "nom": "Bruit de feu de cheminée",
           "noms": {"fire": "Feu de cheminée"},
           "titre": "Bruit de feu de cheminée en ligne, sans publicité | Lunavo",
           "description": "Écoutez un feu de cheminée qui crépite dans votre navigateur, avec une minuterie et un volume réglable. Mélangez-le avec la pluie ou le vent.",
