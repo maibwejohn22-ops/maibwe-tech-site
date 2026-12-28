@@ -37,7 +37,6 @@ Key facts (December 2026, app version 2.0.3):
 
 ## Other apps
 
-- [Église Connect](https://www.egliseconnect.ca) (iPhone, Android, web): announcements, Mass times, events and service requests, for parishes and dioceses. [App Store](https://apps.apple.com/app/id6766056580) · [Google Play](https://play.google.com/store/apps/details?id=ca.paroisseresurrection.app)
 - Campus RDC (iPhone, Android): an independent directory of public information about universities in DR Congo, with its sources. [App Store](https://apps.apple.com/app/id6764663959) · [Google Play](https://play.google.com/store/apps/details?id=com.campusrdc.mobile)
 - [VillageMap RDC](https://villagemap-rdc.vercel.app) (iPhone, Android, web): anyone can submit a village of DR Congo, with its GPS location and photos, to put it on the map. [App Store](https://apps.apple.com/app/id6784472711) · [Google Play](https://play.google.com/store/apps/details?id=com.maibwetech.villagemaprdc)
 - [PDF Origami](https://pdforigami.johnmaibwe.com/en) (web): free PDF tools (merge, split, compress, convert) and AI translation of PDF and Word files, with no account and no ads.
