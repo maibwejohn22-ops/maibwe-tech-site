@@ -876,7 +876,7 @@
           "faq": [
             ["Combien de temps une photo reste-t-elle dans la corbeille ?", "30 jours dans Google Photos et dans la Galerie de Samsung. Ensuite, elle est effacée pour toujours."],
             ["Peut-on récupérer une photo après avoir vidé la corbeille ?", "Non, sauf si vous en gardez une copie ailleurs, par exemple sur un ordinateur."],
-            ["Où vont les photos supprimées avec Kleara ?", "Dans la corbeille de votre application de photos, pour 30 jours, à partir d’Android 11. Kleara vous rappelle de la vider pour libérer la place tout de suite."],
+            ["Où vont les photos supprimées avec Kleara ?", "Dans la corbeille du téléphone, pour 30 jours, à partir d’Android 11. L’accueil de Kleara montre la place qu’elle prend : vous pouvez la vider sans quitter l’application, ou récupérer une photo."],
             "prix"
           ]
         },
@@ -904,7 +904,7 @@
             ]]
           ],
           "faq": [
-            ["Les captures reçues par WhatsApp sont-elles dans cet album ?", "Non. Elles portent un autre nom et sont avec les photos de WhatsApp. Dans Kleara, vous les trouvez avec vos autres photos, mois par mois."],
+            ["Les captures reçues par WhatsApp sont-elles dans cet album ?", "Non. Elles portent un autre nom et sont avec les photos de WhatsApp. Dans Kleara, vous les trouvez dans la liste « WhatsApp »."],
             ["Supprimer une capture efface-t-il le message ou le billet d’origine ?", "Non. Une capture est une simple image de votre écran. L’original reste là où il était."],
             "prive", "prix"
           ]
@@ -918,7 +918,7 @@
           "etapes": [
             ["Supprimez les gros fichiers", "Dans WhatsApp, ouvrez Paramètres, Stockage et données, puis Gérer le stockage. Commencez par les éléments de plus de 5 Mo."],
             ["Arrêtez le téléchargement automatique", "Dans « Stockage et données », sous « Téléchargement automatique des médias », décochez les photos et les vidéos. Elles se chargeront quand vous les toucherez."],
-            ["Supprimez les photos en double", "La même image arrive souvent de plusieurs groupes. Notre outil gratuit retrouve les copies, sans envoyer vos photos."]
+            ["Supprimez les photos en double", "La même image arrive souvent de plusieurs groupes. « Doublons », dans Kleara, retrouve les copies. Notre outil gratuit le fait aussi dans le navigateur, sans envoyer vos photos."]
           ],
           "sections": [
             ["Où sont les photos envoyées par WhatsApp ?", [
@@ -934,7 +934,7 @@
           ],
           "faq": [
             ["Vais-je perdre mes conversations ?", "Non. « Gérer le stockage » supprime des photos, des vidéos et des fichiers, pas les messages écrits."],
-            ["Kleara trie-t-elle aussi les photos de WhatsApp ?", "Oui, celles que votre galerie montre. Elles sont avec vos autres photos, mois par mois."],
+            ["Kleara trie-t-elle aussi les photos de WhatsApp ?", "Oui. La liste « WhatsApp » réunit les photos et les vidéos reçues que votre galerie montre. Touchez « Tout sélectionner », gardez celles que vous voulez, puis confirmez."],
             "prive", "prix"
           ]
         },
@@ -957,7 +957,7 @@
               "Un compte Google offre 15 Go gratuits, partagés entre Google Photos, Gmail et Drive. Avec un ordinateur, branchez le téléphone et copiez le dossier DCIM : les photos prises avec l’appareil photo y sont."
             ]],
             ["Comment fait Kleara ?", [
-              "Kleara affiche vos photos l’une après l’autre : glissez à gauche pour supprimer, à droite pour garder. Les grosses vidéos, les captures d’écran et les photos prises coup sur coup ont chacune leur liste. Le reste est rangé par mois.",
+              "Kleara affiche vos photos l’une après l’autre : glissez à gauche pour supprimer, à droite pour garder. Les photos de WhatsApp, les doublons, les grosses vidéos, les captures d’écran et les photos prises coup sur coup ont chacun leur liste. Le reste est rangé par mois.",
               "Elle se souvient de ce que vous avez déjà trié : vous reprenez là où vous en étiez. Rien n’est supprimé avant votre dernière vérification."
             ]]
           ],
@@ -1007,7 +1007,7 @@
           "faq": [
             ["How long does a photo stay in the trash?", "30 days in Google Photos and in Samsung Gallery. After that, it is erased for good."],
             ["Can I get a photo back after emptying the trash?", "No, unless you keep a copy somewhere else, on a computer for example."],
-            ["Where do photos deleted with Kleara go?", "To the trash of your photo app, for 30 days, on Android 11 and later. Kleara reminds you to empty it to get the space back right away."],
+            ["Where do photos deleted with Kleara go?", "To the phone’s trash, for 30 days, on Android 11 and later. Kleara’s home screen shows how much space it takes: you can empty it without leaving the app, or restore a photo."],
             "prix"
           ]
         },
@@ -1035,7 +1035,7 @@
             ]]
           ],
           "faq": [
-            ["Are screenshots received on WhatsApp in that album?", "No. They have another name and sit with the WhatsApp photos. In Kleara, you find them with your other photos, month by month."],
+            ["Are screenshots received on WhatsApp in that album?", "No. They have another name and sit with the WhatsApp photos. In Kleara, you find them in the “WhatsApp” list."],
             ["Does deleting a screenshot delete the original message or ticket?", "No. A screenshot is just a picture of your screen. The original stays where it was."],
             "prive", "prix"
           ]
@@ -1049,7 +1049,7 @@
           "etapes": [
             ["Delete the big files", "In WhatsApp, open Settings, Storage and data, then Manage storage. Start with the items larger than 5 MB."],
             ["Stop automatic downloads", "In “Storage and data”, under “Media auto-download”, untick photos and videos. They will load when you tap them."],
-            ["Delete duplicate photos", "The same picture often arrives from several groups. Our free tool finds the copies without uploading your photos."]
+            ["Delete duplicate photos", "The same picture often arrives from several groups. “Duplicates” in Kleara finds the copies. Our free tool does it in the browser too, without uploading your photos."]
           ],
           "sections": [
             ["Where are the photos you sent on WhatsApp?", [
@@ -1065,7 +1065,7 @@
           ],
           "faq": [
             ["Will I lose my chats?", "No. “Manage storage” deletes photos, videos and files, not written messages."],
-            ["Does Kleara sort WhatsApp photos too?", "Yes, the ones your gallery shows. They are with your other photos, month by month."],
+            ["Does Kleara sort WhatsApp photos too?", "Yes. The “WhatsApp” list gathers the photos and videos you received that your gallery shows. Tap “Select all”, keep the ones you want, then confirm."],
             "prive", "prix"
           ]
         },
@@ -1088,7 +1088,7 @@
               "A Google Account comes with 15 GB for free, shared between Google Photos, Gmail and Drive. With a computer, plug in your phone and copy the DCIM folder: the photos taken with your camera are there."
             ]],
             ["How does Kleara do it?", [
-              "Kleara shows your photos one by one: swipe left to delete, right to keep. Big videos, screenshots and photos taken one after another each have their own list. The rest is sorted by month.",
+              "Kleara shows your photos one by one: swipe left to delete, right to keep. WhatsApp photos, duplicates, big videos, screenshots and photos taken one after another each have their own list. The rest is sorted by month.",
               "It remembers what you have already sorted, so you pick up where you left off. Nothing is deleted before your final review."
             ]]
           ],

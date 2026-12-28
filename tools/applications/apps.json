@@ -5,13 +5,13 @@
   "repo": "kleara",
   "dir": "store/screenshots/android",
   "files": [
-   "1.png",
-   "2.png",
-   "3.png"
+   "1.jpg",
+   "2.jpg",
+   "3.jpg"
   ],
   "shot": [
    540,
-   1173
+   960
   ],
   "accent": "#6a4cff",
   "glow": "#2a1c6e",
@@ -19,10 +19,10 @@
   "fr": {
    "kind": "Tri de photos par glissement",
    "title": "Kleara — Trier ses photos en glissant, sur Android",
-   "description": "Kleara aide à trier sa galerie Android : glissez pour garder ou supprimer, retrouvez captures d’écran, photos similaires et grosses vidéos.",
+   "description": "Kleara aide à trier sa galerie Android : glissez pour garder ou supprimer, retrouvez photos WhatsApp, doublons, captures d’écran et grosses vidéos.",
    "h1": "Triez vos photos d’un simple glissement",
-   "lead": "À gauche pour supprimer, à droite pour garder. Kleara retrouve aussi les captures d’écran oubliées, les photos similaires et les grosses vidéos qui remplissent votre téléphone.",
-   "bref": "Kleara est une application Android qui aide à faire le ménage dans les photos du téléphone et à libérer de la place. On glisse à gauche pour supprimer, à droite pour garder, mois par mois. Elle rassemble aussi les captures d’écran, les photos prises coup sur coup et les grosses vidéos. Rien n’est supprimé avant votre vérification, et vos photos ne quittent pas votre téléphone. Pas de publicité, pas de compte, pas d’abonnement : les 500 premières photos sont gratuites, puis un achat unique débloque le reste.",
+   "lead": "À gauche pour supprimer, à droite pour garder. Kleara retrouve aussi les photos reçues sur WhatsApp, les doublons, les captures d’écran oubliées et les grosses vidéos qui remplissent votre téléphone.",
+   "bref": "Kleara est une application Android qui aide à faire le ménage dans les photos du téléphone et à libérer de la place. On glisse à gauche pour supprimer, à droite pour garder, mois par mois. Elle rassemble aussi les photos et les vidéos reçues sur WhatsApp, les fichiers enregistrés en double, les captures d’écran, les photos prises coup sur coup et les grosses vidéos. La corbeille du téléphone se vide sans quitter l’application. Rien n’est supprimé avant votre vérification, et vos photos ne quittent pas votre téléphone. Pas de publicité, pas de compte, pas d’abonnement : les 500 premières photos sont gratuites, puis un achat unique débloque le reste.",
    "facts": [
     "Android",
     "33 langues",
@@ -32,6 +32,8 @@
    "features": [
     [
      "Trouver le désordre",
+     "Photos et vidéos reçues sur WhatsApp",
+     "Doublons : le même fichier enregistré plusieurs fois",
      "Captures d’écran oubliées",
      "Photos similaires et rafales, avec la meilleure gardée",
      "Grosses vidéos",
@@ -41,7 +43,8 @@
      "Supprimer sans crainte",
      "Vous vérifiez tout avant de supprimer",
      "Un toucher sauve une photo",
-     "Les photos supprimées restent récupérables 30 jours (Android 11 et plus)"
+     "Les photos supprimées restent récupérables 30 jours (Android 11 et plus)",
+     "Corbeille du téléphone à vider sans quitter Kleara"
     ],
     [
      "Privé",
@@ -52,7 +55,7 @@
    ],
    "shots": [
     "Kleara : une photo à garder ou à supprimer d’un glissement",
-    "Kleara : l’espace que vous pouvez libérer",
+    "Kleara : WhatsApp, doublons, captures d’écran, et la place que chacun prend",
     "Kleara : photos similaires et rafales regroupées"
    ],
    "faq": [
@@ -62,11 +65,15 @@
     ],
     [
      "Puis-je récupérer une photo supprimée ?",
-     "Oui, pendant 30 jours, à partir d’Android 11 : elles sont dans la corbeille de votre application de photos, par exemple Google Photos. Les versions plus anciennes d’Android n’ont pas de corbeille : Kleara vous prévient avant d’effacer."
+     "Oui, pendant 30 jours, à partir d’Android 11 : elles sont dans la corbeille du téléphone. Vous pouvez l’ouvrir dans Kleara, ou dans votre application de photos, par exemple Google Photos. Les versions plus anciennes d’Android n’ont pas de corbeille : Kleara vous prévient avant d’effacer."
     ],
     [
      "Mes photos sont-elles envoyées sur Internet ?",
      "Non. Le tri se fait sur votre téléphone, sans compte et sans envoi dans le cloud."
+    ],
+    [
+     "Kleara trouve-t-elle les photos en double ?",
+     "Oui. « Doublons » montre les fichiers enregistrés plusieurs fois et en garde un de chaque. Les photos presque pareilles, prises coup sur coup, ont leur propre liste, avec la meilleure déjà choisie."
     ],
     [
      "Kleara est-elle gratuite ?",
@@ -77,10 +84,10 @@
   "en": {
    "kind": "Swipe photo cleaner",
    "title": "Kleara — Swipe to Delete Photos on Android",
-   "description": "Kleara helps you sort your Android gallery: swipe to keep or delete, and find old screenshots, similar photos and large videos.",
+   "description": "Kleara helps you sort your Android gallery: swipe to keep or delete, and find WhatsApp photos, duplicates, old screenshots and large videos.",
    "h1": "Clean up your photos with a swipe",
-   "lead": "Left to delete, right to keep. Kleara also finds forgotten screenshots, similar photos and the large videos filling up your phone.",
-   "bref": "Kleara is an Android app that helps you clean up the photos on your phone and free up space. You swipe left to delete and right to keep, month by month. It also gathers screenshots, shots taken in a burst and large videos. Nothing is deleted before you review it, and your photos never leave your phone. No ads, no account, no subscription: the first 500 photos are free, then a one-time purchase unlocks the rest.",
+   "lead": "Left to delete, right to keep. Kleara also finds photos received on WhatsApp, duplicates, forgotten screenshots and the large videos filling up your phone.",
+   "bref": "Kleara is an Android app that helps you clean up the photos on your phone and free up space. You swipe left to delete and right to keep, month by month. It also gathers photos and videos received on WhatsApp, files saved more than once, screenshots, shots taken in a burst and large videos. You can empty the phone’s trash without leaving the app. Nothing is deleted before you review it, and your photos never leave your phone. No ads, no account, no subscription: the first 500 photos are free, then a one-time purchase unlocks the rest.",
    "facts": [
     "Android",
     "33 languages",
@@ -90,6 +97,8 @@
    "features": [
     [
      "Find the clutter",
+     "Photos and videos received on WhatsApp",
+     "Duplicates: the same file saved more than once",
      "Screenshots you forgot about",
      "Similar photos and bursts, with the best shot kept",
      "Large videos",
@@ -99,7 +108,8 @@
      "Delete without worry",
      "Review everything before deleting",
      "One tap rescues a photo",
-     "Deleted photos can be recovered for 30 days (Android 11 and later)"
+     "Deleted photos can be recovered for 30 days (Android 11 and later)",
+     "Empty your phone’s trash without leaving Kleara"
     ],
     [
      "Private",
@@ -110,7 +120,7 @@
    ],
    "shots": [
     "Kleara: keep or delete a photo with a swipe",
-    "Kleara: how much space you can free",
+    "Kleara: WhatsApp, duplicates, screenshots, and how much space each one takes",
     "Kleara: similar photos and bursts grouped together"
    ],
    "faq": [
@@ -120,11 +130,15 @@
     ],
     [
      "Can I get a deleted photo back?",
-     "Yes, for 30 days, on Android 11 and later: they are in the trash of your photo app, such as Google Photos. Older versions of Android have no trash: Kleara warns you before erasing anything."
+     "Yes, for 30 days, on Android 11 and later: they are in the phone’s trash. You can open it in Kleara, or in your photo app, such as Google Photos. Older versions of Android have no trash: Kleara warns you before erasing anything."
     ],
     [
      "Are my photos uploaded anywhere?",
      "No. Sorting happens on your phone, with no account and no cloud upload."
+    ],
+    [
+     "Does Kleara find duplicate photos?",
+     "Yes. “Duplicates” shows files saved more than once and keeps one of each. Near-identical shots taken in a burst have their own list, with the best one already picked."
     ],
     [
      "Is Kleara free?",
@@ -276,8 +290,8 @@
   "dir": "store/screenshots/play",
   "files": [
    "1_doc.jpg",
-   "3_text.jpg",
-   "4_home.jpg"
+   "2_photo.jpg",
+   "3_text.jpg"
   ],
   "shot": [
    540,
@@ -288,13 +302,14 @@
   "category": "BusinessApplication",
   "fr": {
    "kind": "Scanner PDF et OCR",
-   "title": "Pagelo — Scanner PDF hors ligne avec OCR, sur Android",
-   "description": "Pagelo transforme votre téléphone Android en scanner : bords détectés, PDF de plusieurs pages et texte copié (OCR), sans compte ni serveur.",
+   "title": "Pagelo — Scanner et photo en PDF, hors ligne, sur Android",
+   "description": "Scannez un papier ou réunissez vos photos JPG dans un seul PDF, sur Android. Texte à copier (OCR), sans filigrane, sans compte ni abonnement.",
    "h1": "Scannez un document. Il reste sur votre téléphone.",
-   "lead": "Visez la feuille : Pagelo détecte les bords, redresse la page et crée un PDF net. Vous pouvez aussi copier le texte du document.",
+   "lead": "Visez la feuille : Pagelo détecte les bords, redresse la page et crée un PDF net. Vous avez déjà des photos ? Elles deviennent un seul PDF. Vous pouvez aussi copier le texte du document.",
+   "bref": "Pagelo est une application Android qui transforme un papier ou des photos en PDF. On vise la feuille : l’application trouve les bords, redresse la page, et on en ajoute autant que nécessaire. On peut aussi choisir jusqu’à 30 photos, ou les partager depuis WhatsApp ou la galerie, pour en faire un seul PDF. Elle copie le texte d’une page sur le téléphone même et retrouve un document par les mots qu’il contient. Pas de publicité, pas de compte, pas de filigrane, pas d’abonnement : les 3 premiers documents sont gratuits, puis un paiement unique débloque le reste.",
    "facts": [
     "Android",
-    "20 langues",
+    "33 langues",
     "Sans compte, sans pub",
     "3 premiers documents gratuits"
    ],
@@ -303,13 +318,14 @@
      "Numériser",
      "Détection et recadrage automatiques des bords",
      "Plusieurs pages dans un seul PDF",
-     "Import de photos de documents"
+     "Jusqu’à 30 photos (JPG, PNG) dans un seul PDF",
+     "Depuis WhatsApp ou la galerie : Partager, puis Pagelo"
     ],
     [
      "Retrouver et réutiliser",
      "Copie du texte (OCR sur l’appareil)",
-     "Recherche par nom ou par texte",
-     "Partage par courriel, messagerie ou impression"
+     "Recherche par le nom ou par les mots du document",
+     "PDF à envoyer par courriel ou messagerie, ou à garder dans Téléchargements"
     ],
     [
      "Privé",
@@ -318,22 +334,30 @@
     ]
    ],
    "shots": [
-    "Pagelo : un contrat numérisé en PDF",
-    "Pagelo : le texte copié d’un document",
-    "Pagelo : la liste des documents"
+    "Pagelo : un contrat sur papier devient un PDF",
+    "Pagelo : des photos réunies dans un seul PDF",
+    "Pagelo : le texte copié d’un document"
    ],
    "faq": [
+    [
+     "Comment transformer une photo en PDF sur Android ?",
+     "Dans votre galerie ou dans WhatsApp, touchez Partager, puis Pagelo, « Créer un PDF ». Vous pouvez aussi ouvrir Pagelo, toucher Importer et choisir jusqu’à 30 photos : elles deviennent un seul PDF."
+    ],
     [
      "Puis-je scanner un document sans créer de compte ?",
      "Oui. Pagelo n’a ni compte ni serveur : vos documents restent sur votre téléphone."
     ],
     [
      "Comment copier le texte d’une feuille de papier ?",
-     "Numérisez la feuille, puis ouvrez le texte du document. La reconnaissance se fait sur l’appareil."
+     "Numérisez la feuille, puis ouvrez le texte du document. La reconnaissance se fait sur l’appareil. Elle lit les lettres latines (français, anglais, espagnol…), le chinois, le japonais, le coréen et le hindi."
     ],
     [
      "Puis-je mettre plusieurs pages dans un seul PDF ?",
      "Oui, ajoutez autant de pages que nécessaire au même document."
+    ],
+    [
+     "Pagelo fonctionne-t-elle sans Internet ?",
+     "Oui, après la première fois : votre téléphone télécharge alors le scanner et le lecteur de texte depuis Google Play. Ensuite, tout se passe sans Internet."
     ],
     [
      "Pagelo est-elle gratuite ?",
@@ -343,13 +367,14 @@
   },
   "en": {
    "kind": "PDF scanner with OCR",
-   "title": "Pagelo — Offline PDF Scanner with OCR for Android",
-   "description": "Pagelo turns your Android phone into a scanner: edge detection, multi-page PDFs and text copy (OCR), with no account and no server.",
+   "title": "Pagelo — Scan and Photo to PDF, Offline, for Android",
+   "description": "Scan a paper or turn your JPG photos into one PDF on Android. Copy the text (OCR). No watermark, no account, no subscription.",
    "h1": "Scan a document. Keep it on your phone.",
-   "lead": "Point the camera: Pagelo finds the edges, straightens the page and makes a clean PDF. You can also copy the text of the document.",
+   "lead": "Point the camera: Pagelo finds the edges, straightens the page and makes a clean PDF. Already have photos? They become one PDF. You can also copy the text of the document.",
+   "bref": "Pagelo is an Android app that turns paper or photos into a PDF. You point the camera at the sheet: the app finds the edges, straightens the page, and you add as many pages as you need. You can also pick up to 30 photos, or share them from WhatsApp or your gallery, to make one PDF. It copies the text of a page right on the phone and finds a document by the words inside it. No ads, no account, no watermark, no subscription: the first 3 documents are free, then a single payment unlocks the rest.",
    "facts": [
     "Android",
-    "20 languages",
+    "33 languages",
     "No account, no ads",
     "First 3 documents free"
    ],
@@ -358,13 +383,14 @@
      "Scan",
      "Automatic edge detection and crop",
      "Several pages in one PDF",
-     "Import photos of documents"
+     "Up to 30 photos (JPG, PNG) in one PDF",
+     "From WhatsApp or your gallery: Share, then Pagelo"
     ],
     [
      "Find and reuse",
      "Copy the text (OCR on your device)",
-     "Search by name or by text",
-     "Share by email, messaging or print"
+     "Search by name or by the words inside",
+     "Send the PDF by email or message, or save it to Downloads"
     ],
     [
      "Private",
@@ -373,22 +399,30 @@
     ]
    ],
    "shots": [
-    "Pagelo: a contract scanned to PDF",
-    "Pagelo: text copied from a document",
-    "Pagelo: the list of documents"
+    "Pagelo: a paper contract becomes a PDF",
+    "Pagelo: photos put together in one PDF",
+    "Pagelo: text copied from a document"
    ],
    "faq": [
+    [
+     "How do I turn a photo into a PDF on Android?",
+     "In your gallery or in WhatsApp, tap Share, then Pagelo, “Make a PDF”. You can also open Pagelo, tap Import and pick up to 30 photos: they become one PDF."
+    ],
     [
      "Can I scan a document without an account?",
      "Yes. Pagelo has no account and no server: your documents stay on your phone."
     ],
     [
      "How do I copy text from a sheet of paper?",
-     "Scan the sheet, then open the document’s text. Recognition runs on your device."
+     "Scan the sheet, then open the document’s text. Recognition runs on your device. It reads Latin letters (English, French, Spanish…), Chinese, Japanese, Korean and Hindi."
     ],
     [
      "Can I put several pages in one PDF?",
      "Yes, add as many pages as you need to the same document."
+    ],
+    [
+     "Does Pagelo work offline?",
+     "Yes, after the first time: your phone then downloads the scanner and the text reader from Google Play. From then on, everything works without internet."
     ],
     [
      "Is Pagelo free?",
@@ -409,7 +443,7 @@
   ],
   "shot": [
    540,
-   1173
+   960
   ],
   "accent": "#5b6cff",
   "glow": "#1b1b5c",
@@ -420,7 +454,7 @@
    "description": "Lunavo mélange pluie, océan, bruit brun et ventilateur pour dormir. Hors ligne, écran éteint, avec minuterie, sur Android.",
    "h1": "Vos sons pour dormir, sans publicité qui réveille",
    "lead": "Mélangez la pluie, les vagues, un feu de camp ou le bruit brun. Lunavo joue hors ligne, écran éteint, avec une minuterie qui s’arrête en douceur.",
-   "bref": "Lunavo est une application Android de sons pour dormir, se détendre ou se concentrer : bruit blanc, rose et brun, pluie, vagues, vent, feu de camp, ventilateur. On mélange plusieurs sons et on règle une minuterie de 15 minutes à 4 heures, qui baisse le son en douceur. Elle fonctionne sans Internet et écran éteint. Pas de publicité, pas de compte, pas d’abonnement : huit sons, dont le bruit brun, et les mélanges de 3 sons sont gratuits. Un achat unique débloque les 24 sons.",
+   "bref": "Lunavo est une application Android de sons pour dormir, se détendre ou se concentrer : bruit blanc, rose et brun, pluie, vagues, vent, feu de camp, ventilateur. On mélange plusieurs sons et on règle une minuterie de 15 minutes à 4 heures, qui baisse le son en douceur. Un mélange s’envoie aussi par un lien : l’autre personne écoute ses sons gratuits dans son navigateur, sans rien installer. Elle fonctionne sans Internet et écran éteint. Pas de publicité, pas de compte, pas d’abonnement : huit sons, dont le bruit brun, et les mélanges de 3 sons sont gratuits. Un achat unique débloque les 24 sons.",
    "facts": [
     "Android",
     "33 langues",
@@ -438,7 +472,8 @@
      "Vos mélanges",
      "Plusieurs sons à la fois, chacun à son volume",
      "Mélanges prêts à écouter",
-     "Vos favoris enregistrés"
+     "Vos favoris enregistrés",
+     "Un lien pour envoyer un mélange, à écouter dans le navigateur"
     ],
     [
      "Pour la nuit",
@@ -448,9 +483,9 @@
     ]
    ],
    "shots": [
-    "Lunavo : choisir ses sons pour la nuit",
-    "Lunavo : mélanger pluie, vagues et feu",
-    "Lunavo : la minuterie avec fondu"
+    "Lunavo : un mélange joue, avec la minuterie de sommeil",
+    "Lunavo : 24 sons, de la pluie au bruit brun",
+    "Lunavo : mélanger pluie, vagues et feu de camp"
    ],
    "faq": [
     [
@@ -466,6 +501,10 @@
      "Oui, la lecture continue quand l’écran est verrouillé, jusqu’à la fin de la minuterie si vous en réglez une."
     ],
     [
+     "Puis-je envoyer mon mélange à quelqu’un ?",
+     "Oui. Touchez « Envoyer ce mélange » : la personne reçoit un lien et écoute les sons gratuits du mélange dans son navigateur, sans rien installer."
+    ],
+    [
      "Y a-t-il un abonnement ?",
      "Non. Huit sons et les mélanges de 3 sons sont gratuits. Un achat unique débloque le reste."
     ]
@@ -477,7 +516,7 @@
    "description": "Lunavo mixes rain, ocean, brown noise and fan sounds for sleep. Offline, screen off, with a timer, on Android.",
    "h1": "Sleep sounds, with no ad to wake you up",
    "lead": "Mix rain, waves, a campfire or brown noise. Lunavo plays offline with the screen off, and its timer fades out gently.",
-   "bref": "Lunavo is an Android app with sounds to sleep, relax or focus: white, pink and brown noise, rain, waves, wind, campfire, fan. You mix several sounds and set a timer from 15 minutes to 4 hours that fades out gently. It works offline and with the screen off. No ads, no account, no subscription: eight sounds, brown noise included, and mixes of 3 sounds are free. A one-time purchase unlocks all 24 sounds.",
+   "bref": "Lunavo is an Android app with sounds to sleep, relax or focus: white, pink and brown noise, rain, waves, wind, campfire, fan. You mix several sounds and set a timer from 15 minutes to 4 hours that fades out gently. You can also send a mix as a link: the other person hears its free sounds in the browser, with nothing to install. It works offline and with the screen off. No ads, no account, no subscription: eight sounds, brown noise included, and mixes of 3 sounds are free. A one-time purchase unlocks all 24 sounds.",
    "facts": [
     "Android",
     "33 languages",
@@ -495,7 +534,8 @@
      "Your mixes",
      "Several sounds at once, each with its own volume",
      "Ready-made mixes",
-     "Save your favourites"
+     "Save your favourites",
+     "A link to send a mix, which plays in the browser"
     ],
     [
      "Made for the night",
@@ -505,9 +545,9 @@
     ]
    ],
    "shots": [
-    "Lunavo: choosing sounds for the night",
-    "Lunavo: mixing rain, waves and fire",
-    "Lunavo: the sleep timer with fade-out"
+    "Lunavo: a mix playing, with the sleep timer",
+    "Lunavo: 24 sounds, from rain to brown noise",
+    "Lunavo: mixing rain, waves and a campfire"
    ],
    "faq": [
     [
@@ -521,6 +561,10 @@
     [
      "Does it keep playing with the screen off?",
      "Yes, playback continues on a locked screen, until the timer ends if you set one."
+    ],
+    [
+     "Can I send my mix to someone?",
+     "Yes. Tap “Send this mix”: they get a link and hear the mix’s free sounds in their browser, with nothing to install."
     ],
     [
      "Is there a subscription?",
@@ -552,7 +596,7 @@
    "description": "Pianova est un piano de 88 touches pour Android : touches lumineuses pour apprendre, noms des accords, notes en do ré mi, enregistreur.",
    "h1": "Un piano de 88 touches dans votre poche",
    "lead": "Suivez les touches lumineuses pour apprendre un morceau : la chanson vous attend. Pianova affiche le nom des accords et les notes en do ré mi.",
-   "bref": "Pianova est une application Android qui transforme le téléphone ou la tablette en piano de 88 touches, avec le son enregistré d’un vrai piano de concert. Elle convient bien pour débuter : les touches s’allument, et la chanson attend la bonne note. Les notes s’affichent en do ré mi ou en C D E, avec le nom des accords. Elle fonctionne sans Internet. Pas de publicité, pas de compte, pas d’abonnement : le piano à queue et 5 morceaux sont gratuits, et un achat unique débloque les 24 morceaux et les 6 instruments.",
+   "bref": "Pianova est une application Android qui transforme le téléphone ou la tablette en piano de 88 touches, avec le son enregistré d’un vrai piano de concert. Elle convient bien pour débuter : les touches s’allument, et la chanson attend la bonne note. Les notes s’affichent en do ré mi ou en C D E, avec le nom des accords. On peut envoyer un air par un lien : l’autre personne voit les notes tomber sur les touches, dans son navigateur. Elle fonctionne sans Internet. Pas de publicité, pas de compte, pas d’abonnement : le piano à queue et 5 morceaux sont gratuits, et un achat unique débloque les 24 morceaux et les 6 instruments.",
    "facts": [
     "Android, téléphone et tablette",
     "33 langues",
@@ -570,7 +614,8 @@
      "Jouer",
      "Son d’un piano de concert enregistré",
      "6 instruments",
-     "Deux claviers à la fois"
+     "Deux claviers à la fois",
+     "Un lien pour envoyer un air : les notes tombent sur les touches"
     ],
     [
      "Travailler",
@@ -598,6 +643,10 @@
      "24 morceaux, de « Joyeux anniversaire » et « Ah ! vous dirai-je, maman » à la Lettre à Élise et au Canon de Pachelbel."
     ],
     [
+     "Puis-je envoyer ce que je joue ?",
+     "Oui. Enregistrez votre air, puis touchez Envoyer : l’autre personne reçoit un lien, écoute dans son navigateur et voit vos notes tomber sur les touches."
+    ],
+    [
      "Pianova est-elle gratuite ?",
      "Le piano à queue et 5 morceaux sont gratuits. Un achat unique débloque tout, sans abonnement."
     ]
@@ -609,7 +658,7 @@
    "description": "Pianova is an 88-key piano for Android: glowing keys to learn songs, chord names, Do Re Mi notes and a recorder.",
    "h1": "An 88-key piano in your pocket",
    "lead": "Follow the glowing keys to learn a song: it waits for you. Pianova shows the name of every chord and the notes in Do Re Mi.",
-   "bref": "Pianova is an Android app that turns a phone or tablet into an 88-key piano with the recorded sound of a real concert grand. It suits beginners: the keys light up, and the song waits for the right note. Notes show as Do Re Mi or C D E, with the name of each chord. It works offline. No ads, no account, no subscription: the grand piano and 5 songs are free, and a one-time purchase unlocks all 24 songs and 6 instruments.",
+   "bref": "Pianova is an Android app that turns a phone or tablet into an 88-key piano with the recorded sound of a real concert grand. It suits beginners: the keys light up, and the song waits for the right note. Notes show as Do Re Mi or C D E, with the name of each chord. You can send a tune as a link: the other person watches the notes fall onto the keys, in their browser. It works offline. No ads, no account, no subscription: the grand piano and 5 songs are free, and a one-time purchase unlocks all 24 songs and 6 instruments.",
    "facts": [
     "Android phones and tablets",
     "33 languages",
@@ -627,7 +676,8 @@
      "Play",
      "Recorded concert grand sound",
      "6 instruments",
-     "Two keyboards at once"
+     "Two keyboards at once",
+     "A link to send a tune: the notes fall onto the keys"
     ],
     [
      "Practise",
@@ -653,6 +703,10 @@
     [
      "Which songs can I learn?",
      "24 songs, from Happy Birthday and Twinkle Twinkle to Für Elise and Canon in D."
+    ],
+    [
+     "Can I send what I play?",
+     "Yes. Record your tune, then tap Send: the other person gets a link, listens in their browser and watches your notes fall onto the keys."
     ],
     [
      "Is Pianova free?",

@@ -696,7 +696,7 @@
       "lien": "Trouver ses photos en double, en ligne",
       "nom": "Photos en double",
       "suite": "Sur votre téléphone, triez d’un glissement",
-      "suite_texte": "Kleara regroupe les photos prises coup sur coup, les captures d’écran et les grosses vidéos. À gauche pour supprimer, à droite pour garder. Pour Android.",
+      "suite_texte": "Kleara retrouve les doublons sur le téléphone même, et aussi les photos reçues sur WhatsApp, les captures d’écran et les grosses vidéos. À gauche pour supprimer, à droite pour garder. Pour Android.",
       "partage": "Trouve tes photos en double sans les envoyer, c’est gratuit :",
       "boutons": {
         "dossier": "Choisir un dossier",
@@ -734,7 +734,7 @@
             ["Mes photos sont-elles envoyées sur Internet ?", "Non. Votre navigateur les lit et les compare lui-même. Pour le vérifier, ouvrez cette page, coupez Internet, puis choisissez vos photos : l’outil marche encore."],
             ["Trouve-t-il les copies faites par WhatsApp ?", "Oui, si vous choisissez aussi ces copies : vous pouvez ajouter plusieurs dossiers, l’un après l’autre. L’outil compare ce que montrent les photos, pas leur nom ni leur taille. Il reconnaît donc une copie plus petite ou plus compressée."],
             ["Quelle photo faut-il garder ?", "Dans un groupe de copies, l’outil garde le plus gros fichier, presque toujours l’original. Touchez une photo pour changer son étiquette. Quand les photos sont seulement presque pareilles, il vous laisse choisir."],
-            ["Comment supprimer les photos en trop ?", "Cette page ne supprime rien. Sur un ordinateur, avec Chrome ou Edge, un bouton les déplace dans un dossier à part, à effacer quand vous avez tout vérifié. Sur un téléphone Android, l’application Kleara supprime d’un glissement, et les photos restent récupérables 30 jours à partir d’Android 11."]
+            ["Comment supprimer les photos en trop ?", "Cette page ne supprime rien. Sur un ordinateur, avec Chrome ou Edge, un bouton les déplace dans un dossier à part, à effacer quand vous avez tout vérifié. Sur un téléphone Android, l’application Kleara les retrouve dans « Doublons » et en garde un de chaque ; les photos supprimées restent récupérables 30 jours à partir d’Android 11."]
           ]
         }
       ]
@@ -743,7 +743,7 @@
       "lien": "Find your duplicate photos, online",
       "nom": "Duplicate photos",
       "suite": "On your phone, sort with a swipe",
-      "suite_texte": "Kleara groups photos taken one after another, screenshots and big videos. Left to delete, right to keep. For Android.",
+      "suite_texte": "Kleara finds duplicates right on the phone, and also photos received on WhatsApp, screenshots and big videos. Left to delete, right to keep. For Android.",
       "partage": "Find your duplicate photos without uploading them, it’s free:",
       "boutons": {
         "dossier": "Choose a folder",
@@ -781,7 +781,7 @@
             ["Are my photos sent over the internet?", "No. Your browser reads and compares them by itself. To check, open this page, turn off the internet, then choose your photos: the tool still works."],
             ["Does it find copies made by WhatsApp?", "Yes, if you choose those copies too: you can add several folders, one after another. The tool compares what the photos show, not their name or size. So it recognises a smaller or more compressed copy."],
             ["Which photo should I keep?", "In a group of copies, the tool keeps the biggest file, almost always the original. Tap a photo to change its label. When photos are only almost the same, it lets you choose."],
-            ["How do I delete the extra photos?", "This page deletes nothing. On a computer, with Chrome or Edge, a button moves them to a separate folder, for you to delete once you have checked everything. On an Android phone, the Kleara app deletes with a swipe, and photos can be recovered for 30 days on Android 11 and later."]
+            ["How do I delete the extra photos?", "This page deletes nothing. On a computer, with Chrome or Edge, a button moves them to a separate folder, for you to delete once you have checked everything. On an Android phone, the Kleara app finds them under “Duplicates” and keeps one of each; deleted photos can be recovered for 30 days on Android 11 and later."]
           ]
         }
       ]

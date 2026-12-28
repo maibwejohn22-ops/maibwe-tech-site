@@ -103,7 +103,7 @@
     "franc": "Nous faisons Kleara. Pour les autres, nous avons lu leur page officielle le 26 décembre 2026 : touchez un nom pour vérifier.",
     "colonnes": ["Application", "Prix", "Publicité", "Surtout pour"],
     "applications": [
-     ["Kleara", "", "Android", "Gratuit : les 500 premières photos triées. La suite : un seul achat.", "Non", "Trier mois par mois, et vider captures d’écran, rafales et grosses vidéos"],
+     ["Kleara", "", "Android", "Gratuit : les 500 premières photos triées. La suite : un seul achat.", "Non", "Trier mois par mois, et vider photos WhatsApp, doublons, captures d’écran, rafales et grosses vidéos"],
      ["PhotoSwooper", "https://f-droid.org/fr/packages/com.example.photoswooper/", "Android, par F-Droid", "Gratuit, avec un code source ouvert.", "Non", "Trier en glissant sans rien payer, si vous savez installer depuis F-Droid"],
      ["Files by Google", "https://play.google.com/store/apps/details?id=com.google.android.apps.nbu.files", "Android", "Gratuit.", "Non", "Trouver les fichiers en double et les vieilles photos des messageries"],
      ["Doublons, dans Photos", "https://support.apple.com/fr-ca/102260", "iPhone, iPad", "Gratuit, déjà dans l’appareil.", "Non", "Retrouver les photos en double, à partir d’iOS 16"],
@@ -112,12 +112,12 @@
     ],
     "sections": [
      ["Laquelle choisir ?", [
-      "Votre téléphone Android déborde de photos : essayez [Kleara](/kleara/). Elle les montre mois par mois et met à part les captures d’écran, les rafales et les grosses vidéos. À gauche pour supprimer, à droite pour garder.",
+      "Votre téléphone Android déborde de photos : essayez [Kleara](/kleara/). Elle les montre mois par mois et met à part les photos reçues sur WhatsApp, les doublons, les captures d’écran, les rafales et les grosses vidéos. À gauche pour supprimer, à droite pour garder.",
       "Vous voulez une application entièrement gratuite : PhotoSwooper l’est. Elle s’installe depuis F-Droid, un autre magasin d’applications.",
       "Vous cherchez surtout des fichiers inutiles : Files by Google les trouve, sans publicité. Sur un iPhone, ouvrez Photos, puis l’album « Doublons », dans « Utilitaires »."
      ]],
      ["Avant de supprimer vos photos", [
-      "À partir d’Android 11, une photo supprimée avec Kleara reste 30 jours dans la corbeille : vous pouvez la reprendre, mais la place ne revient qu’après. [Photos supprimées, mais toujours pas de place](/kleara/photos-supprimees-stockage-plein/) explique comment vider cette corbeille.",
+      "À partir d’Android 11, une photo supprimée avec Kleara reste 30 jours dans la corbeille : vous pouvez la reprendre, ou vider la corbeille dans Kleara pour retrouver la place tout de suite. Pour les corbeilles de Google Photos et de Samsung : [Photos supprimées, mais toujours pas de place](/kleara/photos-supprimees-stockage-plein/).",
       "Le plus rapide pour commencer : [supprimer toutes ses captures d’écran](/kleara/supprimer-captures-ecran/)."
      ]],
      ["Arrêter un abonnement", [
@@ -129,7 +129,7 @@
      ["Swipewipe est-elle gratuite ?", "Le téléchargement, oui. Sa page Google Play annonce des publicités et des achats intégrés. Sa page App Store liste des abonnements, à la semaine ou à l’année."],
      ["Quelle application trie les photos sans publicité ni abonnement ?", "Sur Android, Kleara : les 500 premières photos sont gratuites, puis un seul achat débloque la suite. PhotoSwooper est entièrement gratuite et s’installe depuis F-Droid."],
      ["Mes photos sont-elles envoyées sur Internet ?", "Ni par Kleara, ni par l’outil de cette page : tout se passe sur votre appareil."],
-     ["Peut-on récupérer une photo supprimée ?", "Avec Kleara, oui, pendant 30 jours à partir d’Android 11 : elle attend dans la corbeille de votre application de photos. Avant Android 11, il n’y a pas de corbeille, et Kleara vous prévient."],
+     ["Peut-on récupérer une photo supprimée ?", "Avec Kleara, oui, pendant 30 jours à partir d’Android 11 : elle attend dans la corbeille du téléphone, que vous pouvez ouvrir dans Kleara. Avant Android 11, il n’y a pas de corbeille, et Kleara vous prévient."],
      ["Kleara existe-t-elle sur iPhone ?", "Pas encore. Sur un iPhone, commencez par l’album « Doublons » de Photos : il se remplit quand l’appareil est verrouillé et branché."]
     ],
     "note": "Vérifié le 26 décembre 2026. Les prix et les conditions peuvent changer : la page officielle de chaque application fait foi."
@@ -240,7 +240,7 @@
     "franc": "We make Kleara. For the others, we read their official page on December 26, 2026: tap a name to check.",
     "colonnes": ["App", "Price", "Ads", "Best for"],
     "applications": [
-     ["Kleara", "", "Android", "Free: the first 500 photos you sort. After that: one purchase.", "No", "Sorting month by month, and clearing screenshots, bursts and large videos"],
+     ["Kleara", "", "Android", "Free: the first 500 photos you sort. After that: one purchase.", "No", "Sorting month by month, and clearing WhatsApp photos, duplicates, screenshots, bursts and large videos"],
      ["PhotoSwooper", "https://f-droid.org/en/packages/com.example.photoswooper/", "Android, through F-Droid", "Free and open source.", "No", "Swiping without paying anything, if you know how to install from F-Droid"],
      ["Files by Google", "https://play.google.com/store/apps/details?id=com.google.android.apps.nbu.files", "Android", "Free.", "No", "Finding duplicate files and old photos from chat apps"],
      ["Duplicates, in Photos", "https://support.apple.com/en-us/102260", "iPhone, iPad", "Free, already on the device.", "No", "Finding duplicate photos, from iOS 16"],
@@ -249,12 +249,12 @@
     ],
     "sections": [
      ["Which one should you choose?", [
-      "Your Android phone is overflowing with photos: try [Kleara](/en/kleara/). It shows them month by month and sets aside screenshots, bursts and large videos. Left to delete, right to keep.",
+      "Your Android phone is overflowing with photos: try [Kleara](/en/kleara/). It shows them month by month and sets aside photos received on WhatsApp, duplicates, screenshots, bursts and large videos. Left to delete, right to keep.",
       "You want an app that is entirely free: PhotoSwooper is. You install it from F-Droid, another app store.",
       "You mostly want to find useless files: Files by Google does that, without ads. On an iPhone, open Photos, then the Duplicates album, under Utilities."
      ]],
      ["Before you delete your photos", [
-      "From Android 11 on, a photo deleted with Kleara stays 30 days in the trash: you can take it back, but the space only returns afterwards. [Deleted photos, but still no space](/en/kleara/deleted-photos-storage-still-full/) explains how to empty that trash.",
+      "From Android 11 on, a photo deleted with Kleara stays 30 days in the trash: you can take it back, or empty the trash in Kleara to get the space back right away. For the trash of Google Photos and Samsung: [Deleted photos, but still no space](/en/kleara/deleted-photos-storage-still-full/).",
       "The quickest way to start: [delete all your screenshots](/en/kleara/delete-all-screenshots/)."
      ]],
      ["Stopping a subscription", [
@@ -266,7 +266,7 @@
      ["Is Swipewipe free?", "The download is. Its Google Play page mentions ads and in-app purchases. Its App Store page lists subscriptions, weekly or yearly."],
      ["Which app cleans up photos without ads or a subscription?", "On Android, Kleara: the first 500 photos are free, then one purchase unlocks the rest. PhotoSwooper is entirely free and installs from F-Droid."],
      ["Are my photos sent over the Internet?", "Not by Kleara, and not by the tool on this page: everything happens on your device."],
-     ["Can I get a deleted photo back?", "With Kleara, yes, for 30 days from Android 11 on: it waits in the trash of your photo app. Before Android 11 there is no trash, and Kleara warns you."],
+     ["Can I get a deleted photo back?", "With Kleara, yes, for 30 days from Android 11 on: it waits in the phone’s trash, which you can open in Kleara. Before Android 11 there is no trash, and Kleara warns you."],
      ["Is Kleara on iPhone?", "Not yet. On an iPhone, start with the Duplicates album in Photos: it fills up while the device is locked and charging."]
     ],
     "note": "Checked on December 26, 2026. Prices and terms can change: the official page of each app is the one to trust."
@@ -377,7 +377,7 @@
     "franc": "Nosotros hacemos Kleara. De las demás leímos la página oficial el 26 de diciembre de 2026: toca un nombre para comprobarlo.",
     "colonnes": ["App", "Precio", "Anuncios", "Ideal para"],
     "applications": [
-     ["Kleara", "", "Android", "Gratis: las primeras 500 fotos que ordenes. Después: un solo pago.", "No", "Ordenar mes a mes y vaciar capturas de pantalla, ráfagas y videos pesados"],
+     ["Kleara", "", "Android", "Gratis: las primeras 500 fotos que ordenes. Después: un solo pago.", "No", "Ordenar mes a mes y vaciar fotos de WhatsApp, duplicados, capturas de pantalla, ráfagas y videos pesados"],
      ["PhotoSwooper", "https://f-droid.org/es/packages/com.example.photoswooper/", "Android, por F-Droid", "Gratis y de código abierto.", "No", "Deslizar sin pagar nada, si sabes instalar desde F-Droid"],
      ["Files by Google", "https://play.google.com/store/apps/details?id=com.google.android.apps.nbu.files", "Android", "Gratis.", "No", "Encontrar archivos duplicados y fotos viejas de los chats"],
      ["Duplicados, en Fotos", "https://support.apple.com/es-mx/102260", "iPhone, iPad", "Gratis, ya viene en el equipo.", "No", "Encontrar fotos duplicadas, a partir de iOS 16"],
@@ -386,12 +386,12 @@
     ],
     "sections": [
      ["¿Cuál elegir?", [
-      "Tu teléfono Android está lleno de fotos: prueba [Kleara](/es/kleara/). Las muestra mes a mes y aparta las capturas de pantalla, las ráfagas y los videos pesados. A la izquierda para borrar, a la derecha para conservar.",
+      "Tu teléfono Android está lleno de fotos: prueba [Kleara](/es/kleara/). Las muestra mes a mes y aparta las fotos recibidas por WhatsApp, los duplicados, las capturas de pantalla, las ráfagas y los videos pesados. A la izquierda para borrar, a la derecha para conservar.",
       "Quieres una app totalmente gratis: PhotoSwooper lo es. Se instala desde F-Droid, otra tienda de apps.",
       "Buscas sobre todo archivos inútiles: Files by Google los encuentra, sin anuncios. En un iPhone, abre Fotos y luego el álbum «Duplicados», en «Utilidades»."
      ]],
      ["Antes de borrar tus fotos", [
-      "A partir de Android 11, una foto borrada con Kleara se queda 30 días en la papelera: puedes recuperarla, pero el espacio solo vuelve después. La guía [Borré fotos y sigue lleno](/es/kleara/fotos-borradas-almacenamiento-lleno/) explica cómo vaciar esa papelera.",
+      "A partir de Android 11, una foto borrada con Kleara se queda 30 días en la papelera: puedes recuperarla, o vaciar la papelera en Kleara para recuperar el espacio enseguida. Para las papeleras de Google Fotos y Samsung: [Borré fotos y sigue lleno](/es/kleara/fotos-borradas-almacenamiento-lleno/).",
       "Lo más rápido para empezar: [borrar todas las capturas de pantalla](/es/kleara/borrar-capturas-de-pantalla/)."
      ]],
      ["Cancelar una suscripción", [
@@ -403,7 +403,7 @@
      ["¿Swipewipe es gratis?", "La descarga, sí. Su página de Google Play avisa de anuncios y compras. Su página de App Store muestra suscripciones, semanales o anuales."],
      ["¿Qué app limpia las fotos sin anuncios ni suscripción?", "En Android, Kleara: las primeras 500 fotos son gratis y luego un solo pago desbloquea el resto. PhotoSwooper es totalmente gratis y se instala desde F-Droid."],
      ["¿Mis fotos se envían por internet?", "Ni con Kleara ni con la herramienta de esta página: todo ocurre en tu equipo."],
-     ["¿Se puede recuperar una foto borrada?", "Con Kleara, sí, durante 30 días a partir de Android 11: espera en la papelera de tu app de fotos. Antes de Android 11 no hay papelera, y Kleara te avisa."],
+     ["¿Se puede recuperar una foto borrada?", "Con Kleara, sí, durante 30 días a partir de Android 11: espera en la papelera del teléfono, que puedes abrir en Kleara. Antes de Android 11 no hay papelera, y Kleara te avisa."],
      ["¿Kleara está en iPhone?", "Todavía no. En un iPhone, empieza por el álbum «Duplicados» de Fotos: se llena cuando el equipo está bloqueado y conectado a la corriente."]
     ],
     "note": "Comprobado el 26 de diciembre de 2026. Los precios y las condiciones pueden cambiar: vale lo que diga la página oficial de cada app."
@@ -514,7 +514,7 @@
     "franc": "Nós fazemos o Kleara. Dos outros, lemos a página oficial em 26 de dezembro de 2026: toque em um nome para conferir.",
     "colonnes": ["App", "Preço", "Anúncios", "Ideal para"],
     "applications": [
-     ["Kleara", "", "Android", "Grátis: as primeiras 500 fotos que você organizar. Depois: uma única compra.", "Não", "Organizar mês a mês e apagar capturas de tela, fotos em sequência e vídeos pesados"],
+     ["Kleara", "", "Android", "Grátis: as primeiras 500 fotos que você organizar. Depois: uma única compra.", "Não", "Organizar mês a mês e apagar fotos do WhatsApp, duplicados, capturas de tela, fotos em sequência e vídeos pesados"],
      ["PhotoSwooper", "https://f-droid.org/pt_BR/packages/com.example.photoswooper/", "Android, pela F-Droid", "Grátis e de código aberto.", "Não", "Deslizar sem pagar nada, se você sabe instalar pela F-Droid"],
      ["Files by Google", "https://play.google.com/store/apps/details?id=com.google.android.apps.nbu.files", "Android", "Grátis.", "Não", "Achar arquivos duplicados e fotos antigas das conversas"],
      ["Duplicatas, no app Fotos", "https://support.apple.com/pt-br/102260", "iPhone, iPad", "Grátis, já vem no aparelho.", "Não", "Achar fotos repetidas, a partir do iOS 16"],
@@ -523,12 +523,12 @@
     ],
     "sections": [
      ["Qual escolher?", [
-      "Seu celular Android está cheio de fotos: experimente o [Kleara](/pt/kleara/). Ele mostra as fotos mês a mês e separa as capturas de tela, as fotos em sequência e os vídeos pesados. Para a esquerda apaga, para a direita guarda.",
+      "Seu celular Android está cheio de fotos: experimente o [Kleara](/pt/kleara/). Ele mostra as fotos mês a mês e separa as fotos recebidas no WhatsApp, os duplicados, as capturas de tela, as fotos em sequência e os vídeos pesados. Para a esquerda apaga, para a direita guarda.",
       "Você quer um app totalmente grátis: o PhotoSwooper é. Ele é instalado pela F-Droid, outra loja de apps.",
       "Você procura mais os arquivos inúteis: o Files by Google encontra, sem anúncios. No iPhone, abra o app Fotos e depois o álbum “Duplicatas”."
      ]],
      ["Antes de apagar suas fotos", [
-      "A partir do Android 11, uma foto apagada com o Kleara fica 30 dias na lixeira: dá para recuperar, mas o espaço só volta depois. O guia [Apaguei fotos e continua cheio](/pt/kleara/fotos-apagadas-armazenamento-cheio/) explica como esvaziar essa lixeira.",
+      "A partir do Android 11, uma foto apagada com o Kleara fica 30 dias na lixeira: dá para recuperar, ou esvaziar a lixeira no Kleara para ter o espaço de volta na hora. Para as lixeiras do Google Fotos e da Samsung: [Apaguei fotos e continua cheio](/pt/kleara/fotos-apagadas-armazenamento-cheio/).",
       "O jeito mais rápido de começar: [apagar todos os prints](/pt/kleara/apagar-prints/)."
      ]],
      ["Cancelar uma assinatura", [
@@ -540,7 +540,7 @@
      ["O Swipewipe é grátis?", "O download, sim. A página dele no Google Play avisa que há anúncios e compras. A página na App Store mostra assinaturas, semanais ou anuais."],
      ["Qual app limpa as fotos sem anúncios nem assinatura?", "No Android, o Kleara: as primeiras 500 fotos são grátis, e depois uma única compra desbloqueia o resto. O PhotoSwooper é totalmente grátis e é instalado pela F-Droid."],
      ["Minhas fotos são enviadas pela internet?", "Nem pelo Kleara, nem pela ferramenta desta página: tudo acontece no seu aparelho."],
-     ["Dá para recuperar uma foto apagada?", "Com o Kleara, sim, por 30 dias a partir do Android 11: ela espera na lixeira do seu app de fotos. Antes do Android 11 não há lixeira, e o Kleara avisa."],
+     ["Dá para recuperar uma foto apagada?", "Com o Kleara, sim, por 30 dias a partir do Android 11: ela espera na lixeira do celular, que você pode abrir no Kleara. Antes do Android 11 não há lixeira, e o Kleara avisa."],
      ["O Kleara existe para iPhone?", "Ainda não. No iPhone, comece pelo álbum “Duplicatas” do app Fotos: ele se enche quando o aparelho está bloqueado e carregando."]
     ],
     "note": "Conferido em 26 de dezembro de 2026. Preços e condições podem mudar: vale o que diz a página oficial de cada app."

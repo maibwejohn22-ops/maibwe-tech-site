@@ -3,21 +3,22 @@
     "kleara": {
       "kind": "Limpador de fotos",
       "title": "Kleara — Apagar fotos deslizando o dedo, no Android",
-      "description": "O Kleara ajuda a organizar a galeria do Android: deslize para manter ou apagar e encontre prints antigos, fotos parecidas e vídeos pesados.",
+      "description": "O Kleara ajuda a organizar a galeria do Android: deslize para manter ou apagar e encontre fotos do WhatsApp, duplicados, prints e vídeos pesados.",
       "h1": "Limpe suas fotos deslizando o dedo",
-      "lead": "Para a esquerda, apagar; para a direita, manter. O Kleara também encontra prints esquecidos, fotos parecidas e os vídeos pesados que enchem o celular.",
-      "bref": "O Kleara é um aplicativo para Android que ajuda a limpar as fotos do celular e a liberar espaço. Você desliza para a esquerda para apagar e para a direita para manter, mês a mês. Ele também reúne os prints, as fotos tiradas em sequência e os vídeos pesados. Nada é apagado antes da sua revisão, e suas fotos não saem do celular. Sem anúncios, sem conta e sem assinatura: as primeiras 500 fotos são grátis e depois uma compra única desbloqueia o resto.",
+      "lead": "Para a esquerda, apagar; para a direita, manter. O Kleara também encontra as fotos recebidas no WhatsApp, os duplicados, os prints esquecidos e os vídeos pesados que enchem o celular.",
+      "bref": "O Kleara é um aplicativo para Android que ajuda a limpar as fotos do celular e a liberar espaço. Você desliza para a esquerda para apagar e para a direita para manter, mês a mês. Ele também reúne as fotos e os vídeos recebidos no WhatsApp, os arquivos salvos mais de uma vez, os prints, as fotos tiradas em sequência e os vídeos pesados. Dá para esvaziar a lixeira do celular sem sair do aplicativo. Nada é apagado antes da sua revisão, e suas fotos não saem do celular. Sem anúncios, sem conta e sem assinatura: as primeiras 500 fotos são grátis e depois uma compra única desbloqueia o resto.",
       "facts": ["Android", "33 idiomas", "Sem conta e sem anúncios", "Primeiras 500 fotos grátis"],
       "features": [
-        ["Encontra o que sobra", "Prints de tela esquecidos", "Fotos parecidas e sequências, com a melhor já escolhida", "Vídeos pesados", "Limpeza mês a mês"],
-        ["Apague sem medo", "Reveja tudo antes de apagar", "Um toque salva uma foto", "Fotos apagadas podem ser recuperadas por 30 dias (Android 11 ou superior)"],
+        ["Encontra o que sobra", "Fotos e vídeos recebidos no WhatsApp", "Duplicados: o mesmo arquivo salvo mais de uma vez", "Prints de tela esquecidos", "Fotos parecidas e sequências, com a melhor já escolhida", "Vídeos pesados", "Limpeza mês a mês"],
+        ["Apague sem medo", "Reveja tudo antes de apagar", "Um toque salva uma foto", "Fotos apagadas podem ser recuperadas por 30 dias (Android 11 ou superior)", "Esvazie a lixeira do celular sem sair do Kleara"],
         ["Privado", "Tudo acontece no seu celular", "Nada vai para a nuvem", "Sem conta, sem anúncios, sem rastreamento"]
       ],
-      "shots": ["Kleara: manter ou apagar uma foto deslizando o dedo", "Kleara: quanto espaço você pode liberar", "Kleara: fotos parecidas e sequências agrupadas"],
+      "shots": ["Kleara: manter ou apagar uma foto deslizando o dedo", "Kleara: WhatsApp, duplicados, prints e quanto espaço cada um ocupa", "Kleara: fotos parecidas e sequências agrupadas"],
       "faq": [
         ["Como apagar muitas fotos rápido no Android?", "Abra o Kleara e escolha um mês ou uma categoria. Deslize para a esquerda para apagar e para a direita para manter. Depois, reveja a seleção antes de confirmar."],
-        ["Posso recuperar uma foto apagada?", "Sim, por 30 dias, a partir do Android 11: elas ficam na lixeira do seu app de fotos, como o Google Fotos. As versões anteriores do Android não têm lixeira: o Kleara avisa antes de apagar."],
+        ["Posso recuperar uma foto apagada?", "Sim, por 30 dias, a partir do Android 11: elas ficam na lixeira do celular. Você pode abrir essa lixeira no Kleara ou no seu app de fotos, como o Google Fotos. As versões anteriores do Android não têm lixeira: o Kleara avisa antes de apagar."],
         ["Minhas fotos são enviadas para algum lugar?", "Não. Tudo acontece no seu celular, sem conta e sem nuvem."],
+        ["O Kleara encontra fotos duplicadas?", "Sim. “Duplicados” mostra os arquivos salvos mais de uma vez e mantém um de cada. As fotos quase iguais, tiradas em sequência, têm uma lista própria, com a melhor já escolhida."],
         ["O Kleara é grátis?", "O download e as primeiras 500 fotos são grátis. Depois, uma compra única desbloqueia o Kleara Pro, sem assinatura."]
       ]
     },
@@ -44,21 +45,24 @@
     },
     "pagelo": {
       "kind": "Scanner PDF com OCR",
-      "title": "Pagelo — Scanner PDF sem internet, com OCR, para Android",
-      "description": "O Pagelo transforma o celular Android em scanner: detecção de bordas, PDF com várias páginas e cópia do texto (OCR), sem conta e sem servidor.",
+      "title": "Pagelo — Scanner e foto em PDF sem internet, para Android",
+      "description": "Escaneie um papel ou junte suas fotos JPG em um único PDF, no Android. Copie o texto (OCR). Sem marca d’água, sem conta e sem assinatura.",
       "h1": "Escaneie um documento. Guarde no seu celular.",
-      "lead": "Aponte a câmera: o Pagelo encontra as bordas, endireita a página e cria um PDF limpo. Você também pode copiar o texto do documento.",
-      "facts": ["Android", "20 idiomas", "Sem conta e sem anúncios", "Primeiros 3 documentos grátis"],
+      "lead": "Aponte a câmera: o Pagelo encontra as bordas, endireita a página e cria um PDF limpo. Já tem as fotos? Elas viram um único PDF. Você também pode copiar o texto do documento.",
+      "bref": "O Pagelo é um aplicativo para Android que transforma papel ou fotos em PDF. Você aponta a câmera para a folha: o aplicativo encontra as bordas, endireita a página, e você adiciona quantas precisar. Também dá para escolher até 30 fotos, ou compartilhá-las do WhatsApp ou da galeria, e fazer um único PDF. Ele copia o texto de uma página no próprio celular e encontra um documento pelas palavras que ele contém. Sem anúncios, sem conta, sem marca d’água e sem assinatura: os primeiros 3 documentos são grátis e depois uma compra única desbloqueia o resto.",
+      "facts": ["Android", "33 idiomas", "Sem conta e sem anúncios", "Primeiros 3 documentos grátis"],
       "features": [
-        ["Escanear", "Detecção automática de bordas e corte", "Várias páginas em um único PDF", "Importe fotos de documentos"],
-        ["Encontrar e reutilizar", "Copie o texto (OCR no seu celular)", "Busque por nome ou por texto", "Compartilhe por e-mail ou mensagem, ou imprima"],
+        ["Escanear", "Detecção automática de bordas e corte", "Várias páginas em um único PDF", "Até 30 fotos (JPG, PNG) em um único PDF", "Do WhatsApp ou da galeria: Compartilhar e depois Pagelo"],
+        ["Encontrar e reutilizar", "Copie o texto (OCR no seu celular)", "Busque pelo nome ou pelas palavras do documento", "Envie o PDF por e-mail ou mensagem, ou salve em Downloads"],
         ["Privado", "Sem conta, sem servidor, sem rastreamento", "Um documento só sai do celular quando você compartilha"]
       ],
-      "shots": ["Pagelo: um contrato escaneado em PDF", "Pagelo: texto copiado de um documento", "Pagelo: a lista de documentos"],
+      "shots": ["Pagelo: um contrato em papel vira PDF", "Pagelo: várias fotos reunidas em um único PDF", "Pagelo: texto copiado de um documento"],
       "faq": [
+        ["Como transformar uma foto em PDF no Android?", "Na galeria ou no WhatsApp, toque em Compartilhar e depois em Pagelo, “Criar PDF”. Você também pode abrir o Pagelo, tocar em Importar e escolher até 30 fotos: elas viram um único PDF."],
         ["Posso escanear um documento sem criar conta?", "Sim. O Pagelo não tem conta nem servidor: seus documentos ficam no seu celular."],
-        ["Como copiar o texto de uma folha de papel?", "Escaneie a folha e abra o texto do documento. O reconhecimento é feito no seu celular."],
+        ["Como copiar o texto de uma folha de papel?", "Escaneie a folha e abra o texto do documento. O reconhecimento é feito no seu celular. Ele lê as letras latinas (português, inglês, espanhol…), o chinês, o japonês, o coreano e o híndi."],
         ["Posso colocar várias páginas em um único PDF?", "Sim, adicione quantas páginas precisar ao mesmo documento."],
+        ["O Pagelo funciona sem internet?", "Sim, depois da primeira vez: nesse momento, o celular baixa o scanner e o leitor de texto do Google Play. A partir daí, tudo funciona sem internet."],
         ["O Pagelo é grátis?", "Os primeiros 3 documentos são grátis. Depois, uma compra única desbloqueia o Pagelo Pro, sem assinatura."]
       ]
     },
@@ -68,18 +72,19 @@
       "description": "O Lunavo mistura chuva, ondas, ruído marrom e ventilador para dormir. Sem internet, com a tela apagada e com timer, no Android.",
       "h1": "Sons para dormir, sem anúncio para te acordar",
       "lead": "Misture chuva, ondas, uma fogueira ou ruído marrom. O Lunavo toca sem internet e com a tela apagada, e o timer abaixa o volume aos poucos.",
-      "bref": "O Lunavo é um aplicativo para Android com sons para dormir, relaxar ou se concentrar: ruído branco, rosa e marrom, chuva, ondas, vento, fogueira, ventilador. Você mistura vários sons e define um timer de 15 minutos a 4 horas que abaixa o volume aos poucos. Funciona sem internet e com a tela apagada. Sem anúncios, sem conta e sem assinatura: oito sons, incluindo o ruído marrom, e as misturas de 3 sons são grátis. Uma compra única desbloqueia os 24 sons.",
+      "bref": "O Lunavo é um aplicativo para Android com sons para dormir, relaxar ou se concentrar: ruído branco, rosa e marrom, chuva, ondas, vento, fogueira, ventilador. Você mistura vários sons e define um timer de 15 minutos a 4 horas que abaixa o volume aos poucos. Também dá para enviar uma mistura por um link: a outra pessoa ouve os sons grátis dela no navegador, sem instalar nada. Funciona sem internet e com a tela apagada. Sem anúncios, sem conta e sem assinatura: oito sons, incluindo o ruído marrom, e as misturas de 3 sons são grátis. Uma compra única desbloqueia os 24 sons.",
       "facts": ["Android", "33 idiomas", "Funciona sem internet", "8 sons grátis"],
       "features": [
         ["24 sons", "Chuva, ondas, vento, grilos, fogueira", "Ruído branco, rosa e marrom", "Ventilador, avião, trem noturno"],
-        ["Suas misturas", "Vários sons ao mesmo tempo, cada um com seu volume", "Misturas prontas para ouvir", "Salve suas favoritas"],
+        ["Suas misturas", "Vários sons ao mesmo tempo, cada um com seu volume", "Misturas prontas para ouvir", "Salve suas favoritas", "Um link para enviar uma mistura, que toca no navegador"],
         ["Feito para a noite", "Timer de 15 minutos a 4 horas", "O volume diminui aos poucos", "Continua tocando com a tela bloqueada"]
       ],
-      "shots": ["Lunavo: escolher os sons da noite", "Lunavo: misturar chuva, ondas e fogo", "Lunavo: o timer que diminui o volume aos poucos"],
+      "shots": ["Lunavo: uma mistura tocando, com o timer", "Lunavo: 24 sons, da chuva ao ruído marrom", "Lunavo: misturar chuva, ondas e fogueira"],
       "faq": [
         ["O Lunavo funciona sem internet?", "Sim. Os sons ficam dentro do app e tocam sem conexão."],
         ["O ruído marrom é grátis?", "Sim. Ruído marrom, ruído branco, chuva, ondas, vento, grilos, fogueira e ventilador são grátis."],
         ["Continua tocando com a tela apagada?", "Sim, com a tela bloqueada, até o fim do timer, se você definir um."],
+        ["Posso enviar minha mistura para alguém?", "Sim. Toque em “Enviar este mix”: a pessoa recebe um link e ouve os sons grátis da mistura no navegador, sem instalar nada."],
         ["Tem assinatura?", "Não. Oito sons e as misturas de 3 sons são grátis. Uma compra única desbloqueia o resto."]
       ]
     },
@@ -89,11 +94,11 @@
       "description": "O Pianova é um piano de 88 teclas para Android: teclas iluminadas para aprender músicas, nome dos acordes, notas em Dó Ré Mi e gravador.",
       "h1": "Um piano de 88 teclas no seu bolso",
       "lead": "Siga as teclas iluminadas para aprender uma música: elas esperam por você. O Pianova mostra o nome de cada acorde e as notas em Dó Ré Mi.",
-      "bref": "O Pianova é um aplicativo para Android que transforma o celular ou o tablet em um piano de 88 teclas, com o som gravado de um piano de concerto real. É bom para quem está começando: as teclas acendem e a música espera a nota certa. As notas aparecem em Dó Ré Mi ou em C D E, com o nome de cada acorde. Funciona sem internet. Sem anúncios, sem conta e sem assinatura: o piano de cauda e 5 músicas são grátis, e uma compra única desbloqueia as 24 músicas e os 6 instrumentos.",
+      "bref": "O Pianova é um aplicativo para Android que transforma o celular ou o tablet em um piano de 88 teclas, com o som gravado de um piano de concerto real. É bom para quem está começando: as teclas acendem e a música espera a nota certa. As notas aparecem em Dó Ré Mi ou em C D E, com o nome de cada acorde. Dá para enviar uma melodia por um link: a outra pessoa vê as notas caírem sobre as teclas, no navegador. Funciona sem internet. Sem anúncios, sem conta e sem assinatura: o piano de cauda e 5 músicas são grátis, e uma compra única desbloqueia as 24 músicas e os 6 instrumentos.",
       "facts": ["Celulares e tablets Android", "33 idiomas", "Funciona sem internet", "5 músicas grátis"],
       "features": [
         ["Aprender", "24 músicas, entre elas Para Elisa", "Teclas iluminadas que esperam por você", "Até 3 estrelas por música"],
-        ["Tocar", "Som gravado de um piano de concerto", "6 instrumentos", "Dois teclados ao mesmo tempo"],
+        ["Tocar", "Som gravado de um piano de concerto", "6 instrumentos", "Dois teclados ao mesmo tempo", "Um link para enviar uma melodia: as notas caem sobre as teclas"],
         ["Praticar", "Nome dos acordes na tela", "Notas em Dó Ré Mi ou C D E", "Metrônomo, pedal e gravador"]
       ],
       "shots": ["Pianova: o teclado com o nome do acorde", "Pianova: aprender uma música nota por nota", "Pianova: escolher um instrumento"],
@@ -101,6 +106,7 @@
         ["Posso ver as notas em Dó Ré Mi?", "Sim, as teclas mostram Dó Ré Mi ou C D E."],
         ["O Pianova funciona sem internet?", "Sim, sem internet e sem conta."],
         ["Quais músicas posso aprender?", "24 músicas, de Parabéns pra você e Brilha, Brilha, Estrelinha a Para Elisa e ao Cânone em Ré."],
+        ["Posso enviar o que eu toco?", "Sim. Grave sua melodia e toque em Enviar: a outra pessoa recebe um link, ouve no navegador e vê suas notas caírem sobre as teclas."],
         ["O Pianova é grátis?", "O piano de cauda e 5 músicas são grátis. Uma compra única desbloqueia tudo, sem assinatura."]
       ]
     }
@@ -479,7 +485,7 @@
       "lien": "Encontrar suas fotos duplicadas, online",
       "nom": "Fotos duplicadas",
       "suite": "No celular, organize com um gesto",
-      "suite_texte": "O Kleara agrupa as fotos tiradas uma atrás da outra, as capturas de tela e os vídeos grandes. Para a esquerda, apaga; para a direita, guarda. Para Android.",
+      "suite_texte": "O Kleara encontra os duplicados no próprio celular, e também as fotos recebidas no WhatsApp, as capturas de tela e os vídeos grandes. Para a esquerda, apaga; para a direita, guarda. Para Android.",
       "partage": "Encontre suas fotos duplicadas sem enviar nada, é grátis:",
       "boutons": {
         "dossier": "Escolher uma pasta",
@@ -517,7 +523,7 @@
             ["Minhas fotos são enviadas pela internet?", "Não. O próprio navegador lê e compara as fotos. Para conferir, abra esta página, desligue a internet e escolha suas fotos: a ferramenta continua funcionando."],
             ["Ela encontra as cópias feitas pelo WhatsApp?", "Sim, se você também escolher essas cópias: dá para adicionar várias pastas, uma depois da outra. A ferramenta compara o que as fotos mostram, não o nome nem o tamanho. Por isso ela reconhece uma cópia menor ou mais comprimida."],
             ["Qual foto devo guardar?", "Em um grupo de cópias, a ferramenta guarda o maior arquivo, quase sempre o original. Toque em uma foto para mudar a etiqueta. Quando as fotos são só quase iguais, ela deixa você escolher."],
-            ["Como apago as fotos que sobram?", "Esta página não apaga nada. No computador, com Chrome ou Edge, um botão move as fotos para uma pasta separada, que você pode apagar depois de conferir tudo. No celular Android, o app Kleara apaga com um gesto, e as fotos podem ser recuperadas por 30 dias a partir do Android 11."]
+            ["Como apago as fotos que sobram?", "Esta página não apaga nada. No computador, com Chrome ou Edge, um botão move as fotos para uma pasta separada, que você pode apagar depois de conferir tudo. No celular Android, o app Kleara encontra as cópias em “Duplicados” e mantém uma de cada; as fotos apagadas podem ser recuperadas por 30 dias a partir do Android 11."]
           ]
         }
       ]
@@ -1032,7 +1038,7 @@
           "faq": [
             ["Quanto tempo uma foto fica na lixeira?", "30 dias no Google Fotos e na Galeria da Samsung. Depois, ela é apagada para sempre."],
             ["Dá para recuperar uma foto depois de esvaziar a lixeira?", "Não, a menos que você tenha uma cópia em outro lugar, por exemplo em um computador."],
-            ["Para onde vão as fotos apagadas com o Kleara?", "Para a lixeira do seu app de fotos, por 30 dias, a partir do Android 11. O Kleara lembra você de esvaziar a lixeira para liberar o espaço na hora."],
+            ["Para onde vão as fotos apagadas com o Kleara?", "Para a lixeira do celular, por 30 dias, a partir do Android 11. A tela inicial do Kleara mostra quanto espaço ela ocupa: você pode esvaziá-la sem sair do app, ou recuperar uma foto."],
             "prix"
           ]
         },
@@ -1060,7 +1066,7 @@
             ]]
           ],
           "faq": [
-            ["Os prints que recebo pelo WhatsApp ficam nesse álbum?", "Não. Eles têm outro nome e ficam com as fotos do WhatsApp. No Kleara, você encontra esses prints com suas outras fotos, mês a mês."],
+            ["Os prints que recebo pelo WhatsApp ficam nesse álbum?", "Não. Eles têm outro nome e ficam com as fotos do WhatsApp. No Kleara, você encontra esses prints na lista “WhatsApp”."],
             ["Apagar um print apaga a mensagem ou a passagem original?", "Não. Um print é só uma imagem da sua tela. O original continua onde estava."],
             "prive", "prix"
           ]
@@ -1074,7 +1080,7 @@
           "etapes": [
             ["Apague os arquivos grandes", "No WhatsApp, abra Configurações, Armazenamento e dados e depois Gerenciar armazenamento. Comece pelos itens com mais de 5 MB."],
             ["Pare o download automático", "Em “Armazenamento e dados”, em “Download automático de mídia”, desmarque as fotos e os vídeos. Eles carregam quando você tocar neles."],
-            ["Apague as fotos duplicadas", "A mesma imagem costuma chegar de vários grupos. Nossa ferramenta grátis encontra as cópias sem enviar suas fotos."]
+            ["Apague as fotos duplicadas", "A mesma imagem costuma chegar de vários grupos. “Duplicados”, no Kleara, encontra as cópias. Nossa ferramenta grátis também faz isso no navegador, sem enviar suas fotos."]
           ],
           "sections": [
             ["Onde ficam as fotos que você enviou pelo WhatsApp?", [
@@ -1090,7 +1096,7 @@
           ],
           "faq": [
             ["Vou perder minhas conversas?", "Não. “Gerenciar armazenamento” apaga fotos, vídeos e arquivos, não as mensagens escritas."],
-            ["O Kleara também organiza as fotos do WhatsApp?", "Sim, as que sua galeria mostra. Elas ficam com suas outras fotos, mês a mês."],
+            ["O Kleara também organiza as fotos do WhatsApp?", "Sim. A lista “WhatsApp” reúne as fotos e os vídeos recebidos que sua galeria mostra. Toque em “Selecionar tudo”, guarde os que quiser e confirme."],
             "prive", "prix"
           ]
         },
@@ -1113,7 +1119,7 @@
               "Uma Conta do Google oferece 15 GB grátis, divididos entre Google Fotos, Gmail e Drive. Com um computador, conecte o celular e copie a pasta DCIM: as fotos tiradas com a câmera estão lá."
             ]],
             ["Como o Kleara faz?", [
-              "O Kleara mostra suas fotos uma por uma: deslize para a esquerda para apagar, para a direita para guardar. Os vídeos pesados, os prints e as fotos tiradas em sequência têm cada um a sua lista. O resto fica organizado por mês.",
+              "O Kleara mostra suas fotos uma por uma: deslize para a esquerda para apagar, para a direita para guardar. As fotos do WhatsApp, os duplicados, os vídeos pesados, os prints e as fotos tiradas em sequência têm cada um a sua lista. O resto fica organizado por mês.",
               "Ele lembra o que você já organizou, então você continua de onde parou. Nada é apagado antes da sua última revisão."
             ]]
           ],
