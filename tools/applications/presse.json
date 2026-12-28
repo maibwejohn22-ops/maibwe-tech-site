@@ -4,6 +4,7 @@
     "pianova": { "prix": 3.99, "capture": [1920, 1080] },
     "kleara": { "prix": 4.99, "capture": [1080, 1920] },
     "zapio": { "prix": 3.99, "capture": [1080, 1920] },
+    "pagelo": { "prix": 5.99, "capture": [1080, 1920] },
     "meetika": {
       "capture": [1320, 2868],
       "images": ["fr", "en", "es"],
@@ -18,11 +19,11 @@
   "fr": {
     "adresse": "presse",
     "title": "Espace presse : images et faits sur nos applications | AJM",
-    "description": "Images en grand format et faits courts sur Lunavo, Pianova, Kleara, Zapio et Meetika. À publier librement dans un article, une vidéo ou une liste d’applications.",
+    "description": "Images en grand et faits courts sur Lunavo, Pianova, Kleara, Zapio, Pagelo et Meetika. À publier librement dans un article, une vidéo ou une liste d’apps.",
     "h1": "Espace presse",
-    "lead": "Vous préparez un article, une vidéo ou une liste d’applications ? Voici des images en grand format et des faits courts sur cinq de nos applications.",
+    "lead": "Vous préparez un article, une vidéo ou une liste d’applications ? Voici des images en grand format et des faits courts sur six de nos applications.",
     "images": ["Utiliser les images", "Vous pouvez publier toutes les images de cette page sans nous demander, pour parler de l’application qu’elles montrent. Si votre média indique un crédit, écrivez « Applications John Maibwe ». Touchez une image pour l’ouvrir en grand.", "Les mêmes images dans une autre langue :"],
-    "qui": ["Qui fait ces applications ?", "Applications John Maibwe (AJM) est un studio indépendant du Québec, au Canada. Lunavo, Pianova, Kleara et Zapio n’affichent aucune publicité et ne demandent ni compte ni abonnement."],
+    "qui": ["Qui fait ces applications ?", "Applications John Maibwe (AJM) est un studio indépendant du Québec, au Canada. Lunavo, Pianova, Kleara, Zapio et Pagelo n’affichent aucune publicité et ne demandent ni compte ni abonnement."],
     "contact": ["Nous écrire", "Une question, une autre image, une autre langue ? Écrivez à", "en français ou en anglais."],
     "faits": ["Appareils", "Prix", "Langues"],
     "appareils": "Téléphones et tablettes Android",
@@ -38,6 +39,7 @@
       "pianova": "Pianova, piano de 88 touches",
       "kleara": "Kleara, tri des photos d’un glissement",
       "zapio": "Zapio, télécommande TV par Wi-Fi",
+      "pagelo": "Pagelo, scanner et photo en PDF",
       "meetika": "Meetika, notes de réunion"
     },
     "textes": {
@@ -51,11 +53,11 @@
   "en": {
     "adresse": "press",
     "title": "Press page: images and facts about our apps | AJM",
-    "description": "Large images and short facts about Lunavo, Pianova, Kleara, Zapio and Meetika. Free to publish in an article, a video or an app roundup.",
+    "description": "Large images and short facts about Lunavo, Pianova, Kleara, Zapio, Pagelo and Meetika. Free to publish in an article, a video or an app roundup.",
     "h1": "Press page",
-    "lead": "Writing an article, making a video or putting together an app roundup? Here are large images and short facts about five of our apps.",
+    "lead": "Writing an article, making a video or putting together an app roundup? Here are large images and short facts about six of our apps.",
     "images": ["Using the images", "You can publish any image on this page without asking us, to talk about the app it shows. If your publication adds a credit, please write “Applications John Maibwe”. Tap an image to open it full size.", "The same images in another language:"],
-    "qui": ["Who makes these apps?", "Applications John Maibwe (AJM) is an independent studio in Québec, Canada. Lunavo, Pianova, Kleara and Zapio show no ads and ask for no account and no subscription."],
+    "qui": ["Who makes these apps?", "Applications John Maibwe (AJM) is an independent studio in Québec, Canada. Lunavo, Pianova, Kleara, Zapio and Pagelo show no ads and ask for no account and no subscription."],
     "contact": ["Write to us", "A question, another image, another language? Write to", "in English or French."],
     "faits": ["Devices", "Price", "Languages"],
     "appareils": "Android phones and tablets",
@@ -71,6 +73,7 @@
       "pianova": "Pianova, an 88-key piano",
       "kleara": "Kleara, swipe photo cleaner",
       "zapio": "Zapio, TV remote over Wi-Fi",
+      "pagelo": "Pagelo, scan and photo to PDF",
       "meetika": "Meetika, meeting notes"
     },
     "textes": {
@@ -84,11 +87,11 @@
   "es": {
     "adresse": "prensa",
     "title": "Sala de prensa: imágenes y datos de nuestras apps | AJM",
-    "description": "Imágenes grandes y datos breves sobre Lunavo, Pianova, Kleara, Zapio y Meetika. Se pueden publicar libremente en un artículo, un video o una lista de apps.",
+    "description": "Imágenes y datos breves sobre Lunavo, Pianova, Kleara, Zapio, Pagelo y Meetika. Se pueden publicar libremente en un artículo, un video o una lista de apps.",
     "h1": "Sala de prensa",
-    "lead": "¿Preparas un artículo, un video o una lista de aplicaciones? Aquí tienes imágenes grandes y datos breves sobre cinco de nuestras apps.",
+    "lead": "¿Preparas un artículo, un video o una lista de aplicaciones? Aquí tienes imágenes grandes y datos breves sobre seis de nuestras apps.",
     "images": ["Cómo usar las imágenes", "Puedes publicar todas las imágenes de esta página sin pedirnos permiso, para hablar de la app que muestran. Si tu medio indica un crédito, escribe «Applications John Maibwe». Toca una imagen para abrirla en grande.", "Las mismas imágenes en otro idioma:"],
-    "qui": ["¿Quién hace estas apps?", "Applications John Maibwe (AJM) es un estudio independiente de Quebec, Canadá. Lunavo, Pianova, Kleara y Zapio no muestran anuncios y no piden cuenta ni suscripción."],
+    "qui": ["¿Quién hace estas apps?", "Applications John Maibwe (AJM) es un estudio independiente de Quebec, Canadá. Lunavo, Pianova, Kleara, Zapio y Pagelo no muestran anuncios y no piden cuenta ni suscripción."],
     "contact": ["Escríbenos", "¿Una pregunta, otra imagen, otro idioma? Escribe a", "en francés o en inglés."],
     "faits": ["Dispositivos", "Precio", "Idiomas"],
     "appareils": "Teléfonos y tablets Android",
@@ -104,6 +107,7 @@
       "pianova": "Pianova, piano de 88 teclas",
       "kleara": "Kleara, limpiador de fotos",
       "zapio": "Zapio, control remoto de TV por Wi-Fi",
+      "pagelo": "Pagelo, escáner y fotos a PDF",
       "meetika": "Meetika, notas de reuniones"
     },
     "textes": {
@@ -117,11 +121,11 @@
   "pt": {
     "adresse": "imprensa",
     "title": "Sala de imprensa: imagens e fatos sobre nossos apps | AJM",
-    "description": "Imagens grandes e fatos curtos sobre Lunavo, Pianova, Kleara, Zapio e Meetika. Podem ser publicados livremente em um artigo, um vídeo ou uma lista de apps.",
+    "description": "Imagens e fatos curtos sobre Lunavo, Pianova, Kleara, Zapio, Pagelo e Meetika. Podem ser publicados livremente em um artigo, um vídeo ou uma lista de apps.",
     "h1": "Sala de imprensa",
-    "lead": "Você está preparando um artigo, um vídeo ou uma lista de aplicativos? Aqui estão imagens grandes e fatos curtos sobre cinco dos nossos apps.",
+    "lead": "Você está preparando um artigo, um vídeo ou uma lista de aplicativos? Aqui estão imagens grandes e fatos curtos sobre seis dos nossos apps.",
     "images": ["Como usar as imagens", "Você pode publicar todas as imagens desta página sem nos pedir, para falar do app que elas mostram. Se o seu veículo indica um crédito, escreva “Applications John Maibwe”. Toque em uma imagem para abri-la em tamanho grande.", "As mesmas imagens em outro idioma:"],
-    "qui": ["Quem faz estes apps?", "A Applications John Maibwe (AJM) é um estúdio independente do Quebec, no Canadá. Lunavo, Pianova, Kleara e Zapio não mostram anúncios e não pedem conta nem assinatura."],
+    "qui": ["Quem faz estes apps?", "A Applications John Maibwe (AJM) é um estúdio independente do Quebec, no Canadá. Lunavo, Pianova, Kleara, Zapio e Pagelo não mostram anúncios e não pedem conta nem assinatura."],
     "contact": ["Fale conosco", "Uma pergunta, outra imagem, outro idioma? Escreva para", "em francês ou inglês."],
     "faits": ["Aparelhos", "Preço", "Idiomas"],
     "appareils": "Celulares e tablets Android",
@@ -137,6 +141,7 @@
       "pianova": "Pianova, piano de 88 teclas",
       "kleara": "Kleara, limpador de fotos",
       "zapio": "Zapio, controle remoto de TV por Wi-Fi",
+      "pagelo": "Pagelo, scanner e foto em PDF",
       "meetika": "Meetika, anotações de reuniões"
     },
     "textes": {
@@ -150,11 +155,11 @@
   "de": {
     "adresse": "presse",
     "title": "Pressebereich: Bilder und Fakten zu unseren Apps | AJM",
-    "description": "Große Bilder und kurze Fakten zu Lunavo, Pianova, Kleara, Zapio und Meetika. Frei zur Veröffentlichung in einem Artikel, einem Video oder einer App-Liste.",
+    "description": "Bilder und kurze Fakten zu Lunavo, Pianova, Kleara, Zapio, Pagelo und Meetika. Frei zur Veröffentlichung in einem Artikel, einem Video oder einer App-Liste.",
     "h1": "Pressebereich",
-    "lead": "Sie planen einen Artikel, ein Video oder eine App-Liste? Hier finden Sie große Bilder und kurze Fakten zu fünf unserer Apps.",
+    "lead": "Sie planen einen Artikel, ein Video oder eine App-Liste? Hier finden Sie große Bilder und kurze Fakten zu sechs unserer Apps.",
     "images": ["Bilder verwenden", "Alle Bilder auf dieser Seite dürfen ohne Rückfrage veröffentlicht werden, um über die gezeigte App zu berichten. Wenn Sie eine Quelle angeben, schreiben Sie bitte „Applications John Maibwe“. Tippen Sie auf ein Bild, um es in voller Größe zu öffnen.", "Dieselben Bilder in einer anderen Sprache:"],
-    "qui": ["Wer macht diese Apps?", "Applications John Maibwe (AJM) ist ein unabhängiges Studio aus Québec in Kanada. Lunavo, Pianova, Kleara und Zapio zeigen keine Werbung und verlangen weder ein Konto noch ein Abo."],
+    "qui": ["Wer macht diese Apps?", "Applications John Maibwe (AJM) ist ein unabhängiges Studio aus Québec in Kanada. Lunavo, Pianova, Kleara, Zapio und Pagelo zeigen keine Werbung und verlangen weder ein Konto noch ein Abo."],
     "contact": ["Kontakt", "Eine Frage, ein anderes Bild, eine andere Sprache? Schreiben Sie an", "auf Englisch oder Französisch."],
     "faits": ["Geräte", "Preis", "Sprachen"],
     "appareils": "Smartphones und Tablets mit Android",
@@ -170,24 +175,29 @@
       "pianova": "Pianova, Klavier mit 88 Tasten",
       "kleara": "Kleara, Fotos per Wisch aufräumen",
       "zapio": "Zapio, TV-Fernbedienung über WLAN",
+      "pagelo": "Pagelo, Scanner und Fotos zu PDF",
       "meetika": "Meetika, Notizen für Meetings"
     },
     "textes": {
       "lunavo": {
-        "bref": "Lunavo ist eine Android-App mit Geräuschen zum Einschlafen, Entspannen oder Konzentrieren: weißes, rosa und braunes Rauschen, Regen, Wellen, Wind, Lagerfeuer, Ventilator. Mehrere Geräusche lassen sich mischen, und ein Timer von 15 Minuten bis 4 Stunden blendet sie sanft aus. Die App läuft ohne Internet und bei ausgeschaltetem Bildschirm. Keine Werbung, kein Konto, kein Abo: Acht Geräusche, darunter braunes Rauschen, und Mischungen aus 3 Geräuschen sind kostenlos. Ein einmaliger Kauf schaltet alle 24 Geräusche frei.",
-        "shots": ["Lunavo: Geräusche für die Nacht auswählen", "Lunavo: Regen, Wellen und Feuer mischen", "Lunavo: der Timer blendet die Geräusche aus"]
+        "bref": "Lunavo ist eine Android-App mit Geräuschen zum Einschlafen, Entspannen oder Konzentrieren: weißes, rosa und braunes Rauschen, Regen, Wellen, Wind, Lagerfeuer, Ventilator. Mehrere Geräusche lassen sich mischen, und ein Timer von 15 Minuten bis 4 Stunden blendet sie sanft aus. Eine Mischung lässt sich auch per Link verschicken: Die andere Person hört die kostenlosen Geräusche im Browser, ohne etwas zu installieren. Die App läuft ohne Internet und bei ausgeschaltetem Bildschirm. Keine Werbung, kein Konto, kein Abo: Acht Geräusche, darunter braunes Rauschen, und Mischungen aus 3 Geräuschen sind kostenlos. Ein einmaliger Kauf schaltet alle 24 Geräusche frei.",
+        "shots": ["Lunavo: eine Mischung läuft, mit Timer", "Lunavo: 24 Geräusche, von Regen bis braunes Rauschen", "Lunavo: Regen, Wellen und Lagerfeuer mischen"]
       },
       "pianova": {
-        "bref": "Pianova ist eine Android-App, die das Smartphone oder Tablet in ein Klavier mit 88 Tasten verwandelt, mit dem aufgenommenen Klang eines echten Konzertflügels. Sie eignet sich für den Einstieg: Die Tasten leuchten auf, und das Lied wartet auf den richtigen Ton. Die Noten erscheinen als Do Re Mi oder C D E, dazu der Name jedes Akkords. Die App läuft ohne Internet. Keine Werbung, kein Konto, kein Abo: Der Flügel und 5 Lieder sind kostenlos, ein einmaliger Kauf schaltet alle 24 Lieder und 6 Instrumente frei.",
+        "bref": "Pianova ist eine Android-App, die das Smartphone oder Tablet in ein Klavier mit 88 Tasten verwandelt, mit dem aufgenommenen Klang eines echten Konzertflügels. Sie eignet sich für den Einstieg: Die Tasten leuchten auf, und das Lied wartet auf den richtigen Ton. Die Noten erscheinen als Do Re Mi oder C D E, dazu der Name jedes Akkords. Eine Melodie lässt sich per Link verschicken: Die andere Person sieht im Browser, wie die Noten auf die Tasten fallen. Die App läuft ohne Internet. Keine Werbung, kein Konto, kein Abo: Der Flügel und 5 Lieder sind kostenlos, ein einmaliger Kauf schaltet alle 24 Lieder und 6 Instrumente frei.",
         "shots": ["Pianova: die Tastatur mit dem Namen des Akkords", "Pianova: ein Lied Ton für Ton lernen", "Pianova: ein Instrument auswählen"]
       },
       "kleara": {
-        "bref": "Kleara ist eine Android-App, die hilft, die Fotos auf dem Smartphone aufzuräumen und Speicherplatz freizugeben. Nach links wischen heißt löschen, nach rechts behalten, Monat für Monat. Die App sammelt auch Screenshots, Serienaufnahmen und große Videos. Nichts wird gelöscht, bevor man es geprüft hat, und die Fotos verlassen das Smartphone nicht. Keine Werbung, kein Konto, kein Abo: Die ersten 500 Fotos sind kostenlos, danach schaltet ein einmaliger Kauf den Rest frei.",
-        "shots": ["Kleara: ein Foto per Wisch behalten oder löschen", "Kleara: wie viel Speicherplatz frei werden kann", "Kleara: ähnliche Fotos und Serienaufnahmen in Gruppen"]
+        "bref": "Kleara ist eine Android-App, die hilft, die Fotos auf dem Smartphone aufzuräumen und Speicherplatz freizugeben. Nach links wischen heißt löschen, nach rechts behalten, Monat für Monat. Die App sammelt auch Fotos und Videos aus WhatsApp, mehrfach gespeicherte Dateien, Screenshots, Serienaufnahmen und große Videos. Der Papierkorb des Smartphones lässt sich in der App leeren. Nichts wird gelöscht, bevor man es geprüft hat, und die Fotos verlassen das Smartphone nicht. Keine Werbung, kein Konto, kein Abo: Die ersten 500 Fotos sind kostenlos, danach schaltet ein einmaliger Kauf den Rest frei.",
+        "shots": ["Kleara: ein Foto per Wisch behalten oder löschen", "Kleara: WhatsApp, Duplikate, Screenshots und ihr Speicherbedarf", "Kleara: ähnliche Fotos und Serienaufnahmen in Gruppen"]
       },
       "zapio": {
-        "bref": "Zapio ist eine Android-App, die die Fernbedienung eines Smart-TVs über WLAN ersetzt. Sie hilft, wenn die Fernbedienung verloren, kaputt oder ohne Batterien ist, auch wenn das Smartphone kein Infrarot hat. Sie funktioniert mit Fernsehern von Samsung (ab 2016) und LG, mit Android TV, Google TV und Roku sowie mit Amazon Fire TV. Keine Werbung, kein Konto, kein Abo: Die einfache Fernbedienung ist für einen Fernseher kostenlos, ein einmaliger Kauf schaltet den Rest frei.",
+        "bref": "Zapio ist eine Android-App, die die Fernbedienung eines Smart-TVs über WLAN ersetzt. Sie hilft, wenn die Fernbedienung verloren, kaputt oder ohne Batterien ist, auch wenn das Smartphone kein Infrarot hat. Sie funktioniert mit Fernsehern von Samsung (ab 2016), LG, Philips, Panasonic und Vizio, mit Android TV, Google TV und Roku sowie mit Amazon Fire TV. Keine Werbung, kein Konto, kein Abo: Die einfache Fernbedienung ist für einen Fernseher kostenlos, ein einmaliger Kauf schaltet den Rest frei.",
         "shots": ["Zapio: die Fernbedienung auf dem Smartphone", "Zapio: der Fernseher wird automatisch gefunden", "Zapio: das Touchpad"]
+      },
+      "pagelo": {
+        "bref": "Pagelo ist eine Android-App, die Papier oder Fotos in ein PDF verwandelt. Man richtet die Kamera auf das Blatt: Die App findet die Ränder, richtet die Seite gerade, und weitere Seiten kommen dazu. Auch bis zu 30 Fotos aus der Galerie oder aus WhatsApp werden zu einem einzigen PDF. Die App kopiert den Text einer Seite direkt auf dem Smartphone und findet ein Dokument anhand der Wörter darin. Keine Werbung, kein Konto, kein Wasserzeichen, kein Abo: Die ersten 3 Dokumente sind kostenlos, danach schaltet eine einmalige Zahlung den Rest frei.",
+        "shots": ["Pagelo: ein Vertrag auf Papier wird zum PDF", "Pagelo: mehrere Fotos in einem PDF", "Pagelo: der kopierte Text eines Dokuments"]
       },
       "meetika": {
         "bref": "Meetika hört bei einem Meeting, einer Vorlesung oder einem Interview zu und schreibt die Notizen: ein Transkript mit getrennten Stimmen, eine Zusammenfassung, die Entscheidungen und die Aufgaben. Danach kann man den eigenen Meetings Fragen stellen, und jede Antwort zeigt die Stelle, aus der sie stammt. Die App läuft auf dem iPhone, auf Android und im Browser. Drei Stunden Aufnahme pro Monat sind kostenlos, ohne Kreditkarte; danach kauft man Stunden, ohne Abo, und sie verfallen nicht.",
@@ -199,11 +209,11 @@
   "it": {
     "adresse": "stampa",
     "title": "Area stampa: immagini e dati sulle nostre app | AJM",
-    "description": "Immagini grandi e dati brevi su Lunavo, Pianova, Kleara, Zapio e Meetika. Si possono pubblicare liberamente in un articolo, un video o una lista di app.",
+    "description": "Immagini e dati brevi su Lunavo, Pianova, Kleara, Zapio, Pagelo e Meetika. Si possono pubblicare liberamente in un articolo, un video o una lista di app.",
     "h1": "Area stampa",
-    "lead": "Prepari un articolo, un video o una lista di app? Qui trovi immagini grandi e dati brevi su cinque delle nostre app.",
+    "lead": "Prepari un articolo, un video o una lista di app? Qui trovi immagini grandi e dati brevi su sei delle nostre app.",
     "images": ["Usare le immagini", "Puoi pubblicare tutte le immagini di questa pagina senza chiederci il permesso, per parlare dell’app che mostrano. Se la tua testata indica un credito, scrivi “Applications John Maibwe”. Tocca un’immagine per aprirla in grande.", "Le stesse immagini in un’altra lingua:"],
-    "qui": ["Chi fa queste app?", "Applications John Maibwe (AJM) è uno studio indipendente del Québec, in Canada. Lunavo, Pianova, Kleara e Zapio non mostrano pubblicità e non chiedono né un account né un abbonamento."],
+    "qui": ["Chi fa queste app?", "Applications John Maibwe (AJM) è uno studio indipendente del Québec, in Canada. Lunavo, Pianova, Kleara, Zapio e Pagelo non mostrano pubblicità e non chiedono né un account né un abbonamento."],
     "contact": ["Scrivici", "Una domanda, un’altra immagine, un’altra lingua? Scrivi a", "in inglese o in francese."],
     "faits": ["Dispositivi", "Prezzo", "Lingue"],
     "appareils": "Telefoni e tablet Android",
@@ -219,24 +229,29 @@
       "pianova": "Pianova, pianoforte a 88 tasti",
       "kleara": "Kleara, pulizia delle foto con uno swipe",
       "zapio": "Zapio, telecomando TV via Wi-Fi",
+      "pagelo": "Pagelo, scanner e foto in PDF",
       "meetika": "Meetika, appunti delle riunioni"
     },
     "textes": {
       "lunavo": {
-        "bref": "Lunavo è un’app Android con suoni per dormire, rilassarsi o concentrarsi: rumore bianco, rosa e marrone, pioggia, onde, vento, falò, ventilatore. Si mescolano più suoni e si imposta un timer da 15 minuti a 4 ore, che abbassa il volume poco a poco. Funziona senza internet e a schermo spento. Niente pubblicità, niente account, niente abbonamento: otto suoni, rumore marrone compreso, e le miscele di 3 suoni sono gratis. Un acquisto unico sblocca tutti i 24 suoni.",
-        "shots": ["Lunavo: scegliere i suoni per la notte", "Lunavo: mescolare pioggia, onde e fuoco", "Lunavo: il timer che abbassa il volume poco a poco"]
+        "bref": "Lunavo è un’app Android con suoni per dormire, rilassarsi o concentrarsi: rumore bianco, rosa e marrone, pioggia, onde, vento, falò, ventilatore. Si mescolano più suoni e si imposta un timer da 15 minuti a 4 ore, che abbassa il volume poco a poco. Una miscela si può anche inviare con un link: l’altra persona ne ascolta i suoni gratuiti nel browser, senza installare nulla. Funziona senza internet e a schermo spento. Niente pubblicità, niente account, niente abbonamento: otto suoni, rumore marrone compreso, e le miscele di 3 suoni sono gratis. Un acquisto unico sblocca tutti i 24 suoni.",
+        "shots": ["Lunavo: una miscela in ascolto, con il timer", "Lunavo: 24 suoni, dalla pioggia al rumore marrone", "Lunavo: mescolare pioggia, onde e falò"]
       },
       "pianova": {
-        "bref": "Pianova è un’app Android che trasforma il telefono o il tablet in un pianoforte a 88 tasti, con il suono registrato di un vero pianoforte da concerto. È adatta a chi comincia: i tasti si illuminano e il brano aspetta la nota giusta. Le note si leggono in Do Re Mi o in C D E, con il nome di ogni accordo. Funziona senza internet. Niente pubblicità, niente account, niente abbonamento: il pianoforte a coda e 5 brani sono gratis, e un acquisto unico sblocca i 24 brani e i 6 strumenti.",
+        "bref": "Pianova è un’app Android che trasforma il telefono o il tablet in un pianoforte a 88 tasti, con il suono registrato di un vero pianoforte da concerto. È adatta a chi comincia: i tasti si illuminano e il brano aspetta la nota giusta. Le note si leggono in Do Re Mi o in C D E, con il nome di ogni accordo. Si può inviare una melodia con un link: l’altra persona vede le note cadere sui tasti, nel browser. Funziona senza internet. Niente pubblicità, niente account, niente abbonamento: il pianoforte a coda e 5 brani sono gratis, e un acquisto unico sblocca i 24 brani e i 6 strumenti.",
         "shots": ["Pianova: la tastiera con il nome dell’accordo", "Pianova: imparare un brano nota per nota", "Pianova: scegliere uno strumento"]
       },
       "kleara": {
-        "bref": "Kleara è un’app Android che aiuta a mettere ordine nelle foto del telefono e a liberare spazio. Si scorre a sinistra per eliminare e a destra per tenere, mese per mese. Raccoglie anche gli screenshot, le foto scattate a raffica e i video pesanti. Nulla viene eliminato prima della verifica, e le foto non lasciano il telefono. Niente pubblicità, niente account, niente abbonamento: le prime 500 foto sono gratis, poi un acquisto unico sblocca il resto.",
-        "shots": ["Kleara: tenere o eliminare una foto con uno swipe", "Kleara: quanto spazio si può liberare", "Kleara: foto simili e raffiche in gruppi"]
+        "bref": "Kleara è un’app Android che aiuta a mettere ordine nelle foto del telefono e a liberare spazio. Si scorre a sinistra per eliminare e a destra per tenere, mese per mese. Raccoglie anche le foto e i video ricevuti su WhatsApp, i file salvati più volte, gli screenshot, le foto scattate a raffica e i video pesanti. Il cestino del telefono si svuota senza uscire dall’app. Nulla viene eliminato prima della verifica, e le foto non lasciano il telefono. Niente pubblicità, niente account, niente abbonamento: le prime 500 foto sono gratis, poi un acquisto unico sblocca il resto.",
+        "shots": ["Kleara: tenere o eliminare una foto con uno swipe", "Kleara: WhatsApp, duplicati, screenshot e lo spazio che occupano", "Kleara: foto simili e raffiche in gruppi"]
       },
       "zapio": {
-        "bref": "Zapio è un’app Android che sostituisce il telecomando di una Smart TV tramite il Wi-Fi. È utile quando il telecomando è perso, rotto o senza pile, anche se il telefono non ha gli infrarossi. Funziona con i televisori Samsung (dal 2016) e LG, con Android TV, Google TV e Roku, e con Amazon Fire TV. Niente pubblicità, niente account, niente abbonamento: il telecomando di base è gratis per una TV, e un acquisto unico sblocca il resto.",
+        "bref": "Zapio è un’app Android che sostituisce il telecomando di una Smart TV tramite il Wi-Fi. È utile quando il telecomando è perso, rotto o senza pile, anche se il telefono non ha gli infrarossi. Funziona con i televisori Samsung (dal 2016), LG, Philips, Panasonic e Vizio, con Android TV, Google TV e Roku, e con Amazon Fire TV. Niente pubblicità, niente account, niente abbonamento: il telecomando di base è gratis per una TV, e un acquisto unico sblocca il resto.",
         "shots": ["Zapio: il telecomando sullo schermo del telefono", "Zapio: la TV si trova da sola", "Zapio: il touchpad"]
+      },
+      "pagelo": {
+        "bref": "Pagelo è un’app Android che trasforma un foglio o delle foto in un PDF. Si inquadra il foglio: l’app trova i bordi, raddrizza la pagina, e se ne aggiungono quante ne servono. Si possono anche scegliere fino a 30 foto, o condividerle da WhatsApp o dalla galleria, per farne un solo PDF. L’app copia il testo di una pagina direttamente sul telefono e ritrova un documento dalle parole che contiene. Niente pubblicità, niente account, niente filigrana, niente abbonamento: i primi 3 documenti sono gratis, poi un pagamento unico sblocca il resto.",
+        "shots": ["Pagelo: un contratto su carta diventa un PDF", "Pagelo: più foto riunite in un solo PDF", "Pagelo: il testo copiato da un documento"]
       },
       "meetika": {
         "bref": "Meetika ascolta una riunione, una lezione o un’intervista e scrive gli appunti: una trascrizione che distingue le voci, un riassunto, le decisioni e le cose da fare. Poi si possono fare domande alle proprie riunioni, e ogni risposta mostra il passaggio da cui viene. Funziona su iPhone, su Android e nel browser. Tre ore di registrazione sono gratis ogni mese, senza carta; dopo si comprano ore, senza abbonamento, e non scadono.",

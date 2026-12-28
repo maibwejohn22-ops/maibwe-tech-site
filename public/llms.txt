@@ -44,10 +44,10 @@ Key facts (December 2026, app version 2.0.3):
 <!-- applications: start -->
 ## Kleara: Swipe photo cleaner (Android)
 
-Kleara is an Android app that helps you clean up the photos on your phone and free up space. You swipe left to delete and right to keep, month by month. It also gathers screenshots, shots taken in a burst and large videos. Nothing is deleted before you review it, and your photos never leave your phone. No ads, no account, no subscription: the first 500 photos are free, then a one-time purchase unlocks the rest.
+Kleara is an Android app that helps you clean up the photos on your phone and free up space. You swipe left to delete and right to keep, month by month. It also gathers photos and videos received on WhatsApp, files saved more than once, screenshots, shots taken in a burst and large videos. You can empty the phone’s trash without leaving the app. Nothing is deleted before you review it, and your photos never leave your phone. No ads, no account, no subscription: the first 500 photos are free, then a one-time purchase unlocks the rest.
 
 - [Kleara on Google Play](https://play.google.com/store/apps/details?id=com.maibwetech.kleara)
-- [Clean up your photos with a swipe](https://johnmaibwe.com/en/kleara/): Kleara helps you sort your Android gallery: swipe to keep or delete, and find old screenshots, similar photos and large videos.
+- [Clean up your photos with a swipe](https://johnmaibwe.com/en/kleara/): Kleara helps you sort your Android gallery: swipe to keep or delete, and find WhatsApp photos, duplicates, old screenshots and large videos.
 - [Find your duplicate photos](https://johnmaibwe.com/en/kleara/duplicate-photos/): Find duplicate and near-identical photos right in your browser. Free, with no account: your photos never leave your device.
 - [You deleted photos, but your phone is still full?](https://johnmaibwe.com/en/kleara/deleted-photos-storage-still-full/): A deleted photo stays in the trash for 30 days and takes up just as much space. How to empty it on Samsung, in Google Photos and in your files.
 - [Delete all your screenshots at once](https://johnmaibwe.com/en/kleara/delete-all-screenshots/): Samsung, Google Photos, Files by Google: where your screenshots are, how to delete them together, and how to keep the ones that matter.
@@ -60,53 +60,81 @@ Kleara is an Android app that helps you clean up the photos on your phone and fr
 
 Key facts (December 2026):
 - Android; 33 languages; No account, no ads; First 500 photos free.
-- Find the clutter: Screenshots you forgot about; Similar photos and bursts, with the best shot kept; Large videos; Sorting month by month.
-- Delete without worry: Review everything before deleting; One tap rescues a photo; Deleted photos can be recovered for 30 days (Android 11 and later).
+- Find the clutter: Photos and videos received on WhatsApp; Duplicates: the same file saved more than once; Screenshots you forgot about; Similar photos and bursts, with the best shot kept; Large videos; Sorting month by month.
+- Delete without worry: Review everything before deleting; One tap rescues a photo; Deleted photos can be recovered for 30 days (Android 11 and later); Empty your phone’s trash without leaving Kleara.
 - Private: Everything happens on your phone; No cloud upload; No account, no ads, no tracking.
 - How do I delete many photos quickly on Android? Open Kleara and pick a month or a category. Swipe left to delete and right to keep, then review your selection before confirming.
-- Can I get a deleted photo back? Yes, for 30 days, on Android 11 and later: they are in the trash of your photo app, such as Google Photos. Older versions of Android have no trash: Kleara warns you before erasing anything.
+- Can I get a deleted photo back? Yes, for 30 days, on Android 11 and later: they are in the phone’s trash. You can open it in Kleara, or in your photo app, such as Google Photos. Older versions of Android have no trash: Kleara warns you before erasing anything.
 - Are my photos uploaded anywhere? No. Sorting happens on your phone, with no account and no cloud upload.
+- Does Kleara find duplicate photos? Yes. “Duplicates” shows files saved more than once and keeps one of each. Near-identical shots taken in a burst have their own list, with the best one already picked.
 - Is Kleara free? The download and your first 500 photos are free. After that, a one-time purchase unlocks Kleara Pro, with no subscription.
 
 ## Zapio: Wi-Fi TV remote (Android)
 
-Zapio is an Android app that replaces the remote of a smart TV over Wi-Fi. It helps when the remote is lost, broken or out of batteries, even if the phone has no infrared. It works with Samsung (2016 and newer), LG, Android TV, Google TV and Roku TVs, and with Amazon Fire TV. No ads, no account, no subscription: the basic remote is free for one TV, and a one-time purchase unlocks the rest.
+Zapio is an Android app that replaces the remote of a smart TV over Wi-Fi. It helps when the remote is lost, broken or out of batteries, even if the phone has no infrared. It works with Samsung (2016 and newer), LG, Philips, Panasonic, Vizio, Android TV, Google TV and Roku TVs, and with Amazon Fire TV. No ads, no account, no subscription: the basic remote is free for one TV, and a one-time purchase unlocks the rest.
 
 - [Zapio on Google Play](https://play.google.com/store/apps/details?id=com.maibwetech.zapio)
-- [Lost the remote? Use your phone](https://johnmaibwe.com/en/zapio/): Lost the remote? Zapio controls your smart TV over Wi-Fi: Samsung, LG, Android TV, Google TV, Roku and Fire TV.
+- [Lost the remote? Use your phone](https://johnmaibwe.com/en/zapio/): Lost the remote? Zapio controls your smart TV over Wi-Fi: Samsung, LG, Philips, Panasonic, Vizio, Android TV, Google TV, Roku and Fire TV.
 - [Which app can control your TV?](https://johnmaibwe.com/en/zapio/which-tv-remote-app/): Samsung, LG, Roku, Fire TV, Google TV, TCL, Hisense, Vizio, Sony: the official remote app for each TV, what it asks for, and whether Zapio works too.
 - [Lost your Samsung TV remote? Use your phone](https://johnmaibwe.com/en/zapio/samsung-tv/): Control a Samsung smart TV with an Android phone over Wi-Fi. And how to choose “Allow” on the TV when you have no remote at all.
 - [Lost your LG TV remote? Use your phone](https://johnmaibwe.com/en/zapio/lg-tv/): Control an LG webOS TV with an Android phone over Wi-Fi. How to accept the connection without a remote, and what the button on the TV can do.
 - [Lost your Android TV or Google TV remote? A code is enough](https://johnmaibwe.com/en/zapio/android-tv-google-tv/): Sony, TCL, Philips, Xiaomi, Chromecast with Google TV: the TV shows a code, you type it on an Android phone. No remote needed.
 - [Lost your Roku remote? One setting, and your phone replaces it](https://johnmaibwe.com/en/zapio/roku/): Control a Roku or a Roku TV with an Android phone. The setting to change when remote apps stopped working after the December 2024 update.
 - [Lost your Fire TV remote? Four digits are enough](https://johnmaibwe.com/en/zapio/fire-tv/): Control a Fire TV Stick with an Android phone: a 4-digit code is enough. And the trick for a stick still on your old Wi-Fi.
+- [Lost your Philips TV remote? A code is enough](https://johnmaibwe.com/en/zapio/philips-tv/): Philips TV with Titan OS, Saphi or Google TV: it shows a code, you type it on an Android phone, and the phone replaces the lost remote.
+- [Lost your Vizio or Onn TV remote? Four digits are enough](https://johnmaibwe.com/en/zapio/vizio-tv/): Vizio TV from 2016 onwards, or Onn with Vizio OS: a 4-digit code is enough to control it with an Android phone. And what the button on the TV does.
+- [Lost your Panasonic TV remote? Your phone takes over](https://johnmaibwe.com/en/zapio/panasonic-tv/): Control a Panasonic VIERA smart TV with an Android phone, over Wi-Fi. And how to open its settings without a remote, with the buttons on the TV.
 - [Connect a TV to Wi-Fi without a remote, with just one phone](https://johnmaibwe.com/en/zapio/connect-tv-to-wifi-without-remote/): New router and a lost remote? One Android phone is enough: it stands in for your old Wi-Fi, the TV joins it, and you take control.
+- [Phone can’t find your TV? What to check, in order](https://johnmaibwe.com/en/zapio/phone-cant-find-tv/): Remote app can’t see the TV? VPN, guest network, hotel Wi-Fi, two routers: what to check, in order, and the setting to look for on each brand.
 - [How to change your TV to HDMI without a remote](https://johnmaibwe.com/en/zapio/change-tv-to-hdmi-without-remote/): Cable box, console or stick plugged in, but no remote? The device itself, the button on the TV or your Android phone can change the input.
-- [Turn on a TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-tv-without-remote/): Samsung, LG, Sony, TCL, Hisense, Philips, Xiaomi: a drawing shows where the power button hides. Then your Android phone replaces the remote.
+- [Turn on a TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-tv-without-remote/): Samsung, LG, Sony, TCL, Hisense, Vizio, Philips, Panasonic, Xiaomi: a drawing shows where the button hides. Then your Android phone replaces the remote.
 - [Turn on a Samsung TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-samsung-tv-without-remote/): The button of a Samsung TV is under the screen, in the middle or on the right, or behind it. A drawing shows where, then your phone replaces the remote.
 - [Turn on an LG TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-lg-tv-without-remote/): The button of an LG TV is under the logo or behind the TV. A drawing shows where to feel for it, then your Android phone replaces the remote.
 - [Turn on a Sony TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-sony-tv-without-remote/): Every Sony TV has a power button, often under the screen, right of the logo. A drawing shows where, then your Android phone replaces the remote.
 - [Turn on a TCL TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-tcl-tv-without-remote/): The button of a TCL TV is often under the screen, facing down. A drawing shows where, then your Android phone replaces the remote: Google TV, Roku, Fire TV.
 - [Turn on a Hisense TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-hisense-tv-without-remote/): Look for the button of a Hisense TV behind the screen, then under it. A drawing shows where, and the TV’s system tells if your phone can control it.
 - [Turn on a Roku TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-roku-tv-without-remote/): TCL, Hisense, Onn or Philips: on a Roku TV, the button hides under the screen or behind it. A drawing shows where, then your Android phone takes over.
+- [Turn on a Vizio TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-vizio-tv-without-remote/): Under the screen on recent Vizio TVs, behind older ones: a drawing shows where. Then a 4-digit code turns your Android phone into the remote.
 - [Turn on a Philips TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-philips-tv-without-remote/): A tiny joystick under the screen or behind it turns a Philips TV on and changes the volume. Where to find it, then how to carry on with an Android phone.
+- [Turn on a Panasonic TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-panasonic-tv-without-remote/): The buttons of a Panasonic TV are behind it, on one side. What each one does, how to open the menu with them, then how your phone takes over.
 - [Turn on a Xiaomi TV without a remote: where is the button?](https://johnmaibwe.com/en/zapio/turn-on-xiaomi-tv-without-remote/): Touch the logo under the screen, or look for the button behind the TV. A drawing shows where, then your Android phone replaces the remote.
 - [Printable Wi-Fi sign, with the TV remote on it](https://johnmaibwe.com/en/zapio/wifi-sign/): Make a free Wi-Fi sign for your guests: one QR code to connect, one to control the TV from their phone. 33 languages, no account, nothing leaves your browser.
 - Zapio in other languages: [Français](https://johnmaibwe.com/zapio/), [Español](https://johnmaibwe.com/es/zapio/), [Português](https://johnmaibwe.com/pt/zapio/), [العربية](https://johnmaibwe.com/ar/zapio/), [Čeština](https://johnmaibwe.com/cs/zapio/), [Ελληνικά](https://johnmaibwe.com/el/zapio/), [Suomi](https://johnmaibwe.com/fi/zapio/), [עברית](https://johnmaibwe.com/he/zapio/), [हिन्दी](https://johnmaibwe.com/hi/zapio/), [Hrvatski](https://johnmaibwe.com/hr/zapio/), [Magyar](https://johnmaibwe.com/hu/zapio/), [Bahasa Indonesia](https://johnmaibwe.com/id/zapio/), [Nederlands](https://johnmaibwe.com/nl/zapio/), [Polski](https://johnmaibwe.com/pl/zapio/), [Română](https://johnmaibwe.com/ro/zapio/), [Slovenčina](https://johnmaibwe.com/sk/zapio/), [ไทย](https://johnmaibwe.com/th/zapio/), [Türkçe](https://johnmaibwe.com/tr/zapio/), [Українська](https://johnmaibwe.com/uk/zapio/)
 
 Key facts (December 2026):
 - Android; 33 languages; No infrared needed; Basic remote free for one TV.
-- Supported TVs: Samsung (Tizen, 2016 and newer); LG (webOS); Android TV and Google TV; Roku and Amazon Fire TV.
-- Free for one TV: D-pad, OK, back, home and menu; Volume, mute and channels; Haptic feedback.
+- Supported TVs: Samsung (Tizen, 2016 and newer); LG (webOS); Philips (Titan OS, Saphi), Panasonic and Vizio; Android TV and Google TV; Roku and Amazon Fire TV.
+- Free for one TV: D-pad, OK, back, home, menu and source; Volume, mute and channels; Haptic feedback.
 - With Zapio Pro: Touchpad and phone keyboard; App shortcuts and number pad; Several TVs.
 - Does Zapio work without infrared? Yes. Zapio uses Wi-Fi. Your phone and TV must be on the same network.
-- Which TVs are not supported? Vizio, Panasonic, Hisense VIDAA and non-smart TVs are not supported.
+- Which TVs are not supported? Hisense TVs with VIDAA, TVs with TiVo and non-smart TVs are not supported.
 - Can Zapio turn my TV on? Only if the TV keeps its network on in standby.
 - Is Zapio free? The basic remote is free for one TV. A one-time purchase unlocks Zapio Pro, with no subscription.
 
+## Pagelo: PDF scanner with OCR (Android)
+
+Pagelo is an Android app that turns paper or photos into a PDF. You point the camera at the sheet: the app finds the edges, straightens the page, and you add as many pages as you need. You can also pick up to 30 photos, or share them from WhatsApp or your gallery, to make one PDF. It copies the text of a page right on the phone and finds a document by the words inside it. No ads, no account, no watermark, no subscription: the first 3 documents are free, then a single payment unlocks the rest.
+
+- [Pagelo on Google Play](https://play.google.com/store/apps/details?id=com.maibwetech.pagelo)
+- [Scan a document. Keep it on your phone.](https://johnmaibwe.com/en/pagelo/): Scan a paper or turn your JPG photos into one PDF on Android. Copy the text (OCR). No watermark, no account, no subscription.
+- [Make a safe copy of your ID](https://johnmaibwe.com/en/pagelo/id-card-copy/): Put the front and back of your ID on one PDF page, hide what isn’t needed and add a dated watermark. Free, no account: nothing is uploaded.
+- Pagelo in other languages: [Français](https://johnmaibwe.com/pagelo/), [Español](https://johnmaibwe.com/es/pagelo/), [Português](https://johnmaibwe.com/pt/pagelo/)
+
+Key facts (December 2026):
+- Android; 33 languages; No account, no ads; First 3 documents free.
+- Scan: Automatic edge detection and crop; Several pages in one PDF; Up to 30 photos (JPG, PNG) in one PDF; From WhatsApp or your gallery: Share, then Pagelo.
+- Find and reuse: Copy the text (OCR on your device); Search by name or by the words inside; Send the PDF by email or message, or save it to Downloads.
+- Private: No account, no server, no tracking; Scans only leave when you share them.
+- How do I turn a photo into a PDF on Android? In your gallery or in WhatsApp, tap Share, then Pagelo, “Make a PDF”. You can also open Pagelo, tap Import and pick up to 30 photos: they become one PDF.
+- Can I scan a document without an account? Yes. Pagelo has no account and no server: your documents stay on your phone.
+- How do I copy text from a sheet of paper? Scan the sheet, then open the document’s text. Recognition runs on your device. It reads Latin letters (English, French, Spanish…), Chinese, Japanese, Korean and Hindi.
+- Can I put several pages in one PDF? Yes, add as many pages as you need to the same document.
+- Does Pagelo work offline? Yes, after the first time: your phone then downloads the scanner and the text reader from Google Play. From then on, everything works without internet.
+- Is Pagelo free? The first 3 documents are free. A single payment then unlocks Pagelo Pro, with no subscription.
+
 ## Lunavo: Sleep sounds (Android)
 
-Lunavo is an Android app with sounds to sleep, relax or focus: white, pink and brown noise, rain, waves, wind, campfire, fan. You mix several sounds and set a timer from 15 minutes to 4 hours that fades out gently. It works offline and with the screen off. No ads, no account, no subscription: eight sounds, brown noise included, and mixes of 3 sounds are free. A one-time purchase unlocks all 24 sounds.
+Lunavo is an Android app with sounds to sleep, relax or focus: white, pink and brown noise, rain, waves, wind, campfire, fan. You mix several sounds and set a timer from 15 minutes to 4 hours that fades out gently. You can also send a mix as a link: the other person hears its free sounds in the browser, with nothing to install. It works offline and with the screen off. No ads, no account, no subscription: eight sounds, brown noise included, and mixes of 3 sounds are free. A one-time purchase unlocks all 24 sounds.
 
 - [Lunavo on Google Play](https://play.google.com/store/apps/details?id=com.maibwetech.lunavo)
 - [Sleep sounds, with no ad to wake you up](https://johnmaibwe.com/en/lunavo/): Lunavo mixes rain, ocean, brown noise and fan sounds for sleep. Offline, screen off, with a timer, on Android.
@@ -130,16 +158,17 @@ Lunavo is an Android app with sounds to sleep, relax or focus: white, pink and b
 Key facts (December 2026):
 - Android; 33 languages; Works offline; 8 free sounds.
 - 24 sounds: Rain, waves, wind, crickets, campfire; White, pink and brown noise; Fan, airplane, night train.
-- Your mixes: Several sounds at once, each with its own volume; Ready-made mixes; Save your favourites.
+- Your mixes: Several sounds at once, each with its own volume; Ready-made mixes; Save your favourites; A link to send a mix, which plays in the browser.
 - Made for the night: Timer from 15 minutes to 4 hours; Gentle fade-out; Keeps playing on a locked screen.
 - Does Lunavo work without internet? Yes. The sounds are inside the app and play offline.
 - Is brown noise free? Yes. Brown noise, white noise, rain, ocean, wind, crickets, fire and fan are free.
 - Does it keep playing with the screen off? Yes, playback continues on a locked screen, until the timer ends if you set one.
+- Can I send my mix to someone? Yes. Tap “Send this mix”: they get a link and hear the mix’s free sounds in their browser, with nothing to install.
 - Is there a subscription? No. Eight sounds and 3-sound mixes are free. A one-time purchase unlocks the rest.
 
 ## Pianova: 88-key piano (Android)
 
-Pianova is an Android app that turns a phone or tablet into an 88-key piano with the recorded sound of a real concert grand. It suits beginners: the keys light up, and the song waits for the right note. Notes show as Do Re Mi or C D E, with the name of each chord. It works offline. No ads, no account, no subscription: the grand piano and 5 songs are free, and a one-time purchase unlocks all 24 songs and 6 instruments.
+Pianova is an Android app that turns a phone or tablet into an 88-key piano with the recorded sound of a real concert grand. It suits beginners: the keys light up, and the song waits for the right note. Notes show as Do Re Mi or C D E, with the name of each chord. You can send a tune as a link: the other person watches the notes fall onto the keys, in their browser. It works offline. No ads, no account, no subscription: the grand piano and 5 songs are free, and a one-time purchase unlocks all 24 songs and 6 instruments.
 
 - [Pianova on Google Play](https://play.google.com/store/apps/details?id=com.maibwetech.pianova)
 - [An 88-key piano in your pocket](https://johnmaibwe.com/en/pianova/): Pianova is an 88-key piano for Android: glowing keys to learn songs, chord names, Do Re Mi notes and a recorder.
@@ -161,11 +190,12 @@ Pianova is an Android app that turns a phone or tablet into an 88-key piano with
 Key facts (December 2026):
 - Android phones and tablets; 33 languages; Works offline; 5 free songs.
 - Learn: 24 songs, including Für Elise; Glowing keys that wait for you; Up to 3 stars per song.
-- Play: Recorded concert grand sound; 6 instruments; Two keyboards at once.
+- Play: Recorded concert grand sound; 6 instruments; Two keyboards at once; A link to send a tune: the notes fall onto the keys.
 - Practise: Chord names on screen; Notes in Do Re Mi or C D E; Metronome, pedal and recorder.
 - Can I show notes as Do Re Mi? Yes, keys can be labelled Do Re Mi or C D E.
 - Does Pianova work offline? Yes, with no internet and no account.
 - Which songs can I learn? 24 songs, from Happy Birthday and Twinkle Twinkle to Für Elise and Canon in D.
+- Can I send what I play? Yes. Record your tune, then tap Send: the other person gets a link, listens in their browser and watches your notes fall onto the keys.
 - Is Pianova free? The grand piano and 5 songs are free. A one-time purchase unlocks everything, with no subscription.
 
 <!-- applications: end -->

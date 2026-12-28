@@ -3,62 +3,66 @@
     "kleara": {
       "kind": "Limpiador de fotos",
       "title": "Kleara — Borrar fotos deslizando el dedo, en Android",
-      "description": "Kleara te ayuda a ordenar la galería de Android: desliza para conservar o borrar, y encuentra capturas viejas, fotos parecidas y videos pesados.",
+      "description": "Kleara te ayuda a ordenar la galería de Android: desliza para conservar o borrar, y encuentra fotos de WhatsApp, duplicados, capturas y videos pesados.",
       "h1": "Limpia tus fotos deslizando el dedo",
-      "lead": "A la izquierda para borrar, a la derecha para conservar. Kleara también encuentra capturas olvidadas, fotos parecidas y los videos pesados que llenan tu teléfono.",
-      "bref": "Kleara es una aplicación para Android que ayuda a ordenar las fotos del teléfono y a liberar espacio. Deslizas a la izquierda para borrar y a la derecha para conservar, mes por mes. También reúne las capturas de pantalla, las fotos tomadas en ráfaga y los videos pesados. Nada se borra antes de que lo revises, y tus fotos no salen de tu teléfono. Sin anuncios, sin cuenta y sin suscripción: las primeras 500 fotos son gratis y después un pago único desbloquea el resto.",
+      "lead": "A la izquierda para borrar, a la derecha para conservar. Kleara también encuentra las fotos recibidas por WhatsApp, los duplicados, las capturas olvidadas y los videos pesados que llenan tu teléfono.",
+      "bref": "Kleara es una aplicación para Android que ayuda a ordenar las fotos del teléfono y a liberar espacio. Deslizas a la izquierda para borrar y a la derecha para conservar, mes por mes. También reúne las fotos y los videos recibidos por WhatsApp, los archivos guardados varias veces, las capturas de pantalla, las fotos tomadas en ráfaga y los videos pesados. La papelera del teléfono se vacía sin salir de la aplicación. Nada se borra antes de que lo revises, y tus fotos no salen de tu teléfono. Sin anuncios, sin cuenta y sin suscripción: las primeras 500 fotos son gratis y después un pago único desbloquea el resto.",
       "facts": ["Android", "33 idiomas", "Sin cuenta ni anuncios", "Primeras 500 fotos gratis"],
       "features": [
-        ["Encuentra lo que sobra", "Capturas de pantalla olvidadas", "Fotos parecidas y ráfagas, con la mejor toma ya elegida", "Videos pesados", "Orden mes a mes"],
-        ["Borra sin miedo", "Revisa todo antes de borrar", "Un toque rescata una foto", "Las fotos borradas se pueden recuperar durante 30 días (Android 11 o posterior)"],
+        ["Encuentra lo que sobra", "Fotos y videos recibidos por WhatsApp", "Duplicados: el mismo archivo guardado varias veces", "Capturas de pantalla olvidadas", "Fotos parecidas y ráfagas, con la mejor toma ya elegida", "Videos pesados", "Orden mes a mes"],
+        ["Borra sin miedo", "Revisa todo antes de borrar", "Un toque rescata una foto", "Las fotos borradas se pueden recuperar durante 30 días (Android 11 o posterior)", "Vacía la papelera del teléfono sin salir de Kleara"],
         ["Privada", "Todo pasa en tu teléfono", "Nada se sube a la nube", "Sin cuenta, sin anuncios, sin rastreo"]
       ],
-      "shots": ["Kleara: conservar o borrar una foto deslizando el dedo", "Kleara: cuánto espacio puedes liberar", "Kleara: fotos parecidas y ráfagas agrupadas"],
+      "shots": ["Kleara: conservar o borrar una foto deslizando el dedo", "Kleara: WhatsApp, duplicados, capturas y cuánto espacio ocupa cada uno", "Kleara: fotos parecidas y ráfagas agrupadas"],
       "faq": [
         ["¿Cómo borro muchas fotos rápido en Android?", "Abre Kleara y elige un mes o una categoría. Desliza a la izquierda para borrar y a la derecha para conservar. Luego revisa tu selección antes de confirmar."],
-        ["¿Puedo recuperar una foto borrada?", "Sí, durante 30 días, a partir de Android 11: están en la papelera de tu app de fotos, por ejemplo Google Fotos. Las versiones anteriores de Android no tienen papelera: Kleara te avisa antes de borrar."],
+        ["¿Puedo recuperar una foto borrada?", "Sí, durante 30 días, a partir de Android 11: están en la papelera del teléfono. Puedes abrirla en Kleara o en tu app de fotos, por ejemplo Google Fotos. Las versiones anteriores de Android no tienen papelera: Kleara te avisa antes de borrar."],
         ["¿Mis fotos se suben a algún lugar?", "No. Todo pasa en tu teléfono, sin cuenta y sin nube."],
+        ["¿Kleara encuentra fotos duplicadas?", "Sí. «Duplicados» muestra los archivos guardados varias veces y conserva uno de cada. Las fotos casi iguales, tomadas en ráfaga, tienen su propia lista, con la mejor ya elegida."],
         ["¿Kleara es gratis?", "La descarga y tus primeras 500 fotos son gratis. Después, un pago único desbloquea Kleara Pro, sin suscripción."]
       ]
     },
     "zapio": {
       "kind": "Control remoto de TV por Wi-Fi",
       "title": "Zapio — Control remoto para Smart TV por Wi-Fi, en Android",
-      "description": "¿Perdiste el control remoto? Zapio controla tu Smart TV por Wi-Fi: Samsung, LG, Android TV, Google TV, Roku y Fire TV.",
+      "description": "¿Perdiste el control remoto? Zapio controla tu Smart TV por Wi-Fi: Samsung, LG, Philips, Panasonic, Vizio, Android TV, Google TV, Roku y Fire TV.",
       "h1": "¿Perdiste el control remoto? Usa tu teléfono",
       "lead": "Zapio encuentra tu Smart TV en el Wi-Fi de tu casa. Acepta una sola vez en la pantalla de la TV y ya tienes el mando.",
-      "bref": "Zapio es una aplicación para Android que reemplaza el control remoto (el mando) de una Smart TV por Wi-Fi. Ayuda cuando el control se perdió, se rompió o no tiene pilas, aunque el teléfono no tenga infrarrojo. Funciona con televisores Samsung (2016 y posteriores), LG, Android TV, Google TV y Roku, y con Amazon Fire TV. Sin anuncios, sin cuenta y sin suscripción: el control básico es gratis para una TV y un pago único desbloquea el resto.",
+      "bref": "Zapio es una aplicación para Android que reemplaza el control remoto (el mando) de una Smart TV por Wi-Fi. Ayuda cuando el control se perdió, se rompió o no tiene pilas, aunque el teléfono no tenga infrarrojo. Funciona con televisores Samsung (2016 y posteriores), LG, Philips, Panasonic, Vizio, Android TV, Google TV y Roku, y con Amazon Fire TV. Sin anuncios, sin cuenta y sin suscripción: el control básico es gratis para una TV y un pago único desbloquea el resto.",
       "facts": ["Android", "33 idiomas", "No necesita infrarrojo", "Control básico gratis para una TV"],
       "features": [
-        ["TV compatibles", "Samsung (Tizen, 2016 y posteriores)", "LG (webOS)", "Android TV y Google TV", "Roku y Amazon Fire TV"],
-        ["Gratis para una TV", "Flechas, OK, atrás, inicio y menú", "Volumen, silencio y canales", "Vibración al tocar"],
+        ["TV compatibles", "Samsung (Tizen, 2016 y posteriores)", "LG (webOS)", "Philips (Titan OS, Saphi), Panasonic y Vizio", "Android TV y Google TV", "Roku y Amazon Fire TV"],
+        ["Gratis para una TV", "Flechas, OK, atrás, inicio, menú y fuente", "Volumen, silencio y canales", "Vibración al tocar"],
         ["Con Zapio Pro", "Panel táctil y teclado del teléfono", "Accesos directos a apps y teclado numérico", "Varias TV"]
       ],
       "shots": ["Zapio: el control remoto en la pantalla del teléfono", "Zapio: la TV aparece sola", "Zapio: el panel táctil"],
       "faq": [
         ["¿Zapio funciona sin infrarrojo?", "Sí. Zapio usa el Wi-Fi. El teléfono y la TV deben estar en la misma red."],
-        ["¿Qué TV no son compatibles?", "Las Vizio, Panasonic, Hisense VIDAA y las TV que no son inteligentes."],
+        ["¿Qué TV no son compatibles?", "Las Hisense con VIDAA, las TV con TiVo y las que no son inteligentes."],
         ["¿Zapio puede encender la TV?", "Solo si la TV mantiene su red activa en reposo."],
         ["¿Zapio es gratis?", "El control básico es gratis para una TV. Un pago único desbloquea Zapio Pro, sin suscripción."]
       ]
     },
     "pagelo": {
       "kind": "Escáner PDF con OCR",
-      "title": "Pagelo — Escáner PDF sin internet, con OCR, para Android",
-      "description": "Pagelo convierte tu teléfono Android en un escáner: detección de bordes, PDF de varias páginas y copia del texto (OCR), sin cuenta y sin servidor.",
+      "title": "Pagelo — Escáner y fotos a PDF sin internet, para Android",
+      "description": "Escanea un papel o reúne tus fotos JPG en un solo PDF, en Android. Copia el texto (OCR). Sin marca de agua, sin cuenta y sin suscripción.",
       "h1": "Escanea un documento. Guárdalo en tu teléfono.",
-      "lead": "Apunta con la cámara: Pagelo encuentra los bordes, endereza la página y crea un PDF limpio. También puedes copiar el texto del documento.",
-      "facts": ["Android", "20 idiomas", "Sin cuenta ni anuncios", "Primeros 3 documentos gratis"],
+      "lead": "Apunta con la cámara: Pagelo encuentra los bordes, endereza la página y crea un PDF limpio. ¿Ya tienes las fotos? Se convierten en un solo PDF. También puedes copiar el texto del documento.",
+      "bref": "Pagelo es una aplicación para Android que convierte un papel o unas fotos en PDF. Apuntas con la cámara a la hoja: la aplicación encuentra los bordes, endereza la página, y agregas todas las que necesites. También puedes elegir hasta 30 fotos, o compartirlas desde WhatsApp o la galería, para hacer un solo PDF. Copia el texto de una página en el propio teléfono y encuentra un documento por las palabras que contiene. Sin anuncios, sin cuenta, sin marca de agua y sin suscripción: los primeros 3 documentos son gratis y después un pago único desbloquea el resto.",
+      "facts": ["Android", "33 idiomas", "Sin cuenta ni anuncios", "Primeros 3 documentos gratis"],
       "features": [
-        ["Escanear", "Detección automática de bordes y recorte", "Varias páginas en un solo PDF", "Importa fotos de documentos"],
-        ["Encontrar y reutilizar", "Copia el texto (OCR en tu teléfono)", "Busca por nombre o por texto", "Comparte por correo o mensaje, o imprime"],
+        ["Escanear", "Detección automática de bordes y recorte", "Varias páginas en un solo PDF", "Hasta 30 fotos (JPG, PNG) en un solo PDF", "Desde WhatsApp o la galería: Compartir y luego Pagelo"],
+        ["Encontrar y reutilizar", "Copia el texto (OCR en tu teléfono)", "Busca por el nombre o por las palabras del documento", "Envía el PDF por correo o mensaje, o guárdalo en Descargas"],
         ["Privado", "Sin cuenta, sin servidor, sin rastreo", "Un escaneo solo sale de tu teléfono cuando tú lo compartes"]
       ],
-      "shots": ["Pagelo: un contrato escaneado en PDF", "Pagelo: texto copiado de un documento", "Pagelo: la lista de documentos"],
+      "shots": ["Pagelo: un contrato en papel se convierte en PDF", "Pagelo: varias fotos reunidas en un solo PDF", "Pagelo: texto copiado de un documento"],
       "faq": [
+        ["¿Cómo convierto una foto en PDF en Android?", "En tu galería o en WhatsApp, toca Compartir y luego Pagelo, «Crear un PDF». También puedes abrir Pagelo, tocar Importar y elegir hasta 30 fotos: se convierten en un solo PDF."],
         ["¿Puedo escanear un documento sin crear una cuenta?", "Sí. Pagelo no tiene cuenta ni servidor: tus documentos se quedan en tu teléfono."],
-        ["¿Cómo copio el texto de una hoja de papel?", "Escanea la hoja y abre el texto del documento. El reconocimiento se hace en tu teléfono."],
+        ["¿Cómo copio el texto de una hoja de papel?", "Escanea la hoja y abre el texto del documento. El reconocimiento se hace en tu teléfono. Lee las letras latinas (español, inglés, francés…), el chino, el japonés, el coreano y el hindi."],
         ["¿Puedo poner varias páginas en un solo PDF?", "Sí, agrega todas las páginas que necesites al mismo documento."],
+        ["¿Pagelo funciona sin internet?", "Sí, después de la primera vez: tu teléfono descarga entonces el escáner y el lector de texto desde Google Play. A partir de ahí, todo funciona sin internet."],
         ["¿Pagelo es gratis?", "Los primeros 3 documentos son gratis. Después, un pago único desbloquea Pagelo Pro, sin suscripción."]
       ]
     },
@@ -68,18 +72,19 @@
       "description": "Lunavo mezcla lluvia, olas, ruido marrón y ventilador para dormir. Sin internet, con la pantalla apagada y con temporizador, en Android.",
       "h1": "Sonidos para dormir, sin anuncios que te despierten",
       "lead": "Mezcla lluvia, olas, una fogata o ruido marrón. Lunavo suena sin internet y con la pantalla apagada, y su temporizador baja el volumen poco a poco.",
-      "bref": "Lunavo es una aplicación para Android con sonidos para dormir, relajarse o concentrarse: ruido blanco, rosa y marrón, lluvia, olas, viento, fogata, ventilador. Mezclas varios sonidos y pones un temporizador de 15 minutos a 4 horas que baja el volumen poco a poco. Funciona sin internet y con la pantalla apagada. Sin anuncios, sin cuenta y sin suscripción: ocho sonidos, incluido el ruido marrón, y las mezclas de 3 sonidos son gratis. Un pago único desbloquea los 24 sonidos.",
+      "bref": "Lunavo es una aplicación para Android con sonidos para dormir, relajarse o concentrarse: ruido blanco, rosa y marrón, lluvia, olas, viento, fogata, ventilador. Mezclas varios sonidos y pones un temporizador de 15 minutos a 4 horas que baja el volumen poco a poco. También puedes enviar una mezcla con un enlace: la otra persona escucha sus sonidos gratuitos en el navegador, sin instalar nada. Funciona sin internet y con la pantalla apagada. Sin anuncios, sin cuenta y sin suscripción: ocho sonidos, incluido el ruido marrón, y las mezclas de 3 sonidos son gratis. Un pago único desbloquea los 24 sonidos.",
       "facts": ["Android", "33 idiomas", "Funciona sin internet", "8 sonidos gratis"],
       "features": [
         ["24 sonidos", "Lluvia, olas, viento, grillos, fogata", "Ruido blanco, rosa y marrón", "Ventilador, avión, tren nocturno"],
-        ["Tus mezclas", "Varios sonidos a la vez, cada uno con su volumen", "Mezclas listas para escuchar", "Guarda tus favoritas"],
+        ["Tus mezclas", "Varios sonidos a la vez, cada uno con su volumen", "Mezclas listas para escuchar", "Guarda tus favoritas", "Un enlace para enviar una mezcla, que suena en el navegador"],
         ["Hecha para la noche", "Temporizador de 15 minutos a 4 horas", "Apagado suave", "Sigue sonando con la pantalla bloqueada"]
       ],
-      "shots": ["Lunavo: elegir los sonidos de la noche", "Lunavo: mezclar lluvia, olas y fuego", "Lunavo: el temporizador con apagado suave"],
+      "shots": ["Lunavo: una mezcla sonando, con el temporizador", "Lunavo: 24 sonidos, de la lluvia al ruido marrón", "Lunavo: mezclar lluvia, olas y fogata"],
       "faq": [
         ["¿Lunavo funciona sin internet?", "Sí. Los sonidos están dentro de la app y suenan sin conexión."],
         ["¿El ruido marrón es gratis?", "Sí. Ruido marrón, ruido blanco, lluvia, olas, viento, grillos, fogata y ventilador son gratis."],
         ["¿Sigue sonando con la pantalla apagada?", "Sí, sigue con la pantalla bloqueada, hasta que termine el temporizador si pones uno."],
+        ["¿Puedo enviar mi mezcla a alguien?", "Sí. Toca «Enviar esta mezcla»: la persona recibe un enlace y escucha los sonidos gratuitos de la mezcla en su navegador, sin instalar nada."],
         ["¿Hay suscripción?", "No. Ocho sonidos y las mezclas de 3 sonidos son gratis. Un pago único desbloquea el resto."]
       ]
     },
@@ -89,11 +94,11 @@
       "description": "Pianova es un piano de 88 teclas para Android: teclas iluminadas para aprender canciones, nombre de los acordes, notas en Do Re Mi y grabadora.",
       "h1": "Un piano de 88 teclas en tu bolsillo",
       "lead": "Sigue las teclas iluminadas para aprender una canción: te espera. Pianova muestra el nombre de cada acorde y las notas en Do Re Mi.",
-      "bref": "Pianova es una aplicación para Android que convierte el teléfono o la tableta en un piano de 88 teclas, con el sonido grabado de un piano de concierto real. Va bien para empezar: las teclas se iluminan y la canción espera la nota correcta. Las notas se ven en Do Re Mi o en C D E, con el nombre de cada acorde. Funciona sin internet. Sin anuncios, sin cuenta y sin suscripción: el piano de cola y 5 canciones son gratis, y un pago único desbloquea las 24 canciones y los 6 instrumentos.",
+      "bref": "Pianova es una aplicación para Android que convierte el teléfono o la tableta en un piano de 88 teclas, con el sonido grabado de un piano de concierto real. Va bien para empezar: las teclas se iluminan y la canción espera la nota correcta. Las notas se ven en Do Re Mi o en C D E, con el nombre de cada acorde. Puedes enviar una melodía con un enlace: la otra persona ve caer las notas sobre las teclas, en su navegador. Funciona sin internet. Sin anuncios, sin cuenta y sin suscripción: el piano de cola y 5 canciones son gratis, y un pago único desbloquea las 24 canciones y los 6 instrumentos.",
       "facts": ["Teléfonos y tablets Android", "33 idiomas", "Funciona sin internet", "5 canciones gratis"],
       "features": [
         ["Aprender", "24 canciones, entre ellas Para Elisa", "Teclas iluminadas que te esperan", "Hasta 3 estrellas por canción"],
-        ["Tocar", "Sonido grabado de un piano de concierto", "6 instrumentos", "Dos teclados a la vez"],
+        ["Tocar", "Sonido grabado de un piano de concierto", "6 instrumentos", "Dos teclados a la vez", "Un enlace para enviar una melodía: las notas caen sobre las teclas"],
         ["Practicar", "Nombre de los acordes en pantalla", "Notas en Do Re Mi o C D E", "Metrónomo, pedal y grabadora"]
       ],
       "shots": ["Pianova: el teclado con el nombre del acorde", "Pianova: aprender una canción nota por nota", "Pianova: elegir un instrumento"],
@@ -101,6 +106,7 @@
         ["¿Puedo ver las notas en Do Re Mi?", "Sí, las teclas muestran Do Re Mi o C D E."],
         ["¿Pianova funciona sin internet?", "Sí, sin internet y sin cuenta."],
         ["¿Qué canciones puedo aprender?", "24 canciones, desde Cumpleaños feliz y Estrellita, ¿dónde estás? hasta Para Elisa y el Canon en re."],
+        ["¿Puedo enviar lo que toco?", "Sí. Graba tu melodía y toca Enviar: la otra persona recibe un enlace, escucha en su navegador y ve caer tus notas sobre las teclas."],
         ["¿Pianova es gratis?", "El piano de cola y 5 canciones son gratis. Un pago único desbloquea todo, sin suscripción."]
       ]
     }
@@ -479,7 +485,7 @@
       "lien": "Encontrar tus fotos duplicadas, en línea",
       "nom": "Fotos duplicadas",
       "suite": "En tu teléfono, ordena con un gesto",
-      "suite_texte": "Kleara agrupa las fotos tomadas una tras otra, las capturas de pantalla y los videos grandes. A la izquierda para borrar, a la derecha para guardar. Para Android.",
+      "suite_texte": "Kleara encuentra los duplicados en el propio teléfono, y también las fotos recibidas por WhatsApp, las capturas de pantalla y los videos grandes. A la izquierda para borrar, a la derecha para guardar. Para Android.",
       "partage": "Encuentra tus fotos duplicadas sin subirlas, es gratis:",
       "boutons": {
         "dossier": "Elegir una carpeta",
@@ -517,7 +523,75 @@
             ["¿Mis fotos se envían por internet?", "No. Tu navegador las lee y las compara por sí mismo. Para comprobarlo, abre esta página, apaga internet y elige tus fotos: la herramienta sigue funcionando."],
             ["¿Encuentra las copias hechas por WhatsApp?", "Sí, si también eliges esas copias: puedes agregar varias carpetas, una tras otra. La herramienta compara lo que muestran las fotos, no su nombre ni su tamaño. Por eso reconoce una copia más pequeña o más comprimida."],
             ["¿Qué foto conviene guardar?", "En un grupo de copias, la herramienta guarda el archivo más grande, casi siempre el original. Toca una foto para cambiar su etiqueta. Cuando las fotos son solo casi iguales, te deja elegir."],
-            ["¿Cómo borro las fotos que sobran?", "Esta página no borra nada. En una computadora, con Chrome o Edge, un botón las mueve a una carpeta aparte, que puedes borrar cuando hayas revisado todo. En un teléfono Android, la app Kleara borra con un gesto, y las fotos se pueden recuperar durante 30 días a partir de Android 11."]
+            ["¿Cómo borro las fotos que sobran?", "Esta página no borra nada. En una computadora, con Chrome o Edge, un botón las mueve a una carpeta aparte, que puedes borrar cuando hayas revisado todo. En un teléfono Android, la app Kleara los encuentra en «Duplicados» y conserva uno de cada; las fotos borradas se pueden recuperar durante 30 días a partir de Android 11."]
+          ]
+        }
+      ]
+    },
+    "pagelo": {
+      "lien": "Hacer una copia segura de tu documento de identidad, en línea",
+      "nom": "Copia segura de un documento de identidad",
+      "suite": "Todos tus papeles en PDF, en tu teléfono",
+      "suite_texte": "Contratos, recibos, facturas: Pagelo detecta los bordes, endereza la página y hace un solo PDF. Sin cuenta ni suscripción. Para Android.",
+      "partage": "Haz una copia segura de tu documento de identidad sin subirla a internet, es gratis:",
+      "boutons": {
+        "recto": "Frente",
+        "verso": "Reverso, solo si te lo piden",
+        "photographier": "Tomar una foto",
+        "choisir": "Elegir una foto",
+        "aide": "Tus fotos se quedan en tu dispositivo.",
+        "exemple": "Ver un ejemplo",
+        "coins": "Pon los cuatro puntos en las esquinas del documento.",
+        "coin": "Esquina {}: muévela con las flechas",
+        "cacher": "Desliza sobre lo que quieras ocultar.",
+        "tourner": "Girar",
+        "montrer": "Quitar el último recuadro",
+        "filigrane": "Texto sobre la copia",
+        "copie": "Copia",
+        "modele": "Solicitud de alquiler, agencia X",
+        "date": "La fecha de hoy se agrega sola.",
+        "genre": "Documento",
+        "taille": "Tamaño",
+        "papier": "Papel",
+        "gris": "En blanco y negro",
+        "apercu": "Vista previa de la página",
+        "envoyer": "Enviar el PDF",
+        "pdf": "Guardar el PDF",
+        "image": "Guardar como imagen"
+      },
+      "choix": {
+        "genre": {"85.6x54": "DNI, INE o licencia", "125x88": "Pasaporte", "": "Otro tamaño"},
+        "taille": {"agrandie": "Ampliado", "reelle": "Real"},
+        "papier": {"a4": "A4", "lettre": "Carta"}
+      },
+      "textes": {
+        "illisible": "Este navegador no abre esta foto (HEIC, por ejemplo). Toma la foto aquí o elige un archivo JPG.",
+        "enregistre": "La copia está en tus descargas.",
+        "fichier": "copia-documento",
+        "exemple": "Solicitud de alquiler"
+      },
+      "affiche": ["Una copia segura de tu documento de identidad", "Los dos lados en una página", "Los datos innecesarios, ocultos", "Una marca de agua con la fecha", "Gratis. No se sube nada a internet."],
+      "conseils": {
+        "titre": "Antes de enviar la copia",
+        "points": [
+          ["Envía un solo lado si no te piden los dos.", "En España, la OCU aconseja no mandar las dos caras del DNI si el trámite no lo exige, y enviar la copia en blanco y negro.", "Leer sus consejos", "https://www.ocu.org/consumo-familia/derechos-consumidor/noticias/compartir-dni-con-seguridad/"],
+          ["Oculta lo que no te piden.", "La OCU recomienda tapar las fechas de emisión y de validez, el número CAN, el IDESP y las líneas de abajo (código MRZ). Un banco puede rechazar una copia incompleta: pregunta qué debe quedar legible."],
+          ["Escribe para quién y para qué.", "«Solicitud de alquiler, agencia X» es mejor que «copia»: si el archivo circula, se ve de dónde salió, y es más difícil usarlo en otro lugar."]
+        ]
+      },
+      "pages": [
+        {
+          "adresse": "copia-dni-segura",
+          "titre": "DNI o INE por ambos lados en una hoja, con marca de agua | Pagelo",
+          "description": "Pon los dos lados de tu DNI, INE o cédula en una página PDF, oculta datos y agrega una marca de agua con fecha. Gratis y sin cuenta: no se sube nada.",
+          "h1": "Haz una copia segura de tu DNI, INE o cédula",
+          "intro": "Los dos lados en una página, los datos innecesarios ocultos y una marca de agua que dice para quién es. Tus fotos no salen de tu dispositivo.",
+          "faq": [
+            ["¿Mi documento se envía por internet?", "No. Tu navegador endereza las fotos y hace el PDF él mismo. Para comprobarlo, abre esta página, apaga internet y elige tus fotos: la herramienta sigue funcionando."],
+            ["¿Alguien puede recuperar lo que oculté?", "No. El recuadro reemplaza los puntos de la imagen: debajo no queda nada. No es como un rectángulo negro puesto en Word o en un PDF, que a veces se puede quitar."],
+            ["¿Una marca de agua evita todos los fraudes?", "No, ninguna marca de agua es infalible. Hace más difícil reutilizar la copia y muestra a quién se la diste. Comprueba siempre a quién le envías el archivo."],
+            ["¿Cómo pongo los dos lados de una tarjeta en una sola hoja?", "Agrega una foto de cada lado. La herramienta las endereza y coloca una debajo de la otra en una página A4 o Carta. En tamaño real e impresa al 100 %, una tarjeta mide 85,6 × 54 mm, como la original."],
+            ["¿Qué documentos puedo usar?", "DNI, INE, cédula, licencia de conducir, permiso de residencia, pasaporte y casi cualquier tarjeta. Algunos países limitan las copias de ciertos documentos: consulta las reglas de tu país."]
           ]
         }
       ]
@@ -557,7 +631,7 @@
             ]],
             ["¿Zapio no encuentra la TV?", [
               "Revisa que el teléfono no esté en una red de invitados ni usando datos móviles. También puedes agregar la TV por su dirección IP, que aparece en los ajustes de red de la TV."
-            ]]
+            ], "introuvable"]
           ],
           "faq": [
             ["¿Qué TV Samsung funcionan con Zapio?", "Las Smart TV Samsung desde 2016, las que usan Tizen. Los modelos anteriores no son compatibles."],
@@ -590,7 +664,7 @@
             ]],
             ["¿Zapio no encuentra la TV?", [
               "Revisa que el teléfono no esté en una red de invitados ni usando datos móviles. En algunos modelos, activa también Configuración › Red › LG Connect Apps."
-            ]]
+            ], "introuvable"]
           ],
           "faq": [
             ["¿Qué TV LG funcionan con Zapio?", "Las Smart TV LG con webOS, desde 2014. Los modelos anteriores no son compatibles."],
@@ -683,13 +757,130 @@
             ]],
             ["¿Zapio no encuentra el Fire TV?", [
               "Revisa que el teléfono no esté en una red de invitados ni usando datos móviles, y que el Fire TV no esté en reposo."
-            ]]
+            ], "introuvable"]
           ],
           "faq": [
             ["¿Qué aparatos funcionan con Zapio?", "Fire TV Stick, Fire TV Cube y los televisores Fire TV."],
             ["¿Tengo que crear una cuenta?", "No. Zapio habla directamente con el Fire TV, en tu Wi-Fi, sin cuenta y sin anuncios."],
             "infrarouge",
             "prix"
+          ]
+        },
+        {
+          "id": "philips",
+          "adresse": "control-remoto-philips",
+          "nom": "Philips",
+          "titre": "¿Perdiste el control de tu TV Philips? Usa tu teléfono | Zapio",
+          "description": "TV Philips con Titan OS, Saphi o Google TV: muestra un código, lo escribes en un teléfono Android y este reemplaza el control remoto perdido.",
+          "h1": "¿Perdiste el control de tu TV Philips? Basta un código",
+          "intro": "Titan OS, Saphi, Google TV: la mayoría de las TV Philips muestran un código, lo escribes en tu teléfono Android y este toma el mando. No necesitas el control anterior.",
+          "etapes": [
+            ["Enciende la TV", "Pulsa su pequeño joystick. Casi siempre está debajo de la pantalla; a veces, detrás."],
+            ["Abre Zapio", "Deja el teléfono en el mismo Wi-Fi que la TV. Zapio la encuentra solo: toca su nombre."],
+            ["Escribe el código", "4 cifras con Titan OS, 6 caracteres con Google TV y Android TV. Aparece una sola vez. Si no hay código, la TV responde enseguida."]
+          ],
+          "sections": [
+            ["¿Qué sistema tiene tu Philips?", [
+              "Su nombre aparece al encenderla o en los ajustes. Titan OS está en algunas Philips desde 2024 y en todas las Ambilight lanzadas en 2026. Las Ambilight anteriores usan casi siempre Google TV o Android TV.",
+              "Zapio controla todos estos sistemas. Muchas Smart TV Philips más antiguas también funcionan, a veces sin ningún código."
+            ]],
+            ["¿Zapio no encuentra la TV?", [
+              "Revisa que esté encendida y que el teléfono no esté en una red de invitados ni usando datos móviles. También puedes agregarla con su dirección IP, que aparece en sus ajustes de red."
+            ], "introuvable"],
+            ["¿La TV todavía busca el Wi-Fi anterior?", [
+              "Después de una mudanza o de cambiar de router, basta un solo teléfono Android para volver a conectarla, sin control remoto."
+            ], "wifi"]
+          ],
+          "faq": [
+            ["¿Qué TV Philips funcionan con Zapio?", "Las que usan Titan OS, Saphi, Google TV o Android TV y, en Estados Unidos, las que usan Roku. Las Philips que no se conectan a Internet no son compatibles."],
+            ["¿Puedo abrir YouTube o Netflix desde el teléfono?", "Con Titan OS y Saphi, hazlo desde la pantalla de inicio de la TV, con las flechas y OK. Los accesos directos a apps de Zapio Pro funcionan con Google TV y Android TV."],
+            ["¿Puedo encender la TV con el teléfono?", "Sí, si la TV mantiene su red activa en reposo. Si no, usa su joystick."],
+            "infrarouge", "prix"
+          ],
+          "sources": [
+            ["Philips, sin control remoto", "https://tv-sound-monitors.philips.com/s/article/C%C3%B3mo-utilizar-el-televisor-Philips-sin-el-mando-a-distancia?language=es"],
+            ["manual Philips 9011, de 2026", "https://www.documents.philips.com/assets/20260612/2b7e6184e2cb4cd5968bb467001f4905.pdf"],
+            ["heise, sobre Titan OS", "https://heise.de/-11223309"]
+          ]
+        },
+        {
+          "id": "vizio",
+          "adresse": "control-remoto-vizio",
+          "nom": "Vizio y Onn",
+          "titre": "¿Perdiste el control de tu TV Vizio? Usa tu teléfono | Zapio",
+          "description": "TV Vizio desde 2016, u Onn con Vizio OS: basta un código de 4 cifras para controlarla con un teléfono Android. Y qué hace el botón de la TV.",
+          "h1": "¿Perdiste el control de tu TV Vizio u Onn? Bastan cuatro cifras",
+          "intro": "Una TV Vizio de 2016 o posterior, o una TV Onn con Vizio OS, muestra un código de 4 cifras. Lo escribes en tu teléfono Android y este toma el mando. No necesitas el control anterior.",
+          "etapes": [
+            ["Enciende la TV", "Pulsa su botón: debajo de la pantalla en los modelos recientes y en las Onn, detrás de la TV en los más antiguos."],
+            ["Abre Zapio", "Deja el teléfono en el mismo Wi-Fi que la TV. Zapio la encuentra solo: toca su nombre."],
+            ["Escribe el código de 4 cifras", "Aparece en la TV una sola vez."]
+          ],
+          "sections": [
+            ["No dejes el dedo en el botón", [
+              "En los modelos recientes, una pulsación corta pasa a la entrada siguiente y una de 3 segundos apaga la TV. Pero a los 12 segundos la TV vuelve a los ajustes de fábrica: suéltalo antes.",
+              "En los modelos de 2019 y 2020 hay tres controles detrás de la TV: encendido, entrada (Input) y volumen."
+            ]],
+            ["Encender la TV con el teléfono", [
+              "Las Vizio vienen en modo Eco. En la TV, elige Menú › Sistema › Modo de encendido › Modo de inicio rápido (Quick Start): así otro aparato puede encenderla."
+            ]],
+            ["¿Tu Onn usa Roku o Vizio OS?", [
+              "Las TV Onn de Walmart usaron Roku durante años. Desde noviembre de 2025 hay modelos nuevos con Vizio OS. Zapio controla las dos: mira el nombre en la pantalla de inicio. Con Roku, hay un ajuste que revisar."
+            ], "roku"],
+            ["¿La TV todavía busca el Wi-Fi anterior?", [
+              "Después de una mudanza o de cambiar de router, basta un solo teléfono Android para volver a conectarla, sin control remoto."
+            ], "wifi"]
+          ],
+          "faq": [
+            ["¿Qué TV Vizio funcionan con Zapio?", "Las que usan SmartCast o Vizio OS, vendidas desde 2016, y las TV Onn con Vizio OS. Las Vizio más antiguas no son compatibles."],
+            ["¿Necesito una cuenta de Vizio?", "No. Zapio habla directamente con la TV, en tu Wi-Fi, sin cuenta y sin anuncios."],
+            "infrarouge", "prix"
+          ],
+          "sources": [
+            ["manual Vizio V-Series 2022", "https://cdn.vizio.com/user-manual/PDF/2022/TV/2022_V-Series_UM_EN.pdf"],
+            ["manual Vizio V5-Series 2020", "https://cdn.vizio.com/user-manual/PDF/2020/TV/V5-Series_V435-H1_V435-H11_V555-H1_V555-H11_V585-H1_V585-H11_V705-H1_UM-ENG.pdf"],
+            ["manual Onn con Vizio OS", "https://onntvsupport.com/sites/default/files/products/docs/onn_Vizio_User_Manual.pdf"],
+            ["The Desk, sobre las Onn", "https://thedesk.net/2025/11/walmart-begins-selling-onn-tv-powered-by-vizio-operating-system/"]
+          ]
+        },
+        {
+          "id": "panasonic",
+          "adresse": "control-remoto-panasonic",
+          "nom": "Panasonic",
+          "titre": "¿Perdiste el control de tu TV Panasonic? Usa tu teléfono | Zapio",
+          "description": "Controla una Smart TV Panasonic VIERA con un teléfono Android, por Wi-Fi. Y cómo abrir sus ajustes sin control remoto, con los botones de la TV.",
+          "h1": "¿Perdiste el control de tu TV Panasonic? Tu teléfono lo reemplaza",
+          "intro": "Una Smart TV Panasonic VIERA responde a un teléfono Android en el mismo Wi-Fi. Si antes hay que cambiar un ajuste, bastan los botones escondidos detrás de la TV.",
+          "etapes": [
+            ["Enciende la TV", "Sus botones están detrás, en un lado. El interruptor general debe estar encendido. Si la TV sigue en reposo, deja el dedo un segundo en un botón de canal."],
+            ["Abre Zapio", "Deja el teléfono en el mismo Wi-Fi que la TV. Zapio la encuentra solo: toca su nombre."],
+            ["Escribe el código, si aparece", "Los modelos recientes muestran 4 cifras, una sola vez. Los más antiguos responden enseguida."]
+          ],
+          "sections": [
+            ["¿La TV no responde? Un ajuste, sin control remoto", [
+              "Detrás de la TV, deja el dedo 3 segundos en el botón de entrada: se abre el menú principal. Los botones de canal suben y bajan, los de volumen van a la izquierda y a la derecha, y el botón de entrada confirma.",
+              "Abre Red › TV Remote App y activa «TV Remote». Si ves «Powered On by Apps», actívalo también: el teléfono podrá encender la TV.",
+              "Así lo describe Panasonic para modelos de 2013 a 2020. En otros, los botones pueden cambiar."
+            ]],
+            ["¿Qué Panasonic tienes?", [
+              "Desde 2024, la mayoría de las Panasonic nuevas usan Fire TV o Google TV. Zapio también las controla: sigue la guía de ese sistema.",
+              "Algunos modelos básicos usan TiVo: esos no son compatibles."
+            ]],
+            ["¿La TV todavía busca el Wi-Fi anterior?", [
+              "Después de una mudanza o de cambiar de router, basta un solo teléfono Android para volver a conectarla, sin control remoto."
+            ], "wifi"]
+          ],
+          "faq": [
+            ["¿Qué TV Panasonic funcionan con Zapio?", "La mayoría de las Smart TV VIERA vendidas desde 2011 y las Panasonic con Fire TV, Google TV, Android TV o Roku. Las que usan TiVo no son compatibles."],
+            ["¿Puedo escribir texto desde el teléfono?", "En una VIERA, no. Usa el teclado que muestra la TV, con las flechas y OK."],
+            ["¿Puedo encender la TV con el teléfono?", "Sí, en los modelos que tienen «Powered On by Apps», cuando ese ajuste está activado. Si no, usa los botones de la TV."],
+            "infrarouge", "prix"
+          ],
+          "sources": [
+            ["manual Panasonic HX900, de 2020", "https://panasonic.com/content/dam/Panasonic/nz/pdf-download/TH-49HX900Z-OIB.pdf"],
+            ["manual Panasonic E30, de 2011", "https://www.panasonic.com/content/dam/Panasonic/support_manual/LCD_TV/English_03-other/TH-L42E30A_User_Manual_616463850_616463850_.pdf"],
+            ["manual Panasonic AX800, sobre «Powered On by Apps»", "https://manualsonline.com/manuals/mfg/panasonic/tx58ax800e.html?p=169"],
+            ["gama Panasonic 2026", "https://www.panasonic.com/uk/corporate/news/articles/brighter-rooms-bigger-screens-smarter-choice-panasonic-launches-its-2026-european-tv-line-up-led-by-flagship-oled-and-advanced-mini-led.html"]
           ]
         },
         {
@@ -711,7 +902,8 @@
               "Cuando la TV ya esté en el Wi-Fi nuevo, apaga la zona Wi-Fi y conecta tu teléfono a ese mismo Wi-Fi. Zapio vuelve a encontrarla."
             ]],
             ["Lo que te va a pedir la TV", [
-              "Android TV, Google TV y Fire TV: aparece un código en la pantalla y lo escribes en el teléfono. Nada más.",
+              "Android TV, Google TV, Fire TV, Philips y Vizio: aparece un código en la pantalla y lo escribes en el teléfono. Nada más.",
+              "Panasonic: las más recientes también muestran un código. Las demás responden enseguida.",
               "Samsung y LG: si este teléfono ya controló la TV, ella lo reconoce. Si no, hay que aceptarlo una vez en la pantalla, con un teclado de computadora conectado al puerto USB.",
               "Roku: los botones de las otras apps están bloqueados mientras el ajuste «Control mediante apps móviles» no esté en «Activado». Si no lo está, empieza con la app de Roku, en un segundo teléfono."
             ]],
@@ -731,6 +923,60 @@
           ]
         },
         {
+          "id": "introuvable",
+          "adresse": "telefono-no-encuentra-la-tv",
+          "nom": "El teléfono no encuentra la TV",
+          "titre": "¿El teléfono no encuentra la TV? Qué revisar | Zapio",
+          "description": "¿Tu app de control remoto no ve la TV? VPN, red de invitados, Wi-Fi de hotel, dos routers: qué revisar, en orden, y el ajuste de cada marca.",
+          "h1": "¿El teléfono no encuentra la TV? Qué revisar, en orden",
+          "intro": "Una app de control remoto se comunica con la TV por Wi-Fi. Si el teléfono y la TV no están en la misma red, o si algo los separa, la app no ve nada. Estos consejos sirven para Zapio y para las demás apps que usan el Wi-Fi.",
+          "etapes": [
+            ["Enciende la TV", "Usa su botón si perdiste el control remoto. En reposo, una TV puede apagar su Wi-Fi, y entonces ninguna app la ve."],
+            ["Pon los dos en el mismo Wi-Fi", "El mismo nombre de red en el teléfono y en la TV. Ni la red de invitados ni los datos móviles."],
+            ["Desactiva la VPN y busca otra vez", "Una VPN puede ocultarle la TV al teléfono. Google y Roku también aconsejan desactivarla. Después, toca «Buscar» en Zapio."]
+          ],
+          "sections": [
+            ["En un hotel, una residencia o una oficina", [
+              "Estas redes Wi-Fi suelen separar unos aparatos de otros, por seguridad. El teléfono y la TV tienen internet, pero no pueden comunicarse entre sí. Ninguna app puede cambiarlo.",
+              "La solución: activa la zona Wi-Fi (hotspot) de tu teléfono y conecta a ella la TV, el stick o el TV Box. Zapio también busca la TV en esa red. Muchas otras apps, incluida la de Roku, necesitan un segundo teléfono. Y si la TV ya no tiene control remoto, hay un truco para conectarla."
+            ], "wifi"],
+            ["En casa: ¿dos nombres de Wi-Fi o dos routers?", [
+              "Algunos routers muestran dos nombres, uno para la banda de 2,4 GHz y otro para la de 5 GHz. Elige el mismo en los dos aparatos: lo aconseja Roku, y LG pide la banda de 2,4 GHz para su propia app.",
+              "Un router agregado detrás del de tu proveedor puede crear una segunda red. Conecta el teléfono y la TV a la misma.",
+              "En los ajustes del router, el «aislamiento de punto de acceso» («AP isolation») separa los aparatos, como en un hotel. Desactívalo."
+            ]],
+            ["El ajuste de la TV, marca por marca", [
+              "Roku: Configuración › Sistema › Configuración avanzada del sistema › Control mediante apps móviles, en «Activado» (Enabled).",
+              "LG, en algunos modelos: Configuración › Red › LG Connect Apps.",
+              "Panasonic VIERA: Red › TV Remote App y luego «TV Remote».",
+              "Samsung: si alguna vez elegiste «Denegar», quita Zapio en Configuración (o Ajustes) › General › Administrador de dispositivos externos › Administrador de conexión de dispositivos › Lista de dispositivos. En los modelos recientes, este administrador está en Configuración › Conexión.",
+              "Android TV, Google TV, Fire TV, Philips y Vizio: no hay nada que cambiar. Basta con que la TV esté encendida y en tu Wi-Fi."
+            ]],
+            ["Dale a Zapio la dirección de la TV", [
+              "Una TV puede responder aunque la búsqueda no la vea. En sus ajustes de red, anota su dirección IP: cuatro números separados por puntos, como 192.168.1.42. Sin control remoto, la página de ajustes de tu router suele mostrar la misma dirección, en la lista de aparatos conectados.",
+              "En Zapio, toca «Añadir por dirección IP», escríbela y toca «Conectar»."
+            ]],
+            ["¿Sigue sin aparecer?", [
+              "Desenchufa la TV dos minutos, como aconseja Philips, y reinicia el router. Cuando la TV esté otra vez en el Wi-Fi, busca de nuevo.",
+              "Algunas TV no funcionan con Zapio: las Samsung anteriores a 2016, las LG anteriores a 2014, las Hisense con VIDAA y las que no tienen ni Wi-Fi ni puerto de red."
+            ], "choix"]
+          ],
+          "faq": [
+            ["Zapio encontraba la TV ayer y hoy no. ¿Qué pasó?", "Tal vez tu router le dio una dirección nueva a la TV. Deja Zapio en pantalla un momento: busca la TV por su cuenta en su dirección nueva. Si la TV está en reposo, enciéndela con su botón."],
+            ["¿Y con un iPhone?", "Zapio es para Android. Con otra app, mira en Configuración (o Ajustes) › Privacidad y seguridad › Red local: si la app está desactivada ahí, no puede encontrar la TV."],
+            "infrarouge",
+            "prix"
+          ],
+          "sources": [
+            ["Google", "https://support.google.com/chromecast/answer/3249268?hl=es"],
+            ["Roku", "https://support.roku.com/en-us/article/connect-your-phone-to-a-roku-tv-system-or-streaming-player"],
+            ["LG", "https://www.lg.com/us/support/help-library/how-to-set-up-the-lg-thinq-app-on-your-lg-smart-tv--20152745625356"],
+            ["Philips", "https://tv-sound-monitors.philips.com/s/article/What-to-do-if-the-Philips-Smart-app-cannot-be-connected-to-the-TV-1655991868051?language=en_US"],
+            ["Panasonic", "https://av.jpn.support.panasonic.com/support/global/cs/tv/vremote2/ios/index.html"],
+            ["Apple", "https://support.apple.com/es-lamr/102229"]
+          ]
+        },
+        {
           "id": "hdmi",
           "adresse": "cambiar-tv-a-hdmi-sin-control",
           "nom": "Pasar a HDMI sin control remoto",
@@ -741,7 +987,7 @@
           "etapes": [
             ["Apaga y enciende el aparato", "Con la TV encendida, apaga el decodificador, la consola o el stick, enciéndelo otra vez y pon un video o un juego. Muchas TV pasan entonces solas a la entrada correcta."],
             ["Prueba el botón de la TV", "Una pulsación corta suele abrir un pequeño menú en la pantalla. Busca «Fuente» o «Entrada»: las pulsaciones cortas avanzan y una larga selecciona."],
-            ["Usa tu teléfono", "Abre Zapio en el mismo Wi-Fi que la TV. Toca Inicio y busca la entrada HDMI en la pantalla, con las flechas y OK."]
+            ["Usa tu teléfono", "Abre Zapio en el mismo Wi-Fi que la TV. Toca Fuente y elige la entrada HDMI, en el teléfono o en la TV. ¿No sale ninguna lista? Toca Inicio y busca la entrada en la pantalla, con las flechas y OK."]
           ],
           "sections": [
             ["Dónde está HDMI en la pantalla, según la TV", [
@@ -758,15 +1004,17 @@
               "Samsung: en algunos modelos, el pequeño joystick abre un menú que incluye «Fuente». En los más recientes, el botón suele servir solo para apagar, los canales y el volumen: usa el teléfono.",
               "Sony: con tres botones, pulsa varias veces el de encendido hasta llegar a las entradas y elige con + y −. Con un solo botón, cada pulsación avanza y una larga selecciona.",
               "Philips: si es un joystick, una pulsación abre un menú que incluye «Fuentes».",
+              "Panasonic: pulsa varias veces el botón de entrada, detrás de la TV, hasta ver tu aparato. Si hay un solo botón, una pulsación corta abre un pequeño menú.",
+              "Vizio: en los modelos recientes, cada pulsación corta pasa a la entrada siguiente. No lo mantengas pulsado: una pulsación larga apaga la TV.",
               "TCL, Hisense, Xiaomi: sus páginas de ayuda no lo aclaran. Prueba una pulsación corta con la TV encendida."
             ]],
             ["La primera vez, la TV te pide permiso", [
-              "Android TV, Google TV y Fire TV: aparece un código en la pantalla y lo escribes en el teléfono.",
+              "Android TV, Google TV, Fire TV, Philips y Vizio: aparece un código en la pantalla y lo escribes en el teléfono. Las Panasonic recientes también muestran uno.",
               "Samsung y LG: el mensaje aparece una sola vez. Sin ningún control remoto, responde con un teclado de computadora conectado al puerto USB.",
               "Roku: no hay nada que aceptar, pero el ajuste «Control mediante apps móviles» debe estar en «Activado». Nuestra guía de Roku explica cómo."
             ]],
             ["¿La TV no sigue al aparato?", [
-              "Esta función se llama HDMI-CEC y tiene que estar activada en los ajustes de la TV. Cada marca le da un nombre: Anynet+ en Samsung, SimpLink en LG, BRAVIA Sync en Sony, EasyLink en Philips.",
+              "Esta función se llama HDMI-CEC y tiene que estar activada en los ajustes de la TV. Cada marca le da un nombre: Anynet+ en Samsung, SimpLink en LG, BRAVIA Sync en Sony, EasyLink en Philips, VIERA Link en Panasonic.",
               "Puedes activarla con Zapio. Después, la TV pasa sola al aparato que enciendes, incluso sin control remoto."
             ]],
             ["¿La TV no está en tu Wi-Fi?", [
@@ -784,6 +1032,8 @@
             ["LG, el botón de la TV", "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008333-20155122684838/"],
             ["Sony", "https://www.sony.es/electronics/support/articles/00252977"],
             ["Philips", "https://tv-sound-monitors.philips.com/s/article/C%C3%B3mo-utilizar-el-televisor-Philips-sin-el-mando-a-distancia?language=es"],
+            ["Panasonic", "https://panasonic.com/content/dam/Panasonic/nz/pdf-download/TH-49HX900Z-OIB.pdf"],
+            ["Vizio", "https://cdn.vizio.com/user-manual/PDF/2022/TV/2022_V-Series_UM_EN.pdf"],
             ["TCL", "https://support.tcl.com/en_US/how-to-change-inputs-gtv"],
             ["Panasonic, sobre Fire TV", "https://help.na.panasonic.com/answers/how-to-switch-inputs-on-my-amazon-tv/"],
             ["Roku", "https://image.roku.com/c3VwcG9ydC1B/RokuTVUserGuide-15-0-CA.pdf"]
@@ -829,7 +1079,7 @@
           "faq": [
             ["¿Cuánto tiempo se queda una foto en la papelera?", "30 días en Google Fotos y en la Galería de Samsung. Después se borra para siempre."],
             ["¿Puedo recuperar una foto después de vaciar la papelera?", "No, salvo que guardes una copia en otro lugar, por ejemplo en una computadora."],
-            ["¿A dónde van las fotos borradas con Kleara?", "A la papelera de tu app de fotos, durante 30 días, a partir de Android 11. Kleara te recuerda vaciarla para recuperar el espacio enseguida."],
+            ["¿A dónde van las fotos borradas con Kleara?", "A la papelera del teléfono, durante 30 días, a partir de Android 11. El inicio de Kleara muestra cuánto espacio ocupa: puedes vaciarla sin salir de la app, o recuperar una foto."],
             "prix"
           ]
         },
@@ -857,7 +1107,7 @@
             ]]
           ],
           "faq": [
-            ["¿Las capturas que recibo por WhatsApp están en ese álbum?", "No. Tienen otro nombre y están con las fotos de WhatsApp. En Kleara las encuentras con tus otras fotos, mes por mes."],
+            ["¿Las capturas que recibo por WhatsApp están en ese álbum?", "No. Tienen otro nombre y están con las fotos de WhatsApp. En Kleara las encuentras en la lista «WhatsApp»."],
             ["¿Borrar una captura borra el mensaje o el boleto original?", "No. Una captura es solo una imagen de tu pantalla. El original se queda donde estaba."],
             "prive", "prix"
           ]
@@ -871,7 +1121,7 @@
           "etapes": [
             ["Borra los archivos pesados", "En WhatsApp, abre Ajustes, Almacenamiento y datos, y luego Administrar almacenamiento. Empieza por los de más de 5 MB."],
             ["Detén la descarga automática", "En «Almacenamiento y datos», en «Descarga automática», desmarca las fotos y los videos. Se cargarán cuando los toques."],
-            ["Borra las fotos duplicadas", "La misma imagen suele llegar de varios grupos. Nuestra herramienta gratis encuentra las copias sin subir tus fotos."]
+            ["Borra las fotos duplicadas", "La misma imagen suele llegar de varios grupos. «Duplicados», en Kleara, encuentra las copias. Nuestra herramienta gratis también lo hace en el navegador, sin subir tus fotos."]
           ],
           "sections": [
             ["¿Dónde están las fotos que enviaste por WhatsApp?", [
@@ -887,7 +1137,7 @@
           ],
           "faq": [
             ["¿Voy a perder mis chats?", "No. «Administrar almacenamiento» borra fotos, videos y archivos, no los mensajes escritos."],
-            ["¿Kleara también ordena las fotos de WhatsApp?", "Sí, las que tu galería muestra. Están con tus otras fotos, mes por mes."],
+            ["¿Kleara también ordena las fotos de WhatsApp?", "Sí. La lista «WhatsApp» reúne las fotos y los videos recibidos que tu galería muestra. Toca «Seleccionar todo», conserva los que quieras y confirma."],
             "prive", "prix"
           ]
         },
@@ -910,7 +1160,7 @@
               "Una cuenta de Google ofrece 15 GB gratis, compartidos entre Google Fotos, Gmail y Drive. Con una computadora, conecta el teléfono y copia la carpeta DCIM: ahí están las fotos tomadas con la cámara."
             ]],
             ["¿Cómo lo hace Kleara?", [
-              "Kleara muestra tus fotos una por una: desliza a la izquierda para borrar, a la derecha para conservar. Los videos pesados, las capturas de pantalla y las fotos tomadas una tras otra tienen cada uno su lista. El resto está ordenado por mes.",
+              "Kleara muestra tus fotos una por una: desliza a la izquierda para borrar, a la derecha para conservar. Las fotos de WhatsApp, los duplicados, los videos pesados, las capturas de pantalla y las fotos tomadas una tras otra tienen cada uno su lista. El resto está ordenado por mes.",
               "Recuerda lo que ya ordenaste, así que sigues donde lo dejaste. Nada se borra antes de tu última revisión."
             ]]
           ],

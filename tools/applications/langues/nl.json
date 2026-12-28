@@ -28,20 +28,20 @@
     "zapio": {
       "kind": "Afstandsbediening voor je tv via wifi",
       "title": "Zapio: afstandsbediening voor smart-tv op Android",
-      "description": "Afstandsbediening kwijt? Zapio bedient je smart-tv via wifi: Samsung, LG, Android TV, Google TV, Roku en Fire TV.",
+      "description": "Afstandsbediening kwijt? Zapio bedient je smart-tv via wifi: Samsung, LG, Philips, Panasonic, Android TV, Google TV, Roku en Fire TV.",
       "h1": "Afstandsbediening kwijt? Gebruik je telefoon",
       "lead": "Zapio vindt je smart-tv op je wifi thuis. Accepteer één keer op het tv-scherm en je kunt hem bedienen.",
-      "bref": "Zapio is een app voor Android die de afstandsbediening van je smart-tv vervangt en via wifi werkt. Handig als de afstandsbediening kwijt of kapot is of als de batterijen leeg zijn, ook als je telefoon geen infrarood heeft. Werkt met tv’s van Samsung (vanaf 2016) en LG, met Android TV, Google TV en Roku, en met Amazon Fire TV. Geen advertenties, geen account en geen abonnement: de basisbediening is gratis voor één tv, de rest ontgrendel je met één aankoop.",
+      "bref": "Zapio is een app voor Android die de afstandsbediening van je smart-tv vervangt en via wifi werkt. Handig als de afstandsbediening kwijt of kapot is of als de batterijen leeg zijn, ook als je telefoon geen infrarood heeft. Werkt met tv’s van Samsung (vanaf 2016), LG, Philips en Panasonic, met Android TV, Google TV en Roku, en met Amazon Fire TV. Geen advertenties, geen account en geen abonnement: de basisbediening is gratis voor één tv, de rest ontgrendel je met één aankoop.",
       "facts": ["Android", "33 talen", "Geen infrarood nodig", "Basisbediening gratis voor één tv"],
       "features": [
-        ["Ondersteunde tv’s", "Samsung (Tizen, vanaf 2016)", "LG (webOS)", "Android TV en Google TV", "Roku en Amazon Fire TV"],
-        ["Gratis voor één tv", "Pijlen, OK, terug, home en menu", "Volume, dempen en zenders", "Trilling bij elke druk"],
+        ["Ondersteunde tv’s", "Samsung (Tizen, vanaf 2016)", "LG (webOS)", "Philips (Titan OS, Saphi), Panasonic en Vizio", "Android TV en Google TV", "Roku en Amazon Fire TV"],
+        ["Gratis voor één tv", "Pijlen, OK, terug, home, menu en bron", "Volume, dempen en zenders", "Trilling bij elke druk"],
         ["In Zapio Pro", "Touchpad en het toetsenbord van je telefoon", "Snelkoppelingen naar apps en cijfertoetsen", "Meerdere tv’s"]
       ],
       "shots": ["Zapio: de afstandsbediening op het scherm van de telefoon", "Zapio: automatisch zoeken naar de tv", "Zapio: de touchpadmodus"],
       "faq": [
         ["Werkt Zapio zonder infrarood?", "Ja. Zapio gebruikt wifi. Je telefoon en je tv moeten op hetzelfde netwerk zitten."],
-        ["Welke tv’s worden niet ondersteund?", "Vizio, Panasonic, Hisense met VIDAA en tv’s zonder smart-functies."],
+        ["Welke tv’s worden niet ondersteund?", "Hisense met VIDAA, tv’s met TiVo en tv’s zonder smart-functies."],
         ["Kan Zapio de tv aanzetten?", "Alleen als de tv het netwerk in stand-by actief houdt."],
         ["Is Zapio gratis?", "De basisbediening is gratis voor één tv. Met één aankoop ontgrendel je Zapio Pro, zonder abonnement."]
       ]
@@ -201,7 +201,7 @@
           "etapes": [
             ["Zet het apparaat uit en weer aan", "Laat de tv aan staan. Zet de decoder, console of stick uit en weer aan, en start een video of game. Veel tv’s gaan dan vanzelf naar de juiste ingang."],
             ["Probeer de knop op de tv", "Een korte druk opent vaak een klein menu op het scherm. Zoek „Bron” of „Ingang”: met korte drukken ga je verder, lang drukken kiest."],
-            ["Pak je telefoon", "Open Zapio op dezelfde wifi als de tv. Tik op Home en zoek de HDMI-ingang op het scherm, met de pijlen en OK."]
+            ["Pak je telefoon", "Open Zapio op dezelfde wifi als de tv. Tik op Bron en kies de HDMI-ingang, op je telefoon of op de tv. Geen lijst? Tik op Home en zoek de ingang op het scherm, met de pijlen en OK."]
           ],
           "sections": [
             ["Waar vind je HDMI op het scherm", [
@@ -216,14 +216,15 @@
               "Samsung: op sommige modellen opent de kleine joystick een menu met „Bron”. Op de nieuwste doet de knop vaak alleen uitzetten, zenders en volume: gebruik dan je telefoon.",
               "Sony: met drie knoppen druk je een paar keer op de aan-uitknop tot je bij de ingangen bent, en kies je met + en −. Met één knop ga je met korte drukken verder, en lang drukken kiest.",
               "Philips: is het een joystick, dan opent één druk een menu met de bronnen.",
+              "Panasonic: druk een paar keer op de ingangsknop achter op de tv, tot je apparaat verschijnt.",
               "TCL, Hisense, Xiaomi: hun hulppagina’s zeggen er niets over. Probeer een korte druk terwijl de tv aan staat."
             ]],
             ["De eerste keer vraagt de tv om toestemming", [
-              "Android TV, Google TV en Fire TV: er verschijnt een code op het scherm, die je op je telefoon typt.",
+              "Android TV, Google TV, Fire TV en Philips: er verschijnt een code op het scherm, die je op je telefoon typt.",
               "Samsung en LG: de melding verschijnt maar één keer. Heb je geen enkele afstandsbediening, antwoord dan met een computertoetsenbord in de usb-poort."
             ]],
             ["Gaat de tv niet vanzelf mee?", [
-              "Deze functie heet HDMI-CEC en moet aan staan in de instellingen van de tv. Elk merk noemt het anders: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips).",
+              "Deze functie heet HDMI-CEC en moet aan staan in de instellingen van de tv. Elk merk noemt het anders: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips), VIERA Link (Panasonic).",
               "Je zet het aan met Zapio. Daarna gaat de tv vanzelf naar het apparaat dat je aanzet, ook zonder afstandsbediening."
             ]],
             ["Zit de tv niet op je wifi?", [
@@ -258,7 +259,7 @@
         "nom": "Alle merken",
         "lien": "Waar de knop op de tv zit, merk voor merk",
         "titre": "Tv aanzetten zonder afstandsbediening: waar zit de knop? | Zapio",
-        "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Xiaomi: de tekening laat zien waar de knop verstopt zit. Daarna vervangt een Android-telefoon de afstandsbediening.",
+        "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Panasonic, Xiaomi: de tekening laat zien waar de knop zit. Daarna vervangt een Android-telefoon de afstandsbediening.",
         "h1": "Tv aanzetten zonder afstandsbediening: waar zit de knop?",
         "intro": "Bijna elke tv heeft een knop, alleen goed verstopt. Hier lees je waar je hem met je vinger zoekt, merk voor merk. Doet de tv het, dan vervangt een Android-telefoon de afstandsbediening.",
         "places": ["Onder het scherm, in het midden, achter het logo.", "Onder het scherm, aan de rechterkant.", "Achter op de tv: bij de zijkanten, daarna onderaan."],
@@ -269,6 +270,7 @@
           "allumer-tcl": "Achter het logo, naar beneden gericht",
           "allumer-hisense": "Achter het scherm, en anders eronder",
           "allumer-philips": "Een kleine joystick, onderop of achterop",
+          "allumer-panasonic": "Achter op de tv, aan één kant",
           "allumer-xiaomi": "Het logo zelf of achterop"
         },
         "etapes": [
@@ -279,7 +281,7 @@
         "sections": [
           ["Helemaal geen knop?", [
             "Een apparaat op de HDMI-poort kan de tv aanzetten. Stuur een video naar een Chromecast of zet een ingeschakelde Nintendo Switch in de dock: sommige tv’s gaan dan vanzelf aan.",
-            "In de instellingen van de tv moet HDMI-CEC aan staan. Elk merk noemt het anders: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips)."
+            "In de instellingen van de tv moet HDMI-CEC aan staan. Elk merk noemt het anders: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips), VIERA Link (Panasonic)."
           ]],
           ["Blijft het scherm zwart?", [
             "Zoek het kleine lampje, meestal onder aan de tv. Brandt het niet, druk dan de stroomkabel aan beide kanten goed vast en probeer een ander stopcontact, zonder stekkerdoos.",
@@ -291,7 +293,7 @@
         ],
         "faq": [
           ["Kan ik de tv aanzetten met mijn telefoon?", "Ja, als de tv je telefoon al kent en het netwerk in stand-by actief houdt: druk op de aan-uitknop in Zapio. Gebruik de eerste keer de knop op de tv."],
-          ["Welke tv’s bedient Zapio?", "Tv’s van Samsung vanaf 2016 en van LG met webOS vanaf 2014, en tv’s met Google TV, Android TV, Roku of Fire TV. Vizio, Panasonic, Hisense met VIDAA en Philips met Titan OS worden niet ondersteund."],
+          ["Welke tv’s bedient Zapio?", "Tv’s van Samsung vanaf 2016 en van LG met webOS vanaf 2014, de meeste smart-tv’s van Philips en Panasonic, Vizio vanaf 2016, en tv’s met Google TV, Android TV, Roku of Fire TV. Hisense met VIDAA wordt niet ondersteund."],
           "infrarouge", "prix"
         ]
       }

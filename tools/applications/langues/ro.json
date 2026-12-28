@@ -28,20 +28,20 @@
     "zapio": {
       "kind": "Telecomandă TV prin Wi-Fi",
       "title": "Zapio: telecomandă pentru televizor Smart TV pe Android",
-      "description": "Ai pierdut telecomanda? Zapio controlează televizorul Smart TV prin Wi-Fi: Samsung, LG, Android TV, Google TV, Roku și Fire TV.",
+      "description": "Ai pierdut telecomanda? Zapio controlează televizorul Smart TV prin Wi-Fi: Samsung, LG, Philips, Panasonic, Android TV, Google TV, Roku și Fire TV.",
       "h1": "Ai pierdut telecomanda? Folosește telefonul",
       "lead": "Zapio găsește televizorul Smart TV în rețeaua Wi-Fi de acasă. Accepți o dată pe ecranul televizorului și gata, îl controlezi.",
-      "bref": "Zapio este o aplicație pentru Android care înlocuiește telecomanda televizorului Smart TV și funcționează prin Wi-Fi. E utilă când telecomanda s-a pierdut, s-a stricat sau are bateriile descărcate, chiar dacă telefonul nu are infraroșu. Merge cu televizoare Samsung (din 2016), LG, Android TV, Google TV și Roku, precum și cu Amazon Fire TV. Fără reclame, fără cont și fără abonament: telecomanda de bază este gratuită pentru un televizor, iar o singură plată deblochează restul.",
+      "bref": "Zapio este o aplicație pentru Android care înlocuiește telecomanda televizorului Smart TV și funcționează prin Wi-Fi. E utilă când telecomanda s-a pierdut, s-a stricat sau are bateriile descărcate, chiar dacă telefonul nu are infraroșu. Merge cu televizoare Samsung (din 2016), LG, Philips, Panasonic, Android TV, Google TV și Roku, precum și cu Amazon Fire TV. Fără reclame, fără cont și fără abonament: telecomanda de bază este gratuită pentru un televizor, iar o singură plată deblochează restul.",
       "facts": ["Android", "33 de limbi", "Fără infraroșu", "Telecomandă de bază gratuită pentru un televizor"],
       "features": [
-        ["Televizoare compatibile", "Samsung (Tizen, din 2016)", "LG (webOS)", "Android TV și Google TV", "Roku și Amazon Fire TV"],
-        ["Gratuit pentru un televizor", "Săgeți, OK, înapoi, acasă și meniu", "Volum, fără sunet și canale", "Vibrație la apăsare"],
+        ["Televizoare compatibile", "Samsung (Tizen, din 2016)", "LG (webOS)", "Philips (Titan OS, Saphi), Panasonic și Vizio", "Android TV și Google TV", "Roku și Amazon Fire TV"],
+        ["Gratuit pentru un televizor", "Săgeți, OK, înapoi, acasă, meniu și sursă", "Volum, fără sunet și canale", "Vibrație la apăsare"],
         ["În Zapio Pro", "Touchpad și tastatura telefonului", "Scurtături către aplicații și tastatură numerică", "Mai multe televizoare"]
       ],
       "shots": ["Zapio: telecomanda pe ecranul telefonului", "Zapio: căutarea automată a televizorului", "Zapio: modul touchpad"],
       "faq": [
         ["Funcționează Zapio fără infraroșu?", "Da. Zapio folosește Wi-Fi. Telefonul și televizorul trebuie să fie în aceeași rețea."],
-        ["Ce televizoare nu sunt compatibile?", "Vizio, Panasonic, Hisense cu sistemul VIDAA și televizoarele fără funcții Smart TV."],
+        ["Ce televizoare nu sunt compatibile?", "Hisense cu sistemul VIDAA, televizoarele cu TiVo și cele fără funcții Smart TV."],
         ["Poate Zapio să pornească televizorul?", "Doar dacă televizorul păstrează rețeaua activă în standby."],
         ["Este Zapio gratuit?", "Telecomanda de bază este gratuită pentru un televizor. O singură plată deblochează Zapio Pro, fără abonament."]
       ]
@@ -201,7 +201,7 @@
           "etapes": [
             ["Oprește și pornește aparatul", "Cu televizorul pornit, oprește decodorul, consola sau stickul, pornește-l din nou și lansează un film sau un joc. Multe televizoare trec atunci singure pe intrarea potrivită."],
             ["Încearcă butonul de pe televizor", "O apăsare scurtă deschide adesea un mic meniu pe ecran. Caută „Sursă” sau „Intrare”: apăsările scurte te mută, una lungă alege."],
-            ["Ia telefonul", "Deschide Zapio pe același Wi-Fi ca televizorul. Atinge Acasă, apoi caută intrarea HDMI pe ecran, cu săgețile și OK."]
+            ["Ia telefonul", "Deschide Zapio pe același Wi-Fi ca televizorul. Atinge Sursă, apoi alege intrarea HDMI, pe telefon sau pe televizor. Nu apare nicio listă? Atinge Acasă, apoi caută intrarea pe ecran, cu săgețile și OK."]
           ],
           "sections": [
             ["Unde găsești HDMI pe ecran", [
@@ -216,14 +216,15 @@
               "Samsung: la unele modele, micul joystick deschide un meniu în care se află „Sursă”. La cele mai noi, butonul controlează adesea doar oprirea, canalele și volumul: folosește telefonul.",
               "Sony: cu trei butoane, apasă de mai multe ori butonul de pornire până ajungi la intrări, apoi alege cu + și −. Cu un singur buton, apăsările scurte te mută, iar una lungă alege.",
               "Philips: dacă e un joystick, o apăsare deschide un meniu în care se află sursele.",
+              "Panasonic: apasă de mai multe ori butonul de intrare din spatele televizorului, până apare dispozitivul tău.",
               "TCL, Hisense, Xiaomi: paginile lor de ajutor nu precizează. Încearcă o apăsare scurtă cu televizorul pornit."
             ]],
             ["Prima dată, televizorul îți cere permisiunea", [
-              "Android TV, Google TV și Fire TV: pe ecran apare un cod, pe care îl scrii pe telefon.",
+              "Android TV, Google TV, Fire TV și Philips: pe ecran apare un cod, pe care îl scrii pe telefon.",
               "Samsung și LG: mesajul apare o singură dată. Fără nicio telecomandă, răspunde cu o tastatură de calculator conectată la portul USB."
             ]],
             ["Televizorul nu trece singur pe aparat?", [
-              "Funcția se numește HDMI-CEC și trebuie activată în setările televizorului. Fiecare marcă o numește altfel: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips).",
+              "Funcția se numește HDMI-CEC și trebuie activată în setările televizorului. Fiecare marcă o numește altfel: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips), VIERA Link (Panasonic).",
               "O poți activa cu Zapio. Apoi televizorul trece singur pe aparatul pe care îl pornești, chiar și fără telecomandă."
             ]],
             ["Televizorul nu e pe Wi-Fi-ul tău?", [
@@ -258,7 +259,7 @@
         "nom": "Toate mărcile",
         "lien": "Unde este butonul de pe televizor, marcă după marcă",
         "titre": "Cum pornești televizorul fără telecomandă: unde e butonul? | Zapio",
-        "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Xiaomi: desenul arată unde e ascuns butonul. Apoi un telefon Android ține loc de telecomandă.",
+        "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Panasonic, Xiaomi: desenul arată unde e ascuns butonul. Apoi un telefon Android ține loc de telecomandă.",
         "h1": "Cum pornești televizorul fără telecomandă: unde e butonul?",
         "intro": "Aproape orice televizor are un buton, doar că e bine ascuns. Iată unde să îl cauți cu degetul, marcă după marcă. După ce televizorul pornește, un telefon Android ține loc de telecomandă.",
         "places": ["Sub ecran, la mijloc, în spatele logoului.", "Sub ecran, în partea dreaptă.", "În spatele televizorului: pe margini, apoi jos."],
@@ -269,6 +270,7 @@
           "allumer-tcl": "În spatele logoului, îndreptat în jos",
           "allumer-hisense": "În spatele ecranului, iar dacă nu, sub el",
           "allumer-philips": "Un mic joystick, dedesubt sau în spate",
+          "allumer-panasonic": "În spatele televizorului, într-o parte",
           "allumer-xiaomi": "Chiar logoul sau în spate"
         },
         "etapes": [
@@ -279,7 +281,7 @@
         "sections": [
           ["Nu există niciun buton?", [
             "Un aparat conectat prin HDMI poate porni televizorul. Trimite un videoclip către Chromecast sau pune consola Nintendo Switch pornită în stația de andocare: unele televizoare pornesc atunci singure.",
-            "În setările televizorului trebuie să fie activat HDMI-CEC. Fiecare marcă îl numește altfel: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips)."
+            "În setările televizorului trebuie să fie activat HDMI-CEC. Fiecare marcă îl numește altfel: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips), VIERA Link (Panasonic)."
           ]],
           ["Ecranul rămâne negru?", [
             "Caută ledul mic, de obicei în partea de jos a televizorului. Dacă nu luminează, apasă bine cablul de alimentare la ambele capete, apoi încearcă altă priză, fără prelungitor.",
@@ -291,7 +293,7 @@
         ],
         "faq": [
           ["Pot porni televizorul cu telefonul?", "Da, dacă televizorul îți cunoaște deja telefonul și păstrează rețeaua activă în standby: apasă butonul de pornire în Zapio. Prima dată, folosește butonul de pe televizor."],
-          ["Ce televizoare controlează Zapio?", "Televizoarele Samsung din 2016 încoace, LG cu webOS din 2014 încoace și televizoarele cu Google TV, Android TV, Roku sau Fire TV. Vizio, Panasonic, Hisense cu VIDAA și Philips cu Titan OS nu sunt compatibile."],
+          ["Ce televizoare controlează Zapio?", "Televizoarele Samsung din 2016 încoace, LG cu webOS din 2014 încoace, majoritatea televizoarelor Smart TV Philips și Panasonic, Vizio din 2016 încoace și televizoarele cu Google TV, Android TV, Roku sau Fire TV. Hisense cu VIDAA nu este compatibil."],
           "infrarouge", "prix"
         ]
       }

@@ -28,20 +28,20 @@
     "zapio": {
       "kind": "Pilot do telewizora przez Wi-Fi",
       "title": "Zapio: pilot do telewizora Smart TV na Androida",
-      "description": "Zgubiony pilot? Zapio steruje telewizorem Smart TV przez Wi-Fi: Samsung, LG, Android TV, Google TV, Roku i Fire TV.",
+      "description": "Zgubiony pilot? Zapio steruje telewizorem Smart TV przez Wi-Fi: Samsung, LG, Philips, Panasonic, Android TV, Google TV, Roku i Fire TV.",
       "h1": "Zgubiony pilot? Użyj telefonu",
       "lead": "Zapio znajdzie Twój telewizor Smart TV w domowym Wi-Fi. Zaakceptuj raz na ekranie telewizora i już nim sterujesz.",
-      "bref": "Zapio to aplikacja na Androida, która zastępuje pilota do telewizora Smart TV i działa przez Wi-Fi. Przydaje się, gdy pilot się zgubił, zepsuł albo ma wyczerpane baterie, nawet jeśli telefon nie ma podczerwieni. Działa z telewizorami Samsung (od 2016 roku), LG, Android TV, Google TV i Roku oraz z Amazon Fire TV. Bez reklam, bez konta i bez subskrypcji: podstawowy pilot jest darmowy dla jednego telewizora, a jednorazowy zakup odblokowuje resztę.",
+      "bref": "Zapio to aplikacja na Androida, która zastępuje pilota do telewizora Smart TV i działa przez Wi-Fi. Przydaje się, gdy pilot się zgubił, zepsuł albo ma wyczerpane baterie, nawet jeśli telefon nie ma podczerwieni. Działa z telewizorami Samsung (od 2016 roku), LG, Philips, Panasonic, Android TV, Google TV i Roku oraz z Amazon Fire TV. Bez reklam, bez konta i bez subskrypcji: podstawowy pilot jest darmowy dla jednego telewizora, a jednorazowy zakup odblokowuje resztę.",
       "facts": ["Android", "33 języki", "Bez podczerwieni", "Podstawowy pilot za darmo dla jednego telewizora"],
       "features": [
-        ["Obsługiwane telewizory", "Samsung (Tizen, od 2016 roku)", "LG (webOS)", "Android TV i Google TV", "Roku i Amazon Fire TV"],
-        ["Za darmo dla jednego telewizora", "Strzałki, OK, wstecz, ekran główny i menu", "Głośność, wyciszenie i kanały", "Wibracja przy naciśnięciu"],
+        ["Obsługiwane telewizory", "Samsung (Tizen, od 2016 roku)", "LG (webOS)", "Philips (Titan OS, Saphi), Panasonic i Vizio", "Android TV i Google TV", "Roku i Amazon Fire TV"],
+        ["Za darmo dla jednego telewizora", "Strzałki, OK, wstecz, ekran główny, menu i źródło", "Głośność, wyciszenie i kanały", "Wibracja przy naciśnięciu"],
         ["W Zapio Pro", "Touchpad i klawiatura telefonu", "Skróty do aplikacji i klawiatura numeryczna", "Kilka telewizorów"]
       ],
       "shots": ["Zapio: pilot na ekranie telefonu", "Zapio: automatyczne wyszukiwanie telewizora", "Zapio: tryb touchpada"],
       "faq": [
         ["Czy Zapio działa bez podczerwieni?", "Tak. Zapio używa Wi-Fi. Telefon i telewizor muszą być w tej samej sieci."],
-        ["Które telewizory nie są obsługiwane?", "Vizio, Panasonic, Hisense z systemem VIDAA i telewizory bez funkcji Smart TV."],
+        ["Które telewizory nie są obsługiwane?", "Hisense z systemem VIDAA, telewizory z systemem TiVo i telewizory bez funkcji Smart TV."],
         ["Czy Zapio może włączyć telewizor?", "Tylko wtedy, gdy telewizor utrzymuje sieć w trybie czuwania."],
         ["Czy Zapio jest darmowe?", "Podstawowy pilot jest darmowy dla jednego telewizora. Jednorazowy zakup odblokowuje Zapio Pro, bez subskrypcji."]
       ]
@@ -201,7 +201,7 @@
           "etapes": [
             ["Wyłącz i włącz urządzenie", "Przy włączonym telewizorze wyłącz dekoder, konsolę lub przystawkę, włącz ponownie i uruchom film albo grę. Wiele telewizorów samo przełącza się wtedy na właściwe wejście."],
             ["Spróbuj przycisku na telewizorze", "Krótkie naciśnięcie często otwiera na ekranie małe menu. Poszukaj słowa „Źródło” lub „Wejście”: krótkie naciśnięcia przesuwają, długie wybiera."],
-            ["Sięgnij po telefon", "Otwórz Zapio w tej samej sieci Wi-Fi co telewizor. Dotknij „Ekran główny”, a potem znajdź wejście HDMI na ekranie, strzałkami i przyciskiem OK."]
+            ["Sięgnij po telefon", "Otwórz Zapio w tej samej sieci Wi-Fi co telewizor. Dotknij „Źródło” i wybierz wejście HDMI, w telefonie lub na telewizorze. Nie ma listy? Dotknij „Ekran główny”, a potem znajdź wejście na ekranie, strzałkami i przyciskiem OK."]
           ],
           "sections": [
             ["Gdzie na ekranie jest HDMI", [
@@ -216,14 +216,15 @@
               "Samsung: w niektórych modelach mały dżojstik otwiera menu, w którym jest „Źródło”. W najnowszych przycisk często obsługuje tylko wyłączanie, kanały i głośność: użyj telefonu.",
               "Sony: przy trzech przyciskach naciśnij kilka razy przycisk zasilania, aż dojdziesz do wejść, i wybierz przyciskami + i −. Przy jednym przycisku krótkie naciśnięcia przesuwają, a długie wybiera.",
               "Philips: jeśli to dżojstik, jedno naciśnięcie otwiera menu, w którym są źródła.",
+              "Panasonic: naciśnij kilka razy przycisk wejścia z tyłu telewizora, aż pojawi się Twoje urządzenie.",
               "TCL, Hisense, Xiaomi: ich strony pomocy tego nie wyjaśniają. Spróbuj krótkiego naciśnięcia przy włączonym telewizorze."
             ]],
             ["Za pierwszym razem telewizor prosi o zgodę", [
-              "Android TV, Google TV i Fire TV: na ekranie pojawia się kod, który wpisujesz w telefonie.",
+              "Android TV, Google TV, Fire TV i Philips: na ekranie pojawia się kod, który wpisujesz w telefonie.",
               "Samsung i LG: komunikat pojawia się tylko raz. Bez żadnego pilota odpowiedz klawiaturą komputerową podłączoną do portu USB."
             ]],
             ["Telewizor nie przełącza się sam?", [
-              "Ta funkcja nazywa się HDMI-CEC i musi być włączona w ustawieniach telewizora. Każda marka nazywa ją inaczej: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips).",
+              "Ta funkcja nazywa się HDMI-CEC i musi być włączona w ustawieniach telewizora. Każda marka nazywa ją inaczej: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips), VIERA Link (Panasonic).",
               "Możesz ją włączyć przez Zapio. Potem telewizor sam przełączy się na urządzenie, które włączysz, nawet bez pilota."
             ]],
             ["Telewizor nie jest w Twojej sieci Wi-Fi?", [
@@ -258,7 +259,7 @@
         "nom": "Wszystkie marki",
         "lien": "Gdzie jest przycisk na telewizorze, marka po marce",
         "titre": "Jak włączyć telewizor bez pilota: gdzie jest przycisk? | Zapio",
-        "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Xiaomi: rysunek pokazuje, gdzie ukryto przycisk. Potem telefon z Androidem zastępuje pilota.",
+        "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Panasonic, Xiaomi: rysunek pokazuje, gdzie ukryto przycisk. Potem telefon z Androidem zastępuje pilota.",
         "h1": "Jak włączyć telewizor bez pilota: gdzie jest przycisk?",
         "intro": "Prawie każdy telewizor ma przycisk, tylko dobrze ukryty. Oto gdzie go szukać palcem, marka po marce. Gdy telewizor już działa, telefon z Androidem zastąpi pilota.",
         "places": ["Pod ekranem, pośrodku, za logo.", "Pod ekranem, po prawej stronie.", "Z tyłu telewizora: przy bokach, potem na dole."],
@@ -269,6 +270,7 @@
           "allumer-tcl": "Za logo, skierowany w dół",
           "allumer-hisense": "Za ekranem, a jeśli nie, to pod nim",
           "allumer-philips": "Mały dżojstik, pod spodem albo z tyłu",
+          "allumer-panasonic": "Z tyłu telewizora, z jednej strony",
           "allumer-xiaomi": "Samo logo albo z tyłu"
         },
         "etapes": [
@@ -279,7 +281,7 @@
         "sections": [
           ["Nie ma żadnego przycisku?", [
             "Telewizor może włączyć urządzenie podłączone przez HDMI. Wyślij film na Chromecasta albo włóż włączoną konsolę Nintendo Switch do stacji dokującej: niektóre telewizory włączą się wtedy same.",
-            "W ustawieniach telewizora musi być włączone HDMI-CEC. Każda marka nazywa je inaczej: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips)."
+            "W ustawieniach telewizora musi być włączone HDMI-CEC. Każda marka nazywa je inaczej: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips), VIERA Link (Panasonic)."
           ]],
           ["Ekran pozostaje czarny?", [
             "Poszukaj małej diody, zwykle na dole telewizora. Jeśli nie świeci, dociśnij przewód zasilający z obu stron, a potem spróbuj innego gniazdka, bez listwy.",
@@ -291,7 +293,7 @@
         ],
         "faq": [
           ["Czy mogę włączyć telewizor telefonem?", "Tak, jeśli telewizor zna już Twój telefon i utrzymuje sieć w trybie czuwania: naciśnij przycisk zasilania w Zapio. Za pierwszym razem użyj przycisku na telewizorze."],
-          ["Jakimi telewizorami steruje Zapio?", "Telewizorami Samsung od 2016 roku, LG z webOS od 2014 roku oraz telewizorami z Google TV, Android TV, Roku lub Fire TV. Vizio, Panasonic, Hisense z VIDAA i Philips z Titan OS nie są obsługiwane."],
+          ["Jakimi telewizorami steruje Zapio?", "Telewizorami Samsung od 2016 roku, LG z webOS od 2014 roku, większością telewizorów Smart TV Philips i Panasonic, Vizio od 2016 roku oraz telewizorami z Google TV, Android TV, Roku lub Fire TV. Hisense z VIDAA nie jest obsługiwany."],
           "infrarouge", "prix"
         ]
       }

@@ -13,7 +13,8 @@
       "roku": ["Roku", "Zapio la commande, une fois les applications de télécommande autorisées dans ses paramètres. Le guide explique comment, sans télécommande."],
       "firetv": ["Fire TV", "Zapio la commande. Un code de 4 chiffres s’affiche : tapez-le sur le téléphone."],
       "vidaa": ["VIDAA", "Zapio ne la commande pas. Prenez plutôt l’application mobile VIDAA, faite pour ces télés."],
-      "titan": ["Titan OS", "Zapio ne la commande pas. Prenez plutôt l’application Philips Smart TV, faite pour ces télés."]
+      "titan": ["Titan OS ou Saphi", "Zapio la commande. Si un code de 4 chiffres s’affiche, tapez-le sur le téléphone."],
+      "viera": ["VIERA (my Home Screen)", "Zapio la commande. Les modèles récents affichent un code de 4 chiffres, une seule fois."]
     },
     "guide": "Voir le guide",
     "sources": "D’après les pages d’aide officielles :",
@@ -26,7 +27,7 @@
         "id": "allumer", "adresse": "allumer-tv-sans-telecommande", "nom": "Toutes les marques", "tele": "une télé",
         "lien": "Où est le bouton de la télé, marque par marque",
         "titre": "Allumer une télé sans télécommande : où est le bouton ? | Zapio",
-        "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Xiaomi : un dessin montre où se cache le bouton. Ensuite, votre téléphone Android remplace la télécommande.",
+        "description": "Samsung, LG, Sony, TCL, Hisense, Vizio, Philips, Panasonic, Xiaomi : un dessin montre où est le bouton. Puis votre téléphone remplace la télécommande.",
         "h1": "Allumer une télé sans télécommande : où est le bouton ?",
         "intro": "Presque toutes les télés ont un bouton, mais il est bien caché. Voici où passer la main selon la marque. Une fois la télé allumée, votre téléphone Android remplace la télécommande.",
         "places": ["Sous l’écran, au centre, derrière le logo.", "Sous l’écran, à droite.", "Derrière la télé : le long des côtés, puis en bas."],
@@ -36,8 +37,10 @@
           "allumer-sony": "Sous l’écran, à droite du logo",
           "allumer-tcl": "Derrière le logo, tourné vers le bas",
           "allumer-hisense": "Derrière l’écran, sinon dessous",
+          "allumer-vizio": "Sous l’écran, ou derrière",
           "allumer-roku": "Sous l’écran, au centre, ou derrière",
           "allumer-philips": "Un petit joystick, dessous ou derrière",
+          "allumer-panasonic": "Derrière la télé, sur un côté",
           "allumer-xiaomi": "Le logo lui-même, ou derrière"
         },
         "etapes": [
@@ -48,7 +51,7 @@
         "sections": [
           ["Vraiment aucun bouton ?", [
             "Un appareil relié en HDMI peut allumer la télé à votre place. Lancez une vidéo vers un Chromecast, ou posez une console Nintendo Switch allumée sur son socle : certaines télés s’allument alors toutes seules.",
-            "Il faut que la fonction HDMI-CEC soit activée sur la télé. Chaque marque lui donne un nom : Anynet+ chez Samsung, SimpLink chez LG, BRAVIA Sync chez Sony, EasyLink chez Philips."
+            "Il faut que la fonction HDMI-CEC soit activée sur la télé. Chaque marque lui donne un nom : Anynet+ chez Samsung, SimpLink chez LG, BRAVIA Sync chez Sony, EasyLink chez Philips, VIERA Link chez Panasonic."
           ]],
           ["La télé reste noire ?", [
             "Cherchez le petit voyant, souvent en bas de l’écran. S’il est éteint, enfoncez bien le câble aux deux bouts, puis essayez une autre prise, sans multiprise.",
@@ -60,7 +63,7 @@
         ],
         "faq": [
           ["Puis-je allumer la télé avec mon téléphone ?", "Oui, si elle connaît déjà votre téléphone et garde son réseau actif en veille : touchez Marche/Arrêt dans Zapio. La première fois, servez-vous de son bouton."],
-          ["Quelles télés Zapio commande-t-elle ?", "Les Samsung à partir de 2016, les LG sous webOS à partir de 2014, et les télés sous Google TV, Android TV, Roku ou Fire TV. Les Vizio, les Panasonic, les Hisense sous VIDAA et les Philips sous Titan OS ne sont pas prises en charge."],
+          ["Quelles télés Zapio commande-t-elle ?", "Les Samsung à partir de 2016, les LG sous webOS à partir de 2014, la plupart des télés connectées Philips et Panasonic, les Vizio depuis 2016, et les télés sous Google TV, Android TV, Roku ou Fire TV. Les Hisense sous VIDAA ne sont pas prises en charge."],
           "infrarouge", "prix"
         ],
         "sources": [
@@ -71,6 +74,8 @@
           ["Hisense", "https://files.hisense-usa.com/download/f2567eacbd352dfc"],
           ["Roku", "https://image.roku.com/c3VwcG9ydC1B/RokuTVUserGuide-15-0-CA.pdf"],
           ["Philips", "https://tv-sound-monitors.philips.com/s/article/Comment-utiliser-le-t%C3%A9l%C3%A9viseur-Philips-sans-la-t%C3%A9l%C3%A9commande?language=fr"],
+          ["Vizio", "https://cdn.vizio.com/user-manual/PDF/2022/TV/2022_V-Series_UM_EN.pdf"],
+          ["Panasonic", "https://panasonic.com/content/dam/Panasonic/nz/pdf-download/TH-49HX900Z-OIB.pdf"],
           ["Xiaomi", "https://www.mi.com/global/support/article/KA-12968/"],
           ["Google", "https://support.google.com/chromecast/answer/7199917?hl=fr"],
           ["Nintendo", "https://www.nintendo.com/my/support/qa/detail/34225"]
@@ -310,7 +315,7 @@
         ],
         "faq": [
           ["Comment savoir si j’ai une Roku TV ?", "Le mot Roku s’affiche quand elle démarre. TCL, Hisense, Philips ou Onn vendent des Roku TV, mais aussi des télés avec un autre système : c’est ce mot qui compte, pas la marque."],
-          ["Où est le bouton d’une télé Onn ?", "Sa place change selon le modèle : cherchez d’abord sous l’écran, puis derrière. Le manuel des Onn sous Roku demande de garder le doigt dessus. Si Roku s’affiche au démarrage, Zapio commande la télé."],
+          ["Où est le bouton d’une télé Onn ?", "Sa place change selon le modèle : cherchez d’abord sous l’écran, puis derrière. Le manuel des Onn sous Roku demande de garder le doigt dessus. Si Roku ou Vizio s’affiche au démarrage, Zapio commande la télé."],
           ["Mon téléphone peut-il l’allumer tout de suite ?", "Oui, si le démarrage rapide et le contrôle par applis mobiles étaient déjà activés. Sinon, appuyez une fois sur le bouton de la télé."],
           "infrarouge", "prix"
         ],
@@ -319,6 +324,47 @@
           ["Roku, guide en français", "https://image.roku.com/c3VwcG9ydC1B/Roku-TV-User-Guide-10.5/fr-CA.pdf"],
           ["TCL Canada, démarrage rapide", "https://support.tcl.com/fr_CA/us-how-to-enable-fast-tv-start-rokutv"],
           ["Onn, manuel", "https://content.syndigo.com/asset/aaee3048-e325-45b7-a73a-6fc8f1e9766c/original.pdf"]
+        ]
+      },
+      {
+        "id": "allumer-vizio", "adresse": "allumer-tv-vizio-sans-telecommande", "nom": "Vizio", "tele": "une télé Vizio",
+        "lien": "Où est le bouton d’une télé Vizio ?",
+        "titre": "Allumer une télé Vizio sans télécommande : où est le bouton ? | Zapio",
+        "description": "Sous l’écran sur les Vizio récentes, derrière sur les plus anciennes : un dessin montre où. Ensuite, votre téléphone Android remplace la télécommande.",
+        "h1": "Allumer une télé Vizio sans télécommande : où est le bouton ?",
+        "intro": "Vizio a changé le bouton de place : il est sous l’écran sur les modèles récents, derrière la télé sur les plus anciens. Voici où le chercher, ce qu’il fait, puis comment continuer avec votre téléphone Android.",
+        "places": ["Sous l’écran, juste sous le capteur de la télécommande, sur les modèles récents.", "Derrière la télé, sur les modèles plus anciens."],
+        "etapes": [
+          ["Appuyez une fois", "La télé s’allume. Relâchez tout de suite : un appui long l’éteint."],
+          ["Ouvrez Zapio", "Gardez le téléphone sur le même Wi-Fi que la télé. Zapio la trouve toute seule : touchez son nom."],
+          ["Tapez le code de 4 chiffres", "Il s’affiche sur la télé, une seule fois."]
+        ],
+        "sections": [
+          ["Attention à l’appui trop long", [
+            "Sur les modèles récents, télé allumée, un appui de 3 secondes l’éteint. À 12 secondes, elle revient aux réglages d’usine, et il faut tout recommencer : relâchez avant."
+          ]],
+          ["Passer sur HDMI sans télécommande", [
+            "Sur les modèles récents, télé allumée, chaque appui court passe à la source suivante. Appuyez jusqu’à voir votre console ou votre décodeur. Sur ceux de 2019 et 2020, un bouton Input, derrière la télé, ouvre la liste des sources."
+          ]],
+          ["Et une télé Onn ?", [
+            "Sur les Onn sous Vizio OS, le bouton est sous la télé. Zapio les commande de la même façon."
+          ], "vizio"],
+          ["La télé Vizio reste noire ?", [
+            "Enfoncez bien le câble aux deux bouts, puis essayez une autre prise, sans multiprise. Laissez la télé débranchée une minute avant d’essayer encore."
+          ]],
+          ["La télé cherche encore l’ancien Wi-Fi ?", [
+            "Après un déménagement ou un changement de box, un seul téléphone Android suffit pour la reconnecter."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["Puis-je allumer la télé avec mon téléphone ?", "Oui, une fois le démarrage rapide choisi sur la télé : Menu › Système › Mode d’allumage › Démarrage rapide (Quick Start). Les Vizio sont livrées en mode Éco, qui ne le permet pas."],
+          ["Quelles télés Vizio fonctionnent avec Zapio ?", "Celles avec SmartCast ou Vizio OS, vendues depuis 2016. Les Vizio plus anciennes ne sont pas prises en charge."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["manuel Vizio V-Series 2022", "https://cdn.vizio.com/user-manual/PDF/2022/TV/2022_V-Series_UM_EN.pdf"],
+          ["manuel Vizio V5-Series 2020", "https://cdn.vizio.com/user-manual/PDF/2020/TV/V5-Series_V435-H1_V435-H11_V555-H1_V555-H11_V585-H1_V585-H11_V705-H1_UM-ENG.pdf"],
+          ["manuel Onn sous Vizio OS", "https://onntvsupport.com/sites/default/files/products/docs/onn_Vizio_User_Manual.pdf"]
         ]
       },
       {
@@ -332,17 +378,17 @@
         "etapes": [
           ["Appuyez sur le joystick", "La télé s’allume. Certains modèles ont plutôt un interrupteur, en bas à droite."],
           ["Ouvrez Zapio", "Gardez le téléphone sur le même Wi-Fi que la télé. Zapio la trouve toute seule : touchez son nom."],
-          ["Suivez ce que montre la télé", "Google TV et Android TV affichent un code à taper sur le téléphone. Sur un Roku, il y a un réglage à changer, une seule fois."]
+          ["Suivez ce que montre la télé", "La plupart des Philips affichent un code à taper sur le téléphone. Sur un Roku, il y a un réglage à changer, une seule fois."]
         ],
-        "systemes": ["google", "roku", "titan"],
+        "systemes": ["titan", "google", "roku"],
         "sections": [
           ["Le joystick dépanne en attendant", [
             "Télé allumée, appuyez dessus : un menu s’affiche. Poussez à gauche ou à droite pour choisir le volume, les chaînes ou les sources, puis en haut ou en bas pour régler.",
             "Pour éteindre, choisissez l’icône de veille, puis appuyez. Sur certains modèles, le joystick ne sert qu’à allumer et à éteindre."
           ]],
           ["Une Philips Ambilight de 2026 ?", [
-            "Toutes les télés Philips Ambilight sorties en 2026 sont sous Titan OS, que Zapio ne commande pas. Celles sous Google TV, plus anciennes, fonctionnent avec Zapio."
-          ]],
+            "Toutes les télés Philips Ambilight sorties en 2026 sont sous Titan OS, et non plus sous Google TV. Zapio commande les deux. Seul le code change : 4 chiffres au lieu de 6 caractères."
+          ], "philips"],
           ["La télé Philips reste noire ?", [
             "Si votre modèle a un interrupteur en bas à droite, il doit être sur marche. Vérifiez aussi le câble aux deux bouts, puis la prise avec un autre appareil."
           ]],
@@ -352,7 +398,7 @@
         ],
         "faq": [
           ["Je ne trouve aucun bouton. Que faire ?", "Sentez le bord du bas avec les doigts, puis l’arrière : le joystick dépasse à peine. Un Chromecast ou une console Nintendo Switch reliés en HDMI peuvent aussi allumer la télé, si la fonction EasyLink (HDMI-CEC) est activée : lancez une vidéo vers le Chromecast, ou posez la console allumée sur son socle."],
-          ["Quelles télés Philips fonctionnent avec Zapio ?", "Celles sous Google TV, Android TV ou Roku. Les Philips sous Titan OS, ou sans l’un de ces systèmes, ne sont pas prises en charge."],
+          ["Quelles télés Philips fonctionnent avec Zapio ?", "Celles sous Titan OS, Saphi, Google TV, Android TV ou Roku, et beaucoup de modèles connectés plus anciens. Les Philips qui ne se connectent pas à Internet ne sont pas prises en charge."],
           "infrarouge", "prix"
         ],
         "sources": [
@@ -360,6 +406,49 @@
           ["manuel Philips 8209", "https://www.documents.philips.com/assets/20240628/6cbf69fa52f645c3a430b19d006bc7cb.pdf"],
           ["manuel Philips OLED911", "https://www.documents.philips.com/assets/20260622/bd82c86693d948f8bf58b4710088f2b1.pdf"],
           ["heise, sur Titan OS", "https://heise.de/-11223309"]
+        ]
+      },
+      {
+        "id": "allumer-panasonic", "adresse": "allumer-tv-panasonic-sans-telecommande", "nom": "Panasonic", "tele": "une télé Panasonic",
+        "lien": "Où sont les boutons d’une télé Panasonic ?",
+        "titre": "Allumer une TV Panasonic sans télécommande : où est le bouton ? | Zapio",
+        "description": "Les boutons d’une Panasonic sont derrière la télé, sur un côté. Ce que fait chacun, comment ouvrir le menu, puis comment continuer avec un téléphone.",
+        "h1": "Allumer une télé Panasonic sans télécommande : où est le bouton ?",
+        "intro": "Sur une Panasonic VIERA, les boutons sont derrière la télé, sur un côté. Ils font plus que l’allumer : ils ouvrent aussi le menu. Ensuite, votre téléphone Android prend le relais.",
+        "places": ["Derrière la télé : le long des côtés, puis en bas."],
+        "etapes": [
+          ["Vérifiez l’interrupteur", "Il est avec les autres boutons. Sur marche, un voyant rouge ou vert s’allume devant."],
+          ["Réveillez la télé", "Voyant rouge ? Gardez le doigt une seconde sur un bouton de chaîne. Rien ? Essayez de même le bouton de source."],
+          ["Ouvrez Zapio", "Gardez le téléphone sur le même Wi-Fi que la télé. Zapio la trouve toute seule : touchez son nom, puis tapez le code s’il y en a un."]
+        ],
+        "systemes": ["viera", "google", "firetv", "roku"],
+        "sections": [
+          ["Le menu s’ouvre aussi avec ces boutons", [
+            "Gardez le doigt 3 secondes sur le bouton de source : le menu principal s’affiche. Les boutons de chaîne montent et descendent, ceux du volume vont à gauche et à droite, et le bouton de source valide.",
+            "C’est ce que décrivent les manuels de 2013 à 2020. Si la télé n’obéit pas au téléphone, un seul réglage est à changer dans ce menu."
+          ], "panasonic"],
+          ["Un seul bouton ? C’est un modèle plus récent", [
+            "Sur des Panasonic sous Google TV, un appui court allume la télé, un autre affiche un petit menu à l’écran. Les appuis courts avancent, et un appui de plus d’une seconde valide."
+          ]],
+          ["Passer sur HDMI sans télécommande", [
+            "Appuyez plusieurs fois sur le bouton de source, jusqu’à voir votre console ou votre décodeur."
+          ]],
+          ["La télé Panasonic reste noire ?", [
+            "Voyant éteint : vérifiez l’interrupteur derrière la télé, puis le câble aux deux bouts, puis la prise avec un autre appareil."
+          ]],
+          ["La télé cherche encore l’ancien Wi-Fi ?", [
+            "Après un déménagement ou un changement de box, un seul téléphone Android suffit pour la reconnecter."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["Je ne trouve aucun bouton. Que faire ?", "Glissez la main derrière la télé, lentement, d’un côté puis de l’autre, puis en bas. Un Chromecast ou une console Nintendo Switch reliés en HDMI peuvent aussi l’allumer, si la fonction VIERA Link (HDMI-CEC) est activée : lancez une vidéo vers le Chromecast, ou posez la console allumée sur son socle."],
+          ["Quelles télés Panasonic fonctionnent avec Zapio ?", "La plupart des VIERA connectées vendues depuis 2011, et les Panasonic sous Fire TV, Google TV, Android TV ou Roku. Celles sous TiVo ne sont pas prises en charge."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["manuel Panasonic HX900, de 2020", "https://panasonic.com/content/dam/Panasonic/nz/pdf-download/TH-49HX900Z-OIB.pdf"],
+          ["manuel Panasonic E30, de 2011", "https://www.panasonic.com/content/dam/Panasonic/support_manual/LCD_TV/English_03-other/TH-L42E30A_User_Manual_616463850_616463850_.pdf"],
+          ["manuel Panasonic MX650, sous Google TV", "https://www.panasonic.com/content/dam/panasonic/ph/en/PDF/productPDF/2023/Operating-Instructions-TH-43MX650X.pdf"]
         ]
       },
       {
@@ -417,7 +506,8 @@
       "roku": ["Roku", "Zapio controls it, once remote apps are allowed in its settings. The guide shows how, without a remote."],
       "firetv": ["Fire TV", "Zapio controls it. A 4-digit code appears: type it on the phone."],
       "vidaa": ["VIDAA", "Zapio does not control it. Use the VIDAA mobile app instead, made for these TVs."],
-      "titan": ["Titan OS", "Zapio does not control it. Use the Philips Smart TV app instead, made for these TVs."]
+      "titan": ["Titan OS or Saphi", "Zapio controls it. If a 4-digit code appears, type it on the phone."],
+      "viera": ["VIERA (my Home Screen)", "Zapio controls it. Recent models show a 4-digit code, only once."]
     },
     "guide": "See the guide",
     "sources": "Based on the official help pages:",
@@ -430,7 +520,7 @@
         "id": "allumer", "adresse": "turn-on-tv-without-remote", "nom": "Every brand", "tele": "a TV",
         "lien": "Where the button is, brand by brand",
         "titre": "Turn On a TV Without a Remote: Where Is the Button? | Zapio",
-        "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Xiaomi: a drawing shows where the power button hides. Then your Android phone replaces the remote.",
+        "description": "Samsung, LG, Sony, TCL, Hisense, Vizio, Philips, Panasonic, Xiaomi: a drawing shows where the button hides. Then your Android phone replaces the remote.",
         "h1": "Turn on a TV without a remote: where is the button?",
         "intro": "Almost every TV has a button, but it is well hidden. Here is where to feel for it, brand by brand. Once the TV is on, your Android phone replaces the remote.",
         "places": ["Under the screen, in the middle, behind the logo.", "Under the screen, on the right.", "Behind the TV: along the sides, then the bottom."],
@@ -440,8 +530,10 @@
           "allumer-sony": "Under the screen, right of the logo",
           "allumer-tcl": "Behind the logo, facing down",
           "allumer-hisense": "Behind the screen, or else under it",
+          "allumer-vizio": "Under the screen, or behind on older ones",
           "allumer-roku": "Under the screen, in the middle, or behind",
           "allumer-philips": "A tiny joystick, under or behind",
+          "allumer-panasonic": "Behind the TV, on one side",
           "allumer-xiaomi": "The logo itself, or behind"
         },
         "etapes": [
@@ -452,7 +544,7 @@
         "sections": [
           ["No button at all?", [
             "A device plugged into HDMI can turn the TV on for you. Cast a video to a Chromecast, or put a Nintendo Switch that is on into its dock: some TVs then turn on by themselves.",
-            "This needs HDMI-CEC to be on in the TV’s settings. Each brand has its own name for it: Anynet+ for Samsung, SimpLink for LG, BRAVIA Sync for Sony, EasyLink for Philips."
+            "This needs HDMI-CEC to be on in the TV’s settings. Each brand has its own name for it: Anynet+ for Samsung, SimpLink for LG, BRAVIA Sync for Sony, EasyLink for Philips, VIERA Link for Panasonic."
           ]],
           ["The TV stays black?", [
             "Look for the small light, often at the bottom of the screen. If it is off, push the power cord in firmly at both ends, then try another outlet, without a power strip.",
@@ -464,7 +556,7 @@
         ],
         "faq": [
           ["Can I turn the TV on from my phone?", "Yes, if it already knows your phone and keeps its network on in standby: tap Power in Zapio. The first time, use the button on the TV."],
-          ["Which TVs does Zapio control?", "Samsung TVs from 2016 onwards, LG webOS TVs from 2014 onwards, and TVs with Google TV, Android TV, Roku or Fire TV. Vizio, Panasonic, Hisense with VIDAA and Philips with Titan OS are not supported."],
+          ["Which TVs does Zapio control?", "Samsung TVs from 2016 onwards, LG webOS TVs from 2014 onwards, most Philips and Panasonic smart TVs, Vizio TVs since 2016, and TVs with Google TV, Android TV, Roku or Fire TV. Hisense with VIDAA is not supported."],
           "infrarouge", "prix"
         ],
         "sources": [
@@ -475,6 +567,8 @@
           ["Hisense", "https://files.hisense-usa.com/download/f2567eacbd352dfc"],
           ["Roku", "https://image.roku.com/c3VwcG9ydC1B/RokuTVUserGuide-15-0-CA.pdf"],
           ["Philips", "https://tv-sound-monitors.philips.com/s/article/How-to-use-the-Philips-TV-without-the-remote-control-1702548082333?language=en_US"],
+          ["Vizio", "https://cdn.vizio.com/user-manual/PDF/2022/TV/2022_V-Series_UM_EN.pdf"],
+          ["Panasonic", "https://panasonic.com/content/dam/Panasonic/nz/pdf-download/TH-49HX900Z-OIB.pdf"],
           ["Xiaomi", "https://www.mi.com/global/support/article/KA-12968/"],
           ["Google", "https://support.google.com/chromecast/answer/7199917?hl=en"],
           ["Nintendo", "https://www.nintendo.com/my/support/qa/detail/34225"]
@@ -715,7 +809,7 @@
         ],
         "faq": [
           ["How do I know if I have a Roku TV?", "The word Roku shows when it starts. TCL, Hisense, Philips and Onn sell Roku TVs, but also TVs with another system: that word matters, not the brand."],
-          ["Where is the power button on an Onn TV?", "Its place depends on the model: feel under the screen first, then behind. The manual of Onn Roku TVs says to press and hold it. If Roku shows at startup, Zapio controls the TV."],
+          ["Where is the power button on an Onn TV?", "Its place depends on the model: feel under the screen first, then behind. The manual of Onn Roku TVs says to press and hold it. If Roku or Vizio shows at startup, Zapio controls the TV."],
           ["Can my phone turn it on right away?", "Yes, if Fast TV Start and Control by mobile apps were already on. If not, press the button on the TV once."],
           "infrarouge", "prix"
         ],
@@ -724,6 +818,47 @@
           ["Roku, lost remote", "https://support.roku.com/en-us/article/lost-remote"],
           ["TCL, Fast TV Start", "https://support.tcl.com/us-how-to-enable-fast-tv-start-rokutv"],
           ["Onn, user manual", "https://content.syndigo.com/asset/aaee3048-e325-45b7-a73a-6fc8f1e9766c/original.pdf"]
+        ]
+      },
+      {
+        "id": "allumer-vizio", "adresse": "turn-on-vizio-tv-without-remote", "nom": "Vizio", "tele": "a Vizio TV",
+        "lien": "Where is the button on a Vizio TV?",
+        "titre": "Turn On a Vizio TV Without a Remote: Where Is the Button? | Zapio",
+        "description": "Under the screen on recent Vizio TVs, behind older ones: a drawing shows where. Then a 4-digit code turns your Android phone into the remote.",
+        "h1": "Turn on a Vizio TV without a remote: where is the button?",
+        "intro": "Vizio moved the button over the years: it is under the screen on recent models, behind the TV on older ones. Here is where to feel for it, what it does, and how to carry on with your Android phone.",
+        "places": ["Under the screen, just below the remote sensor, on recent models.", "Behind the TV, on older models."],
+        "etapes": [
+          ["Press it once", "The TV turns on. Let go right away: a long press turns it off."],
+          ["Open Zapio", "Keep the phone on the same Wi-Fi as the TV. Zapio finds it by itself: tap its name."],
+          ["Type the 4-digit code", "It appears on the TV, only once."]
+        ],
+        "sections": [
+          ["Don’t hold the button too long", [
+            "On recent models, with the TV on, holding the button for 3 seconds turns it off. At 12 seconds, the TV goes back to its factory settings, and you have to set everything up again: let go before that."
+          ]],
+          ["Switch to HDMI without the remote", [
+            "On recent models, with the TV on, each short press goes to the next input. Keep pressing until you see your console or cable box. Models from 2019 and 2020 have an Input button behind the TV: it opens the list of inputs."
+          ]],
+          ["What about an Onn TV?", [
+            "On Onn TVs with Vizio OS, the button is under the TV. Zapio controls them the same way."
+          ], "vizio"],
+          ["Your Vizio TV stays black?", [
+            "Push the power cord in firmly at both ends, then try another outlet, without a power strip. Leave the TV unplugged for a minute before you try again."
+          ]],
+          ["Is the TV still looking for your old Wi-Fi?", [
+            "After a move or a new router, one Android phone is enough to reconnect it."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["Can I turn the TV on from my phone?", "Yes, once Quick Start is chosen on the TV: Menu › System › Power Mode › Quick Start. Vizio TVs come in Eco Mode, which does not allow it."],
+          ["Which Vizio TVs work with Zapio?", "The ones with SmartCast or Vizio OS, sold since 2016. Older Vizio TVs are not supported."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["Vizio V-Series manual, 2022", "https://cdn.vizio.com/user-manual/PDF/2022/TV/2022_V-Series_UM_EN.pdf"],
+          ["Vizio V5-Series manual, 2020", "https://cdn.vizio.com/user-manual/PDF/2020/TV/V5-Series_V435-H1_V435-H11_V555-H1_V555-H11_V585-H1_V585-H11_V705-H1_UM-ENG.pdf"],
+          ["Onn manual, with Vizio OS", "https://onntvsupport.com/sites/default/files/products/docs/onn_Vizio_User_Manual.pdf"]
         ]
       },
       {
@@ -737,17 +872,17 @@
         "etapes": [
           ["Press the joystick", "The TV turns on. Some models have a power switch instead, at the bottom right."],
           ["Open Zapio", "Keep the phone on the same Wi-Fi as the TV. Zapio finds it by itself: tap its name."],
-          ["Follow what the TV shows", "Google TV and Android TV show a code to type on the phone. On a Roku TV, there is one setting to change, only once."]
+          ["Follow what the TV shows", "Most Philips TVs show a code to type on the phone. On a Roku TV, there is one setting to change, only once."]
         ],
-        "systemes": ["google", "roku", "titan"],
+        "systemes": ["titan", "google", "roku"],
         "sections": [
           ["The joystick helps in the meantime", [
             "With the TV on, press it: a menu appears. Push left or right to choose volume, channels or sources, then up or down to adjust.",
             "To turn the TV off, choose the standby icon, then press. On some models, the joystick only turns the TV on and off."
           ]],
           ["A Philips Ambilight from 2026?", [
-            "All the Philips Ambilight TVs released in 2026 run Titan OS, which Zapio does not control. Older ones with Google TV work with Zapio."
-          ]],
+            "All the Philips Ambilight TVs released in 2026 run Titan OS instead of Google TV. Zapio controls both. Only the code changes: 4 digits instead of 6 characters."
+          ], "philips"],
           ["Your Philips TV stays black?", [
             "If your model has a power switch at the bottom right, it must be on. Also check the power cord at both ends, then the outlet with another device."
           ]],
@@ -757,7 +892,7 @@
         ],
         "faq": [
           ["I can’t find any button. What now?", "Feel along the bottom edge with your fingers, then behind: the joystick barely sticks out. A Chromecast or a Nintendo Switch on HDMI can also turn the TV on, if EasyLink (HDMI-CEC) is on: cast a video to the Chromecast, or put the console, already on, into its dock."],
-          ["Which Philips TVs work with Zapio?", "The ones with Google TV, Android TV or Roku. Philips TVs with Titan OS, or without any of these systems, are not supported."],
+          ["Which Philips TVs work with Zapio?", "The ones with Titan OS, Saphi, Google TV, Android TV or Roku, and many older smart models. Philips TVs that don’t connect to the internet are not supported."],
           "infrarouge", "prix"
         ],
         "sources": [
@@ -766,6 +901,49 @@
           ["Philips OLED911 manual", "https://www.documents.philips.com/assets/20260622/bd82c86693d948f8bf58b4710088f2b1.pdf"],
           ["Philips USA", "https://www.usa.philips.com/c-f/XC000009760/my-philips-tv-does-not-switch-on-with-the-remote-control-or-the-keys-on-the-tv"],
           ["heise, about Titan OS", "https://heise.de/-11223309"]
+        ]
+      },
+      {
+        "id": "allumer-panasonic", "adresse": "turn-on-panasonic-tv-without-remote", "nom": "Panasonic", "tele": "a Panasonic TV",
+        "lien": "Where are the buttons on a Panasonic TV?",
+        "titre": "Turn On a Panasonic TV Without a Remote: Where Is the Button? | Zapio",
+        "description": "The buttons of a Panasonic TV are behind it, on one side. What each one does, how to open the menu with them, then how your phone takes over.",
+        "h1": "Turn on a Panasonic TV without a remote: where is the button?",
+        "intro": "On a Panasonic VIERA, the buttons are behind the TV, on one side. They do more than turn it on: they open the menu too. Then your Android phone takes over.",
+        "places": ["Behind the TV: along the sides, then the bottom."],
+        "etapes": [
+          ["Check the power switch", "It is with the other buttons. When it is on, a red or green light shows at the front."],
+          ["Wake the TV up", "Red light? Hold a channel button for a second. Nothing? Try the same with the input button."],
+          ["Open Zapio", "Keep the phone on the same Wi-Fi as the TV. Zapio finds it by itself: tap its name, then type the code if there is one."]
+        ],
+        "systemes": ["viera", "google", "firetv", "roku"],
+        "sections": [
+          ["These buttons open the menu too", [
+            "Hold the input button for 3 seconds: the main menu opens. The channel buttons move up and down, the volume buttons left and right, and the input button is OK.",
+            "The manuals from 2013 to 2020 describe it this way. If the TV doesn’t obey the phone, there is a single setting to change in this menu."
+          ], "panasonic"],
+          ["Only one button? It is a newer model", [
+            "On Panasonic TVs with Google TV, a short press turns the TV on, and another one shows a small menu on the screen. Short presses move through it, and holding for more than a second selects."
+          ]],
+          ["Switch to HDMI without the remote", [
+            "Press the input button several times, until you see your console or cable box."
+          ]],
+          ["Your Panasonic TV stays black?", [
+            "No light: check the power switch behind the TV, then the cord at both ends, then the outlet with another device."
+          ]],
+          ["Is the TV still looking for your old Wi-Fi?", [
+            "After a move or a new router, one Android phone is enough to reconnect it."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["I can’t find any button. What now?", "Slide your hand behind the TV, slowly, on one side, then the other, then along the bottom. A Chromecast or a Nintendo Switch on HDMI can also turn the TV on, if VIERA Link (HDMI-CEC) is on: cast a video to the Chromecast, or put the console, already on, into its dock."],
+          ["Which Panasonic TVs work with Zapio?", "Most VIERA smart TVs sold since 2011, and Panasonic TVs with Fire TV, Google TV, Android TV or Roku. The ones with TiVo are not supported."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["Panasonic HX900 manual, 2020", "https://panasonic.com/content/dam/Panasonic/nz/pdf-download/TH-49HX900Z-OIB.pdf"],
+          ["Panasonic E30 manual, 2011", "https://www.panasonic.com/content/dam/Panasonic/support_manual/LCD_TV/English_03-other/TH-L42E30A_User_Manual_616463850_616463850_.pdf"],
+          ["Panasonic MX650 manual, with Google TV", "https://www.panasonic.com/content/dam/panasonic/ph/en/PDF/productPDF/2023/Operating-Instructions-TH-43MX650X.pdf"]
         ]
       },
       {
@@ -823,7 +1001,8 @@
       "roku": ["Roku", "Zapio la controla, cuando las apps de control remoto están permitidas en sus ajustes. La guía explica cómo hacerlo sin control remoto."],
       "firetv": ["Fire TV", "Zapio la controla. Aparece un código de 4 dígitos: escríbelo en el teléfono."],
       "vidaa": ["VIDAA", "Zapio no la controla. Usa la app móvil VIDAA, hecha para estas TV."],
-      "titan": ["Titan OS", "Zapio no la controla. Usa la app Philips Smart TV, hecha para estas TV."]
+      "titan": ["Titan OS o Saphi", "Zapio la controla. Si aparece un código de 4 dígitos, escríbelo en el teléfono."],
+      "viera": ["VIERA (my Home Screen)", "Zapio la controla. Los modelos recientes muestran un código de 4 dígitos, una sola vez."]
     },
     "guide": "Ver la guía",
     "sources": "Según las páginas oficiales de ayuda:",
@@ -836,7 +1015,7 @@
         "id": "allumer", "adresse": "encender-tv-sin-control-remoto", "nom": "Todas las marcas", "tele": "una TV",
         "lien": "Dónde está el botón de la TV, marca por marca",
         "titre": "Encender la TV sin control remoto: ¿dónde está el botón? | Zapio",
-        "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Xiaomi: un dibujo muestra dónde se esconde el botón. Después, tu teléfono Android reemplaza el control remoto.",
+        "description": "Samsung, LG, Sony, TCL, Hisense, Vizio, Philips, Panasonic, Xiaomi: un dibujo muestra dónde está el botón. Después, tu teléfono reemplaza el control.",
         "h1": "Encender la TV sin control remoto: ¿dónde está el botón?",
         "intro": "Casi todas las TV tienen un botón, pero está bien escondido. Aquí verás dónde pasar la mano según la marca. Con la TV encendida, tu teléfono Android reemplaza el control remoto.",
         "places": ["Debajo de la pantalla, en el centro, detrás del logo.", "Debajo de la pantalla, a la derecha.", "Detrás de la TV: a los lados y luego abajo."],
@@ -846,8 +1025,10 @@
           "allumer-sony": "Debajo, a la derecha del logo",
           "allumer-tcl": "Detrás del logo, mirando hacia abajo",
           "allumer-hisense": "Detrás de la pantalla, o si no debajo",
+          "allumer-vizio": "Debajo de la pantalla, o detrás",
           "allumer-roku": "Debajo de la pantalla, al centro, o detrás",
           "allumer-philips": "Un pequeño joystick, debajo o detrás",
+          "allumer-panasonic": "Detrás de la TV, en un lado",
           "allumer-xiaomi": "El propio logo, o detrás"
         },
         "etapes": [
@@ -858,7 +1039,7 @@
         "sections": [
           ["¿De verdad no hay botón?", [
             "Un aparato conectado por HDMI puede encender la TV por ti. Envía un video a un Chromecast, o pon una Nintendo Switch encendida en su base: algunas TV se encienden solas.",
-            "Para eso, la función HDMI-CEC tiene que estar activada en la TV. Cada marca le da un nombre: Anynet+ en Samsung, SimpLink en LG, BRAVIA Sync en Sony, EasyLink en Philips."
+            "Para eso, la función HDMI-CEC tiene que estar activada en la TV. Cada marca le da un nombre: Anynet+ en Samsung, SimpLink en LG, BRAVIA Sync en Sony, EasyLink en Philips, VIERA Link en Panasonic."
           ]],
           ["¿La TV sigue en negro?", [
             "Busca la lucecita, que suele estar abajo de la pantalla. Si está apagada, conecta bien el cable en los dos extremos y prueba otro tomacorriente, sin regleta.",
@@ -870,7 +1051,7 @@
         ],
         "faq": [
           ["¿Puedo prender la TV con el teléfono?", "Sí, si la TV ya conoce tu teléfono y mantiene su red activa en reposo: toca Encendido en Zapio. La primera vez, usa el botón de la TV."],
-          ["¿Qué TV controla Zapio?", "Las Samsung desde 2016, las LG con webOS desde 2014 y las TV con Google TV, Android TV, Roku o Fire TV. No son compatibles Vizio, Panasonic, Hisense con VIDAA ni Philips con Titan OS."],
+          ["¿Qué TV controla Zapio?", "Las Samsung desde 2016, las LG con webOS desde 2014, la mayoría de las Smart TV Philips y Panasonic, las Vizio desde 2016 y las TV con Google TV, Android TV, Roku o Fire TV. Las Hisense con VIDAA no son compatibles."],
           "infrarouge", "prix"
         ],
         "sources": [
@@ -881,6 +1062,8 @@
           ["Hisense", "https://files.hisense-usa.com/download/f2567eacbd352dfc"],
           ["Roku", "https://image.roku.com/c3VwcG9ydC1B/RokuTVUserGuide-15-0-CA.pdf"],
           ["Philips", "https://tv-sound-monitors.philips.com/s/article/C%C3%B3mo-utilizar-el-televisor-Philips-sin-el-mando-a-distancia?language=es"],
+          ["Vizio", "https://cdn.vizio.com/user-manual/PDF/2022/TV/2022_V-Series_UM_EN.pdf"],
+          ["Panasonic", "https://panasonic.com/content/dam/Panasonic/nz/pdf-download/TH-49HX900Z-OIB.pdf"],
           ["Xiaomi", "https://www.mi.com/global/support/article/KA-12968/"],
           ["Google", "https://support.google.com/chromecast/answer/7199917?hl=es-419"],
           ["Nintendo", "https://www.nintendo.com/my/support/qa/detail/34225"]
@@ -1119,7 +1302,7 @@
         ],
         "faq": [
           ["¿Cómo sé si tengo una Roku TV?", "La palabra Roku aparece al encenderla. TCL, Hisense, Philips o JVC venden Roku TV, pero también TV con otro sistema: importa esa palabra, no la marca."],
-          ["¿Dónde está el botón de una TV Onn?", "Cambia según el modelo: busca primero debajo de la pantalla y luego detrás. El manual de las Onn con Roku pide mantenerlo pulsado. Si al encenderla aparece Roku, Zapio controla la TV."],
+          ["¿Dónde está el botón de una TV Onn?", "Cambia según el modelo: busca primero debajo de la pantalla y luego detrás. El manual de las Onn con Roku pide mantenerlo pulsado. Si al encenderla aparece Roku o Vizio, Zapio controla la TV."],
           ["¿Mi teléfono puede encenderla ahora mismo?", "Sí, si el inicio rápido y el control mediante apps móviles ya estaban activados. Si no, pulsa una vez el botón de la TV."],
           "infrarouge", "prix"
         ],
@@ -1128,6 +1311,47 @@
           ["Roku, guía 15.0 en inglés", "https://image.roku.com/c3VwcG9ydC1B/RokuTVUserGuide-15-0-CA.pdf"],
           ["TCL, inicio rápido", "https://support.tcl.com/us-how-to-enable-fast-tv-start-rokutv"],
           ["Onn, manual", "https://content.syndigo.com/asset/aaee3048-e325-45b7-a73a-6fc8f1e9766c/original.pdf"]
+        ]
+      },
+      {
+        "id": "allumer-vizio", "adresse": "encender-tv-vizio-sin-control-remoto", "nom": "Vizio", "tele": "una TV Vizio",
+        "lien": "¿Dónde está el botón de una TV Vizio?",
+        "titre": "Encender una TV Vizio sin control: ¿dónde está el botón? | Zapio",
+        "description": "Debajo de la pantalla en las Vizio recientes, detrás en las más antiguas: un dibujo muestra dónde. Después, tu teléfono Android reemplaza el control.",
+        "h1": "Encender una TV Vizio sin control remoto: ¿dónde está el botón?",
+        "intro": "Vizio cambió el botón de lugar: está debajo de la pantalla en los modelos recientes y detrás de la TV en los más antiguos. Aquí verás dónde buscarlo, qué hace y cómo seguir con tu teléfono Android.",
+        "places": ["Debajo de la pantalla, justo bajo el sensor del control, en los modelos recientes.", "Detrás de la TV, en los modelos más antiguos."],
+        "etapes": [
+          ["Pulsa una vez", "La TV se enciende. Suelta enseguida: una pulsación larga la apaga."],
+          ["Abre Zapio", "Deja el teléfono en el mismo Wi-Fi que la TV. Zapio la encuentra solo: toca su nombre."],
+          ["Escribe el código de 4 cifras", "Aparece en la TV una sola vez."]
+        ],
+        "sections": [
+          ["Cuidado con la pulsación demasiado larga", [
+            "En los modelos recientes, con la TV encendida, una pulsación de 3 segundos la apaga. A los 12 segundos vuelve a los ajustes de fábrica y hay que empezar de nuevo: suelta antes."
+          ]],
+          ["Pasar a HDMI sin control remoto", [
+            "En los modelos recientes, con la TV encendida, cada pulsación corta pasa a la entrada siguiente. Pulsa hasta ver tu consola o tu decodificador. Los de 2019 y 2020 tienen detrás un botón Input que abre la lista de entradas."
+          ]],
+          ["¿Y una TV Onn?", [
+            "En las Onn con Vizio OS, el botón está debajo de la TV. Zapio las controla de la misma manera."
+          ], "vizio"],
+          ["¿Tu TV Vizio sigue en negro?", [
+            "Conecta bien el cable en los dos extremos y prueba otro tomacorriente, sin regleta. Deja la TV desenchufada un minuto antes de volver a intentarlo."
+          ]],
+          ["¿La TV todavía busca el Wi-Fi anterior?", [
+            "Después de una mudanza o de cambiar de router, basta un solo teléfono Android para volver a conectarla."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["¿Puedo encender la TV con el teléfono?", "Sí, si eliges el inicio rápido en la TV: Menú › Sistema › Modo de encendido › Modo de inicio rápido (Quick Start). Las Vizio vienen en modo Eco, que no lo permite."],
+          ["¿Qué TV Vizio funcionan con Zapio?", "Las que usan SmartCast o Vizio OS, vendidas desde 2016. Las Vizio más antiguas no son compatibles."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["manual Vizio V-Series 2022", "https://cdn.vizio.com/user-manual/PDF/2022/TV/2022_V-Series_UM_EN.pdf"],
+          ["manual Vizio V5-Series 2020", "https://cdn.vizio.com/user-manual/PDF/2020/TV/V5-Series_V435-H1_V435-H11_V555-H1_V555-H11_V585-H1_V585-H11_V705-H1_UM-ENG.pdf"],
+          ["manual Onn con Vizio OS", "https://onntvsupport.com/sites/default/files/products/docs/onn_Vizio_User_Manual.pdf"]
         ]
       },
       {
@@ -1141,17 +1365,17 @@
         "etapes": [
           ["Pulsa el joystick", "La TV se enciende. Algunos modelos tienen un interruptor, abajo a la derecha."],
           ["Abre Zapio", "Deja el teléfono en el mismo Wi-Fi que la TV. Zapio la encuentra solo: toca su nombre."],
-          ["Sigue lo que muestra la TV", "Google TV y Android TV muestran un código para escribir en el teléfono. En una Roku TV hay que cambiar un ajuste, una sola vez."]
+          ["Sigue lo que muestra la TV", "La mayoría de las Philips muestran un código para escribir en el teléfono. En una Roku TV hay que cambiar un ajuste, una sola vez."]
         ],
-        "systemes": ["google", "roku", "titan"],
+        "systemes": ["titan", "google", "roku"],
         "sections": [
           ["El joystick ayuda mientras tanto", [
             "Con la TV encendida, púlsalo: aparece un menú. Empuja a izquierda o derecha para elegir volumen, canales o fuentes, y arriba o abajo para ajustar.",
             "Para apagar, elige el icono de reposo y pulsa. En algunos modelos, el joystick solo sirve para encender y apagar."
           ]],
           ["¿Una Philips Ambilight de 2026?", [
-            "Todas las TV Philips Ambilight lanzadas en 2026 usan Titan OS, que Zapio no controla. Las anteriores con Google TV sí funcionan con Zapio."
-          ]],
+            "Todas las TV Philips Ambilight lanzadas en 2026 usan Titan OS en lugar de Google TV. Zapio controla las dos. Solo cambia el código: 4 cifras en vez de 6 caracteres."
+          ], "philips"],
           ["¿Tu TV Philips sigue en negro?", [
             "Si tu modelo tiene un interruptor abajo a la derecha, debe estar encendido. Revisa también el cable en los dos extremos y prueba el tomacorriente con otro aparato."
           ]],
@@ -1161,7 +1385,7 @@
         ],
         "faq": [
           ["No encuentro ningún botón. ¿Qué hago?", "Recorre el borde de abajo con los dedos y luego la parte de atrás: el joystick casi no sobresale. Un Chromecast o una Nintendo Switch conectados por HDMI también pueden prender la TV, si EasyLink (HDMI-CEC) está activado: envía un video al Chromecast, o pon la consola encendida en su base."],
-          ["¿Qué TV Philips funcionan con Zapio?", "Las que usan Google TV, Android TV o Roku. Las Philips con Titan OS, o sin ninguno de estos sistemas, no son compatibles."],
+          ["¿Qué TV Philips funcionan con Zapio?", "Las que usan Titan OS, Saphi, Google TV, Android TV o Roku, y muchos modelos inteligentes más antiguos. Las Philips que no se conectan a internet no son compatibles."],
           "infrarouge", "prix"
         ],
         "sources": [
@@ -1169,6 +1393,49 @@
           ["manual Philips 8209", "https://www.documents.philips.com/assets/20240628/6cbf69fa52f645c3a430b19d006bc7cb.pdf"],
           ["manual Philips OLED911", "https://www.documents.philips.com/assets/20260622/bd82c86693d948f8bf58b4710088f2b1.pdf"],
           ["heise, sobre Titan OS", "https://heise.de/-11223309"]
+        ]
+      },
+      {
+        "id": "allumer-panasonic", "adresse": "encender-tv-panasonic-sin-control-remoto", "nom": "Panasonic", "tele": "una TV Panasonic",
+        "lien": "¿Dónde están los botones de una TV Panasonic?",
+        "titre": "Encender una TV Panasonic sin control: ¿dónde está el botón? | Zapio",
+        "description": "Los botones de una Panasonic están detrás de la TV, en un lado. Qué hace cada uno, cómo abrir el menú con ellos y cómo seguir con el teléfono.",
+        "h1": "Encender una TV Panasonic sin control remoto: ¿dónde está el botón?",
+        "intro": "En una Panasonic VIERA, los botones están detrás de la TV, en un lado. Hacen más que encenderla: también abren el menú. Después, tu teléfono Android toma el mando.",
+        "places": ["Detrás de la TV: a los lados y luego abajo."],
+        "etapes": [
+          ["Revisa el interruptor", "Está con los demás botones. Cuando está encendido, delante se ve una luz roja o verde."],
+          ["Despierta la TV", "¿Luz roja? Deja el dedo un segundo en un botón de canal. ¿Nada? Prueba igual con el botón de entrada."],
+          ["Abre Zapio", "Deja el teléfono en el mismo Wi-Fi que la TV. Zapio la encuentra solo: toca su nombre y escribe el código, si aparece."]
+        ],
+        "systemes": ["viera", "google", "firetv", "roku"],
+        "sections": [
+          ["Estos botones también abren el menú", [
+            "Deja el dedo 3 segundos en el botón de entrada: aparece el menú principal. Los botones de canal suben y bajan, los de volumen van a la izquierda y a la derecha, y el botón de entrada confirma.",
+            "Así lo describen los manuales de 2013 a 2020. Si la TV no responde al teléfono, solo hay que cambiar un ajuste en ese menú."
+          ], "panasonic"],
+          ["¿Un solo botón? Es un modelo más nuevo", [
+            "En algunas Panasonic con Google TV, una pulsación corta enciende la TV y otra muestra un pequeño menú en la pantalla. Las pulsaciones cortas avanzan y una de más de un segundo confirma."
+          ]],
+          ["Pasar a HDMI sin control remoto", [
+            "Pulsa varias veces el botón de entrada, hasta ver tu consola o tu decodificador."
+          ]],
+          ["¿Tu TV Panasonic sigue en negro?", [
+            "Sin luz: revisa el interruptor detrás de la TV, luego el cable en los dos extremos y el tomacorriente con otro aparato."
+          ]],
+          ["¿La TV todavía busca el Wi-Fi anterior?", [
+            "Después de una mudanza o de cambiar de router, basta un solo teléfono Android para volver a conectarla."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["No encuentro ningún botón. ¿Qué hago?", "Desliza la mano detrás de la TV, despacio, de un lado y del otro, y luego por abajo. Un Chromecast o una Nintendo Switch conectados por HDMI también pueden prender la TV, si VIERA Link (HDMI-CEC) está activado: envía un video al Chromecast, o pon la consola encendida en su base."],
+          ["¿Qué TV Panasonic funcionan con Zapio?", "La mayoría de las Smart TV VIERA vendidas desde 2011 y las Panasonic con Fire TV, Google TV, Android TV o Roku. Las que usan TiVo no son compatibles."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["manual Panasonic HX900, de 2020", "https://panasonic.com/content/dam/Panasonic/nz/pdf-download/TH-49HX900Z-OIB.pdf"],
+          ["manual Panasonic E30, de 2011", "https://www.panasonic.com/content/dam/Panasonic/support_manual/LCD_TV/English_03-other/TH-L42E30A_User_Manual_616463850_616463850_.pdf"],
+          ["manual Panasonic MX650, con Google TV", "https://www.panasonic.com/content/dam/panasonic/ph/en/PDF/productPDF/2023/Operating-Instructions-TH-43MX650X.pdf"]
         ]
       },
       {
@@ -1226,7 +1493,8 @@
       "roku": ["Roku", "O Zapio controla, depois que os apps de controle remoto são permitidos nas configurações. O guia explica como fazer isso sem controle."],
       "firetv": ["Fire TV", "O Zapio controla. Aparece um código de 4 dígitos: digite no celular."],
       "vidaa": ["VIDAA", "O Zapio não controla. Use o app VIDAA, feito para essas TVs."],
-      "titan": ["Titan OS", "O Zapio não controla. Use o app Philips Smart TV, feito para essas TVs."]
+      "titan": ["Titan OS ou Saphi", "O Zapio controla. Se aparecer um código de 4 dígitos, digite no celular."],
+      "viera": ["VIERA (my Home Screen)", "O Zapio controla. Os modelos recentes mostram um código de 4 dígitos, uma única vez."]
     },
     "guide": "Ver o guia",
     "sources": "Com base nas páginas oficiais de ajuda:",
@@ -1239,7 +1507,7 @@
         "id": "allumer", "adresse": "ligar-tv-sem-controle-remoto", "nom": "Todas as marcas", "tele": "uma TV",
         "lien": "Onde fica o botão da TV, marca por marca",
         "titre": "Ligar a TV sem controle remoto: onde fica o botão? | Zapio",
-        "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Xiaomi: um desenho mostra onde o botão se esconde. Depois, seu celular Android substitui o controle remoto.",
+        "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Panasonic, Xiaomi: um desenho mostra onde o botão se esconde. Depois, seu celular substitui o controle remoto.",
         "h1": "Ligar a TV sem controle remoto: onde fica o botão?",
         "intro": "Quase toda TV tem um botão, mas ele fica bem escondido. Veja onde passar a mão, conforme a marca. Com a TV ligada, seu celular Android substitui o controle remoto.",
         "places": ["Embaixo da tela, no centro, atrás do logotipo.", "Embaixo da tela, à direita.", "Atrás da TV: nas laterais e depois embaixo."],
@@ -1251,6 +1519,7 @@
           "allumer-hisense": "Atrás da tela, ou então embaixo",
           "allumer-roku": "Embaixo da tela, no centro, ou atrás",
           "allumer-philips": "Um pequeno joystick, embaixo ou atrás",
+          "allumer-panasonic": "Atrás da TV, em um dos lados",
           "allumer-xiaomi": "O próprio logotipo, ou atrás"
         },
         "etapes": [
@@ -1261,7 +1530,7 @@
         "sections": [
           ["Não tem botão mesmo?", [
             "Um aparelho ligado por HDMI pode ligar a TV por você. Transmita um vídeo para um Chromecast, ou coloque um Nintendo Switch já ligado na base: algumas TVs ligam sozinhas.",
-            "Para isso, a função HDMI-CEC precisa estar ativada na TV. Cada marca dá um nome a ela: Anynet+ na Samsung, SimpLink na LG, BRAVIA Sync na Sony, EasyLink na Philips."
+            "Para isso, a função HDMI-CEC precisa estar ativada na TV. Cada marca dá um nome a ela: Anynet+ na Samsung, SimpLink na LG, BRAVIA Sync na Sony, EasyLink na Philips, VIERA Link na Panasonic."
           ]],
           ["A TV continua preta?", [
             "Procure a luzinha, que costuma ficar embaixo da tela. Se estiver apagada, encaixe bem o cabo nas duas pontas e teste outra tomada, sem filtro de linha.",
@@ -1273,7 +1542,7 @@
         ],
         "faq": [
           ["Posso ligar a TV pelo celular?", "Sim, se a TV já conhece o seu celular e mantém a rede ativa em espera: toque em Ligar/Desligar no Zapio. Na primeira vez, use o botão da TV."],
-          ["Quais TVs o Zapio controla?", "As Samsung de 2016 em diante, as LG com webOS de 2014 em diante e as TVs com Google TV, Android TV, Roku ou Fire TV. Vizio, Panasonic, Hisense com VIDAA e Philips com Titan OS não são compatíveis."],
+          ["Quais TVs o Zapio controla?", "As Samsung de 2016 em diante, as LG com webOS de 2014 em diante, a maioria das Smart TVs Philips e Panasonic, as Vizio de 2016 em diante e as TVs com Google TV, Android TV, Roku ou Fire TV. As Hisense com VIDAA não são compatíveis."],
           "infrarouge", "prix"
         ],
         "sources": [
@@ -1284,6 +1553,7 @@
           ["Hisense", "https://files.hisense-usa.com/download/f2567eacbd352dfc"],
           ["Roku", "https://image.roku.com/c3VwcG9ydC1B/RokuTVUserGuide-15-0-CA.pdf"],
           ["Philips", "https://tv-sound-monitors.philips.com/s/article/How-to-use-the-Philips-TV-without-the-remote-control-1702548082333?language=en_US"],
+          ["Panasonic", "https://panasonic.com/content/dam/Panasonic/nz/pdf-download/TH-49HX900Z-OIB.pdf"],
           ["Xiaomi", "https://www.mi.com/global/support/article/KA-12968/"],
           ["Google", "https://support.google.com/chromecast/answer/7199917?hl=pt-BR"],
           ["Nintendo", "https://www.nintendo.com/my/support/qa/detail/34225"]
@@ -1543,17 +1813,17 @@
         "etapes": [
           ["Aperte o joystick", "A TV liga. Alguns modelos têm uma chave, embaixo, à direita."],
           ["Abra o Zapio", "Deixe o celular no mesmo Wi-Fi da TV. O Zapio encontra a TV sozinho: toque no nome dela."],
-          ["Siga o que a TV mostra", "Google TV e Android TV mostram um código para digitar no celular. Em uma Roku TV, é preciso mudar uma configuração, uma única vez."]
+          ["Siga o que a TV mostra", "A maioria das Philips mostra um código para digitar no celular. Em uma Roku TV, é preciso mudar uma configuração, uma única vez."]
         ],
-        "systemes": ["google", "roku", "titan"],
+        "systemes": ["titan", "google", "roku"],
         "sections": [
           ["O joystick ajuda enquanto isso", [
             "Com a TV ligada, aperte: aparece um menu. Empurre para a esquerda ou a direita para escolher volume, canais ou fontes, e para cima ou para baixo para ajustar.",
             "Para desligar, escolha o ícone de espera e aperte. Em alguns modelos, o joystick só serve para ligar e desligar."
           ]],
           ["Uma Philips Ambilight de 2026?", [
-            "Todas as TVs Philips Ambilight lançadas em 2026 usam o Titan OS, que o Zapio não controla. As anteriores com Google TV funcionam com o Zapio."
-          ]],
+            "Todas as TVs Philips Ambilight lançadas em 2026 usam o Titan OS no lugar do Google TV. O Zapio controla as duas. Só muda o código: 4 dígitos em vez de 6 caracteres."
+          ], "philips"],
           ["Sua TV Philips continua preta?", [
             "Se o seu modelo tem uma chave embaixo, à direita, ela precisa estar ligada. Confira também o cabo nas duas pontas e teste a tomada com outro aparelho."
           ]],
@@ -1563,7 +1833,7 @@
         ],
         "faq": [
           ["Não acho nenhum botão. E agora?", "Passe os dedos pela borda de baixo e depois por trás: o joystick quase não aparece. Um Chromecast ou um Nintendo Switch ligados por HDMI também podem ligar a TV, se o EasyLink (HDMI-CEC) estiver ativado: transmita um vídeo para o Chromecast, ou coloque o console já ligado na base."],
-          ["Quais TVs Philips funcionam com o Zapio?", "As que usam Google TV, Android TV ou Roku. As Philips com Titan OS, ou sem nenhum desses sistemas, não são compatíveis."],
+          ["Quais TVs Philips funcionam com o Zapio?", "As que usam Titan OS, Saphi, Google TV, Android TV ou Roku, e muitos modelos smart mais antigos. As Philips que não se conectam à internet não são compatíveis."],
           "infrarouge", "prix"
         ],
         "sources": [
@@ -1571,6 +1841,49 @@
           ["manual Philips 8209", "https://www.documents.philips.com/assets/20240628/6cbf69fa52f645c3a430b19d006bc7cb.pdf"],
           ["manual Philips OLED911", "https://www.documents.philips.com/assets/20260622/bd82c86693d948f8bf58b4710088f2b1.pdf"],
           ["heise, sobre o Titan OS", "https://heise.de/-11223309"]
+        ]
+      },
+      {
+        "id": "allumer-panasonic", "adresse": "ligar-tv-panasonic-sem-controle-remoto", "nom": "Panasonic", "tele": "uma TV Panasonic",
+        "lien": "Onde ficam os botões de uma TV Panasonic?",
+        "titre": "Ligar a TV Panasonic sem controle remoto: onde fica o botão? | Zapio",
+        "description": "Os botões de uma TV Panasonic ficam atrás, em um dos lados. O que cada um faz, como abrir o menu com eles e como continuar com o celular.",
+        "h1": "Ligar a TV Panasonic sem controle remoto: onde fica o botão?",
+        "intro": "Em uma Panasonic VIERA, os botões ficam atrás da TV, em um dos lados. Eles fazem mais do que ligar: também abrem o menu. Depois, o seu celular Android assume o controle.",
+        "places": ["Atrás da TV: nas laterais e depois embaixo."],
+        "etapes": [
+          ["Confira a chave geral", "Ela fica junto dos outros botões. Quando está ligada, uma luz vermelha ou verde aparece na frente."],
+          ["Acorde a TV", "Luz vermelha? Segure um botão de canal por um segundo. Nada? Tente o mesmo com o botão de entrada."],
+          ["Abra o Zapio", "Deixe o celular no mesmo Wi-Fi da TV. O Zapio encontra a TV sozinho: toque no nome dela e digite o código, se aparecer."]
+        ],
+        "systemes": ["viera", "google", "firetv", "roku"],
+        "sections": [
+          ["Esses botões também abrem o menu", [
+            "Segure o botão de entrada por 3 segundos: o menu principal aparece. Os botões de canal sobem e descem, os de volume vão para a esquerda e para a direita, e o botão de entrada confirma.",
+            "É assim que os manuais de 2013 a 2020 descrevem. Se a TV não obedecer ao celular, basta mudar uma única configuração nesse menu."
+          ], "panasonic"],
+          ["Um botão só? É um modelo mais novo", [
+            "Em algumas Panasonic com Google TV, um toque curto liga a TV e outro mostra um pequeno menu na tela. Toques curtos avançam, e segurar por mais de um segundo confirma."
+          ]],
+          ["Mudar para HDMI sem controle remoto", [
+            "Aperte várias vezes o botão de entrada, até aparecer o seu console ou decodificador."
+          ]],
+          ["Sua TV Panasonic continua preta?", [
+            "Sem luz: confira a chave geral atrás da TV, depois o cabo nas duas pontas e a tomada com outro aparelho."
+          ]],
+          ["A TV ainda procura o Wi-Fi antigo?", [
+            "Depois de uma mudança ou da troca do roteador, um único celular Android basta para reconectar a TV."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["Não acho nenhum botão. E agora?", "Deslize a mão atrás da TV, devagar, de um lado e do outro, e depois por baixo. Um Chromecast ou um Nintendo Switch ligados por HDMI também podem ligar a TV, se o VIERA Link (HDMI-CEC) estiver ativado: transmita um vídeo para o Chromecast, ou coloque o console já ligado na base."],
+          ["Quais TVs Panasonic funcionam com o Zapio?", "A maioria das Smart TVs VIERA vendidas desde 2011 e as Panasonic com Fire TV, Google TV, Android TV ou Roku. As que usam TiVo não são compatíveis."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["manual da Panasonic HX900, de 2020", "https://panasonic.com/content/dam/Panasonic/nz/pdf-download/TH-49HX900Z-OIB.pdf"],
+          ["manual da Panasonic E30, de 2011", "https://www.panasonic.com/content/dam/Panasonic/support_manual/LCD_TV/English_03-other/TH-L42E30A_User_Manual_616463850_616463850_.pdf"],
+          ["manual da Panasonic MX650, com Google TV", "https://www.panasonic.com/content/dam/panasonic/ph/en/PDF/productPDF/2023/Operating-Instructions-TH-43MX650X.pdf"]
         ]
       },
       {

@@ -8,7 +8,7 @@
       "image": ["La télécommande de la télé, sur chaque téléphone", "Avec Zapio : gratuit, sans compte et sans publicité."],
       "faq": [
         ["Plusieurs téléphones peuvent-ils commander la même télé ?", "Oui. Chaque téléphone installe Zapio et se relie une fois à la télé. Ensuite, il s’en souvient."],
-        ["Faut-il encore l’ancienne télécommande ?", "Une seule fois, sur une télé Samsung ou LG, pour accepter le téléphone. Avec Android TV, Google TV et Fire TV, la télé affiche un code à taper sur le téléphone. Avec Roku, il n’y a rien à accepter."],
+        ["Faut-il encore l’ancienne télécommande ?", "Une seule fois, sur une télé Samsung ou LG, pour accepter le téléphone. Avec Android TV, Google TV, Fire TV, Philips, Vizio et les Panasonic récentes, la télé affiche un code à taper sur le téléphone. Avec Roku, il n’y a rien à accepter."],
         ["Quelqu’un peut-il commander la télé de loin ?", "Non. Le téléphone doit être sur le même Wi-Fi que la télé."],
         ["Zapio est-elle gratuite ?", "La télécommande de base est gratuite pour une télé, sans publicité ni compte. Un achat unique débloque Zapio Pro, sans abonnement."]
       ],
@@ -46,12 +46,12 @@
       },
       "partage": "Une affiche Wi-Fi gratuite à imprimer pour les invités : un code pour se connecter, un code pour la télé.",
       "suite": "Votre télécommande aussi, dans votre téléphone",
-      "suite_texte": "Zapio commande les télés Samsung, LG, Android TV, Google TV, Roku et Fire TV par le Wi-Fi. La télécommande de base est gratuite, sans publicité ni compte.",
+      "suite_texte": "Zapio commande les télés Samsung, LG, Philips, Panasonic, Vizio, Android TV, Google TV, Roku et Fire TV par le Wi-Fi. La télécommande de base est gratuite, sans publicité ni compte.",
       "lire": [
         ["Où poser l’affiche ?", "Près de la télé, à hauteur des yeux : dans une chambre d’amis, une location, une salle d’attente ou le salon. Dans un cadre photo, elle dure des années. Évitez seulement les reflets sur la vitre."],
         ["Pourquoi y mettre la télécommande ?", "Dans une location, la télécommande se perd entre deux coussins, tombe en panne de piles ou part dans une valise. Avec le deuxième code, chaque personne a la sienne, dans son téléphone Android."],
         ["Comment marche le code du Wi-Fi ?", "Il contient le nom du réseau et son mot de passe. L’appareil photo d’un iPhone (iOS 11 ou plus récent) ou d’un téléphone Android récent le lit et propose de se connecter, sans rien installer."],
-        ["Avec quelles télés ?", "Samsung (2016 et plus récentes), LG webOS, Android TV et Google TV (Sony, TCL, Philips, Xiaomi…), Roku et Fire TV. Avec une Vizio, une Panasonic ou une Hisense VIDAA, décochez la télécommande."]
+        ["Avec quelles télés ?", "Samsung (2016 et plus récentes), LG webOS, Philips, Panasonic, Vizio, Android TV et Google TV (Sony, TCL, Xiaomi…), Roku et Fire TV. Avec une Hisense VIDAA ou une télé sous TiVo, décochez la télécommande."]
       ],
       "sources": ["Des hôtes racontent leurs télécommandes perdues :", ["Airbnb Community", "https://community.withairbnb.com/t5/Support-with-your-bookings/Controlling-the-Remote-Controls/td-p/1493506"], ["Air Hosts Forum", "https://airhostsforum.com/t/how-to-keep-track-of-my-tv-remotes/39037"]],
       "faq": [
@@ -72,7 +72,7 @@
       "image": ["The TV remote, on every phone at home", "With Zapio: free, with no account and no ads."],
       "faq": [
         ["Can several phones control the same TV?", "Yes. Each phone installs Zapio and pairs with the TV once. After that, it remembers."],
-        ["Do I still need the old remote?", "Only once, on a Samsung or LG TV, to accept the phone. With Android TV, Google TV and Fire TV, the TV shows a code to type on the phone. With Roku, there is nothing to accept."],
+        ["Do I still need the old remote?", "Only once, on a Samsung or LG TV, to accept the phone. With Android TV, Google TV, Fire TV, Philips, Vizio and recent Panasonic TVs, the TV shows a code to type on the phone. With Roku, there is nothing to accept."],
         ["Can someone control the TV from far away?", "No. The phone has to be on the same Wi-Fi as the TV."],
         ["Is Zapio free?", "The basic remote is free for one TV, with no ads and no account. A one-time purchase unlocks Zapio Pro, with no subscription."]
       ],
@@ -110,12 +110,12 @@
       },
       "partage": "A free Wi-Fi sign to print for guests: one code to connect, one code for the TV.",
       "suite": "Your own remote, on your phone too",
-      "suite_texte": "Zapio controls Samsung, LG, Android TV, Google TV, Roku and Fire TV over Wi-Fi. The basic remote is free, with no ads and no account.",
+      "suite_texte": "Zapio controls Samsung, LG, Philips, Panasonic, Vizio, Android TV, Google TV, Roku and Fire TV over Wi-Fi. The basic remote is free, with no ads and no account.",
       "lire": [
         ["Where should I put the sign?", "Near the TV, at eye level: in a guest room, a rental, a waiting room or the living room. In a photo frame it lasts for years. Just avoid reflections on the glass."],
         ["Why put the remote on it?", "In a rental, the remote slips between two cushions, runs out of batteries or leaves in a suitcase. With the second code, everyone has their own, on their Android phone."],
         ["How does the Wi-Fi code work?", "It holds the name of the network and its password. The camera of an iPhone (iOS 11 or later) or of a recent Android phone reads it and offers to connect, with nothing to install."],
-        ["Which TVs does it work with?", "Samsung (2016 and later), LG webOS, Android TV and Google TV (Sony, TCL, Philips, Xiaomi…), Roku and Fire TV. If yours is a Vizio, a Panasonic or a Hisense VIDAA, untick the remote."]
+        ["Which TVs does it work with?", "Samsung (2016 and later), LG webOS, Philips, Panasonic, Vizio, Android TV and Google TV (Sony, TCL, Xiaomi…), Roku and Fire TV. If yours is a Hisense VIDAA or has TiVo, untick the remote."]
       ],
       "sources": ["Hosts talk about their lost remotes:", ["Airbnb Community", "https://community.withairbnb.com/t5/Support-with-your-bookings/Controlling-the-Remote-Controls/td-p/1493506"], ["Air Hosts Forum", "https://airhostsforum.com/t/how-to-keep-track-of-my-tv-remotes/39037"]],
       "faq": [
@@ -136,7 +136,7 @@
       "image": ["El control remoto de la TV, en cada teléfono", "Con Zapio: gratis, sin cuenta y sin anuncios."],
       "faq": [
         ["¿Varios teléfonos pueden controlar la misma TV?", "Sí. Cada teléfono instala Zapio y se vincula con la TV una sola vez. Después, la recuerda."],
-        ["¿Todavía hace falta el control remoto original?", "Solo una vez, en una TV Samsung o LG, para aceptar el teléfono. Con Android TV, Google TV y Fire TV, la pantalla muestra un código que se escribe en el teléfono. Con Roku no hay nada que aceptar."],
+        ["¿Todavía hace falta el control remoto original?", "Solo una vez, en una TV Samsung o LG, para aceptar el teléfono. Con Android TV, Google TV, Fire TV, Philips, Vizio y las Panasonic recientes, la pantalla muestra un código que se escribe en el teléfono. Con Roku no hay nada que aceptar."],
         ["¿Alguien puede controlar la TV desde lejos?", "No. El teléfono tiene que estar en la misma red Wi-Fi que la TV."],
         ["¿Zapio es gratis?", "El control remoto básico es gratis para una TV, sin anuncios y sin cuenta. Una compra única desbloquea Zapio Pro, sin suscripción."]
       ],
@@ -174,12 +174,12 @@
       },
       "partage": "Un cartel de Wi-Fi gratis para imprimir: un código para conectarse y otro para la TV.",
       "suite": "Tu control remoto, también en tu teléfono",
-      "suite_texte": "Zapio controla TV Samsung, LG, Android TV, Google TV, Roku y Fire TV por Wi-Fi. El control remoto básico es gratis, sin anuncios y sin cuenta.",
+      "suite_texte": "Zapio controla TV Samsung, LG, Philips, Panasonic, Vizio, Android TV, Google TV, Roku y Fire TV por Wi-Fi. El control remoto básico es gratis, sin anuncios y sin cuenta.",
       "lire": [
         ["¿Dónde poner el cartel?", "Cerca de la TV, a la altura de los ojos: en una habitación de invitados, un alquiler, una sala de espera o la sala de tu casa. En un marco de fotos dura años. Solo evita los reflejos en el vidrio."],
         ["¿Por qué incluir el control remoto?", "En un alquiler, el control remoto se pierde entre los cojines, se queda sin pilas o se va en una maleta. Con el segundo código, cada persona tiene el suyo, en su teléfono Android."],
         ["¿Cómo funciona el código del Wi-Fi?", "Contiene el nombre de la red y su contraseña. La cámara de un iPhone (iOS 11 o posterior) o de un teléfono Android reciente lo lee y ofrece conectarse, sin instalar nada."],
-        ["¿Con qué TV funciona?", "Samsung (de 2016 en adelante), LG webOS, Android TV y Google TV (Sony, TCL, Philips, Xiaomi…), Roku y Fire TV. Si la tuya es Vizio, Panasonic o Hisense VIDAA, quita la marca del control remoto."]
+        ["¿Con qué TV funciona?", "Samsung (de 2016 en adelante), LG webOS, Philips, Panasonic, Vizio, Android TV y Google TV (Sony, TCL, Xiaomi…), Roku y Fire TV. Si la tuya es una Hisense VIDAA o usa TiVo, quita la marca del control remoto."]
       ],
       "sources": ["Anfitriones que cuentan sus controles perdidos (en inglés):", ["Airbnb Community", "https://community.withairbnb.com/t5/Support-with-your-bookings/Controlling-the-Remote-Controls/td-p/1493506"], ["Air Hosts Forum", "https://airhostsforum.com/t/how-to-keep-track-of-my-tv-remotes/39037"]],
       "faq": [
@@ -200,7 +200,7 @@
       "image": ["O controle remoto da TV, em cada celular", "Com o Zapio: grátis, sem conta e sem anúncios."],
       "faq": [
         ["Vários celulares podem controlar a mesma TV?", "Sim. Cada celular instala o Zapio e se conecta à TV uma única vez. Depois, ele se lembra dela."],
-        ["Ainda preciso do controle original?", "Só uma vez, em uma TV Samsung ou LG, para aceitar o celular. Com Android TV, Google TV e Fire TV, a tela mostra um código para digitar no celular. Com Roku, não há nada para aceitar."],
+        ["Ainda preciso do controle original?", "Só uma vez, em uma TV Samsung ou LG, para aceitar o celular. Com Android TV, Google TV, Fire TV, Philips e as Panasonic recentes, a tela mostra um código para digitar no celular. Com Roku, não há nada para aceitar."],
         ["Alguém pode controlar a TV de longe?", "Não. O celular precisa estar no mesmo Wi-Fi da TV."],
         ["O Zapio é grátis?", "O controle remoto básico é grátis para uma TV, sem anúncios e sem conta. Uma compra única libera o Zapio Pro, sem assinatura."]
       ],
@@ -238,12 +238,12 @@
       },
       "partage": "Uma placa de Wi-Fi grátis para imprimir: um código para se conectar e outro para a TV.",
       "suite": "O seu controle remoto também, no seu celular",
-      "suite_texte": "O Zapio controla TVs Samsung, LG, Android TV, Google TV, Roku e Fire TV pelo Wi-Fi. O controle remoto básico é grátis, sem anúncios e sem conta.",
+      "suite_texte": "O Zapio controla TVs Samsung, LG, Philips, Panasonic, Android TV, Google TV, Roku e Fire TV pelo Wi-Fi. O controle remoto básico é grátis, sem anúncios e sem conta.",
       "lire": [
         ["Onde colocar a placa?", "Perto da TV, na altura dos olhos: em um quarto de hóspedes, uma casa de temporada, uma sala de espera ou na sala. Em um porta-retratos, ela dura anos. Só evite reflexos no vidro."],
         ["Por que incluir o controle remoto?", "Em uma casa de temporada, o controle some entre as almofadas, fica sem pilhas ou vai embora em uma mala. Com o segundo código, cada pessoa tem o seu, no celular Android."],
         ["Como funciona o código do Wi-Fi?", "Ele contém o nome da rede e a senha. A câmera de um iPhone (iOS 11 ou mais recente) ou de um celular Android recente lê o código e oferece a conexão, sem instalar nada."],
-        ["Com quais TVs funciona?", "Samsung (de 2016 em diante), LG webOS, Android TV e Google TV (Sony, TCL, Philips, Xiaomi…), Roku e Fire TV. Se a sua for Vizio, Panasonic ou Hisense VIDAA, desmarque o controle remoto."]
+        ["Com quais TVs funciona?", "Samsung (de 2016 em diante), LG webOS, Philips, Panasonic, Vizio, Android TV e Google TV (Sony, TCL, Xiaomi…), Roku e Fire TV. Se a sua for Hisense VIDAA ou usar TiVo, desmarque o controle remoto."]
       ],
       "sources": ["Anfitriões contam sobre controles perdidos (em inglês):", ["Airbnb Community", "https://community.withairbnb.com/t5/Support-with-your-bookings/Controlling-the-Remote-Controls/td-p/1493506"], ["Air Hosts Forum", "https://airhostsforum.com/t/how-to-keep-track-of-my-tv-remotes/39037"]],
       "faq": [
