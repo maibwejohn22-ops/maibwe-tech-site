@@ -110,7 +110,7 @@ PUBLIC = REPO / "public"
 SITE = "https://johnmaibwe.com"
 IMG = "/assets/applications"
 TOOL = "/assets/outils"
-UPDATED = "2026-12-24"
+UPDATED = "2026-12-27"
 CARDS = json.loads((HERE.parent / "cartes/cartes.json").read_text(encoding="utf-8"))
 CARD_UI, CARDS = CARDS["textes"], CARDS["cartes"]
 APPS = json.loads((HERE / "apps.json").read_text(encoding="utf-8"))
