@@ -1,0 +1,298 @@
+{
+ "fr": {
+  "adresse": "scanner-un-document",
+  "nom": "Scanner un document en ligne",
+  "lien": "Scanner un document ici, sans rien installer",
+  "titre": "Scanner un document en ligne, gratuit et sans compte | Pagelo",
+  "description": "Photographiez vos feuilles : l’outil trouve les bords, redresse les pages, blanchit le papier et fait un seul PDF. Rien n’est envoyé sur Internet.",
+  "h1": "Scannez un document avec votre téléphone, sans rien installer",
+  "intro": "Photographiez vos feuilles, ou choisissez des photos. L’outil trouve les bords, redresse chaque page, blanchit le papier et fait un seul PDF. Tout se passe sur votre appareil.",
+  "partage": "Scanne tes papiers en PDF avec ton téléphone, sans rien installer, c’est gratuit :",
+  "suite": "Vous scannez souvent ?",
+  "suite_texte": "Avec Pagelo, l’appareil photo trouve la feuille tout seul, le texte se copie, et un document se retrouve par les mots qu’il contient. Sans compte ni abonnement. Pour Android.",
+  "boutons": {
+   "photographier": "Prendre une photo",
+   "choisir": "Choisir des photos",
+   "aide": "Vos photos restent sur votre appareil.",
+   "exemple": "Voir un exemple",
+   "remettre": "Remettre la page",
+   "ajuster": "Touchez une page pour ajuster ses bords.",
+   "rendu": "Rendu",
+   "papier": "Papier",
+   "nom": "Nom du fichier",
+   "creer": "Créer le PDF",
+   "envoyer": "Envoyer le PDF",
+   "pdf": "Enregistrer le PDF",
+   "retouche": "Ajuster la page",
+   "coins": "Mettez les quatre points sur les coins de la feuille.",
+   "coin": "Coin {} : déplacez-le avec les flèches",
+   "tourner": "Tourner",
+   "entiere": "Toute la photo",
+   "fermer": "Terminé"
+  },
+  "choix": {
+   "rendu": {"blanc": "Papier blanc", "gris": "Noir et blanc", "photo": "Comme la photo"},
+   "papier": {"a4": "A4", "lettre": "Lettre"}
+  },
+  "textes": {
+   "une": "Lecture de la photo…",
+   "lecture": "Photo {} sur {}…",
+   "page": "Page {} sur {}…",
+   "prete": "Votre PDF est prêt : 1 page, {} Mo.",
+   "pretes": "Votre PDF est prêt : {} pages, {} Mo.",
+   "enregistre": "Le PDF est dans vos téléchargements.",
+   "retiree": "Page retirée.",
+   "illisible": "Ce navigateur n’ouvre pas cette photo (HEIC, par exemple). Prenez la photo ici, ou choisissez un fichier JPG.",
+   "entiere": "Bords non trouvés : p. {}. Touchez la page pour placer les quatre coins.",
+   "voir": "Ajuster la page {}",
+   "avancer": "Page {} : placer avant",
+   "reculer": "Page {} : placer après",
+   "retirer": "Retirer la page {}",
+   "fichier": "document"
+  },
+  "sections": [
+   ["Réussir ses photos", [
+    "Posez la feuille à plat sur une table plus foncée qu’elle : ses bords se voient mieux. Tenez le téléphone juste au-dessus, près d’une fenêtre et sans flash. Une ombre légère n’est pas grave, l’outil l’efface.",
+    "Vous avez plusieurs pages ? Prenez d’abord toutes les photos, puis choisissez-les d’un coup : elles font un seul PDF."
+   ]],
+   ["Rendre un devoir en PDF", [
+    "Dans Moodle, Teams ou Google Classroom, ouvrez le devoir, choisissez d’ajouter un fichier, puis prenez le PDF dans vos téléchargements. Donnez-lui d’abord un nom clair, avec le vôtre.",
+    "Vous enseignez ? Donnez l’adresse de cette page à la classe : il n’y a ni compte à créer, ni application à installer, et les copies ne passent par aucun serveur."
+   ]],
+   ["Microsoft Lens ne numérise plus", [
+    "Depuis le 9 mars 2026, l’application de Microsoft ne fait plus de nouvelles numérisations. Où sont les anciennes, et par quoi la remplacer : [sept applications comparées](/pagelo/microsoft-lens-alternative/)."
+   ]]
+  ],
+  "faq": [
+   ["Mes documents sont-ils envoyés sur Internet ?", "Non. Votre navigateur redresse les photos et fait le PDF lui-même. Pour le vérifier, ouvrez cette page, coupez Internet, puis choisissez vos photos : l’outil marche encore."],
+   ["Peut-on scanner avec un téléphone sans application ?", "Oui, cette page suffit. Photographiez la feuille, ou choisissez une photo déjà prise : le PDF se fait dans votre navigateur, sur un téléphone, une tablette ou un ordinateur."],
+   ["Combien de pages peut-on mettre dans un PDF ?", "L’outil n’a pas de limite. Nous l’avons essayé avec 30 pages. Pour un très long document, faites plutôt deux fichiers."],
+   ["Quel rendu choisir ?", "« Papier blanc » convient aux textes et aux cahiers : le papier redevient blanc, les couleurs restent. « Noir et blanc » convient aux formulaires à imprimer. « Comme la photo » garde un dessin ou une photo tels quels."],
+   ["Les bords sont mal trouvés. Que faire ?", "Touchez la page : quatre points apparaissent sur la photo. Placez-les sur les coins de la feuille. « Toute la photo » garde l’image entière, et « Tourner » la remet dans le bon sens."],
+   ["Peut-on copier le texte du document ?", "Pas avec cet outil : son PDF contient des images. Sur Android, Pagelo lit le texte et le copie. Sur un iPhone récent, restez appuyé sur le texte de la photo."]
+  ],
+  "affiche": ["Vos feuilles en PDF, avec votre téléphone", "Les bords trouvés tout seuls", "Les pages redressées", "Le papier bien blanc", "Gratuit. Rien n’est envoyé sur Internet."]
+ },
+ "en": {
+  "adresse": "scan-document-online",
+  "nom": "Scan a document online",
+  "lien": "Scan a document here, nothing to install",
+  "titre": "Scan a Document Online: Free, No Sign-Up | Pagelo",
+  "description": "Take photos of your pages: the tool finds the edges, straightens each page, whitens the paper and makes one PDF. Nothing is uploaded.",
+  "h1": "Scan a document with your phone, nothing to install",
+  "intro": "Take photos of your pages, or choose some. The tool finds the edges, straightens each page, whitens the paper and makes one PDF. Everything happens on your device.",
+  "partage": "Scan your papers to PDF with your phone, nothing to install, it’s free:",
+  "suite": "Do you scan often?",
+  "suite_texte": "With Pagelo, the camera finds the sheet by itself, you can copy the text, and you find a document by the words inside it. No account, no subscription. For Android.",
+  "boutons": {
+   "photographier": "Take a photo",
+   "choisir": "Choose photos",
+   "aide": "Your photos stay on your device.",
+   "exemple": "See an example",
+   "remettre": "Put the page back",
+   "ajuster": "Tap a page to adjust its edges.",
+   "rendu": "Look",
+   "papier": "Paper",
+   "nom": "File name",
+   "creer": "Make the PDF",
+   "envoyer": "Send the PDF",
+   "pdf": "Save the PDF",
+   "retouche": "Adjust the page",
+   "coins": "Put the four points on the corners of the sheet.",
+   "coin": "Corner {}: move it with the arrow keys",
+   "tourner": "Rotate",
+   "entiere": "Whole photo",
+   "fermer": "Done"
+  },
+  "choix": {
+   "rendu": {"blanc": "White paper", "gris": "Black and white", "photo": "Like the photo"},
+   "papier": {"a4": "A4", "lettre": "Letter"}
+  },
+  "textes": {
+   "une": "Reading the photo…",
+   "lecture": "Photo {} of {}…",
+   "page": "Page {} of {}…",
+   "prete": "Your PDF is ready: 1 page, {} MB.",
+   "pretes": "Your PDF is ready: {} pages, {} MB.",
+   "enregistre": "The PDF is in your downloads.",
+   "retiree": "Page removed.",
+   "illisible": "This browser does not open this photo (HEIC, for example). Take the photo here, or choose a JPG file.",
+   "entiere": "Edges not found: p. {}. Tap the page to place the four corners.",
+   "voir": "Adjust page {}",
+   "avancer": "Page {}: move earlier",
+   "reculer": "Page {}: move later",
+   "retirer": "Remove page {}",
+   "fichier": "document"
+  },
+  "sections": [
+   ["Take good photos", [
+    "Lay the sheet flat on a table that is darker than the paper: its edges are easier to see. Hold the phone right above it, near a window and without the flash. A light shadow is fine, the tool removes it.",
+    "Several pages? Take all the photos first, then choose them together: they become one PDF."
+   ]],
+   ["Hand in homework as a PDF", [
+    "In Moodle, Teams or Google Classroom, open the assignment, choose to add a file, then pick the PDF from your downloads. Give it a clear name first, with your own name in it.",
+    "Do you teach? Give the address of this page to your class: there is no account to create and no app to install, and the pages never go through a server."
+   ]],
+   ["Microsoft Lens no longer scans", [
+    "Since March 9, 2026, Microsoft’s app has stopped making new scans. Where the old ones are, and what to use instead: [seven apps compared](/en/pagelo/microsoft-lens-alternative/)."
+   ]]
+  ],
+  "faq": [
+   ["Are my documents uploaded?", "No. Your browser straightens the photos and makes the PDF itself. To check, open this page, turn off the internet, then choose your photos: the tool still works."],
+   ["Can I scan with my phone without an app?", "Yes, this page is enough. Take a photo of the sheet, or choose one you already have: the PDF is made in your browser, on a phone, a tablet or a computer."],
+   ["How many pages can one PDF have?", "The tool has no limit. We tried it with 30 pages. For a very long document, make two files."],
+   ["Which look should I choose?", "“White paper” suits printed text and notebooks: the paper turns white again and the colors stay. “Black and white” suits forms you will print. “Like the photo” keeps a drawing or a picture as it is."],
+   ["The edges are wrong. What can I do?", "Tap the page: four points appear on the photo. Put them on the corners of the sheet. “Whole photo” keeps the full picture, and “Rotate” turns it the right way up."],
+   ["Can I copy the text of the document?", "Not with this tool: its PDF is made of pictures. On Android, Pagelo reads the text and copies it. On a recent iPhone, press and hold the text in the photo."]
+  ],
+  "affiche": ["Your papers as a PDF, with your phone", "Finds the edges by itself", "Straightens the pages", "Turns the paper white", "Free. Nothing is uploaded."]
+ },
+ "es": {
+  "adresse": "escanear-documento",
+  "nom": "Escanear un documento en línea",
+  "lien": "Escanear un documento aquí, sin instalar nada",
+  "titre": "Escanear documentos en línea, gratis y sin registro | Pagelo",
+  "description": "Toma fotos de tus hojas: la herramienta encuentra los bordes, endereza cada página, blanquea el papel y hace un solo PDF. No se sube nada a internet.",
+  "h1": "Escanea un documento con tu teléfono, sin instalar nada",
+  "intro": "Toma fotos de tus hojas o elige las que ya tienes. La herramienta encuentra los bordes, endereza cada página, blanquea el papel y hace un solo PDF. Todo ocurre en tu dispositivo.",
+  "partage": "Escanea tus papeles en PDF con tu teléfono, sin instalar nada, es gratis:",
+  "suite": "¿Escaneas a menudo?",
+  "suite_texte": "Con Pagelo, la cámara encuentra la hoja sola, el texto se copia y encuentras un documento por las palabras que contiene. Sin cuenta ni suscripción. Para Android.",
+  "boutons": {
+   "photographier": "Tomar una foto",
+   "choisir": "Elegir fotos",
+   "aide": "Tus fotos se quedan en tu dispositivo.",
+   "exemple": "Ver un ejemplo",
+   "remettre": "Devolver la página",
+   "ajuster": "Toca una página para ajustar sus bordes.",
+   "rendu": "Aspecto",
+   "papier": "Papel",
+   "nom": "Nombre del archivo",
+   "creer": "Crear el PDF",
+   "envoyer": "Enviar el PDF",
+   "pdf": "Guardar el PDF",
+   "retouche": "Ajustar la página",
+   "coins": "Pon los cuatro puntos en las esquinas de la hoja.",
+   "coin": "Esquina {}: muévela con las flechas",
+   "tourner": "Girar",
+   "entiere": "Toda la foto",
+   "fermer": "Listo"
+  },
+  "choix": {
+   "rendu": {"blanc": "Papel blanco", "gris": "Blanco y negro", "photo": "Como la foto"},
+   "papier": {"a4": "A4", "lettre": "Carta"}
+  },
+  "textes": {
+   "une": "Leyendo la foto…",
+   "lecture": "Foto {} de {}…",
+   "page": "Página {} de {}…",
+   "prete": "Tu PDF está listo: 1 página, {} MB.",
+   "pretes": "Tu PDF está listo: {} páginas, {} MB.",
+   "enregistre": "El PDF está en tus descargas.",
+   "retiree": "Página quitada.",
+   "illisible": "Este navegador no abre esta foto (HEIC, por ejemplo). Toma la foto aquí o elige un archivo JPG.",
+   "entiere": "Bordes no encontrados: p. {}. Toca la página para poner las cuatro esquinas.",
+   "voir": "Ajustar la página {}",
+   "avancer": "Página {}: poner antes",
+   "reculer": "Página {}: poner después",
+   "retirer": "Quitar la página {}",
+   "fichier": "documento"
+  },
+  "sections": [
+   ["Cómo tomar buenas fotos", [
+    "Pon la hoja plana sobre una mesa más oscura que el papel: así se ven mejor los bordes. Sostén el teléfono justo encima, cerca de una ventana y sin flash. Una sombra ligera no importa, la herramienta la borra.",
+    "¿Son varias páginas? Toma primero todas las fotos y luego elígelas juntas: forman un solo PDF."
+   ]],
+   ["Entregar una tarea en PDF", [
+    "En Moodle, Teams o Google Classroom, abre la tarea, elige agregar un archivo y busca el PDF en tus descargas. Antes, ponle un nombre claro que incluya el tuyo.",
+    "¿Das clases? Comparte la dirección de esta página con tu grupo: no hay que crear una cuenta ni instalar una aplicación, y las hojas no pasan por ningún servidor."
+   ]],
+   ["Microsoft Lens ya no escanea", [
+    "Desde el 9 de marzo de 2026, la aplicación de Microsoft ya no hace escaneos nuevos. Dónde están los anteriores y con qué reemplazarla: [siete aplicaciones comparadas](/es/pagelo/alternativa-a-microsoft-lens/)."
+   ]]
+  ],
+  "faq": [
+   ["¿Se suben mis documentos a internet?", "No. Tu navegador endereza las fotos y hace el PDF. Para comprobarlo, abre esta página, apaga internet y elige tus fotos: la herramienta sigue funcionando."],
+   ["¿Puedo escanear con el celular sin una aplicación?", "Sí, basta con esta página. Toma una foto de la hoja o elige una que ya tengas: el PDF se hace en tu navegador, en un teléfono, una tableta o una computadora."],
+   ["¿Cuántas páginas caben en un PDF?", "La herramienta no tiene límite. La probamos con 30 páginas. Para un documento muy largo, es mejor hacer dos archivos."],
+   ["¿Qué aspecto elijo?", "«Papel blanco» va bien para textos y cuadernos: el papel vuelve a ser blanco y los colores se quedan. «Blanco y negro» va bien para formularios que vas a imprimir. «Como la foto» deja un dibujo o una foto tal como está."],
+   ["Los bordes están mal. ¿Qué hago?", "Toca la página: aparecen cuatro puntos sobre la foto. Ponlos en las esquinas de la hoja. «Toda la foto» guarda la imagen completa y «Girar» la pone al derecho."],
+   ["¿Puedo copiar el texto del documento?", "Con esta herramienta, no: su PDF está hecho de imágenes. En Android, Pagelo lee el texto y lo copia. En un iPhone reciente, mantén presionado el texto de la foto."]
+  ],
+  "affiche": ["Tus hojas en PDF, con tu teléfono", "Encuentra los bordes sola", "Endereza las páginas", "Deja el papel bien blanco", "Gratis. No se sube nada a internet."]
+ },
+ "pt": {
+  "adresse": "digitalizar-documento",
+  "nom": "Digitalizar um documento online",
+  "lien": "Digitalizar um documento aqui, sem instalar nada",
+  "titre": "Digitalizar documento online, grátis e sem cadastro | Pagelo",
+  "description": "Tire fotos das suas folhas: a ferramenta encontra as bordas, endireita cada página, clareia o papel e faz um único PDF. Nada é enviado pela internet.",
+  "h1": "Digitalize um documento com o celular, sem instalar nada",
+  "intro": "Tire fotos das suas folhas ou escolha as que já tem. A ferramenta encontra as bordas, endireita cada página, clareia o papel e faz um único PDF. Tudo acontece no seu aparelho.",
+  "partage": "Digitalize seus papéis em PDF com o celular, sem instalar nada, é grátis:",
+  "suite": "Você digitaliza sempre?",
+  "suite_texte": "Com o Pagelo, a câmera encontra a folha sozinha, você copia o texto e acha um documento pelas palavras que ele contém. Sem conta e sem assinatura. Para Android.",
+  "boutons": {
+   "photographier": "Tirar uma foto",
+   "choisir": "Escolher fotos",
+   "aide": "Suas fotos ficam no seu aparelho.",
+   "exemple": "Ver um exemplo",
+   "remettre": "Devolver a página",
+   "ajuster": "Toque em uma página para ajustar as bordas.",
+   "rendu": "Aparência",
+   "papier": "Papel",
+   "nom": "Nome do arquivo",
+   "creer": "Criar o PDF",
+   "envoyer": "Enviar o PDF",
+   "pdf": "Salvar o PDF",
+   "retouche": "Ajustar a página",
+   "coins": "Coloque os quatro pontos nos cantos da folha.",
+   "coin": "Canto {}: mova com as setas",
+   "tourner": "Girar",
+   "entiere": "Foto inteira",
+   "fermer": "Pronto"
+  },
+  "choix": {
+   "rendu": {"blanc": "Papel branco", "gris": "Preto e branco", "photo": "Como na foto"},
+   "papier": {"a4": "A4", "lettre": "Carta"}
+  },
+  "textes": {
+   "une": "Lendo a foto…",
+   "lecture": "Foto {} de {}…",
+   "page": "Página {} de {}…",
+   "prete": "Seu PDF está pronto: 1 página, {} MB.",
+   "pretes": "Seu PDF está pronto: {} páginas, {} MB.",
+   "enregistre": "O PDF está nos seus downloads.",
+   "retiree": "Página removida.",
+   "illisible": "Este navegador não abre esta foto (HEIC, por exemplo). Tire a foto aqui ou escolha um arquivo JPG.",
+   "entiere": "Bordas não encontradas: p. {}. Toque na página para marcar os quatro cantos.",
+   "voir": "Ajustar a página {}",
+   "avancer": "Página {}: colocar antes",
+   "reculer": "Página {}: colocar depois",
+   "retirer": "Remover a página {}",
+   "fichier": "documento"
+  },
+  "sections": [
+   ["Como tirar boas fotos", [
+    "Coloque a folha sobre uma mesa mais escura que o papel: as bordas aparecem melhor. Segure o celular bem acima, perto de uma janela e sem flash. Uma sombra leve não atrapalha, a ferramenta apaga.",
+    "São várias páginas? Tire primeiro todas as fotos e depois escolha todas de uma vez: elas viram um único PDF."
+   ]],
+   ["Entregar um trabalho em PDF", [
+    "No Moodle, no Teams ou no Google Sala de Aula, abra a atividade, escolha adicionar um arquivo e pegue o PDF nos seus downloads. Antes, dê a ele um nome claro, com o seu.",
+    "Você dá aulas? Passe o endereço desta página para a turma: não é preciso criar conta nem instalar aplicativo, e as folhas não passam por nenhum servidor."
+   ]],
+   ["O Microsoft Lens não digitaliza mais", [
+    "Desde 9 de março de 2026, o aplicativo da Microsoft não faz mais novas digitalizações. Onde estão as antigas e o que usar no lugar: [sete aplicativos comparados](/pt/pagelo/alternativa-ao-microsoft-lens/)."
+   ]]
+  ],
+  "faq": [
+   ["Meus documentos são enviados pela internet?", "Não. O próprio navegador endireita as fotos e faz o PDF. Para conferir, abra esta página, desligue a internet e escolha suas fotos: a ferramenta continua funcionando."],
+   ["Dá para escanear pelo celular sem aplicativo?", "Dá, basta esta página. Tire uma foto da folha ou escolha uma que você já tem: o PDF é feito no navegador, no celular, no tablet ou no computador."],
+   ["Quantas páginas cabem em um PDF?", "A ferramenta não tem limite. Testamos com 30 páginas. Para um documento muito longo, é melhor fazer dois arquivos."],
+   ["Qual aparência escolher?", "“Papel branco” serve para textos e cadernos: o papel volta a ficar branco e as cores continuam. “Preto e branco” serve para formulários que você vai imprimir. “Como na foto” mantém um desenho ou uma foto como está."],
+   ["As bordas ficaram erradas. O que fazer?", "Toque na página: quatro pontos aparecem na foto. Coloque-os nos cantos da folha. “Foto inteira” mantém a imagem completa, e “Girar” a deixa na posição certa."],
+   ["Posso copiar o texto do documento?", "Com esta ferramenta, não: o PDF dela é feito de imagens. No Android, o Pagelo lê o texto e copia. Em um iPhone recente, toque e segure o texto da foto."]
+  ],
+  "affiche": ["Suas folhas em PDF, com o celular", "Encontra as bordas sozinha", "Endireita as páginas", "Deixa o papel bem branco", "Grátis. Nada é enviado pela internet."]
+ }
+}

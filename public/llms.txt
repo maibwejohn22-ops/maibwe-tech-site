@@ -118,6 +118,8 @@ Pagelo is an Android app that turns paper or photos into a PDF. You point the ca
 - [Pagelo on Google Play](https://play.google.com/store/apps/details?id=com.maibwetech.pagelo)
 - [Scan a document. Keep it on your phone.](https://johnmaibwe.com/en/pagelo/): Scan a paper or turn your JPG photos into one PDF on Android. Copy the text (OCR). No watermark, no account, no subscription.
 - [Make a safe copy of your ID](https://johnmaibwe.com/en/pagelo/id-card-copy/): Put the front and back of your ID on one PDF page, hide what isn’t needed and add a dated watermark. Free, no account: nothing is uploaded.
+- [Scan a document with your phone, nothing to install](https://johnmaibwe.com/en/pagelo/scan-document-online/): Take photos of your pages: the tool finds the edges, straightens each page, whitens the paper and makes one PDF. Nothing is uploaded.
+- [Microsoft Lens no longer scans. What can replace it?](https://johnmaibwe.com/en/pagelo/microsoft-lens-alternative/): Microsoft Lens stopped scanning on March 9, 2026. Find your old scans, compare seven apps, and scan your papers to PDF right here, with nothing to install.
 - Pagelo in other languages: [Français](https://johnmaibwe.com/pagelo/), [Español](https://johnmaibwe.com/es/pagelo/), [Português](https://johnmaibwe.com/pt/pagelo/)
 
 Key facts (December 2026):

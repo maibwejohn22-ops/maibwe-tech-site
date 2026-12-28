@@ -1,5 +1,5 @@
-/* Online tools of the Android apps: the piano, the sleep sounds, the duplicate photos, the safe ID copy,
-   the 31-day challenges, the 88 days of piano, the tune sent by a link, the 30-minute workshop, the
+/* Online tools of the Android apps: the piano, the sleep sounds, the duplicate photos, the safe ID copy, the
+   scanner, the 31-day challenges, the 88 days of piano, the tune sent by a link, the 30-minute workshop, the
    bedtimes, the seven evenings, the full-screen fireplace and the sign for guests
    (tools/applications/build.py). Comes on top of applications.css. */
 [hidden] { display: none !important; }
@@ -130,6 +130,34 @@ a.son small { font-size: 13px; font-weight: 400; color: var(--accent-ink); text-
   #page { grid-column: 2; grid-row: 1 / 3; }
 }
 
+/* Scanner: the pages, and the window where their corners are moved */
+.scan .reglages { margin: 0; }
+.scan .aide { margin: 12px 0; font-size: 15px; color: var(--muted); }
+.scan [role="status"] { margin: 0; font-size: 16px; }
+.scan [role="status"]:empty { display: none; }
+.scan.occupe button { pointer-events: none; opacity: 0.6; }
+#pages { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(144px, 1fr)); gap: 18px 14px; align-items: end; }
+#pages:empty { display: none; }
+#pages li { min-width: 0; max-width: 260px; }
+.jeu .voir { display: block; width: 100%; padding: 7px; background: #0b1020; }
+.voir canvas { display: block; width: 100%; border-radius: 3px; }
+.jeu .entiere .voir { border: 2px dashed #ffb45e; }
+.ordre { display: flex; align-items: center; justify-content: space-between; margin: 6px 0 0; }
+.jeu .ordre button { width: 42px; padding: 0; }
+#finir { margin: 14px 0 0; display: grid; gap: 18px; justify-items: start; }
+#finir .aide { margin: 0; }
+.scan .reglages label { font-size: 16px; }
+.scan .nom { flex: 1 1 300px; flex-wrap: wrap; }
+.scan #nom { flex: 1 1 200px; width: 100%; font-weight: 400; }
+#finir .premier { min-height: 52px; padding: 0 26px; font-size: 18px; }
+#retouche {
+  width: min(560px, calc(100vw - 20px)); max-height: calc(100vh - 20px); padding: 10px 26px 20px; color: var(--text);
+  background: #0d1222; border: 1px solid var(--line); border-radius: var(--radius);
+}
+#retouche::backdrop { background: rgba(5, 7, 13, 0.82); }
+#retouche .photo { max-width: none; margin: 26px auto; }
+#retouche .fermer { flex: 1 1 140px; }
+
 /* 31-day challenges */
 .defi #etat { margin: 0 0 10px; font-size: 20px; font-weight: 700; color: var(--text); }
 .defi progress { display: block; width: 100%; height: 12px; margin: 0 0 16px; accent-color: var(--accent); }
@@ -252,7 +280,7 @@ details:has(.histoires) summary { padding: 12px 0; font-size: 20px; font-weight:
 #consigne p { margin: 0 0 12px; font-size: clamp(18px, 2.2vw, 27px); line-height: 1.4; }
 .ou b { color: var(--accent-ink); margin-right: 4px; }
 .minuteur { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-#reste { font-size: clamp(64px, 12vw, 128px); line-height: 1; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.atelier #reste { font-size: clamp(64px, 12vw, 128px); line-height: 1; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
 .minuteur figure { margin: 0; width: 132px; font-size: 13px; line-height: 1.3; text-align: center; color: var(--muted); }
 .minuteur figure img { width: 100%; border-radius: 10px; margin-bottom: 6px; }
 .minuteur figure b { display: block; color: var(--text); overflow-wrap: anywhere; }

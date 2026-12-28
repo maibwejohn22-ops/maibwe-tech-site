@@ -17,6 +17,7 @@
     python3 tools/applications/build.py --bebe     # also (re)create the rules of the white noise for babies: see bebe.py
     python3 tools/applications/build.py --affiche  # also (re)create the pictures of the sign for guests: see affiche.py
     python3 tools/applications/build.py --exemple  # also (re)create the pictures of the safe ID copy: see exemple.py
+    python3 tools/applications/build.py --scan     # also (re)create the pictures of the online scanner: see devoir.py
     PRESSE=<folder> python3 tools/applications/build.py --presse   # also (re)create the pictures of the press page
 
 Outputs (never edit them by hand, they are overwritten):
@@ -24,11 +25,12 @@ Outputs (never edit them by hand, they are overwritten):
     public/en/<app>/index.html    https://johnmaibwe.com/en/<app>/   (en), the same in es/ and pt/
     public/es/index.html, pt/…    the front page of the languages that the home page does not speak
     public/<language>/zapio/      the page of Zapio and six of its guides, in each language of langues/
-    public/<app>/<tool>/…         the online piano (pianova), sleep sounds (lunavo), duplicate photos (kleara)
-                                  and safe copy of an ID (pagelo)
+    public/<app>/<tool>/…         the online piano (pianova), sleep sounds (lunavo), duplicate photos (kleara),
+                                  safe copy of an ID and scanner (pagelo)
     public/<app>/<guide>/…        how to do without a lost remote, one page per kind of TV, and where the button
                                   of a TV is, one page per brand (zapio); how to make room on a full phone (kleara)
-    public/<app>/<comparison>/    our app next to better known ones, below its online tool (lunavo, pianova, kleara)
+    public/<app>/<comparison>/    our app next to better known ones, below its online tool (lunavo, pianova, kleara,
+                                  pagelo)
     public/pianova/<keyboard>/    a piano keyboard to print; its PDF files (--pdf only)
     public/<app>/<challenge>/     31 small tasks to tick (pianova, kleara); the calendar to print (--defis only)
     public/pianova/<88 days>/     a piano that gains one key a day until Piano Day; the keyboard to colour
@@ -51,17 +53,18 @@ Outputs (never edit them by hand, they are overwritten):
                                   workshop (--atelier only), of the two sleep pages (--sommeil only),
                                   of the tune sent by a link (--air only), of the button of the TV
                                   (--bouton only), of the white noise for babies (--bebe only), of
-                                  the sign for guests (--affiche only), of the freed space (--libere only)
-                                  and of the ID copy (--exemple only)
+                                  the sign for guests (--affiche only), of the freed space (--libere only),
+                                  of the ID copy (--exemple only) and of the scanner (--scan only)
     public/sitemap.xml            the block between the « applications » markers
     public/llms.txt               the same: the apps in a few words, for the AI assistants that read this file
 
 Texts come from apps.json (apps), outils.json (online tools) and guides.json (guides) for French and
 English, and from one file per added language (es.json, pt.json) with the same shape. The printable
-keyboard, the challenges, the 88 days, the workshop, the sleep pages, the tune sent by a link and the
-button of the TV have their four languages in clavier.json, defis.json, jours.json, atelier.json,
-sommeil.json, air.json and bouton.json. The guide that says which app goes with which TV is in choix.json:
-« teles » holds, for each kind of TV, whether Zapio controls it and the guide that goes on from there.
+keyboard, the challenges, the 88 days, the workshop, the sleep pages, the tune sent by a link, the
+button of the TV and the scanner have their four languages in clavier.json, defis.json, jours.json,
+atelier.json, sommeil.json, air.json, bouton.json and scan.json. The guide that says which app goes with
+which TV is in choix.json: « teles » holds, for each kind of TV, whether Zapio controls it and the guide
+that goes on from there.
 The pages that compare an app with others are in comparer.json. A row of « applications » is: name, official
 page (empty for our app), systems, then one text per column. Read those pages again before changing the date.
 The sign for guests and the page its code opens are in maison.json;
@@ -79,8 +82,9 @@ the page (« ui »), the other apps to list with a link to Google Play (« autre
 Only state what the published app does. The visible FAQ and the FAQPage structured data share the same
 text, so they cannot drift apart. Styles: public/assets/applications/applications.css (every page) and
 public/assets/outils/outils.css (online tools).
-Scripts: page.js (one-tap install, share) on every page, piano.js, sons.js, photos.js or copie.js on
-the tools, defi.js on the challenges, piano.js and jours.js on the 88 days, atelier.js on the workshop,
+Scripts: page.js (one-tap install, share) on every page, piano.js, sons.js or photos.js on the tools,
+feuille.js (finds a sheet of paper in a photo) with copie.js on the ID copy and scan.js on the scanner,
+defi.js on the challenges, piano.js and jours.js on the 88 days, atelier.js on the workshop,
 heures.js with coucher.js on the bedtimes, and with sons.js and soirs.js on the seven evenings,
 feu.js on the full-screen fireplace,
 airs.js wherever the piano teaches a song (to send what was played), and with air.js on the page of the tune,
@@ -106,6 +110,7 @@ import atelier
 import bebe
 import bouton
 import defis
+import devoir
 import exemple
 import feuilles
 import imprimer
@@ -167,6 +172,7 @@ for lg in ("fr", "en", "es", "pt"):  # And this one comes first: it leads to the
         raise SystemExit(f"choix.json, {lg}: not the same TVs as in « teles »")
     GUIDES["zapio"][lg]["pages"].insert(0, CHOICE[lg]["page"])
 COMPARE = json.loads((HERE / "comparer.json").read_text(encoding="utf-8"))
+SCAN = json.loads((HERE / "scan.json").read_text(encoding="utf-8"))
 PRESS = json.loads((HERE / "presse.json").read_text(encoding="utf-8"))
 PRESS_APPS = PRESS.pop("applications")
 PRESS_PICTURES = "/assets/presse"
@@ -341,6 +347,11 @@ def evenings_path(lg: str) -> str:
 def fire_path(lg: str) -> str:
     """Address of the full-screen fireplace."""
     return path(f"lunavo/{FIRE[lg]['adresse']}", lg)
+
+
+def scan_path(lg: str) -> str:
+    """Address of the online scanner."""
+    return path(f"pagelo/{SCAN[lg]['adresse']}", lg)
 
 
 def press_path(lg: str) -> str:
@@ -547,6 +558,8 @@ def page(slug: str, lg: str) -> str:
     trial = ""
     if slug in TOOLS:
         trial = f'\n          <p class="trial"><a href="{tool_path(slug, lg)}">{esc(TOOLS[slug][lg]["lien"])}</a></p>'
+    if slug == "pagelo":
+        trial = f'\n          <p class="trial"><a href="{scan_path(lg)}">{esc(SCAN[lg]["lien"])}</a></p>' + trial
     if slug in CHALLENGES:
         trial += f'\n          <p class="trial"><a href="{challenge_path(slug, lg)}">{esc(CHALLENGES[slug][lg]["nom"])}</a></p>'
     if slug == "pianova":
@@ -637,6 +650,7 @@ def front(lg: str) -> str:
     t = FRONT[lg]
     tools = "".join(f'<li><a href="{tool_path(s, lg, p.get("id"))}">{esc(p.get("nom", p["h1"]))}</a></li>'
                     for s in TOOLS for p in TOOLS[s][lg]["pages"])
+    tools += f'<li><a href="{scan_path(lg)}">{esc(SCAN[lg]["nom"])}</a></li>'
     tools += "".join(f'<li><a href="{challenge_path(s, lg)}">{esc(CHALLENGES[s][lg]["nom"])}</a></li>' for s in CHALLENGES)
     tools += f'<li><a href="{tune_path(lg)}">{esc(TUNE[lg]["nom"])}</a></li><li><a href="{sign_path(lg)}">{esc(HOUSE[lg]["affiche"]["nom"])}</a></li>'
     tools += f'<li><a href="{days_path(lg)}">{esc(DAYS[lg]["nom"])}</a></li><li><a href="{workshop_path(lg)}">{esc(WORKSHOP[lg]["nom"])}</a></li>'
@@ -662,7 +676,7 @@ def front(lg: str) -> str:
     return shell(None, lg, {x: UI[x]["home"] for x in FRONT}, t["title"], t["description"], ld, main)
 
 
-# ---------- Online tools: a piano (Pianova), sleep sounds (Lunavo), duplicate photos (Kleara), ID copy (Pagelo) ----------
+# ---------- Online tools: a piano (Pianova), sleep sounds (Lunavo), duplicate photos (Kleara), ID copy and scanner (Pagelo) ----------
 
 SOLFEGE = {"fr": "Do Ré Mi Fa Sol La Si", "en": "Do Re Mi Fa Sol La Si", "es": "Do Re Mi Fa Sol La Si", "pt": "Dó Ré Mi Fá Sol Lá Si"}
 
@@ -878,12 +892,29 @@ def finder(slug: str, lg: str, p: dict) -> tuple[str, str, dict]:
           </div>""", "", t["textes"]
 
 
+def corners(b: dict) -> str:
+    """A photo with a point on each corner of the paper, and a lens for what the finger hides: see feuille.js."""
+    points = "".join(f'<button type="button" class="coin" aria-label="{b["coin"].format(i)}"></button>' for i in range(1, 5))
+    return f"""<div class="photo">
+                  <canvas class="vue"></canvas>
+                  <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path fill-rule="evenodd"/></svg>
+                  {points}
+                  <canvas class="loupe" width="220" height="220" hidden></canvas>
+                </div>"""
+
+
+def menus(t: dict) -> str:
+    """The choices of a tool, one menu each."""
+    return "".join(f"""
+              <label>{esc(t["boutons"][name])} <select id="{name}">{"".join(f'<option value="{value}">{esc(x)}</option>' for value, x in options.items())}</select></label>"""
+                   for name, options in t["choix"].items())
+
+
 def id_copy(slug: str, lg: str, p: dict) -> tuple[str, str, dict]:
     """Two photos to straighten, the words to write across the copy, the page to save; and, below the tool,
     what to do before sending the copy of an identity document, with the official advice."""
     t = TOOLS[slug][lg]
     b = {k: esc(x) for k, x in t["boutons"].items()}
-    corners = "".join(f'<button type="button" class="coin" aria-label="{b["coin"].format(i)}"></button>' for i in range(1, 5))
     sides = "".join(f"""
             <div class="cote" role="group" aria-labelledby="{side}">
               <strong id="{side}">{b[side]}</strong>
@@ -894,12 +925,7 @@ def id_copy(slug: str, lg: str, p: dict) -> tuple[str, str, dict]:
               </div>
               <div class="atelier" hidden>
                 <p class="aide">{b['coins']}</p>
-                <div class="photo">
-                  <canvas class="vue"></canvas>
-                  <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path fill-rule="evenodd"/></svg>
-                  {corners}
-                  <canvas class="loupe" width="220" height="220" hidden></canvas>
-                </div>
+                {corners(b)}
                 <p class="aide">{b['cacher']}</p>
                 <canvas class="plat"></canvas>
                 <div class="reglages">
@@ -908,9 +934,6 @@ def id_copy(slug: str, lg: str, p: dict) -> tuple[str, str, dict]:
                 </div>
               </div>
             </div>""" for side in ("recto", "verso"))
-    choices = "".join(f"""
-              <label>{b[name]} <select id="{name}">{"".join(f'<option value="{value}">{esc(x)}</option>' for value, x in options.items())}</select></label>"""
-                      for name, options in t["choix"].items())
 
     def point(title: str, text: str, label: str = "", to: str = "") -> str:
         source = f' <a href="{esc(to)}" rel="noopener">{esc(label)}</a>' if to else ""
@@ -923,7 +946,7 @@ def id_copy(slug: str, lg: str, p: dict) -> tuple[str, str, dict]:
           <div id="reste" hidden>
             <div class="reglages">
               <label class="mots">{b['filigrane']} <input type="text" id="filigrane" value="{b['copie']}" maxlength="70" placeholder="{b['modele']}" autocomplete="off"></label>
-              <p class="aide">{b['date']}</p>{choices}
+              <p class="aide">{b['date']}</p>{menus(t)}
               <label><input type="checkbox" id="gris"> {b['gris']}</label>
             </div>
             <canvas id="page" role="img" aria-label="{b['apercu']}"></canvas>
@@ -960,7 +983,7 @@ def id_pictures() -> None:
 
 # How each online tool is drawn, and its scripts.
 PLAYERS = {"piano": (piano, "airs piano"), "sons": (sleep, "sons"), "photos": (finder, "photos"),
-           "copie": (id_copy, "copie")}
+           "copie": (id_copy, "feuille copie")}
 
 
 def other_tools(slug: str, lg: str, here: str | None = None) -> str:
@@ -1001,6 +1024,8 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
         printable += (f' <a href="{evenings_path(lg)}">{esc(SLEEP[lg]["soirs"]["nom"])}</a>'
                       f' <a href="{bedtime_path(lg)}">{esc(SLEEP[lg]["coucher"]["nom"])}</a>'
                       f' <a href="{fire_path(lg)}">{esc(FIRE[lg]["nom"])}</a>')
+    if slug == "pagelo":
+        printable += f' <a href="{scan_path(lg)}">{esc(SCAN[lg]["nom"])}</a>'
     printable += f" {compare_link(slug, lg)}".rstrip()
     crumbs = " › ".join(f'<a href="{to}">{esc(name)}</a>' for name, to in trail)
     faq = f"""
@@ -1032,21 +1057,26 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
     </section>
 {reading}{faq}{other_tools(slug, lg, ident)}
     {data_island(data)}"""
-    share = baby_picture(lg, "-og") if "regles" in p else id_picture(lg, "-og") if scripts == "copie" else ""
+    share = baby_picture(lg, "-og") if "regles" in p else id_picture(lg, "-og") if TOOLS[slug]["outil"] == "copie" else ""
     return shell(slug, lg, paths, p["titre"], p["description"], ld, main, scripts, credit, share)
 
 
 def compare_page(slug: str, lg: str) -> str:
     """Our app next to the ones people leave, or hesitate about: what each one costs, shows and needs. The
     online tool of the app comes first, so that the answer can be tried at once."""
-    app, t, u = APPS[slug], TOOLS[slug][lg], TOOL_UI[lg]
+    app, u = APPS[slug], TOOL_UI[lg]
     words, p = COMPARE[lg]["mots"], COMPARE[lg]["pages"][slug]
+    if slug == "pagelo":  # Who comes here wants to scan, not to copy an ID.
+        t, kind, scripts, first = SCAN[lg], "scan", "feuille scan", scan_path(lg)
+        player, data = scanner(lg)
+    else:
+        t, kind, first = TOOLS[slug][lg], TOOLS[slug]["outil"], tool_path(slug, lg)
+        draw, scripts = PLAYERS[kind]
+        player, _, data = draw(slug, lg, t["pages"][0])
     paths = {x: compare_path(slug, x) for x in UI}
     url, btn = SITE + paths[lg], button(slug, lg, f"{slug}-comparer")
-    trail = [(app["name"], path(slug, lg)), (t["nom"], tool_path(slug, lg))]
+    trail = [(app["name"], path(slug, lg)), (t["nom"], first)]
     ld = [breadcrumbs([*trail, (p["h1"], paths[lg])]), faq_ld(url, lg, p["faq"])]
-    draw, scripts = PLAYERS[TOOLS[slug]["outil"]]
-    player, _, data = draw(slug, lg, t["pages"][0])
     crumbs = " › ".join(f'<a href="{to}">{esc(name)}</a>' for name, to in trail)
     columns = p["colonnes"]
     head = "".join(f'<th scope="col" role="columnheader">{esc(x)}</th>' for x in columns)
@@ -1054,8 +1084,8 @@ def compare_page(slug: str, lg: str) -> str:
     for name, to, systems, *cells in p["applications"]:
         if len(cells) != len(columns) - 1:
             raise SystemExit(f"comparer.json, {lg}, {slug}, {name}: not one text per column")
-        kind, label = ("", "") if to else (' class="notre"', f" <em>{esc(words['notre'])}</em>")
-        rows += (f'\n            <tr role="row"{kind}><th scope="row" role="rowheader"><a href="{esc(to or path(slug, lg))}">{esc(name)}</a>'
+        ours, label = ("", "") if to else (' class="notre"', f" <em>{esc(words['notre'])}</em>")
+        rows += (f'\n            <tr role="row"{ours}><th scope="row" role="rowheader"><a href="{esc(to or path(slug, lg))}">{esc(name)}</a>'
                  f"{label}<small>{esc(systems)}</small></th>"
                  + "".join(f'<td role="cell" data-colonne="{esc(x)}">{esc(cell)}</td>' for x, cell in zip(columns[1:], cells)) + "</tr>")
     main = f"""    <section class="outil" aria-labelledby="h1">
@@ -1064,7 +1094,7 @@ def compare_page(slug: str, lg: str) -> str:
         <h1 id="h1">{esc(p['h1'])}</h1>
         <p class="lead">{esc(p['intro'])}</p>
         <p class="trial"><a href="#comparer">{esc(words['voir'])}</a></p>
-        <div class="jeu {TOOLS[slug]['outil']}">
+        <div class="jeu {kind}">
           {player}
         </div>
         <p class="partage"><button type="button" data-partager="{esc(p['partage'])}" data-copie="{u['copied']}">{u['share']}</button></p>
@@ -1104,8 +1134,123 @@ def compare_page(slug: str, lg: str) -> str:
     </section>
 {other_tools(slug, lg)}
     {data_island(data)}"""
-    credit = CREDIT[lg] if TOOLS[slug]["outil"] == "piano" else ""
-    return shell(slug, lg, paths, p["titre"], p["description"], ld, main, scripts, credit)
+    credit, share = CREDIT[lg] if kind == "piano" else "", scan_picture(lg, "-og") if kind == "scan" else ""
+    return shell(slug, lg, paths, p["titre"], p["description"], ld, main, scripts, credit, share)
+
+
+def scanner(lg: str) -> tuple[str, dict]:
+    """The photos to take or to choose, the pages they make, the PDF, the window where the corners of a page
+    are moved, and the texts the script needs."""
+    t = SCAN[lg]
+    b = {k: esc(x) for k, x in t["boutons"].items()}
+    return f"""<div class="reglages">
+            <button type="button" class="premier photographier" id="photographier">{b['photographier']}</button>
+            <button type="button" class="premier" id="choisir">{b['choisir']}</button>
+            <button type="button" id="exemple">{b['exemple']}</button>
+            <input type="file" id="photos" accept="image/*" multiple hidden>
+          </div>
+          <p class="aide">{b['aide']}</p>
+          <div class="reglages">
+            <p id="etat" role="status"></p>
+            <button type="button" id="remettre" hidden>{b['remettre']}</button>
+          </div>
+          <ol id="pages" role="list"></ol>
+          <template id="modele"><li>
+            <button type="button" class="voir"><canvas></canvas></button>
+            <div class="ordre">
+              <button type="button" class="avancer">←</button>
+              <strong></strong>
+              <button type="button" class="reculer">→</button>
+              <button type="button" class="retirer">✕</button>
+            </div>
+          </li></template>
+          <div id="finir" hidden>
+            <p class="aide">{b['ajuster']}</p>
+            <div class="reglages">{menus(t)}
+              <label class="nom">{b['nom']} <input type="text" id="nom" maxlength="80" autocomplete="off"></label>
+            </div>
+            <p id="suivi" role="status"></p>
+            <button type="button" class="premier" id="creer">{b['creer']}</button>
+            <div class="reglages" id="pret" hidden>
+              <button type="button" class="premier" id="envoyer" hidden>{b['envoyer']}</button>
+              <button type="button" class="premier" id="pdf">{b['pdf']}</button>
+            </div>
+          </div>
+          <dialog id="retouche" aria-label="{b['retouche']}">
+            <p class="aide">{b['coins']}</p>
+                {corners(b)}
+            <div class="reglages">
+              <button type="button" class="tourner">{b['tourner']}</button>
+              <button type="button" class="entiere">{b['entiere']}</button>
+              <button type="button" class="premier fermer">{b['fermer']}</button>
+            </div>
+          </dialog>""", t["textes"]
+
+
+def scan_page(lg: str) -> str:
+    app, t, u = APPS["pagelo"], SCAN[lg], TOOL_UI[lg]
+    paths = {x: scan_path(x) for x in UI}
+    url = SITE + paths[lg]
+    player, data = scanner(lg)
+    w, h = defis.TALL
+    ld = [
+        {"@type": "WebApplication", "@id": url + "#outil", "name": t["h1"], "url": url, "description": t["description"],
+         "image": SITE + scan_picture(lg), "applicationCategory": app["category"], "operatingSystem": "Any",
+         "browserRequirements": "Requires JavaScript", "isAccessibleForFree": True, "inLanguage": UI[lg]["lang"], "publisher": PUBLISHER},
+        breadcrumbs([(app["name"], path("pagelo", lg)), (t["h1"], paths[lg])]), faq_ld(url, lg, t["faq"])]
+    main = f"""    <section class="outil" aria-labelledby="h1">
+      <div class="wrap">
+        <nav class="fil" aria-label="{u['trail']}"><a href="{path('pagelo', lg)}">{esc(app['name'])}</a></nav>
+        <h1 id="h1">{esc(t['h1'])}</h1>
+        <p class="lead">{esc(t['intro'])}</p>
+        <div class="jeu scan">
+          {player}
+        </div>
+        <p class="partage"><button type="button" data-partager="{esc(t['partage'])}" data-copie="{u['copied']}">{u['share']}</button> <a href="{tool_path('pagelo', lg)}">{esc(TOOLS['pagelo'][lg]['nom'])}</a> {compare_link('pagelo', lg)}</p>
+        <div class="suite">
+          <img src="{IMG}/pagelo-icon.webp" width="64" height="64" alt="">
+          <p><strong>{esc(t['suite'])}</strong>{esc(t['suite_texte'])}</p>
+          {button('pagelo', lg, 'pagelo-scanner')}
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap morceau">
+        <div class="texte guide">{reading('pagelo', lg, t['sections'])}
+        </div>
+        <figure>
+          <img src="{scan_picture(lg)}" width="{w}" height="{h}" alt="{esc('. '.join(t['affiche']))}" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </section>
+
+    <section aria-labelledby="faq">
+      <div class="wrap">
+        <div class="faq">
+          <h2 id="faq">{UI[lg]['faq']}</h2>{questions(t['faq'])}
+        </div>
+      </div>
+    </section>
+    {data_island(data)}"""
+    return shell("pagelo", lg, paths, t["titre"], t["description"], ld, main, "feuille scan", share=scan_picture(lg, "-og"))
+
+
+def scan_picture(lg: str, shape: str = "") -> str:
+    """The poster of the scanner. shape: « -og » for the one that goes with the link."""
+    return f"{TOOL}/scan/{lg}{shape}.jpg"
+
+
+def scan_files() -> None:
+    """The two photos to try the scanner with, and its posters."""
+    app, icon = APPS["pagelo"], (PUBLIC / f"{IMG}/pagelo-icon.webp".strip("/")).as_uri()
+    jobs = [(devoir.photo(n), f"{TOOL}/scan/devoir-{n}.jpg", devoir.SIZE) for n in devoir.SHEETS]
+    for lg in UI:
+        site = (SITE + scan_path(lg)).split("//")[1].rstrip("/")
+        jobs += [(devoir.poster(UI[lg]["lang"], SCAN[lg]["affiche"], app["accent"], icon, site, size), scan_picture(lg, shape), size)
+                 for shape, size in (("", defis.TALL), ("-og", defis.WIDE))]
+    with ThreadPoolExecutor(4) as pool:
+        list(pool.map(lambda job: feuilles.picture(job[0], PUBLIC / job[1].strip("/"), job[2]), jobs))
 
 
 # ---------- Guides: the lost remote, one page per kind of TV (Zapio); the full phone (Kleara) ----------
@@ -2829,6 +2974,7 @@ def addresses() -> list[dict]:
     pages += [{lg: tune_path(lg) for lg in UI}, {lg: days_path(lg) for lg in UI}, {lg: workshop_path(lg) for lg in UI}]
     pages += [{lg: sleep_path(kind, lg) for lg in UI} for kind in ("coucher", "soirs")]
     pages.append({lg: fire_path(lg) for lg in FIRE})
+    pages.append({lg: scan_path(lg) for lg in UI})
     pages += [{lg: compare_path(s, lg) for lg in UI} for s in COMPARE["fr"]["pages"]]
     pages += [{lg: sign_path(lg) for lg in UI}, {lg: home_path(lg) for lg in UI}]
     pages.append({lg: press_path(lg) for lg in WORDS if lg in PRESS})
@@ -2851,7 +2997,7 @@ def sitemap() -> None:
     pictures |= {sleep_path(kind, lg): SITE + sleep_picture(kind, lg) for kind in ("coucher", "soirs") for lg in UI}
     pictures |= {fire_path(lg): f"{SITE}{FILMS}/partage.jpg" for lg in FIRE}
     pictures |= {guide_path("zapio", lg, p["id"]): SITE + button_picture(p["id"]) for lg in BUTTON for p in BUTTON[lg]["pages"]}
-    pictures |= {sign_path(lg): SITE + house_picture("affiche", lg) for lg in UI}
+    pictures |= {sign_path(lg): SITE + house_picture("affiche", lg) for lg in UI} | {scan_path(lg): SITE + scan_picture(lg) for lg in UI}
     rows = "".join(
         f"  <url><loc>{SITE + to}</loc><lastmod>{UPDATED}</lastmod><priority>0.8</priority>"
         + "".join(f'<xhtml:link rel="alternate" hreflang="{code}" href="{link}"/>' for code, link in alternates(paths).items())
@@ -2967,6 +3113,8 @@ def main() -> None:
         freed_files()
     if "--exemple" in sys.argv:
         id_pictures()
+    if "--scan" in sys.argv:
+        scan_files()
     if "--presse" in sys.argv:
         press_files()
     for lg in FRONT:
@@ -2989,6 +3137,7 @@ def main() -> None:
         write(workshop_path(lg), workshop_page(lg))
         write(bedtime_path(lg), bedtime_page(lg))
         write(evenings_path(lg), evenings_page(lg))
+        write(scan_path(lg), scan_page(lg))
         write(sign_path(lg), sign_page(lg))
         write(home_path(lg), home_page(lg))
         for step in STEPS:
