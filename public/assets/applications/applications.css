@@ -244,3 +244,28 @@ footer nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 12px 0; }
   .comparer td { display: grid; grid-template-columns: 6.5em 1fr; gap: 12px; }
   .comparer td::before { content: attr(data-colonne); color: var(--muted); }
 }
+
+/* Press page: the facts and the wide picture side by side, then the screenshots. Each picture opens the large file. */
+.presse-regles { margin: 28px 0 0; }
+.presse-regles h2 { font-size: 20px; line-height: 1.25; letter-spacing: 0; margin: 0 0 8px; }
+.presse { padding: 44px 0; border-top: 1px solid var(--line); scroll-margin-top: 0; }
+.presse h2 { font-size: clamp(22px, 3vw, 32px); margin: 0; }
+.presse .app-id img { flex: none; }
+.presse-fiche { display: grid; gap: 28px 36px; align-items: start; }
+.presse-fiche > * { min-width: 0; margin: 0; }
+.presse-fiche p { margin: 0; color: #d3daea; }
+.presse-fiche dl { margin: 20px 0 0; border-top: 1px solid var(--line); }
+.presse-fiche dl div { display: grid; grid-template-columns: 7em 1fr; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.presse-fiche dt { color: var(--muted); }
+.presse-fiche dd { margin: 0; }
+.presse-fiche .vers { display: flex; flex-wrap: wrap; gap: 0 22px; margin: 14px 0 0; }
+.presse-fiche .vers a { padding: 10px 0; font-weight: 600; }
+.presse img { transition: opacity 0.15s; }
+.presse a:hover img { opacity: 0.85; }
+.presse figure img, .presse-captures img { width: 100%; border: 1px solid var(--line); border-radius: 14px; }
+.presse figcaption { margin-top: 8px; font-size: 14px; color: var(--muted); }
+.presse-captures { display: grid; grid-template-columns: repeat(3, minmax(0, 220px)); gap: 12px; margin: 28px 0 0; }
+.presse-captures.large { grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+.presse .note { margin: 10px 0 0; }
+@media (min-width: 640px) { .presse-captures { gap: 20px; } }
+@media (min-width: 900px) { .presse-fiche { grid-template-columns: 1fr 1fr; } }
