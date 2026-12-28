@@ -36,6 +36,7 @@
           "allumer-sony": "Sous l’écran, à droite du logo",
           "allumer-tcl": "Derrière le logo, tourné vers le bas",
           "allumer-hisense": "Derrière l’écran, sinon dessous",
+          "allumer-roku": "Sous l’écran, au centre, ou derrière",
           "allumer-philips": "Un petit joystick, dessous ou derrière",
           "allumer-xiaomi": "Le logo lui-même, ou derrière"
         },
@@ -68,6 +69,7 @@
           ["Sony", "https://www.sony.fr/electronics/support/articles/00252977"],
           ["TCL", "https://support.tcl.com/common-questions-TVs/how-to-troubleshoot-a-tv-that-will-not-power-on"],
           ["Hisense", "https://files.hisense-usa.com/download/f2567eacbd352dfc"],
+          ["Roku", "https://image.roku.com/c3VwcG9ydC1B/RokuTVUserGuide-15-0-CA.pdf"],
           ["Philips", "https://tv-sound-monitors.philips.com/s/article/Comment-utiliser-le-t%C3%A9l%C3%A9viseur-Philips-sans-la-t%C3%A9l%C3%A9commande?language=fr"],
           ["Xiaomi", "https://www.mi.com/global/support/article/KA-12968/"],
           ["Google", "https://support.google.com/chromecast/answer/7199917?hl=fr"],
@@ -278,6 +280,48 @@
         ]
       },
       {
+        "id": "allumer-roku", "adresse": "allumer-roku-tv-sans-telecommande", "nom": "Roku TV", "tele": "une Roku TV",
+        "lien": "Où est le bouton d’une Roku TV ?",
+        "titre": "Allumer une Roku TV sans télécommande : où est le bouton ? | Zapio",
+        "description": "TCL, Hisense, Onn, Philips : sur une Roku TV, le bouton se cache sous l’écran ou derrière. Un dessin montre où, puis votre téléphone prend le relais.",
+        "h1": "Allumer une Roku TV sans télécommande : où est le bouton ?",
+        "intro": "TCL, Hisense, Onn, Philips, Sharp… Si le mot Roku s’affiche au démarrage, cherchez le bouton à ces endroits, quelle que soit la marque. Ensuite, votre téléphone Android commande la télé, et la prochaine fois il pourra même l’allumer.",
+        "places": ["Sous l’écran, au centre, derrière le petit voyant.", "Derrière la télé, vers le bas, à droite ou à gauche. Parfois sur un côté."],
+        "etapes": [
+          ["Appuyez une fois", "Un appui court suffit. Rien ? Gardez le doigt trois secondes. S’il y a plusieurs boutons, prenez celui du milieu, ou celui marqué POWER."],
+          ["Autorisez les applications", "Paramètres › Système › Paramètres système avancés › Contrôle par applis mobiles, puis « Activé ». Sans télécommande, faites-le avec l’application gratuite de Roku."],
+          ["Ouvrez Zapio", "Gardez le téléphone sur le même Wi-Fi que la télé. Zapio la trouve toute seule : touchez son nom. Aucun code à taper."]
+        ],
+        "sections": [
+          ["La prochaine fois, allumez-la depuis le téléphone", [
+            "Une fois la télé allumée, ouvrez Paramètres › Système › Alimentation, puis activez « Démarrage rapide du téléviseur ». Même éteinte, elle reste alors reliée au Wi-Fi : touchez Marche/Arrêt dans Zapio, et elle s’allume.",
+            "En échange, elle consomme plus en veille."
+          ]],
+          ["Comment changer ces réglages sans télécommande ?", [
+            "L’application gratuite de Roku remplace la télécommande, même quand les autres applications sont encore bloquées. Servez-vous-en une fois, puis passez à Zapio si vous voulez commander toutes vos télés avec une seule application.",
+            "Le guide Roku montre où toucher, et comment reconnecter la télé après un changement de box."
+          ], "roku"],
+          ["Changer d’entrée avec le bouton de la télé", [
+            "Sur une télé à un seul bouton, un appui court ouvre la liste des entrées. Chaque appui passe à la suivante : attendez un instant, et elle est choisie. Un appui de plus de deux secondes éteint la télé."
+          ], "hdmi"],
+          ["La Roku TV reste noire ?", [
+            "Regardez le petit voyant : en veille, il reste normalement allumé. S’il est éteint, enfoncez bien le câble aux deux bouts, puis essayez une autre prise, sans multiprise."
+          ]]
+        ],
+        "faq": [
+          ["Comment savoir si j’ai une Roku TV ?", "Le mot Roku s’affiche quand elle démarre. TCL, Hisense, Philips ou Onn vendent des Roku TV, mais aussi des télés avec un autre système : c’est ce mot qui compte, pas la marque."],
+          ["Où est le bouton d’une télé Onn ?", "Sa place change selon le modèle : cherchez d’abord sous l’écran, puis derrière. Le manuel des Onn sous Roku demande de garder le doigt dessus. Si Roku s’affiche au démarrage, Zapio commande la télé."],
+          ["Mon téléphone peut-il l’allumer tout de suite ?", "Oui, si le démarrage rapide et le contrôle par applis mobiles étaient déjà activés. Sinon, appuyez une fois sur le bouton de la télé."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["Roku, guide des Roku TV", "https://image.roku.com/c3VwcG9ydC1B/RokuTVUserGuide-15-0-CA.pdf"],
+          ["Roku, guide en français", "https://image.roku.com/c3VwcG9ydC1B/Roku-TV-User-Guide-10.5/fr-CA.pdf"],
+          ["TCL Canada, démarrage rapide", "https://support.tcl.com/fr_CA/us-how-to-enable-fast-tv-start-rokutv"],
+          ["Onn, manuel", "https://content.syndigo.com/asset/aaee3048-e325-45b7-a73a-6fc8f1e9766c/original.pdf"]
+        ]
+      },
+      {
         "id": "allumer-philips", "adresse": "allumer-tv-philips-sans-telecommande", "nom": "Philips", "tele": "une télé Philips",
         "lien": "Où est le bouton d’une télé Philips ?",
         "titre": "Allumer une télé Philips sans télécommande : où est le bouton ? | Zapio",
@@ -396,6 +440,7 @@
           "allumer-sony": "Under the screen, right of the logo",
           "allumer-tcl": "Behind the logo, facing down",
           "allumer-hisense": "Behind the screen, or else under it",
+          "allumer-roku": "Under the screen, in the middle, or behind",
           "allumer-philips": "A tiny joystick, under or behind",
           "allumer-xiaomi": "The logo itself, or behind"
         },
@@ -428,6 +473,7 @@
           ["Sony", "https://www.sony.com/electronics/support/articles/00146208"],
           ["TCL", "https://support.tcl.com/common-questions-TVs/how-to-troubleshoot-a-tv-that-will-not-power-on"],
           ["Hisense", "https://files.hisense-usa.com/download/f2567eacbd352dfc"],
+          ["Roku", "https://image.roku.com/c3VwcG9ydC1B/RokuTVUserGuide-15-0-CA.pdf"],
           ["Philips", "https://tv-sound-monitors.philips.com/s/article/How-to-use-the-Philips-TV-without-the-remote-control-1702548082333?language=en_US"],
           ["Xiaomi", "https://www.mi.com/global/support/article/KA-12968/"],
           ["Google", "https://support.google.com/chromecast/answer/7199917?hl=en"],
@@ -639,6 +685,48 @@
         ]
       },
       {
+        "id": "allumer-roku", "adresse": "turn-on-roku-tv-without-remote", "nom": "Roku TV", "tele": "a Roku TV",
+        "lien": "Where is the button on a Roku TV?",
+        "titre": "Turn On a Roku TV Without a Remote: Where Is the Button? | Zapio",
+        "description": "TCL, Hisense, Onn or Philips: on a Roku TV, the button hides under the screen or behind it. A drawing shows where, then your Android phone takes over.",
+        "h1": "Turn on a Roku TV without a remote: where is the button?",
+        "intro": "TCL, Hisense, Onn, Philips, Sharp… If the word Roku shows at startup, look for the button in these places, whatever the brand. Then your Android phone controls the TV, and next time it can even turn it on.",
+        "places": ["Under the screen, in the middle, behind the small status light.", "Behind the TV, near the bottom, on the right or on the left. Sometimes on a side."],
+        "etapes": [
+          ["Press it once", "A short press is enough. Nothing? Hold it for three seconds. If there are several buttons, use the middle one, or the one marked POWER."],
+          ["Allow remote apps", "Settings › System › Advanced system settings › Control by mobile apps, then “Enabled”. Without a remote, do it with Roku’s own free app."],
+          ["Open Zapio", "Keep the phone on the same Wi-Fi as the TV. Zapio finds it by itself: tap its name. No code to type."]
+        ],
+        "sections": [
+          ["Next time, turn it on from your phone", [
+            "Once the TV is on, open Settings › System › Power, then turn on “Fast TV Start”. Even when it is off, the TV then stays on Wi-Fi: tap Power in Zapio, and it turns on.",
+            "In return, it uses more power in standby."
+          ]],
+          ["How do I change these settings without a remote?", [
+            "Roku’s own free app replaces the remote, even while other apps are still blocked. Use it once, then switch to Zapio if you want a single app for all your TVs.",
+            "The Roku guide shows where to tap, and how to reconnect the TV after you change your router."
+          ], "roku"],
+          ["Change the input with the button on the TV", [
+            "On a TV with a single button, a short press opens the list of inputs. Each press moves to the next one: wait a moment, and it is selected. Holding the button for over two seconds turns the TV off."
+          ], "hdmi"],
+          ["Your Roku TV stays black?", [
+            "Look at the small light: in standby, it normally stays lit. If it is off, push the power cord in firmly at both ends, then try another outlet, without a power strip."
+          ]]
+        ],
+        "faq": [
+          ["How do I know if I have a Roku TV?", "The word Roku shows when it starts. TCL, Hisense, Philips and Onn sell Roku TVs, but also TVs with another system: that word matters, not the brand."],
+          ["Where is the power button on an Onn TV?", "Its place depends on the model: feel under the screen first, then behind. The manual of Onn Roku TVs says to press and hold it. If Roku shows at startup, Zapio controls the TV."],
+          ["Can my phone turn it on right away?", "Yes, if Fast TV Start and Control by mobile apps were already on. If not, press the button on the TV once."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["Roku TV user guide", "https://image.roku.com/c3VwcG9ydC1B/RokuTVUserGuide-15-0-CA.pdf"],
+          ["Roku, lost remote", "https://support.roku.com/en-us/article/lost-remote"],
+          ["TCL, Fast TV Start", "https://support.tcl.com/us-how-to-enable-fast-tv-start-rokutv"],
+          ["Onn, user manual", "https://content.syndigo.com/asset/aaee3048-e325-45b7-a73a-6fc8f1e9766c/original.pdf"]
+        ]
+      },
+      {
         "id": "allumer-philips", "adresse": "turn-on-philips-tv-without-remote", "nom": "Philips", "tele": "a Philips TV",
         "lien": "Where is the button on a Philips TV?",
         "titre": "Turn On a Philips TV Without a Remote: Where Is the Button? | Zapio",
@@ -758,6 +846,7 @@
           "allumer-sony": "Debajo, a la derecha del logo",
           "allumer-tcl": "Detrás del logo, mirando hacia abajo",
           "allumer-hisense": "Detrás de la pantalla, o si no debajo",
+          "allumer-roku": "Debajo de la pantalla, al centro, o detrás",
           "allumer-philips": "Un pequeño joystick, debajo o detrás",
           "allumer-xiaomi": "El propio logo, o detrás"
         },
@@ -790,6 +879,7 @@
           ["Sony", "https://www.sony.es/electronics/support/articles/00252977"],
           ["TCL", "https://support.tcl.com/common-questions-TVs/how-to-troubleshoot-a-tv-that-will-not-power-on"],
           ["Hisense", "https://files.hisense-usa.com/download/f2567eacbd352dfc"],
+          ["Roku", "https://image.roku.com/c3VwcG9ydC1B/RokuTVUserGuide-15-0-CA.pdf"],
           ["Philips", "https://tv-sound-monitors.philips.com/s/article/C%C3%B3mo-utilizar-el-televisor-Philips-sin-el-mando-a-distancia?language=es"],
           ["Xiaomi", "https://www.mi.com/global/support/article/KA-12968/"],
           ["Google", "https://support.google.com/chromecast/answer/7199917?hl=es-419"],
@@ -999,6 +1089,48 @@
         ]
       },
       {
+        "id": "allumer-roku", "adresse": "encender-roku-tv-sin-control-remoto", "nom": "Roku TV", "tele": "una Roku TV",
+        "lien": "¿Dónde está el botón de una Roku TV?",
+        "titre": "Encender una Roku TV sin control: ¿dónde está el botón? | Zapio",
+        "description": "TCL, Hisense, Philips, JVC: en una Roku TV, el botón se esconde debajo de la pantalla o detrás. Un dibujo muestra dónde, y luego sigues con el teléfono.",
+        "h1": "Encender una Roku TV sin control remoto: ¿dónde está el botón?",
+        "intro": "TCL, Hisense, Philips, JVC, Sharp… Si aparece la palabra Roku al encenderla, busca el botón en estos lugares, sea cual sea la marca. Después, tu teléfono Android controla la TV, y la próxima vez hasta puede encenderla.",
+        "places": ["Debajo de la pantalla, en el centro, detrás de la lucecita.", "Detrás de la TV, hacia abajo, a la derecha o a la izquierda. A veces, en un lado."],
+        "etapes": [
+          ["Pulsa una vez", "Basta una pulsación corta. ¿Nada? Mantén tres segundos. Si hay varios botones, usa el del centro o el de encendido."],
+          ["Permite las apps de control", "Configuración › Sistema › Configuración avanzada del sistema › Control mediante apps móviles, y elige «Activado». Sin control remoto, hazlo con la app gratuita de Roku."],
+          ["Abre Zapio", "Deja el teléfono en el mismo Wi-Fi que la TV. Zapio la encuentra solo: toca su nombre. No hay ningún código que escribir."]
+        ],
+        "sections": [
+          ["La próxima vez, enciéndela desde el teléfono", [
+            "Con la TV encendida, entra en Configuración › Sistema › Encendido/Energía y activa «Inicio rápido de la TV». Así sigue en el Wi-Fi aunque esté apagada: toca Encendido en Zapio y se enciende.",
+            "A cambio, gasta más energía en reposo."
+          ]],
+          ["¿Cómo cambio estos ajustes sin control remoto?", [
+            "La app gratuita de Roku reemplaza el control remoto, aunque las otras apps sigan bloqueadas. Úsala una vez y pasa a Zapio si quieres una sola app para todas tus TV.",
+            "La guía de Roku muestra dónde tocar, y cómo volver a conectar la TV después de cambiar de router."
+          ], "roku"],
+          ["Cambiar de entrada con el botón de la TV", [
+            "En una TV con un solo botón, una pulsación corta abre la lista de entradas. Cada pulsación pasa a la siguiente: espera un momento y queda elegida. Si mantienes más de dos segundos, la TV se apaga."
+          ], "hdmi"],
+          ["¿La Roku TV sigue en negro?", [
+            "Mira la lucecita: en reposo, normalmente sigue encendida. Si está apagada, conecta bien el cable en los dos extremos y prueba otro tomacorriente, sin regleta."
+          ]]
+        ],
+        "faq": [
+          ["¿Cómo sé si tengo una Roku TV?", "La palabra Roku aparece al encenderla. TCL, Hisense, Philips o JVC venden Roku TV, pero también TV con otro sistema: importa esa palabra, no la marca."],
+          ["¿Dónde está el botón de una TV Onn?", "Cambia según el modelo: busca primero debajo de la pantalla y luego detrás. El manual de las Onn con Roku pide mantenerlo pulsado. Si al encenderla aparece Roku, Zapio controla la TV."],
+          ["¿Mi teléfono puede encenderla ahora mismo?", "Sí, si el inicio rápido y el control mediante apps móviles ya estaban activados. Si no, pulsa una vez el botón de la TV."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["Roku, guía de las Roku TV", "https://image.roku.com/c3VwcG9ydC1B/RokuTVUserGuide-Fall2023-12-5-esMX.pdf"],
+          ["Roku, guía 15.0 en inglés", "https://image.roku.com/c3VwcG9ydC1B/RokuTVUserGuide-15-0-CA.pdf"],
+          ["TCL, inicio rápido", "https://support.tcl.com/us-how-to-enable-fast-tv-start-rokutv"],
+          ["Onn, manual", "https://content.syndigo.com/asset/aaee3048-e325-45b7-a73a-6fc8f1e9766c/original.pdf"]
+        ]
+      },
+      {
         "id": "allumer-philips", "adresse": "encender-tv-philips-sin-control-remoto", "nom": "Philips", "tele": "una TV Philips",
         "lien": "¿Dónde está el botón de una TV Philips?",
         "titre": "Encender una TV Philips sin control: ¿dónde está el botón? | Zapio",
@@ -1117,6 +1249,7 @@
           "allumer-sony": "Embaixo, à direita do logotipo",
           "allumer-tcl": "Atrás do logotipo, virado para baixo",
           "allumer-hisense": "Atrás da tela, ou então embaixo",
+          "allumer-roku": "Embaixo da tela, no centro, ou atrás",
           "allumer-philips": "Um pequeno joystick, embaixo ou atrás",
           "allumer-xiaomi": "O próprio logotipo, ou atrás"
         },
@@ -1149,6 +1282,7 @@
           ["Sony", "https://www.sony.pt/electronics/support/articles/00252977"],
           ["TCL", "https://support.tcl.com/common-questions-TVs/how-to-troubleshoot-a-tv-that-will-not-power-on"],
           ["Hisense", "https://files.hisense-usa.com/download/f2567eacbd352dfc"],
+          ["Roku", "https://image.roku.com/c3VwcG9ydC1B/RokuTVUserGuide-15-0-CA.pdf"],
           ["Philips", "https://tv-sound-monitors.philips.com/s/article/How-to-use-the-Philips-TV-without-the-remote-control-1702548082333?language=en_US"],
           ["Xiaomi", "https://www.mi.com/global/support/article/KA-12968/"],
           ["Google", "https://support.google.com/chromecast/answer/7199917?hl=pt-BR"],
@@ -1355,6 +1489,47 @@
           ["guia Hisense QD6 e QD65", "https://files.hisense-usa.com/download/f2567eacbd352dfc"],
           ["manual Hisense U7Q Pro", "https://www.richersounds.com/content/product_files/HISE_75U7QTUK_PRO.pdf"],
           ["VIDAA", "https://www.vidaa.com/customer_support/what-is-the-vidaa-mobile-app/"]
+        ]
+      },
+      {
+        "id": "allumer-roku", "adresse": "ligar-roku-tv-sem-controle-remoto", "nom": "Roku TV", "tele": "uma Roku TV",
+        "lien": "Onde fica o botão de uma Roku TV?",
+        "titre": "Ligar a Roku TV sem controle remoto: onde fica o botão? | Zapio",
+        "description": "AOC, Philco, Semp, TCL: na Roku TV, o botão se esconde embaixo da tela ou atrás. Um desenho mostra onde, e depois o seu celular Android assume.",
+        "h1": "Ligar a Roku TV sem controle remoto: onde fica o botão?",
+        "intro": "AOC, Philco, Semp, TCL… Se a palavra Roku aparece quando a TV liga, procure o botão nestes lugares, seja qual for a marca. Depois, seu celular Android controla a TV e, da próxima vez, pode até ligá-la.",
+        "places": ["Embaixo da tela, no centro, atrás da luzinha.", "Atrás da TV, mais para baixo, à direita ou à esquerda. Às vezes, em uma lateral."],
+        "etapes": [
+          ["Aperte uma vez", "Um toque curto basta. Nada? Segure por três segundos. Se houver vários botões, use o do meio ou o de ligar."],
+          ["Permita os apps de controle", "Configurações › Sistema › Configurações avançadas do sistema › Controle por apps para dispositivos móveis, e escolha “Ativado”. Sem controle remoto, faça isso com o app gratuito da Roku."],
+          ["Abra o Zapio", "Deixe o celular no mesmo Wi-Fi da TV. O Zapio encontra a TV sozinho: toque no nome dela. Nenhum código para digitar."]
+        ],
+        "sections": [
+          ["Da próxima vez, ligue pelo celular", [
+            "Com a TV ligada, abra Configurações › Sistema › Energia e ative “Início rápido da TV”. Assim, ela continua no Wi-Fi mesmo desligada: toque em Ligar/Desligar no Zapio, e ela liga.",
+            "Em troca, ela gasta mais energia em espera."
+          ]],
+          ["Como mudar essas configurações sem controle remoto?", [
+            "O app gratuito da Roku substitui o controle remoto, mesmo com os outros apps ainda bloqueados. Use uma vez e passe para o Zapio se quiser um único app para todas as suas TVs.",
+            "O guia da Roku mostra onde tocar, e como reconectar a TV depois de trocar o roteador."
+          ], "roku"],
+          ["Trocar de entrada com o botão da TV", [
+            "Em uma TV com um só botão, um toque curto abre a lista de entradas. Cada toque passa para a próxima: espere um instante, e ela fica escolhida. Segurar por mais de dois segundos desliga a TV."
+          ], "hdmi"],
+          ["A Roku TV continua preta?", [
+            "Veja a luzinha: em espera, ela normalmente fica acesa. Se estiver apagada, encaixe bem o cabo nas duas pontas e teste outra tomada, sem filtro de linha."
+          ]]
+        ],
+        "faq": [
+          ["Como saber se eu tenho uma Roku TV?", "A palavra Roku aparece quando ela liga. AOC, Philco, Semp e TCL vendem Roku TVs, mas também TVs com outro sistema: o que conta é essa palavra, não a marca."],
+          ["O celular consegue ligar a TV agora mesmo?", "Sim, se o início rápido e o controle por apps para dispositivos móveis já estavam ativados. Se não, aperte uma vez o botão da TV."],
+          "infrarouge", "prix"
+        ],
+        "sources": [
+          ["Roku, guia da Roku TV", "https://image.roku.com/c3VwcG9ydC1B/RokuTVUserGuide-15-0-BR.pdf"],
+          ["Roku, guia 15.0 em inglês", "https://image.roku.com/c3VwcG9ydC1B/RokuTVUserGuide-15-0-CA.pdf"],
+          ["Roku, menu de energia", "https://image.roku.com/c3VwcG9ydC1B/RokuTVUserGuide-Fall2023-12-5-ptBR.pdf"],
+          ["TCL, início rápido", "https://support.tcl.com/us-how-to-enable-fast-tv-start-rokutv"]
         ]
       },
       {

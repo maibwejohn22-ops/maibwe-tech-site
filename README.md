@@ -52,11 +52,16 @@ maibwe-tech-site/
 │   ├── promptcam/           # Confidentialité + assistance Scrollcast (ex-PromptCam ; URL données à l'App Store)
 │   └── llms.txt             # Résumé du site pour les assistants IA ; tools/applications/build.py y écrit
 │                            # le bloc des applications Android, le reste se change à la main
-├── tools/cartes/            # Cartes jouées au piano (/pianova/carte-bonne-annee/…) : cartes.json + build.py ;
-│                            # vœux du Nouvel An aussi en lingala, en swahili et en créole haïtien (/pianova/carte-bonana/…)
+├── tools/cartes/            # Cartes jouées au piano (/pianova/carte-bonne-annee/, /pianova/carte-d-amour/…) : cartes.json +
+│                            # build.py ; Nouvel An et amour aussi en lingala, en swahili et en créole haïtien (/pianova/carte-bonana/…)
 ├── tools/applications/      # Pages des applications Android (/kleara/, /zapio/…) : apps.json + build.py ;
 │                            # piano en ligne (/pianova/jouer/) et sons pour dormir (/lunavo/ecouter/) : outils.json ;
 │                            # guides « télécommande perdue » par marque de télé (/zapio/tv-samsung/…) : guides.json ;
+│                            # quelle application pour quelle télé (/zapio/quelle-application-telecommande-tv/) : choix.json ;
+│                            # « Simply Piano est-elle gratuite ? » et deux pages du même genre (/pianova/simply-piano-gratuit/…) :
+│                            # comparer.json, à relire avec les sites officiels avant d’en changer la date ;
+│                            # feu de cheminée plein écran (/lunavo/feu-de-cheminee/, à taper /feu sur une télé) : feu.json,
+│                            # et sept autres langues (/de/lunavo/kaminfeuer/…) : feu-langues.json ;
 │                            # clavier de piano à imprimer (/pianova/clavier-a-imprimer/) : clavier.json + imprimer.py ;
 │                            # espagnol et portugais, mêmes textes dans la même forme : es.json, pt.json ;
 │                            # Zapio dans 16 autres langues (une page et six guides) : langues/

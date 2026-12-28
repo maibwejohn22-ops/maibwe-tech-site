@@ -9,11 +9,17 @@
    "bpm": 96,
    "droite": "G4:0.75 G4:0.25 | A4 G4 C5 | B4:2 G4:0.75 G4:0.25 | A4 G4 D5 | C5:2 G4:0.75 G4:0.25 | G5 E5 C5 | B4 A4 F5:0.75 F5:0.25 | E5 C5 D5 | C5:3",
    "gauche": "R | C3 E3+G3 E3+G3 | G2 D3+F3 D3+F3 | G2 D3+F3 D3+F3 | C3 E3+G3 E3+G3 | C3 E3+G3 E3+G3 | F2 F3+A3 F3+A3 | G2 E3+C4 D3+F3 | C3 E3+G3 C4+E4"
+  },
+  "amour": {
+   "bpm": 200,
+   "droite": "E5 D#5 | E5 D#5 E5 B4 D5 C5 | A4:3 C4 E4 A4 | B4:3 E4 G#4 B4 | C5:3 E4 E5 D#5 | E5 D#5 E5 B4 D5 C5 | A4:3 C4 E4 A4 | B4:3 E4 C5 B4 | A4:6",
+   "gauche": "R:2 | R:6 | A2 E3 A3:4 | E2 E3 G#3:4 | A2 E3 A3:4 | R:6 | A2 E3 A3:4 | E2 E3 G#3:4 | A2 E3 A3 C4 E4 A4:4"
   }
  },
  "cartes": {
   "nouvel-an": {
    "campagne": "carte-nouvel-an",
+   "envol": "fusees",
    "fr": {
     "adresse": "carte-bonne-annee",
     "nom": "Carte de bonne année au piano",
@@ -35,7 +41,8 @@
      "Que Dieu bénisse votre famille tout au long de cette année."
     ],
     "musique": "« Ce n’est qu’un au revoir » (Auld Lang Syne), un air écossais du domaine public que l’on chante au Nouvel An. Le son est celui d’un vrai piano à queue.",
-    "morceau": ["jouer/ce-n-est-qu-un-au-revoir", "Apprendre « Ce n’est qu’un au revoir » note par note"]
+    "morceau": ["jouer/ce-n-est-qu-un-au-revoir", "Apprendre « Ce n’est qu’un au revoir » note par note"],
+    "voeux": "Dire bonne année en :"
    },
    "en": {
     "adresse": "new-year-card",
@@ -57,7 +64,8 @@
      "Wishing your whole family health, joy and peace."
     ],
     "musique": "“Auld Lang Syne”, a Scottish tune in the public domain that people sing at New Year. The sound is that of a real grand piano.",
-    "morceau": ["play/auld-lang-syne", "Learn “Auld Lang Syne” note by note"]
+    "morceau": ["play/auld-lang-syne", "Learn “Auld Lang Syne” note by note"],
+    "voeux": "Say Happy New Year in:"
    },
    "es": {
     "adresse": "tarjeta-ano-nuevo",
@@ -108,6 +116,7 @@
   },
   "anniversaire": {
    "campagne": "carte-anniversaire",
+   "envol": "ballons",
    "fr": {
     "adresse": "carte-anniversaire",
     "nom": "Carte d’anniversaire au piano",
@@ -194,6 +203,104 @@
     ],
     "musique": "A melodia de “Parabéns pra você”, publicada em 1893 e hoje em domínio público. O som é o de um piano de cauda de verdade.",
     "morceau": ["tocar/parabens-pra-voce", "Aprender “Parabéns pra Você” nota por nota"]
+   }
+  },
+  "amour": {
+   "campagne": "carte-amour",
+   "envol": "coeurs",
+   "fr": {
+    "adresse": "carte-d-amour",
+    "nom": "Carte d’amour au piano",
+    "titre": "Carte de Saint-Valentin musicale gratuite, avec un prénom | Pianova",
+    "description": "Beethoven a écrit « Pour Élise ». Écrivez un prénom et envoyez la même musique par WhatsApp, pour la Saint-Valentin ou un autre jour. Gratuit, sans compte.",
+    "h1": "Carte d’amour au piano, avec un prénom",
+    "intro": "Beethoven a écrit « Pour Élise ». Écrivez un autre prénom : la carte s’ouvre sur cette musique, et chaque note lâche un cœur.",
+    "apercu": "Cette musique est pour toi. Une carte au piano 🎹",
+    "image": "Cette musique est pour toi",
+    "formule": "Cette musique est pour toi",
+    "formule_nom": ["Pour", "{nom}"],
+    "air": "« La Lettre à Élise »",
+    "messages": [
+     "Joyeuse Saint-Valentin. Je t’aime.",
+     "Beethoven avait Élise. Moi, j’ai toi.",
+     "Je t’aime, aujourd’hui et tous les autres jours.",
+     "Quelle chance de t’avoir dans ma vie.",
+     "Que Dieu bénisse notre amour.",
+     "Je pense fort à toi, même de loin."
+    ],
+    "musique": "« La Lettre à Élise », que Beethoven a écrite en 1810 pour une Élise dont on ne sait presque rien. Elle est dans le domaine public. Le son est celui d’un vrai piano à queue.",
+    "morceau": ["jouer/lettre-a-elise", "Apprendre « La Lettre à Élise » note par note"],
+    "voeux": "Dire « je t’aime » en :"
+   },
+   "en": {
+    "adresse": "love-card",
+    "nom": "Piano love card",
+    "titre": "Free musical Valentine’s card with a name | Pianova",
+    "description": "Beethoven wrote “For Elise”. Type a name and send the same music on WhatsApp, for Valentine’s Day or any day. Free, with no account and no ads.",
+    "h1": "Piano love card with a name",
+    "intro": "Beethoven wrote “For Elise”. Type another name: the card opens with that music, and every note lets go of a heart.",
+    "apercu": "This music is for you. A piano card 🎹",
+    "image": "This music is for you",
+    "formule": "This music is for you",
+    "formule_nom": ["For", "{nom}"],
+    "air": "“Für Elise”",
+    "messages": [
+     "Happy Valentine’s Day. I love you.",
+     "Beethoven had Elise. I have you.",
+     "I love you, today and every other day.",
+     "So lucky to have you in my life.",
+     "May God bless our love.",
+     "Thinking of you, even from far away."
+    ],
+    "musique": "“Für Elise”, which Beethoven wrote in 1810 for an Elise we know almost nothing about. It is in the public domain. The sound is that of a real grand piano.",
+    "morceau": ["play/fur-elise", "Learn “Für Elise” note by note"],
+    "voeux": "Say “I love you” in:"
+   },
+   "es": {
+    "adresse": "tarjeta-de-amor",
+    "nom": "Tarjeta de amor al piano",
+    "titre": "Tarjeta de San Valentín musical gratis, con un nombre | Pianova",
+    "description": "Beethoven escribió «Para Elisa». Escribe un nombre y envía la misma música por WhatsApp, para San Valentín o cualquier día. Gratis, sin cuenta y sin anuncios.",
+    "h1": "Tarjeta de amor al piano, con un nombre",
+    "intro": "Beethoven escribió «Para Elisa». Escribe otro nombre: la tarjeta se abre con esa música y cada nota suelta un corazón.",
+    "apercu": "Esta música es para ti. Una tarjeta al piano 🎹",
+    "image": "Esta música es para ti",
+    "formule": "Esta música es para ti",
+    "formule_nom": ["Para", "{nom}"],
+    "air": "«Para Elisa»",
+    "messages": [
+     "Feliz Día de San Valentín. Te amo.",
+     "Beethoven tenía a Elisa. Yo te tengo a ti.",
+     "Te quiero, hoy y todos los días.",
+     "Qué suerte tenerte en mi vida.",
+     "Que Dios bendiga nuestro amor.",
+     "Pienso mucho en ti, aunque estemos lejos."
+    ],
+    "musique": "«Para Elisa», que Beethoven escribió en 1810 para una Elisa de la que no se sabe casi nada. Es de dominio público. El sonido es el de un piano de cola de verdad.",
+    "morceau": ["tocar/para-elisa", "Aprender «Para Elisa» nota a nota"]
+   },
+   "pt": {
+    "adresse": "cartao-de-amor",
+    "nom": "Cartão de amor ao piano",
+    "titre": "Cartão de Dia dos Namorados musical grátis, com um nome | Pianova",
+    "description": "Beethoven escreveu “Para Elise”. Escreva um nome e envie a mesma música pelo WhatsApp, no Dia dos Namorados ou em qualquer dia. Grátis, sem conta.",
+    "h1": "Cartão de amor ao piano, com um nome",
+    "intro": "Beethoven escreveu “Para Elise”. Escreva outro nome: o cartão abre com essa música, e cada nota solta um coração.",
+    "apercu": "Esta música é para você. Um cartão ao piano 🎹",
+    "image": "Esta música é para você",
+    "formule": "Esta música é para você",
+    "formule_nom": ["Para", "{nom}"],
+    "air": "“Pour Elise”",
+    "messages": [
+     "Feliz Dia dos Namorados. Eu te amo.",
+     "Beethoven tinha Elise. Eu tenho você.",
+     "Eu te amo, hoje e todos os dias.",
+     "Que sorte ter você na minha vida.",
+     "Que Deus abençoe o nosso amor.",
+     "Penso muito em você, mesmo de longe."
+    ],
+    "musique": "“Pour Elise”, que Beethoven escreveu em 1810 para uma Elise de quem quase nada se sabe. Está em domínio público. O som é o de um piano de cauda de verdade.",
+    "morceau": ["tocar/pour-elise", "Aprender “Pour Elise” nota por nota"]
    }
   }
  },
@@ -284,6 +391,93 @@
    "partage": "Heri ya Mwaka Mpya! A piano card 🎹 Best with the sound on:",
    "partage_nom": "Heri ya Mwaka Mpya {nom}! A piano card 🎹 Best with the sound on:",
    "question": ["What does “Heri ya Mwaka Mpya” mean?", "“Happy New Year”, in Swahili. People say it in Kenya, Tanzania and the east of the DR Congo."]
+  },
+  {
+   "carte": "amour", "interface": "fr", "langue": "ln", "nom_langue": "lingala", "campagne": "carte-nalingi-yo",
+   "adresse": "carte-nalingi-yo",
+   "nom": "Carte « Nalingi yo » au piano",
+   "titre": "Carte « Nalingi yo » au piano : je t’aime en lingala | Pianova",
+   "description": "Écrivez un prénom et dites « Nalingi yo », je t’aime en lingala, par WhatsApp. La carte s’ouvre sur « La Lettre à Élise », au piano. Gratuit, sans compte.",
+   "h1": "Carte « Nalingi yo » au piano : je t’aime en lingala",
+   "intro": "Écrivez un prénom, puis envoyez le lien. La carte dit « Nalingi yo » sur « La Lettre à Élise », et chaque note lâche un cœur.",
+   "apercu": "Nalingi yo ! Une carte au piano 🎹",
+   "image": "Nalingi yo",
+   "formule": "Nalingi yo",
+   "formule_nom": ["Nalingi yo,", "{nom}"],
+   "messages": [
+    "Lelo mpe mikolo nyonso.",
+    "Ozali motema na ngai.",
+    "Nzambe apambola bolingo na biso."
+   ],
+   "partage": "Nalingi yo ! Une carte au piano 🎹 À ouvrir avec le son :",
+   "partage_nom": "Nalingi yo, {nom} ! Une carte au piano 🎹 À ouvrir avec le son :",
+   "question": ["Que veut dire « Nalingi yo » ?", "« Je t’aime », en lingala, la langue que l’on entend partout à Kinshasa et dans la rumba congolaise."]
+  },
+  {
+   "carte": "amour", "interface": "fr", "langue": "sw", "nom_langue": "swahili", "campagne": "carte-nakupenda",
+   "adresse": "carte-nakupenda",
+   "nom": "Carte « Nakupenda » au piano",
+   "titre": "Carte « Nakupenda » au piano : je t’aime en swahili | Pianova",
+   "description": "Écrivez un prénom et dites « Nakupenda », je t’aime en swahili, par WhatsApp. La carte s’ouvre sur « La Lettre à Élise », au piano. Gratuit, sans compte.",
+   "h1": "Carte « Nakupenda » au piano : je t’aime en swahili",
+   "intro": "Écrivez un prénom, puis envoyez le lien. La carte dit « Nakupenda » sur « La Lettre à Élise », et chaque note lâche un cœur.",
+   "apercu": "Nakupenda ! Une carte au piano 🎹",
+   "image": "Nakupenda",
+   "formule": "Nakupenda",
+   "formule_nom": ["Nakupenda,", "{nom}"],
+   "messages": [
+    "Leo na kila siku.",
+    "Wewe ni moyo wangu.",
+    "Mungu abariki upendo wetu.",
+    "Nakukumbuka, ingawa tuko mbali."
+   ],
+   "partage": "Nakupenda ! Une carte au piano 🎹 À ouvrir avec le son :",
+   "partage_nom": "Nakupenda, {nom} ! Une carte au piano 🎹 À ouvrir avec le son :",
+   "question": ["Que veut dire « Nakupenda » ?", "« Je t’aime », en swahili. On le dit dans l’est de la RDC, en Tanzanie et au Kenya."]
+  },
+  {
+   "carte": "amour", "interface": "fr", "langue": "ht", "nom_langue": "créole haïtien", "campagne": "carte-mwen-renmen-w",
+   "adresse": "carte-mwen-renmen-w",
+   "nom": "Carte « Mwen renmen w » au piano",
+   "titre": "Carte « Mwen renmen w » au piano : je t’aime en créole haïtien | Pianova",
+   "description": "Écrivez un prénom et dites « Mwen renmen w », je t’aime en créole haïtien, par WhatsApp. La carte s’ouvre sur « La Lettre à Élise », au piano. Gratuit.",
+   "h1": "Carte « Mwen renmen w » au piano : je t’aime en créole haïtien",
+   "intro": "Écrivez un prénom, puis envoyez le lien. La carte dit « Mwen renmen w » sur « La Lettre à Élise », et chaque note lâche un cœur.",
+   "apercu": "Mwen renmen w ! Une carte au piano 🎹",
+   "image": "Mwen renmen w",
+   "formule": "Mwen renmen w",
+   "formule_nom": ["Mwen renmen w,", "{nom}"],
+   "messages": [
+    "Jodi a ak chak jou.",
+    "Ou se kè mwen.",
+    "Se pou Bondye beni lanmou nou.",
+    "M ap panse avè w, menm si nou lwen."
+   ],
+   "partage": "Mwen renmen w ! Une carte au piano 🎹 À ouvrir avec le son :",
+   "partage_nom": "Mwen renmen w, {nom} ! Une carte au piano 🎹 À ouvrir avec le son :",
+   "question": ["Que veut dire « Mwen renmen w » ?", "« Je t’aime », en créole haïtien."]
+  },
+  {
+   "carte": "amour", "interface": "en", "langue": "sw", "nom_langue": "Swahili", "campagne": "carte-nakupenda",
+   "adresse": "nakupenda",
+   "nom": "“Nakupenda” piano card",
+   "titre": "“Nakupenda” card: I love you in Swahili | Pianova",
+   "description": "Type a name and say “Nakupenda”, I love you in Swahili, on WhatsApp. The card opens with “Für Elise” on the piano. Free, with no account and no ads.",
+   "h1": "“Nakupenda” piano card: I love you in Swahili",
+   "intro": "Type a name, then send the link. The card says “Nakupenda” with “Für Elise”, and every note lets go of a heart.",
+   "apercu": "Nakupenda! A piano card 🎹",
+   "image": "Nakupenda",
+   "formule": "Nakupenda",
+   "formule_nom": ["Nakupenda,", "{nom}"],
+   "messages": [
+    "Leo na kila siku.",
+    "Wewe ni moyo wangu.",
+    "Mungu abariki upendo wetu.",
+    "Nakukumbuka, ingawa tuko mbali."
+   ],
+   "partage": "Nakupenda! A piano card 🎹 Best with the sound on:",
+   "partage_nom": "Nakupenda, {nom}! A piano card 🎹 Best with the sound on:",
+   "question": ["What does “Nakupenda” mean?", "“I love you”, in Swahili. People say it in Kenya, Tanzania and the east of the DR Congo."]
   }
  ],
  "textes": {
@@ -317,7 +511,6 @@
    "autres": "Aussi au piano",
    "partage": "Une carte au piano 🎹 À ouvrir avec le son :",
    "partage_nom": "Une carte au piano pour {nom} 🎹 À ouvrir avec le son :",
-   "voeux": "Dire bonne année en :",
    "questions": [
     ["Est-ce gratuit ?", "Oui, sans compte et sans publicité. Envoyez autant de cartes que vous voulez."],
     ["Faut-il installer une application pour ouvrir la carte ?", "Non. Elle s’ouvre dans le navigateur d’un téléphone, d’une tablette ou d’un ordinateur."],
@@ -355,7 +548,6 @@
    "autres": "Also on the piano",
    "partage": "A piano card 🎹 Best with the sound on:",
    "partage_nom": "A piano card for {nom} 🎹 Best with the sound on:",
-   "voeux": "Say Happy New Year in:",
    "questions": [
     ["Is it free?", "Yes, with no account and no ads. Send as many cards as you like."],
     ["Do people need an app to open the card?", "No. It opens in the browser of a phone, a tablet or a computer."],
