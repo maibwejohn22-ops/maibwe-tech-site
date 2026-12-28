@@ -16,6 +16,7 @@
     python3 tools/applications/build.py --bouton   # also (re)create the drawings of the button of the TV: see bouton.py
     python3 tools/applications/build.py --bebe     # also (re)create the rules of the white noise for babies: see bebe.py
     python3 tools/applications/build.py --affiche  # also (re)create the pictures of the sign for guests: see affiche.py
+    python3 tools/applications/build.py --exemple  # also (re)create the pictures of the safe ID copy: see exemple.py
     PRESSE=<folder> python3 tools/applications/build.py --presse   # also (re)create the pictures of the press page
 
 Outputs (never edit them by hand, they are overwritten):
@@ -23,7 +24,8 @@ Outputs (never edit them by hand, they are overwritten):
     public/en/<app>/index.html    https://johnmaibwe.com/en/<app>/   (en), the same in es/ and pt/
     public/es/index.html, pt/…    the front page of the languages that the home page does not speak
     public/<language>/zapio/      the page of Zapio and six of its guides, in each language of langues/
-    public/<app>/<tool>/…         the online piano (pianova), sleep sounds (lunavo) and duplicate photos (kleara)
+    public/<app>/<tool>/…         the online piano (pianova), sleep sounds (lunavo), duplicate photos (kleara)
+                                  and safe copy of an ID (pagelo)
     public/<app>/<guide>/…        how to do without a lost remote, one page per kind of TV, and where the button
                                   of a TV is, one page per brand (zapio); how to make room on a full phone (kleara)
     public/<app>/<comparison>/    our app next to better known ones, below its online tool (lunavo, pianova, kleara)
@@ -49,8 +51,8 @@ Outputs (never edit them by hand, they are overwritten):
                                   workshop (--atelier only), of the two sleep pages (--sommeil only),
                                   of the tune sent by a link (--air only), of the button of the TV
                                   (--bouton only), of the white noise for babies (--bebe only), of
-                                  the sign for guests (--affiche only) and of the freed space
-                                  (--libere only)
+                                  the sign for guests (--affiche only), of the freed space (--libere only)
+                                  and of the ID copy (--exemple only)
     public/sitemap.xml            the block between the « applications » markers
     public/llms.txt               the same: the apps in a few words, for the AI assistants that read this file
 
@@ -77,8 +79,8 @@ the page (« ui »), the other apps to list with a link to Google Play (« autre
 Only state what the published app does. The visible FAQ and the FAQPage structured data share the same
 text, so they cannot drift apart. Styles: public/assets/applications/applications.css (every page) and
 public/assets/outils/outils.css (online tools).
-Scripts: page.js (one-tap install, share) on every page, piano.js, sons.js or photos.js on the tools,
-defi.js on the challenges, piano.js and jours.js on the 88 days, atelier.js on the workshop,
+Scripts: page.js (one-tap install, share) on every page, piano.js, sons.js, photos.js or copie.js on
+the tools, defi.js on the challenges, piano.js and jours.js on the 88 days, atelier.js on the workshop,
 heures.js with coucher.js on the bedtimes, and with sons.js and soirs.js on the seven evenings,
 feu.js on the full-screen fireplace,
 airs.js wherever the piano teaches a song (to send what was played), and with air.js on the page of the tune,
@@ -104,6 +106,7 @@ import atelier
 import bebe
 import bouton
 import defis
+import exemple
 import feuilles
 import imprimer
 import jours
@@ -659,7 +662,7 @@ def front(lg: str) -> str:
     return shell(None, lg, {x: UI[x]["home"] for x in FRONT}, t["title"], t["description"], ld, main)
 
 
-# ---------- Online tools: a piano (Pianova), sleep sounds (Lunavo), duplicate photos (Kleara) ----------
+# ---------- Online tools: a piano (Pianova), sleep sounds (Lunavo), duplicate photos (Kleara), ID copy (Pagelo) ----------
 
 SOLFEGE = {"fr": "Do Ré Mi Fa Sol La Si", "en": "Do Re Mi Fa Sol La Si", "es": "Do Re Mi Fa Sol La Si", "pt": "Dó Ré Mi Fá Sol Lá Si"}
 
@@ -875,8 +878,89 @@ def finder(slug: str, lg: str, p: dict) -> tuple[str, str, dict]:
           </div>""", "", t["textes"]
 
 
+def id_copy(slug: str, lg: str, p: dict) -> tuple[str, str, dict]:
+    """Two photos to straighten, the words to write across the copy, the page to save; and, below the tool,
+    what to do before sending the copy of an identity document, with the official advice."""
+    t = TOOLS[slug][lg]
+    b = {k: esc(x) for k, x in t["boutons"].items()}
+    corners = "".join(f'<button type="button" class="coin" aria-label="{b["coin"].format(i)}"></button>' for i in range(1, 5))
+    sides = "".join(f"""
+            <div class="cote" role="group" aria-labelledby="{side}">
+              <strong id="{side}">{b[side]}</strong>
+              <div class="reglages">
+                <button type="button" class="photographier premier">{b['photographier']}</button>
+                <button type="button" class="choisir premier">{b['choisir']}</button>
+                <input type="file" accept="image/*" hidden>
+              </div>
+              <div class="atelier" hidden>
+                <p class="aide">{b['coins']}</p>
+                <div class="photo">
+                  <canvas class="vue"></canvas>
+                  <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path fill-rule="evenodd"/></svg>
+                  {corners}
+                  <canvas class="loupe" width="220" height="220" hidden></canvas>
+                </div>
+                <p class="aide">{b['cacher']}</p>
+                <canvas class="plat"></canvas>
+                <div class="reglages">
+                  <button type="button" class="tourner">{b['tourner']}</button>
+                  <button type="button" class="montrer" hidden>{b['montrer']}</button>
+                </div>
+              </div>
+            </div>""" for side in ("recto", "verso"))
+    choices = "".join(f"""
+              <label>{b[name]} <select id="{name}">{"".join(f'<option value="{value}">{esc(x)}</option>' for value, x in options.items())}</select></label>"""
+                      for name, options in t["choix"].items())
+
+    def point(title: str, text: str, label: str = "", to: str = "") -> str:
+        source = f' <a href="{esc(to)}" rel="noopener">{esc(label)}</a>' if to else ""
+        return f"\n        <p><strong>{esc(title)}</strong> {esc(text)}{source}</p>"
+
+    return f"""<div class="cotes">{sides}
+          </div>
+          <p class="aide">{b['aide']} <button type="button" id="exemple">{b['exemple']}</button></p>
+          <p id="etat" role="status"></p>
+          <div id="reste" hidden>
+            <div class="reglages">
+              <label class="mots">{b['filigrane']} <input type="text" id="filigrane" value="{b['copie']}" maxlength="70" placeholder="{b['modele']}" autocomplete="off"></label>
+              <p class="aide">{b['date']}</p>{choices}
+              <label><input type="checkbox" id="gris"> {b['gris']}</label>
+            </div>
+            <canvas id="page" role="img" aria-label="{b['apercu']}"></canvas>
+            <div class="reglages" id="fin">
+              <button type="button" class="premier" id="envoyer" hidden>{b['envoyer']}</button>
+              <button type="button" class="premier" id="pdf">{b['pdf']}</button>
+              <button type="button" id="image">{b['image']}</button>
+            </div>
+          </div>""", f"""
+    <section aria-labelledby="conseils">
+      <div class="wrap texte">
+        <h2 id="conseils">{esc(t['conseils']['titre'])}</h2>{"".join(point(*x) for x in t['conseils']['points'])}
+      </div>
+    </section>
+""", t["textes"]
+
+
+def id_picture(lg: str, shape: str = "") -> str:
+    """The poster of the safe ID copy. shape: « -og » for the one that goes with the link."""
+    return f"{TOOL}/copie/{lg}{shape}.jpg"
+
+
+def id_pictures() -> None:
+    """Both sides of an imaginary card, as a phone would photograph them on a table, and the posters."""
+    app, icon = APPS["pagelo"], (PUBLIC / f"{IMG}/pagelo-icon.webp".strip("/")).as_uri()
+    jobs = [(exemple.photo(side), f"{TOOL}/copie/{side}.jpg", exemple.SIZE) for side in exemple.SIDES]
+    for lg in UI:
+        site = (SITE + tool_path("pagelo", lg)).split("//")[1].rstrip("/")
+        jobs += [(exemple.poster(UI[lg]["lang"], TOOLS["pagelo"][lg], app["accent"], icon, site, size), id_picture(lg, shape), size)
+                 for shape, size in (("", exemple.TALL), ("-og", exemple.WIDE))]
+    with ThreadPoolExecutor(4) as pool:
+        list(pool.map(lambda job: feuilles.picture(job[0], PUBLIC / job[1].strip("/"), job[2]), jobs))
+
+
 # How each online tool is drawn, and its scripts.
-PLAYERS = {"piano": (piano, "airs piano"), "sons": (sleep, "sons"), "photos": (finder, "photos")}
+PLAYERS = {"piano": (piano, "airs piano"), "sons": (sleep, "sons"), "photos": (finder, "photos"),
+           "copie": (id_copy, "copie")}
 
 
 def other_tools(slug: str, lg: str, here: str | None = None) -> str:
@@ -948,7 +1032,7 @@ def tool_page(slug: str, lg: str, p: dict) -> str:
     </section>
 {reading}{faq}{other_tools(slug, lg, ident)}
     {data_island(data)}"""
-    share = baby_picture(lg, "-og") if "regles" in p else ""
+    share = baby_picture(lg, "-og") if "regles" in p else id_picture(lg, "-og") if scripts == "copie" else ""
     return shell(slug, lg, paths, p["titre"], p["description"], ld, main, scripts, credit, share)
 
 
@@ -2881,6 +2965,8 @@ def main() -> None:
         sign_files()
     if "--libere" in sys.argv:
         freed_files()
+    if "--exemple" in sys.argv:
+        id_pictures()
     if "--presse" in sys.argv:
         press_files()
     for lg in FRONT:
