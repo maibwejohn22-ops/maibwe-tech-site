@@ -1,0 +1,300 @@
+{
+  "ui": {
+    "og": "tr_TR",
+    "name": "Türkçe",
+    "skip": "İçeriğe geç",
+    "get": "Hemen indirin",
+    "brief": "Kısaca {}",
+    "feat": "Uygulama neler yapıyor?",
+    "shots": "Uygulamanın ekranları",
+    "faq": "Sorular ve yanıtlar",
+    "more": "Android için diğer uygulamalarımız",
+    "privacy": "Gizlilik",
+    "contact": "İletişim",
+    "brand": "Applications John Maibwe ana sayfası, İngilizce",
+    "made": "– Québec’ten bir uygulama. Geliştiren:",
+    "marks": "Google Play ve Android, Google LLC’nin ticari markalarıdır. Diğer markalar sahiplerine aittir.",
+    "nav": "Uygulamanın sayfaları",
+    "trail": "Buradasınız",
+    "copied": "Bağlantı kopyalandı",
+    "others": "Diğer diller"
+  },
+  "autres": {
+    "kleara": "Fotoğrafları tek hareketle toplayın",
+    "lunavo": "Uyku sesleri",
+    "pianova": "88 tuşlu piyano"
+  },
+  "apps": {
+    "zapio": {
+      "kind": "Wi-Fi ile çalışan TV kumandası",
+      "title": "Zapio: Android için akıllı TV kumandası",
+      "description": "Kumandanız mı kayboldu? Zapio akıllı TV’yi Wi-Fi ile kontrol eder: Samsung, LG, Android TV, Google TV, Roku ve Fire TV.",
+      "h1": "Kumanda mı kayboldu? Telefonunuzu kullanın",
+      "lead": "Zapio, akıllı TV’nizi evinizin Wi-Fi ağında bulur. TV ekranında bir kez onaylayın, kumanda artık telefonunuz.",
+      "bref": "Zapio, akıllı TV’nin kumandasının yerini alan ve Wi-Fi ile çalışan bir Android uygulamasıdır. Kumanda kaybolduğunda, bozulduğunda ya da pili bittiğinde işe yarar, telefonda kızılötesi olmasa bile. Samsung (2016 ve sonrası), LG, Android TV, Google TV ve Roku televizyonlarla ve Amazon Fire TV ile çalışır. Reklam yok, hesap yok, abonelik yok: temel kumanda bir TV için ücretsizdir, gerisini tek seferlik bir satın alma açar.",
+      "facts": ["Android", "33 dil", "Kızılötesi gerekmez", "Temel kumanda bir TV için ücretsiz"],
+      "features": [
+        ["Desteklenen TV’ler", "Samsung (Tizen, 2016 ve sonrası)", "LG (webOS)", "Android TV ve Google TV", "Roku ve Amazon Fire TV"],
+        ["Bir TV için ücretsiz", "Oklar, OK, geri, ana sayfa ve menü", "Ses, sessiz ve kanallar", "Her basışta titreşim"],
+        ["Zapio Pro ile", "Touchpad ve telefonun klavyesi", "Uygulama kısayolları ve sayı tuşları", "Birden fazla TV"]
+      ],
+      "shots": ["Zapio: telefon ekranında kumanda", "Zapio: TV’yi otomatik bulma", "Zapio: touchpad modu"],
+      "faq": [
+        ["Zapio kızılötesi olmadan çalışır mı?", "Evet. Zapio Wi-Fi kullanır. Telefon ve TV aynı ağda olmalıdır."],
+        ["Hangi TV’ler desteklenmiyor?", "Vizio, Panasonic, VIDAA sistemli Hisense ve akıllı olmayan TV’ler."],
+        ["Zapio TV’yi açabilir mi?", "Yalnızca TV bekleme modunda ağı açık tutuyorsa."],
+        ["Zapio ücretsiz mi?", "Temel kumanda bir TV için ücretsizdir. Tek seferlik satın alma Zapio Pro’yu açar, abonelik yoktur."]
+      ]
+    }
+  },
+  "guides": {
+    "zapio": {
+      "titre_liens": "Kumanda mı kayboldu? TV’nizi seçin",
+      "autres": "Başka bir TV’niz mi var?",
+      "suite": "Bir TV için ücretsiz",
+      "suite_texte": "Oklar, OK, geri, ana sayfa, ses ve kanallar. Hesap yok, reklam yok. Android için.",
+      "faq_commune": {
+        "prix": ["Zapio ücretsiz mi?", "Temel kumanda bir TV için ücretsizdir: oklar, OK, geri, ana sayfa, ses ve kanallar. Tek seferlik satın alma Zapio Pro’yu (klavye, touchpad, uygulama kısayolları, birden fazla TV) açar, abonelik yoktur."],
+        "infrarouge": ["Telefonda kızılötesi olması gerekiyor mu?", "Hayır. Zapio Wi-Fi kullanır. Telefon ve TV aynı ağda olmalıdır."],
+        "allumer": ["TV’yi telefonla açabilir miyim?", "Evet, TV bekleme modunda ağı açık tutuyorsa; yeni modellerin çoğu böyledir. Tutmuyorsa TV’nin üzerindeki düğmeyi kullanın."]
+      },
+      "etapes_commune": {
+        "ouvrir": ["Zapio’yu açın", "Telefon, TV ile aynı Wi-Fi ağında olmalıdır. Zapio TV’yi kendisi bulur: adına dokunun."]
+      },
+      "pages": [
+        {
+          "id": "samsung",
+          "adresse": "samsung-tv-kumandasiz",
+          "nom": "Samsung",
+          "titre": "Samsung TV kumandası mı kayboldu? Telefonunuzu kullanın | Zapio",
+          "description": "Samsung akıllı TV’yi Android telefonla, Wi-Fi üzerinden kontrol edin. TV’de kumandasız \"İzin ver\" seçeneğini nasıl seçeceğinizi de görün.",
+          "h1": "Samsung TV kumandası mı kayboldu? Telefonunuzu kullanın",
+          "intro": "2016 ve sonrası Samsung akıllı TV’ler, kızılötesi olmadan bir Android telefonla kontrol edilebilir. İkisinin de aynı Wi-Fi ağında olması yeterlidir.",
+          "etapes": [
+            ["TV’yi açın", "Kumanda yoksa TV’nin üzerindeki düğmeye basın: altta ortada veya sağda, kırmızı ışığın yakınında."],
+            "ouvrir",
+            ["TV’de \"İzin ver\" seçeneğini seçin", "Mesaj yalnızca bir kez çıkar. Sonra TV telefonunuzu tanır."]
+          ],
+          "sections": [
+            ["Hiç kumanda olmadan \"İzin ver\" nasıl seçilir?", [
+              "TV’nin USB girişine kabloyla ya da küçük alıcısıyla bir bilgisayar klavyesi takın. Oklarla gezinin, Enter ile onaylayın.",
+              "Samsung bunun modele göre değiştiğini belirtiyor. Fare yetmez: bu TV’lerde yalnızca Internet tarayıcısında çalışır."
+            ]],
+            ["Yanlışlıkla \"Reddet\" mi seçtiniz?", [
+              "TV’de Ayarlar › Genel › Harici Cihaz Yöneticisi › Cihaz Bağlantı Yöneticisi › Cihaz Listesi yolunu açın. Yeni modellerde bu yönetici Ayarlar › Bağlantı bölümündedir. Zapio’yu listeden silin ve yeniden deneyin."
+            ]],
+            ["Zapio TV’yi bulamıyor mu?", [
+              "Telefonun misafir ağında ya da mobil veride olmadığından emin olun. TV’yi, ağ ayarlarında yazan IP adresiyle de ekleyebilirsiniz."
+            ]]
+          ],
+          "faq": [
+            ["Hangi Samsung TV’ler Zapio ile çalışır?", "2016 ve sonrası Samsung akıllı TV’ler, yani Tizen sistemli olanlar. Daha eski modeller desteklenmez."],
+            "allumer", "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "lg",
+          "adresse": "lg-tv-kumandasiz",
+          "nom": "LG",
+          "titre": "LG TV kumandası mı kayboldu? Telefonunuzu kullanın | Zapio",
+          "description": "webOS’lu LG TV’yi Android telefonla kontrol edin. Bağlantı kumandasız nasıl kabul edilir, TV’nin üzerindeki düğme neler yapar?",
+          "h1": "LG TV kumandası mı kayboldu? Telefonunuzu kullanın",
+          "intro": "2014’ten beri satılan webOS’lu LG akıllı TV’ler, aynı Wi-Fi ağındaki bir Android telefonla kontrol edilebilir. Kızılötesi de Sihirli Kumanda da gerekmez.",
+          "etapes": [
+            ["TV’yi açın", "Kumanda yoksa TV’nin üzerindeki düğmeye basın. Çoğu zaman ekranın altındadır ama yeri modele göre değişir."],
+            "ouvrir",
+            ["TV’de \"Kabul et\" seçeneğini seçin", "İstek yalnızca bir kez çıkar. Sonra TV telefonunuzu tanır."]
+          ],
+          "sections": [
+            ["Hiç kumanda olmadan nasıl kabul edilir?", [
+              "TV’nin USB girişine kabloyla ya da küçük alıcısıyla bir fare veya bilgisayar klavyesi takın ve \"Kabul et\" seçeneğini seçin.",
+              "LG bunları akıllı TV’lerinde destekliyor, ancak bazı ekranlarda sınırlı çalışabilecekleri konusunda uyarıyor."
+            ]],
+            ["TV’nin üzerindeki düğme neler yapar?", [
+              "Bir kez basınca ekranda küçük bir menü açılır: kapatma, kaynağı değiştirme, ayarlar. Tekrar bastıkça menüde ilerlersiniz, bir saniyeden uzun basınca seçersiniz.",
+              "Bazı modellerde düğme yana da oynar, sesi değiştirir; yukarı ve aşağı oynar, kanalı değiştirir."
+            ]],
+            ["Zapio TV’yi bulamıyor mu?", [
+              "Telefonun misafir ağında ya da mobil veride olmadığından emin olun. Bazı modellerde Ayarlar › Ağ › LG Connect Apps seçeneğini de açın."
+            ]]
+          ],
+          "faq": [
+            ["Hangi LG TV’ler Zapio ile çalışır?", "2014 ve sonrası webOS’lu LG akıllı TV’ler. Daha eski modeller desteklenmez."],
+            "allumer", "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "android",
+          "adresse": "android-tv-kumandasiz",
+          "nom": "Android TV ve Google TV",
+          "titre": "Android TV veya Google TV kumandası mı kayboldu? | Zapio",
+          "description": "Sony, TCL, Philips, Xiaomi, Chromecast: TV bir kod gösterir, siz Android telefonunuza yazarsınız. Eski kumandaya gerek yok.",
+          "h1": "Android TV veya Google TV kumandası mı kayboldu? Bir kod yeter",
+          "intro": "Sony, TCL, Philips, Xiaomi, Google TV’li Chromecast: TV bir kod gösterir, siz Android telefonunuza yazarsınız ve o andan sonra kumanda telefonunuzdur. Bunun için eski kumandaya gerek yok.",
+          "etapes": [
+            ["TV’yi açın", "Üzerindeki düğmeyi kullanın. Chromecast ya da TV çubuğu, elektriğe takılır takılmaz kendiliğinden açılır."],
+            "ouvrir",
+            ["6 karakterli kodu yazın", "TV’de yalnızca bir kez çıkar. Kabul edilmezse yeniden deneyin: yeni bir kod çıkar."]
+          ],
+          "sections": [
+            ["Cihaz artık doğru Wi-Fi ağında değil mi?", [
+              "Chromecast ya da TV çubuğu eski ağı hatırlar. Telefonda, eski Wi-Fi ile tamamen aynı ada ve şifreye sahip bir erişim noktası açın: cihaz ona kendiliğinden bağlanır.",
+              "Sonra aynı telefonda Zapio’yu açın ve TV’nin ayarlarından yeni Wi-Fi ağını seçin. Tek telefon yeter.",
+              "TV’nin ağ girişi varsa modeme takılan bir kablo da sorunu çözer."
+            ]],
+            ["Peki ya Fire TV Stick?", [
+              "Mantık aynı, yalnızca kod 4 haneli. Fire TV Stick’i takın, Zapio’yu açın ve TV’nin gösterdiği kodu yazın."
+            ]],
+            ["Markanız burada yok mu?", [
+              "Önemli olan sistemdir: açılışta ya da ayarlarda \"Android TV\" veya \"Google TV\" yazısını arayın. Google TV’li Hisense çalışır, VIDAA’lı Hisense çalışmaz."
+            ]]
+          ],
+          "faq": [
+            ["Hesap açmam gerekiyor mu?", "Hayır. Zapio, kendi Wi-Fi ağınızdaki TV’ye doğrudan bağlanır, hesap ve reklam yoktur."],
+            "allumer", "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "wifi",
+          "adresse": "tv-wifi-kumandasiz",
+          "nom": "Kumandasız Wi-Fi değiştirme",
+          "titre": "Kumandasız TV Wi-Fi’ye nasıl bağlanır? | Zapio",
+          "description": "Modem değişti, kumanda da kayıp mı? Bir Android telefon yeter: eski Wi-Fi’nin yerine geçer, TV ona bağlanır, siz de TV’yi yeniden kontrol edersiniz.",
+          "h1": "Kumandasız TV, tek telefonla Wi-Fi’ye nasıl bağlanır?",
+          "intro": "TV hâlâ eski Wi-Fi’yi arıyor, siz de kumanda olmadan yenisini gösteremiyorsunuz. Çözüm: telefon eski Wi-Fi’nin adını alır, TV ona kendiliğinden bağlanır, Zapio da TV’yi kontrol eder.",
+          "etapes": [
+            ["Eski Wi-Fi’yi yeniden oluşturun", "Android telefonun ayarlarında Wi-Fi erişim noktasını açın. Eski Wi-Fi’nin adını ve şifresini aynen yazın, sonra erişim noktasını çalıştırın."],
+            ["TV’yi yeniden başlatın", "TV’nin fişini çekin, bir dakika bekleyin ve yeniden takın. TV ağın adını tanır ve kendiliğinden bağlanır."],
+            ["Zapio’yu açın", "Aynı telefondaki Zapio TV’yi bulur: adına dokunun. Oklarla TV’nin ağ ayarlarını açın ve yeni Wi-Fi ağını seçin."]
+          ],
+          "sections": [
+            ["Neden tek telefon yeterli?", [
+              "Neredeyse her yerde iki telefon önerilir: biri ağı paylaşır, diğeri TV’yi kontrol eder. Çünkü pek çok uygulama, erişim noktası aynı telefon olduğunda TV’yi göremez. Zapio bu ağda da arar.",
+              "TV yeni Wi-Fi ağına geçince erişim noktasını kapatın ve telefonu aynı ağa bağlayın. Zapio TV’yi yeniden bulur."
+            ]],
+            ["TV sizden ne isteyecek?", [
+              "Android TV, Google TV ve Fire TV: ekranda bir kod çıkar, telefonunuza yazarsınız. Hepsi bu.",
+              "Samsung ve LG: bu telefon TV’yi daha önce kontrol ettiyse TV onu tanır. Etmediyse, USB girişine takılı bir bilgisayar klavyesiyle ekranda bir kez onaylamanız gerekir."
+            ]],
+            ["TV bağlanmıyor mu?", [
+              "Adı ve şifreyi harf harf kontrol edin: tek bir büyük harf ya da boşluk her şeyi durdurabilir. Eski şifre çoğu zaman eski modemin altındaki etikette ya da telefonun kayıtlı ağlarında yazar.",
+              "Erişim noktası ayarları izin veriyorsa 2,4 GHz bandını ve WPA2 güvenliğini seçin: eski TV’ler çoğu zaman başkasını tanımaz."
+            ]],
+            ["Ağ kablonuz var mı?", [
+              "TV’yi modeme bağlayın: hiçbir hileye gerek kalmadan ağda olur. Zapio onu bulur, siz de ayarlarından yeni Wi-Fi ağını seçersiniz."
+            ]]
+          ],
+          "faq": [
+            ["Erişim noktası internetimi harcar mı?", "TV’yi kontrol etmek veri harcamaz: telefon ve TV doğrudan konuşur. Ancak internete çıkabilen bir TV güncelleme indirebilir. Kotanız sınırlıysa bu sırada mobil veriyi kapatın."],
+            ["Eski şifre gerekli mi?", "Evet. TV yalnızca ad ve şifre eskisiyle aynıysa kendiliğinden bağlanır."],
+            "infrarouge", "prix"
+          ]
+        },
+        {
+          "id": "hdmi",
+          "adresse": "kumandasiz-tv-hdmi-girisi",
+          "nom": "Kumandasız HDMI girişine geçiş",
+          "titre": "Kumandasız TV’de HDMI girişine nasıl geçilir? 3 yol | Zapio",
+          "description": "Uydu alıcısı, konsol veya stick takılı ama kumanda yok mu? Girişi cihazın kendisi, TV’nin düğmesi ya da Android telefonunuz değiştirebilir.",
+          "h1": "Kumandasız TV’de HDMI girişine nasıl geçilir?",
+          "intro": "Uydu alıcısı ya da konsol takılı, ama TV başka bir şey gösteriyor ve kumanda ortada yok. İşte üç yol. Bu sırayla deneyin.",
+          "etapes": [
+            ["Cihazı kapatıp açın", "TV açıkken uydu alıcısını, konsolu veya stick’i kapatın, yeniden açın ve bir video ya da oyun başlatın. Birçok TV bu durumda doğru girişe kendiliğinden geçer."],
+            ["TV’nin düğmesini deneyin", "Kısa bir basış çoğu zaman ekranda küçük bir menü açar. \"Kaynak\" veya \"Giriş\" yazısını arayın: kısa basışlar ilerletir, uzun basış seçer."],
+            ["Telefonunuzu alın", "Zapio’yu TV ile aynı Wi-Fi ağında açın. Ana sayfa tuşuna dokunun, sonra oklar ve OK ile ekranda HDMI girişini bulun."]
+          ],
+          "sections": [
+            ["HDMI ekranda nerede?", [
+              "Samsung: ana ekran, sol ok, ardından bağlı cihazlar listesi. 2016–2021 modellerinde: ana ekran, ardından \"Kaynak\".",
+              "LG: ana ekrandan \"Home Hub\" bölümünü açın. Girişler ve cihazlar oradadır. Biraz daha eski modellerde \"Home Dashboard\" adını arayın.",
+              "Android TV (Sony, TCL, Philips, Xiaomi): girişler simgesi ana ekranın sağ üstündedir. Google TV’de ayarları açıp girişleri bulun.",
+              "Dahili Fire TV’li televizyon: ana ekran, ardından ayarlar ve girişler.",
+              "Kanallara dönmek için aynı listede \"TV\" seçeneğini seçin."
+            ]],
+            ["TV’nin üzerindeki düğme ne yapabilir?", [
+              "LG: bir kez basınca içinde giriş değiştirme de olan bir menü açılır. Tekrar bastıkça ilerlersiniz, bir saniyeden uzun basınca seçersiniz.",
+              "Samsung: bazı modellerde küçük joystick, içinde \"Kaynak\" olan bir menü açar. En yenilerinde düğme çoğu zaman yalnızca kapatma, kanal ve ses içindir: telefonu kullanın.",
+              "Sony: üç düğme varsa girişlere gelene kadar güç düğmesine birkaç kez basın, sonra + ve − ile seçin. Tek düğme varsa kısa basışlar ilerletir, uzun basış seçer.",
+              "Philips: joystick ise bir basış, içinde kaynaklar olan bir menü açar.",
+              "TCL, Hisense, Xiaomi: yardım sayfalarında bu yazmıyor. TV açıkken kısa bir basış deneyin."
+            ]],
+            ["TV ilk seferinde izin ister", [
+              "Android TV, Google TV ve Fire TV: ekranda bir kod çıkar, telefonunuza yazarsınız.",
+              "Samsung ve LG: mesaj yalnızca bir kez çıkar. Hiç kumanda yoksa USB girişine takılı bir bilgisayar klavyesiyle yanıt verin."
+            ]],
+            ["TV kendiliğinden geçmiyor mu?", [
+              "HDMI-CEC adlı bu özellik TV’nin ayarlarında açık olmalıdır. Her marka ona başka bir ad verir: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips).",
+              "Zapio ile açabilirsiniz. Ondan sonra TV, kumanda olmasa bile açtığınız cihaza kendiliğinden geçer."
+            ]],
+            ["TV, Wi-Fi ağınızda değil mi?", [
+              "Zapio Wi-Fi üzerinden çalışır. TV hâlâ eski ağı arıyorsa onu yeniden bağlamak için tek bir Android telefon yeter."
+            ], "wifi"]
+          ],
+          "faq": [
+            ["HDMI 1 mi, HDMI 2 mi: nasıl anlarım?", "Numara girişin yanında, TV’nin arkasında veya yanında yazar. Birçok TV ekranda cihazın adını da gösterir."],
+            ["Peki Wi-Fi olmayan daha eski bir TV?", "Zapio onu kontrol edemez. Yanında veya arkasında \"Source\", \"Input\" ya da \"AV\" yazan bir düğme arayın: bu TV’lerde çoğu zaman bulunur."],
+            "infrarouge", "prix"
+          ]
+        }
+      ]
+    }
+  },
+  "bouton": {
+    "titre_liens": "TV kapalı, kumanda da yok mu? Düğmeyi bulun",
+    "dessin": "TV’nin önden ve arkadan çizimi: sayılar düğmenin nerede aranacağını gösterir",
+    "legende": "TV önce önden, sonra arkadan. Kesin yeri modele göre değişir.",
+    "aide": "Uzaktan birine mi yardım ediyorsunuz?",
+    "inviter": "Bu sayfayı gönderin",
+    "partage": "TV’nin açma düğmesi nerede? Burada:",
+    "ensuite": "TV açıldı mı? Artık telefon yeter",
+    "marque": "Markanızı bulun",
+    "apres": "TV açık mı? Sisteminize göre rehber",
+    "sources": "Resmî destek sayfalarına göre (İngilizce):",
+    "affiche": ["Kumanda mı kayboldu? Düğme TV’nin üzerinde", "Burada arayın, marka marka."],
+    "pages": [
+      {
+        "id": "allumer",
+        "adresse": "kumandasiz-tv-acma",
+        "nom": "Tüm markalar",
+        "lien": "TV’nin üzerindeki düğme nerede, marka marka",
+        "titre": "Kumandasız TV nasıl açılır, düğme nerede? | Zapio",
+        "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Xiaomi: çizim, düğmenin nerede saklandığını gösterir. Sonra bir Android telefon kumandanın yerini alır.",
+        "h1": "Kumandasız TV nasıl açılır, düğme nerede?",
+        "intro": "Neredeyse her TV’nin bir düğmesi vardır, yalnızca iyi saklanmıştır. Parmağınızla nerede arayacağınız burada, marka marka. TV açıldıktan sonra bir Android telefon kumandanın yerini alır.",
+        "places": ["Ekranın altında, ortada, logonun arkasında.", "Ekranın altında, sağ tarafta.", "TV’nin arkasında: önce kenarlarda, sonra altta."],
+        "marques": {
+          "allumer-samsung": "Ekranın altında, ortada veya sağda",
+          "allumer-lg": "Logonun altında ya da arkada",
+          "allumer-sony": "Ekranın altında, logonun sağında",
+          "allumer-tcl": "Logonun arkasında, aşağı bakar",
+          "allumer-hisense": "Ekranın arkasında, orada yoksa altında",
+          "allumer-philips": "Küçük bir joystick, altta ya da arkada",
+          "allumer-xiaomi": "Logonun kendisi ya da arkada"
+        },
+        "etapes": [
+          ["Bir kez basın", "Birkaç saniye bekleyin. Olmadı mı? Yeniden basın ve üç saniye basılı tutun: bazı TV’ler bunu ister."],
+          "ouvrir",
+          ["Bir kez onaylayın", "TV’ye göre, kodu telefona yazın ya da ekrandaki mesajı kabul edin."]
+        ],
+        "sections": [
+          ["Hiç düğme yok mu?", [
+            "HDMI ile bağlı bir cihaz TV’yi açabilir. Chromecast’e bir video gönderin ya da açık bir Nintendo Switch’i yuvasına takın: bazı TV’ler o zaman kendiliğinden açılır.",
+            "TV’nin ayarlarında HDMI-CEC açık olmalıdır. Her marka ona başka bir ad verir: Anynet+ (Samsung), SimpLink (LG), BRAVIA Sync (Sony), EasyLink (Philips)."
+          ]],
+          ["Ekran siyah mı kalıyor?", [
+            "Genellikle TV’nin altında olan küçük ışığı arayın. Yanmıyorsa güç kablosunu iki ucundan iyice bastırın, sonra uzatma kablosu kullanmadan başka bir priz deneyin.",
+            "Yeniden denemeden önce TV’nin fişini tam bir dakika çekili bırakın."
+          ]],
+          ["TV hâlâ eski Wi-Fi’yi mi arıyor?", [
+            "Taşındıktan ya da modem değiştikten sonra, TV’yi kumandasız yeniden bağlamak için bir Android telefon yeter."
+          ], "wifi"]
+        ],
+        "faq": [
+          ["TV’yi telefonla açabilir miyim?", "Evet, TV telefonunuzu zaten tanıyorsa ve bekleme modunda ağı açık tutuyorsa: Zapio’da güç düğmesine basın. İlk seferde TV’nin üzerindeki düğmeyi kullanın."],
+          ["Zapio hangi TV’leri kontrol eder?", "2016 ve sonrası Samsung, 2014 ve sonrası webOS’lu LG TV’leri ve Google TV, Android TV, Roku ya da Fire TV’li TV’leri. Vizio, Panasonic, VIDAA’lı Hisense ve Titan OS’lu Philips desteklenmez."],
+          "infrarouge", "prix"
+        ]
+      }
+    ]
+  }
+}

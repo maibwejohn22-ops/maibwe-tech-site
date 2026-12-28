@@ -6,6 +6,7 @@
       "description": "Kleara te ayuda a ordenar la galería de Android: desliza para conservar o borrar, y encuentra capturas viejas, fotos parecidas y videos pesados.",
       "h1": "Limpia tus fotos deslizando el dedo",
       "lead": "A la izquierda para borrar, a la derecha para conservar. Kleara también encuentra capturas olvidadas, fotos parecidas y los videos pesados que llenan tu teléfono.",
+      "bref": "Kleara es una aplicación para Android que ayuda a ordenar las fotos del teléfono y a liberar espacio. Deslizas a la izquierda para borrar y a la derecha para conservar, mes por mes. También reúne las capturas de pantalla, las fotos tomadas en ráfaga y los videos pesados. Nada se borra antes de que lo revises, y tus fotos no salen de tu teléfono. Sin anuncios, sin cuenta y sin suscripción: las primeras 500 fotos son gratis y después un pago único desbloquea el resto.",
       "facts": ["Android", "33 idiomas", "Sin cuenta ni anuncios", "Primeras 500 fotos gratis"],
       "features": [
         ["Encuentra lo que sobra", "Capturas de pantalla olvidadas", "Fotos parecidas y ráfagas, con la mejor toma ya elegida", "Videos pesados", "Orden mes a mes"],
@@ -26,6 +27,7 @@
       "description": "¿Perdiste el control remoto? Zapio controla tu Smart TV por Wi-Fi: Samsung, LG, Android TV, Google TV, Roku y Fire TV.",
       "h1": "¿Perdiste el control remoto? Usa tu teléfono",
       "lead": "Zapio encuentra tu Smart TV en el Wi-Fi de tu casa. Acepta una sola vez en la pantalla de la TV y ya tienes el mando.",
+      "bref": "Zapio es una aplicación para Android que reemplaza el control remoto (el mando) de una Smart TV por Wi-Fi. Ayuda cuando el control se perdió, se rompió o no tiene pilas, aunque el teléfono no tenga infrarrojo. Funciona con televisores Samsung (2016 y posteriores), LG, Android TV, Google TV y Roku, y con Amazon Fire TV. Sin anuncios, sin cuenta y sin suscripción: el control básico es gratis para una TV y un pago único desbloquea el resto.",
       "facts": ["Android", "33 idiomas", "No necesita infrarrojo", "Control básico gratis para una TV"],
       "features": [
         ["TV compatibles", "Samsung (Tizen, 2016 y posteriores)", "LG (webOS)", "Android TV y Google TV", "Roku y Amazon Fire TV"],
@@ -66,6 +68,7 @@
       "description": "Lunavo mezcla lluvia, olas, ruido marrón y ventilador para dormir. Sin internet, con la pantalla apagada y con temporizador, en Android.",
       "h1": "Sonidos para dormir, sin anuncios que te despierten",
       "lead": "Mezcla lluvia, olas, una fogata o ruido marrón. Lunavo suena sin internet y con la pantalla apagada, y su temporizador baja el volumen poco a poco.",
+      "bref": "Lunavo es una aplicación para Android con sonidos para dormir, relajarse o concentrarse: ruido blanco, rosa y marrón, lluvia, olas, viento, fogata, ventilador. Mezclas varios sonidos y pones un temporizador de 15 minutos a 4 horas que baja el volumen poco a poco. Funciona sin internet y con la pantalla apagada. Sin anuncios, sin cuenta y sin suscripción: ocho sonidos, incluido el ruido marrón, y las mezclas de 3 sonidos son gratis. Un pago único desbloquea los 24 sonidos.",
       "facts": ["Android", "33 idiomas", "Funciona sin internet", "8 sonidos gratis"],
       "features": [
         ["24 sonidos", "Lluvia, olas, viento, grillos, fogata", "Ruido blanco, rosa y marrón", "Ventilador, avión, tren nocturno"],
@@ -86,6 +89,7 @@
       "description": "Pianova es un piano de 88 teclas para Android: teclas iluminadas para aprender canciones, nombre de los acordes, notas en Do Re Mi y grabadora.",
       "h1": "Un piano de 88 teclas en tu bolsillo",
       "lead": "Sigue las teclas iluminadas para aprender una canción: te espera. Pianova muestra el nombre de cada acorde y las notas en Do Re Mi.",
+      "bref": "Pianova es una aplicación para Android que convierte el teléfono o la tableta en un piano de 88 teclas, con el sonido grabado de un piano de concierto real. Va bien para empezar: las teclas se iluminan y la canción espera la nota correcta. Las notas se ven en Do Re Mi o en C D E, con el nombre de cada acorde. Funciona sin internet. Sin anuncios, sin cuenta y sin suscripción: el piano de cola y 5 canciones son gratis, y un pago único desbloquea las 24 canciones y los 6 instrumentos.",
       "facts": ["Teléfonos y tablets Android", "33 idiomas", "Funciona sin internet", "5 canciones gratis"],
       "features": [
         ["Aprender", "24 canciones, entre ellas Para Elisa", "Teclas iluminadas que te esperan", "Hasta 3 estrellas por canción"],
@@ -121,14 +125,14 @@
         {
           "adresse": "tocar",
           "titre": "Piano virtual en línea gratis, con notas Do Re Mi | Pianova",
-          "description": "Toca el piano en tu navegador con los dedos, el ratón o el teclado de la computadora. Nombre de las notas y 6 canciones para aprender, sin registro.",
+          "description": "Toca el piano en tu navegador con los dedos, el ratón o el teclado de la computadora. Nombre de las notas y 7 canciones para aprender, sin registro.",
           "h1": "Piano virtual en línea",
           "intro": "Toca las teclas y listo. Elige una canción: la siguiente tecla se ilumina y te espera.",
           "faq": [
             ["¿Cómo toco con el teclado de la computadora?", "La fila del medio (A S D F…) toca las teclas blancas desde el do central. La fila de arriba toca las teclas negras."],
             ["¿Este piano es gratis?", "Sí, sin cuenta y sin anuncios. Funciona en el navegador del teléfono, la tablet o la computadora."],
             ["¿Puedo cambiar el nombre de las notas?", "Sí. El menú Notas muestra Do Re Mi, C D E o las teclas sin nombre."],
-            ["¿En qué se diferencia la app Pianova?", "La app tiene 88 teclas en lugar de 37, 24 canciones en lugar de 6, seis instrumentos, metrónomo y grabadora. Funciona sin internet."]
+            ["¿En qué se diferencia la app Pianova?", "La app tiene 88 teclas en lugar de 37, 24 canciones en lugar de 7, seis instrumentos, metrónomo y grabadora. Funciona sin internet."]
           ]
         },
         {
@@ -144,6 +148,24 @@
             ["¿Dónde pongo la mano derecha?", "El primer sol es el que está a la derecha del do central. El do, el re, el mi y el fa son los siguientes, más a la derecha."],
             ["¿Es fácil de tocar?", "Sí. Tiene 25 notas y se toca con una sola mano. El único salto grande está en la tercera línea, de un sol al sol más agudo."],
             ["¿Quién compuso esta melodía?", "Mildred J. Hill, una pianista estadounidense. Se publicó en 1893 como «Good Morning to All» y hoy es de dominio público."]
+          ]
+        },
+        {
+          "adresse": "tocar/vals-de-las-velas",
+          "id": "auld",
+          "nom": "Vals de las velas (Auld Lang Syne)",
+          "titre": "Vals de las velas (Auld Lang Syne): notas de piano | Pianova",
+          "description": "Notas fáciles de Auld Lang Syne, el Vals de las velas o Canción del adiós, en Do Re Mi, con un piano en línea que ilumina la siguiente tecla. Sin teclas negras.",
+          "h1": "Vals de las velas (Auld Lang Syne) en piano",
+          "intro": "La canción de la medianoche de Año Nuevo, también llamada Canción del adiós. Solo siete teclas blancas, con la mano derecha. Sigue la tecla iluminada: te espera.",
+          "paroles_langue": "en",
+          "paroles": ["Should auld acquaintance be forgot,", "And never brought to mind?", "Should auld acquaintance be forgot,", "And days of auld lang syne?", "For auld lang syne, my dear,", "For auld lang syne,", "We’ll take a cup o’ kindness yet,", "For auld lang syne."],
+          "aide": "«Sol (grave)» y «la (grave)» están a la izquierda del do central.",
+          "carte": "nouvel-an",
+          "faq": [
+            ["¿Dónde pongo la mano derecha?", "La primera nota es el sol a la izquierda del do central. Después la mano se queda cerca del do central y sube como máximo hasta el la."],
+            ["¿Es fácil de tocar?", "Sí. Tiene 56 notas, pero las líneas 3, 5 y 7 son iguales, y las líneas 4 y 8 también. No hay teclas negras."],
+            ["¿De dónde viene esta canción?", "De Escocia. Robert Burns escribió la letra en 1788, a partir de una canción antigua. La melodía es de dominio público."]
           ]
         },
         {
@@ -164,6 +186,7 @@
           "h1": "Para Elisa en piano",
           "intro": "Uno de los temas más conocidos del piano, para la mano derecha y con solo dos teclas negras. Sigue la tecla iluminada: te espera.",
           "aide": "«Do (grave)» es el do central y «mi (grave)» es el primer mi a su derecha. El signo ♯ indica la tecla negra justo a la derecha de la nota.",
+          "carte": "amour",
           "faq": [
             [
               "¿Dónde pongo la mano derecha?",
@@ -215,7 +238,6 @@
       "suite_texte": "Lunavo tiene 24 sonidos, 8 de ellos gratis, y un temporizador de 15 minutos a 4 horas. Para Android.",
       "autres": "Más sonidos para escuchar",
       "partage": "Escucha estos sonidos para dormir, son gratis:",
-      "application": "En la app",
       "sons": {
         "rain": "Lluvia",
         "ocean": "Olas del mar",
@@ -226,24 +248,58 @@
         "fire": "Fogata",
         "fan": "Ventilador"
       },
+      "dans_app": {
+        "heavyrain": "Lluvia intensa",
+        "rainroof": "Lluvia en el tejado",
+        "thunder": "Tormenta",
+        "stream": "Arroyo",
+        "waterfall": "Cascada",
+        "chimes": "Campanillas",
+        "pink": "Ruido rosa",
+        "ac": "Aire acondicionado",
+        "airplane": "Cabina de avión",
+        "train": "Tren nocturno",
+        "clock": "Reloj",
+        "heartbeat": "Latidos",
+        "womb": "Vientre materno",
+        "bowl": "Cuenco tibetano",
+        "space": "Espacio profundo",
+        "delta": "Ondas delta"
+      },
+      "melanges": {
+        "titre": "Mezclas listas:",
+        "noms": {
+          "rain-fire": "Lluvia y chimenea",
+          "ocean-dream": "Sueño marino",
+          "deep-focus": "Concentración",
+          "summer-night": "Noche de verano",
+          "fan-rain": "Ventilador y lluvia"
+        }
+      },
+      "recu": {"titre": "Una mezcla para dormir", "ecouter": "Escuchar"},
       "textes": {
         "charge": "Cargando…",
         "echec": "El sonido no cargó. Revisa tu conexión y vuelve a tocarlo.",
         "reste": "Se apaga en {t}",
-        "fini": "El temporizador apagó el sonido."
+        "fini": "El temporizador apagó el sonido.",
+        "envoyer": ["Enviar este sonido", "Enviar esta mezcla"],
+        "envoi": "Escucha esto para dormir: {m}",
+        "seulement": "En la app: {m}"
       },
       "pages": [
         {
           "adresse": "escuchar",
           "titre": "Sonidos para dormir en línea: lluvia, olas, ruido marrón | Lunavo",
-          "description": "Escucha lluvia, olas del mar, ruido blanco o ruido marrón en tu navegador. Mezcla sonidos y pon un temporizador, sin registro.",
+          "description": "Lluvia, olas del mar, ruido blanco, ruido marrón, ventilador, viento, grillos o fogata: escucha y mezcla ocho sonidos en tu navegador, con temporizador.",
           "h1": "Sonidos para dormir en línea",
-          "intro": "Toca un sonido para escucharlo, agrega otro y pon el temporizador. Gratis, sin cuenta y sin anuncios.",
+          "intro": "Toca un sonido, agrega otro y pon el temporizador. ¿Te gusta tu mezcla? Envíala con un enlace. Gratis, sin cuenta y sin anuncios.",
           "faq": [
             ["¿Sigue sonando cuando se apaga la pantalla del teléfono?", "No siempre: un navegador puede cortar el sonido. La app Lunavo sigue sonando con la pantalla apagada, incluso sin internet."],
             ["¿Se oye un corte cuando el sonido se repite?", "No. Cada sonido está calculado para que su final se una con su principio."],
             ["¿De dónde vienen estos sonidos?", "Los crea un programa. No se grabaron en la calle, así que no hay voces, autos ni perros que ladran."],
-            ["¿A qué volumen conviene escucharlos?", "Lo más bajo que te sirva, sobre todo con audífonos o cerca de un niño."]
+            ["¿A qué volumen conviene escucharlos?", "Lo más bajo que te sirva, sobre todo con audífonos o cerca de un niño."],
+            ["¿Cómo envío mi mezcla?", "Pon tus sonidos, ajusta su volumen y toca «Enviar esta mezcla». Quien abre el enlace oye los mismos sonidos, sin instalar nada."],
+            ["¿Gasta muchos datos?", "No: cada sonido pesa menos de 400 KB y se carga una sola vez, aunque lo escuches toda la noche."]
           ]
         },
         {
@@ -300,6 +356,168 @@
           "reponse": [
             "Cada ola sube y baja en 8 a 12 segundos, nunca con la misma fuerza. No hay gaviotas ni voces.",
             "Agrega un poco de lluvia para suavizar el silencio entre dos olas."
+          ]
+        },
+        {
+          "adresse": "escuchar/sonido-de-ventilador",
+          "id": "fan",
+          "nom": "Sonido de ventilador",
+          "titre": "Sonido de ventilador para dormir, gratis, sin anuncios | Lunavo",
+          "description": "Escucha un ventilador en tu navegador, sin el aire frío, con temporizador y control de volumen. Mézclalo con lluvia.",
+          "h1": "Sonido de ventilador en línea",
+          "intro": "El soplo constante de un ventilador, sin el aire frío. Escúchalo solo o mézclalo con lluvia. Gratis, sin cuenta y sin anuncios.",
+          "question": "El ventilador, también en invierno",
+          "reponse": [
+            "Cuando duermes todo el verano con un ventilador, el cuarto se siente muy callado el día que se apaga. Este sonido lo reemplaza en invierno, de viaje o durante un apagón.",
+            "Lo creó un programa: un soplo grave, el golpeteo rápido de las aspas y el zumbido del motor. Casi no cambia de intensidad, y así tapa los pequeños ruidos sin llamar la atención."
+          ]
+        },
+        {
+          "adresse": "escuchar/sonido-de-chimenea",
+          "id": "fire",
+          "nom": "Sonido de chimenea",
+          "noms": {"fire": "Chimenea"},
+          "titre": "Sonido de chimenea en línea, gratis y sin anuncios | Lunavo",
+          "description": "Escucha el fuego de una chimenea en tu navegador, con temporizador y control de volumen. Mézclalo con lluvia o viento.",
+          "h1": "Sonido de chimenea en línea",
+          "intro": "Un fuego de leña que murmura y crepita, sin humo y sin video que cargar. Gratis, sin cuenta y sin anuncios.",
+          "question": "Un fuego sin brasas que vigilar",
+          "reponse": [
+            "Un programa crea este fuego: un murmullo grave, un soplo ligero y cientos de pequeños chasquidos, con uno más fuerte de vez en cuando.",
+            "Baja un poco el fuego y sube la lluvia, o agrega viento, y ya tienes tu noche de invierno. En la app, este sonido se llama «Fogata»."
+          ]
+        },
+        {
+          "adresse": "escuchar/lluvia-y-chimenea",
+          "id": "rain-fire",
+          "nom": "Lluvia y chimenea",
+          "noms": {"fire": "Chimenea"},
+          "titre": "Sonido de lluvia y chimenea para dormir, sin anuncios | Lunavo",
+          "description": "Lluvia y chimenea juntas en tu navegador. Ajusta cada sonido, pon un temporizador y envía tu mezcla con un enlace.",
+          "h1": "Sonido de lluvia y chimenea",
+          "intro": "Afuera llueve, adentro crepita el fuego. Un botón enciende los dos, y tú ajustas cada sonido. Gratis, sin cuenta y sin anuncios.",
+          "question": "Ajusta tu noche",
+          "reponse": [
+            "Sube el fuego para acercarte a la chimenea, o la lluvia para entreabrir la ventana. Con un poco de viento, es una noche de invierno.",
+            "Cuando te guste la mezcla, envíala con un enlace: quien lo abre oye los mismos sonidos, al mismo volumen, sin instalar nada."
+          ]
+        },
+        {
+          "adresse": "escuchar/sonido-del-viento",
+          "id": "wind",
+          "nom": "Sonido del viento",
+          "titre": "Sonido del viento para dormir, gratis, sin anuncios | Lunavo",
+          "description": "Escucha el viento en tu navegador, con temporizador y control de volumen. Mézclalo con una fogata o con las olas del mar.",
+          "h1": "Sonido del viento en línea",
+          "intro": "Un viento que sube y baja alrededor de la casa. Escúchalo solo o con una fogata. Gratis, sin cuenta y sin anuncios.",
+          "question": "Viento sin tormenta",
+          "reponse": [
+            "Cuatro soplos, del más grave al más claro, suben y bajan cada uno a su ritmo, sin tormenta ni silbidos repentinos.",
+            "Con una fogata, es una noche de invierno; con las olas, una noche en la costa. Si los cambios no te dejan dormir, prueba el ruido marrón, que se mantiene parejo."
+          ]
+        },
+        {
+          "adresse": "escuchar/sonido-de-grillos",
+          "id": "crickets",
+          "nom": "Sonido de grillos",
+          "titre": "Sonido de grillos para dormir, gratis, sin anuncios | Lunavo",
+          "description": "Escucha grillos de noche en tu navegador, con temporizador y control de volumen. Agrega un poco de viento o una fogata.",
+          "h1": "Sonido de grillos en línea",
+          "intro": "Una noche de verano en el campo, con grillos que se responden. Gratis, sin cuenta y sin anuncios.",
+          "question": "Una noche de verano en cualquier época",
+          "reponse": [
+            "Siete grillos creados por un programa cantan cada uno a su ritmo, unos cerca y otros más lejos, sobre un leve soplo de aire.",
+            "Es un sonido agudo: baja el volumen, o agrega viento y una fogata para una noche bajo las estrellas."
+          ]
+        },
+        {
+          "adresse": "escuchar/ruido-blanco-para-bebes",
+          "id": "baby",
+          "nom": "Ruido blanco para bebés",
+          "seulement": ["white", "brown", "fan", "rain"],
+          "titre": "Ruido blanco para bebés, con consejos de pediatras | Lunavo",
+          "description": "Ruido blanco para bebés, a volumen bajo, que se apaga solo a los 30 minutos. Con cinco reglas sacadas de los consejos de pediatras. Gratis, sin anuncios.",
+          "h1": "Ruido blanco para bebés",
+          "intro": "Un sonido constante, un volumen bajo y un temporizador ya puesto en 30 minutos. Lee primero las cinco reglas de más abajo. Gratis, sin cuenta y sin anuncios.",
+          "partage": "Ruido blanco para bebés, con cinco reglas sencillas:",
+          "regles": {
+            "titre": "Cinco reglas antes de encenderlo",
+            "affiche": "Ruido blanco para bebés: 5 reglas",
+            "liste": [
+              ["Lejos de la cuna", "A dos metros si el cuarto lo permite, nunca dentro de la cuna ni en el barandal."],
+              ["Al volumen más bajo", "Junto a la cuna, el sonido queda por debajo de una conversación tranquila."],
+              ["No toda la noche", "Un temporizador de 30 minutos, o apágalo cuando el bebé duerma profundamente."],
+              ["Un sonido constante", "Sin voces, sin música y sin cambios bruscos: ruido blanco, ruido marrón, ventilador o lluvia."],
+              ["Tu bebé decide", "Si el sonido le molesta, apágalo. Si duerme bien sin él, no lo necesita."]
+            ],
+            "garder": ["Guardar el cartel", "para pegarlo en el cuarto o enviarlo a quien cuida al bebé"]
+          },
+          "sections": [
+            ["Lo que dicen los estudios", ["En 1990, 40 recién nacidos de 2 a 7 días participaron en un ensayo: 16 de 20 se durmieron en menos de cinco minutos con ruido blanco, frente a 5 de 20 sin él. Es un ensayo pequeño, y solo miraba el momento de dormirse.", "En 2014, unos investigadores midieron 14 máquinas de sonido vendidas para bebés. Al volumen máximo, todas menos una pasaban de 50 decibelios, incluso a dos metros, y tres pasaban de 85 decibelios a 30 centímetros. De ahí las tres primeras reglas."]],
+            ["Con un teléfono", ["Déjalo con la pantalla apagada, fuera de la vista del bebé y en modo avión: ninguna llamada despertará a la casa.", "Un navegador puede cortar el sonido cuando se apaga la pantalla. La app Lunavo sigue sonando, incluso sin internet, así que el teléfono puede quedarse en modo avión."]]
+          ],
+          "faq": [
+            ["¿Se puede dejar el ruido blanco toda la noche?", "Los pediatras aconsejan más bien poco tiempo. Con el temporizador, el sonido baja poco a poco en el último minuto y luego se apaga."],
+            ["¿Cómo sé si está demasiado fuerte?", "Pon tu oído donde está el de tu bebé: debes poder hablar muy bajito y oírte. Una app de sonómetro da una idea del nivel, no una medida exacta."],
+            ["¿Ruido blanco o ruido marrón?", "Los dos son constantes. El ruido blanco es más claro; el marrón, más grave y más suave. Quédate con el que calma a tu bebé, a bajo volumen."],
+            ["¿Qué más hace la app?", "Suena con la pantalla apagada y sin internet, con un temporizador de 15 minutos a 4 horas. Ocho sonidos son gratis, incluidos los cuatro de esta página."]
+          ],
+          "note": "Esta página no reemplaza el consejo de un médico. Si tienes dudas sobre el sueño o la audición de tu bebé, habla con su pediatra.",
+          "sources": [
+            "Fuentes:",
+            ["Academia Americana de Pediatría", "https://www.healthychildren.org/Spanish/safety-prevention/all-around/Paginas/how-noise-affects-your-child.aspx"],
+            ["Henry Ford Health", "https://www.henryford.com/blog/2026/06/are-white-noise-machines-safe-for-your-baby"],
+            ["Children’s National", "https://riseandshine.childrensnational.org/baby-sound-machines-and-hearing-loss/"],
+            ["Gobierno de La Rioja", "https://www.larioja.org/escueladefamilias/es/noticias-actualidad/sirve-ruido-blanco-bebes"],
+            ["estudio de 2014", "https://clinician.nejm.org/nejm-jw.NA34176"],
+            ["ensayo de 1990", "https://pubmed.ncbi.nlm.nih.gov/2405784/"]
+          ]
+        }
+      ]
+    },
+    "kleara": {
+      "lien": "Encontrar tus fotos duplicadas, en línea",
+      "nom": "Fotos duplicadas",
+      "suite": "En tu teléfono, ordena con un gesto",
+      "suite_texte": "Kleara agrupa las fotos tomadas una tras otra, las capturas de pantalla y los videos grandes. A la izquierda para borrar, a la derecha para guardar. Para Android.",
+      "partage": "Encuentra tus fotos duplicadas sin subirlas, es gratis:",
+      "boutons": {
+        "dossier": "Elegir una carpeta",
+        "fichiers": "Elegir fotos",
+        "aide": "Tus fotos se quedan en tu dispositivo. En una computadora, también puedes arrastrarlas aquí.",
+        "copier": "Copiar la lista de fotos que sobran",
+        "ranger": "Mover las fotos que sobran a una carpeta aparte"
+      },
+      "textes": {
+        "cherche": "Buscando fotos…",
+        "lit": "{n} fotos leídas de {total}",
+        "lues": ["{n} foto comparada.", "{n} fotos comparadas."],
+        "rien": "No se encontraron fotos aquí.",
+        "illisibles": ["No se pudo leer {n} foto: este navegador no abre su formato (HEIC, por ejemplo).", "No se pudieron leer {n} fotos: este navegador no abre su formato (HEIC, por ejemplo)."],
+        "trouvees": ["{n} foto que sobra", "{n} fotos que sobran"],
+        "aucune": "No sobra ninguna foto",
+        "copies": "La misma foto, en varias copias",
+        "melange": "Copias y fotos casi iguales",
+        "proches": "Casi iguales: toca las que no necesitas",
+        "en_trop": "Sobra",
+        "a_garder": "Guardar",
+        "copie": "La lista está copiada. Pégala donde quieras.",
+        "a_part": "Fotos que sobran",
+        "rangees": ["{n} foto movida a la carpeta «Fotos que sobran».", "{n} fotos movidas a la carpeta «Fotos que sobran»."],
+        "restees": ["No se pudo mover {n} foto. Sigue en su lugar.", "No se pudieron mover {n} fotos. Siguen en su lugar."]
+      },
+      "pages": [
+        {
+          "adresse": "fotos-duplicadas",
+          "titre": "Encontrar fotos duplicadas en línea, sin subirlas | Kleara",
+          "description": "Encuentra fotos duplicadas o casi iguales directamente en tu navegador. Gratis y sin cuenta: tus fotos no salen de tu dispositivo.",
+          "h1": "Encuentra tus fotos duplicadas",
+          "intro": "Elige una carpeta o unas fotos: la herramienta reúne las copias y las fotos casi iguales. No se sube nada y no se borra nada.",
+          "faq": [
+            ["¿Mis fotos se envían por internet?", "No. Tu navegador las lee y las compara por sí mismo. Para comprobarlo, abre esta página, apaga internet y elige tus fotos: la herramienta sigue funcionando."],
+            ["¿Encuentra las copias hechas por WhatsApp?", "Sí, si también eliges esas copias: puedes agregar varias carpetas, una tras otra. La herramienta compara lo que muestran las fotos, no su nombre ni su tamaño. Por eso reconoce una copia más pequeña o más comprimida."],
+            ["¿Qué foto conviene guardar?", "En un grupo de copias, la herramienta guarda el archivo más grande, casi siempre el original. Toca una foto para cambiar su etiqueta. Cuando las fotos son solo casi iguales, te deja elegir."],
+            ["¿Cómo borro las fotos que sobran?", "Esta página no borra nada. En una computadora, con Chrome o Edge, un botón las mueve a una carpeta aparte, que puedes borrar cuando hayas revisado todo. En un teléfono Android, la app Kleara borra con un gesto, y las fotos se pueden recuperar durante 30 días a partir de Android 11."]
           ]
         }
       ]
@@ -431,6 +649,9 @@
             ["¿Qué significan las opciones de Roku?", [
               "Con «Limitado» (Limited), la opción inicial en los Roku recientes, los botones de las otras apps de control están bloqueados. Con «Activado» (Enabled), funcionan. Zapio no necesita más: no hace falta elegir «Permisivo» (Permissive)."
             ]],
+            ["¿El teléfono puede encender una Roku TV?", [
+              "Sí, con un segundo ajuste: Configuración › Sistema › Encendido/Energía › Inicio rápido de la TV. Aunque esté apagada, la TV sigue en el Wi-Fi, y el botón de encendido de Zapio la enciende. A cambio, gasta más energía en reposo. Antes de ese ajuste, hay que pulsar una vez el botón de la TV."
+            ], "allumer-roku"],
             ["¿El Roku sigue en tu Wi-Fi anterior?", [
               "En tu teléfono, crea una zona Wi-Fi (hotspot) con exactamente el mismo nombre y la misma contraseña que el Wi-Fi anterior. El Roku se conecta solo. Si el ajuste de arriba ya está en «Activado», abre Zapio en ese mismo teléfono y elige el Wi-Fi nuevo en la configuración del Roku. Si no, hazlo con la app de Roku, en un segundo teléfono conectado a esa zona Wi-Fi."
             ]]
@@ -507,6 +728,196 @@
             ["¿Necesito la contraseña anterior?", "Sí. La TV solo se conecta sola si el nombre y la contraseña son los mismos que antes."],
             "infrarouge",
             "prix"
+          ]
+        },
+        {
+          "id": "hdmi",
+          "adresse": "cambiar-tv-a-hdmi-sin-control",
+          "nom": "Pasar a HDMI sin control remoto",
+          "titre": "Cambiar la TV a HDMI sin control remoto: 3 formas | Zapio",
+          "description": "¿Decodificador, consola o stick conectado, pero sin control? El propio aparato, el botón de la TV o tu teléfono Android pueden cambiar la entrada.",
+          "h1": "Cómo cambiar la TV a HDMI sin control remoto",
+          "intro": "El decodificador o la consola ya está conectado, pero la TV muestra otra cosa y el control remoto desapareció. Aquí tienes tres formas de arreglarlo. Pruébalas en este orden.",
+          "etapes": [
+            ["Apaga y enciende el aparato", "Con la TV encendida, apaga el decodificador, la consola o el stick, enciéndelo otra vez y pon un video o un juego. Muchas TV pasan entonces solas a la entrada correcta."],
+            ["Prueba el botón de la TV", "Una pulsación corta suele abrir un pequeño menú en la pantalla. Busca «Fuente» o «Entrada»: las pulsaciones cortas avanzan y una larga selecciona."],
+            ["Usa tu teléfono", "Abre Zapio en el mismo Wi-Fi que la TV. Toca Inicio y busca la entrada HDMI en la pantalla, con las flechas y OK."]
+          ],
+          "sections": [
+            ["Dónde está HDMI en la pantalla, según la TV", [
+              "Samsung: Inicio, flecha izquierda y «Dispositivos conectados». En los modelos de 2016 a 2021: Inicio y luego «Fuente».",
+              "LG: abre «Home Hub» desde la pantalla de inicio. Ahí están las entradas y los aparatos. En los modelos un poco más antiguos, busca el panel de inicio («Home Dashboard»).",
+              "Android TV (Sony, TCL, Philips, Xiaomi): el icono «Entradas» está arriba a la derecha en la pantalla de inicio. Con Google TV, mira en Configuración › Entradas.",
+              "Roku TV: cada entrada HDMI tiene su recuadro en la pantalla de inicio. Muévete hasta él y toca OK.",
+              "TV con Fire TV integrado: Inicio y luego Configuración › Entradas.",
+              "Para volver a los canales, elige «TV» en la misma lista."
+            ]],
+            ["Qué hace el botón, marca por marca", [
+              "LG: una pulsación abre un menú que incluye «Entrada». Con más pulsaciones avanzas y, si lo mantienes más de un segundo, seleccionas.",
+              "Roku TV: una pulsación corta abre la lista de entradas y las siguientes avanzan. No lo mantengas pulsado: a los dos segundos, la TV se apaga.",
+              "Samsung: en algunos modelos, el pequeño joystick abre un menú que incluye «Fuente». En los más recientes, el botón suele servir solo para apagar, los canales y el volumen: usa el teléfono.",
+              "Sony: con tres botones, pulsa varias veces el de encendido hasta llegar a las entradas y elige con + y −. Con un solo botón, cada pulsación avanza y una larga selecciona.",
+              "Philips: si es un joystick, una pulsación abre un menú que incluye «Fuentes».",
+              "TCL, Hisense, Xiaomi: sus páginas de ayuda no lo aclaran. Prueba una pulsación corta con la TV encendida."
+            ]],
+            ["La primera vez, la TV te pide permiso", [
+              "Android TV, Google TV y Fire TV: aparece un código en la pantalla y lo escribes en el teléfono.",
+              "Samsung y LG: el mensaje aparece una sola vez. Sin ningún control remoto, responde con un teclado de computadora conectado al puerto USB.",
+              "Roku: no hay nada que aceptar, pero el ajuste «Control mediante apps móviles» debe estar en «Activado». Nuestra guía de Roku explica cómo."
+            ]],
+            ["¿La TV no sigue al aparato?", [
+              "Esta función se llama HDMI-CEC y tiene que estar activada en los ajustes de la TV. Cada marca le da un nombre: Anynet+ en Samsung, SimpLink en LG, BRAVIA Sync en Sony, EasyLink en Philips.",
+              "Puedes activarla con Zapio. Después, la TV pasa sola al aparato que enciendes, incluso sin control remoto."
+            ]],
+            ["¿La TV no está en tu Wi-Fi?", [
+              "Zapio funciona por Wi-Fi. Si la TV sigue buscando la red anterior, basta un teléfono Android para volver a conectarla."
+            ], "wifi"]
+          ],
+          "faq": [
+            ["HDMI 1 o HDMI 2: ¿cómo sé cuál es?", "El número está escrito junto al puerto, detrás de la TV o en un lado. En la pantalla, muchas TV muestran también el nombre del aparato."],
+            ["¿Y una TV más antigua, sin Wi-Fi?", "Zapio no puede controlarla. Busca en un lado o detrás un botón «Source», «Input» o «AV»: esas TV suelen tener uno."],
+            "infrarouge", "prix"
+          ],
+          "sources": [
+            ["Samsung Colombia", "https://www.samsung.com/co/support/tv-audio-video/smart-tv-nu7100-how-to-change-the-source-or-origin-of-the-tv/"],
+            ["Samsung, Anynet+", "https://www.samsung.com/latin/support/tv-audio-video/use-anynetplus-hdmi-cec-on-your-samsung-smart-tv/"],
+            ["LG, el botón de la TV", "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008333-20155122684838/"],
+            ["Sony", "https://www.sony.es/electronics/support/articles/00252977"],
+            ["Philips", "https://tv-sound-monitors.philips.com/s/article/C%C3%B3mo-utilizar-el-televisor-Philips-sin-el-mando-a-distancia?language=es"],
+            ["TCL", "https://support.tcl.com/en_US/how-to-change-inputs-gtv"],
+            ["Panasonic, sobre Fire TV", "https://help.na.panasonic.com/answers/how-to-switch-inputs-on-my-amazon-tv/"],
+            ["Roku", "https://image.roku.com/c3VwcG9ydC1B/RokuTVUserGuide-15-0-CA.pdf"]
+          ]
+        }
+      ]
+    },
+    "kleara": {
+      "titre_liens": "¿Teléfono lleno? Haz espacio",
+      "autres": "Otras formas de hacer espacio",
+      "suite": "Ordena tus fotos con un gesto",
+      "suite_texte": "Kleara reúne las capturas de pantalla, las ráfagas y los videos pesados. A la izquierda para borrar, a la derecha para conservar. Para Android.",
+      "faq_commune": {
+        "prix": ["¿Kleara es gratis?", "La descarga y tus primeras 500 fotos son gratis. Después, un pago único desbloquea Kleara Pro, sin suscripción."],
+        "prive": ["¿Kleara sube mis fotos a internet?", "No. Todo pasa en tu teléfono, sin cuenta y sin nube."]
+      },
+      "pages": [
+        {
+          "id": "corbeille", "adresse": "fotos-borradas-almacenamiento-lleno", "nom": "Borré fotos y sigue lleno",
+          "titre": "¿Borraste fotos y el almacenamiento sigue lleno? | Kleara",
+          "description": "Una foto borrada se queda 30 días en la papelera y ocupa lo mismo. Cómo vaciarla en Samsung, en Google Fotos y en tus archivos.",
+          "h1": "¿Borraste fotos y tu teléfono sigue lleno?",
+          "intro": "Mira primero en la papelera. Una foto borrada se queda ahí 30 días y ocupa lo mismo que antes. Vacíala y el espacio vuelve enseguida.",
+          "etapes": [
+            ["Google Fotos", "Toca Colecciones, Papelera, los tres puntos y «Vaciar la papelera»."],
+            ["Galería de Samsung", "Toca las tres líneas y luego Papelera. Toca «Vaciar», o «Editar» para seleccionar todo y borrarlo."],
+            ["Tus archivos", "En Mis archivos o Files de Google, abre el menú y luego Papelera. Ahí también esperan los videos y documentos borrados."]
+          ],
+          "sections": [
+            ["¿Por qué el espacio no vuelve enseguida?", [
+              "Desde Android 11, el teléfono guarda aparte una foto borrada durante 30 días, por si cambias de idea. Aunque borres muchas, el almacenamiento casi no se mueve mientras la papelera está llena.",
+              "Revisa la papelera por última vez antes de vaciarla. Después, esas fotos ya no se recuperan."
+            ]],
+            ["¿«Liberar espacio» en Google Fotos es lo mismo?", [
+              "No. Ese botón quita del teléfono las fotos que ya tienen copia de seguridad en tu cuenta de Google. Las sigues viendo en Google Fotos, con internet. Está debajo de tu foto de perfil: «Liberar espacio en este dispositivo».",
+              "Borrar una foto en Google Fotos va más lejos. Si tiene copia de seguridad, también desaparece de tu cuenta y de tus otros dispositivos."
+            ]],
+            ["¿La papelera está vacía y sigue sin haber espacio?", [
+              "Abre Ajustes (o Configuración) y luego Almacenamiento: el teléfono muestra qué ocupa más. Mira sobre todo los videos, WhatsApp y las películas o la música descargadas para usarlas sin internet.",
+              "Un minuto de video puede pesar lo mismo que veinte fotos. Kleara ordena tus videos del más pesado al más ligero: empieza por los primeros."
+            ]]
+          ],
+          "faq": [
+            ["¿Cuánto tiempo se queda una foto en la papelera?", "30 días en Google Fotos y en la Galería de Samsung. Después se borra para siempre."],
+            ["¿Puedo recuperar una foto después de vaciar la papelera?", "No, salvo que guardes una copia en otro lugar, por ejemplo en una computadora."],
+            ["¿A dónde van las fotos borradas con Kleara?", "A la papelera de tu app de fotos, durante 30 días, a partir de Android 11. Kleara te recuerda vaciarla para recuperar el espacio enseguida."],
+            "prix"
+          ]
+        },
+        {
+          "id": "captures", "adresse": "borrar-capturas-de-pantalla", "nom": "Borrar todas las capturas de pantalla",
+          "titre": "Borrar todas las capturas de pantalla a la vez | Kleara",
+          "description": "Samsung, Google Fotos, Files de Google: dónde están tus capturas de pantalla, cómo borrarlas juntas y cómo conservar las que importan.",
+          "h1": "Borrar todas las capturas de pantalla a la vez",
+          "intro": "Un código, una receta, una dirección: una captura suele servir una sola vez y luego se queda años. Tu teléfono las guarda en un álbum aparte, así que puedes borrarlas juntas.",
+          "etapes": [
+            ["En Samsung", "Abre Galería, Álbumes y luego Capturas de pantalla. Mantén pulsada una imagen, toca el círculo de arriba a la izquierda para seleccionar todo y luego la papelera."],
+            ["En Google Fotos", "Toca Colecciones y luego Capturas de pantalla. Mantén pulsada una imagen, elige las demás y toca la papelera."],
+            ["En Files de Google", "Abre el menú y la sección de limpieza. En «Capturas de pantalla antiguas», toca «Seleccionar archivos»: son las de más de cuatro semanas."]
+          ],
+          "sections": [
+            ["¿Cómo conservo las que importan?", [
+              "Borrar todo es rápido, pero un boleto, un recibo o una clave de Wi-Fi se van con el resto.",
+              "Kleara muestra tus capturas una por una: a la izquierda para borrar, a la derecha para conservar. Al final ves todo lo que se va a borrar, y un toque salva una imagen."
+            ]],
+            ["¿Las borraste y siguen ocupando espacio?", [
+              "Esperan 30 días en la papelera. Vacíala en tu app de fotos para recuperar el espacio enseguida."
+            ]],
+            ["¿Tus capturas también llenan tu cuenta de Google?", [
+              "En Google Fotos, toca tu foto de perfil, luego Configuración de Fotos, Copia de seguridad y la opción de las carpetas del dispositivo. Desactiva la carpeta de capturas de pantalla: las próximas se quedarán solo en el teléfono."
+            ]]
+          ],
+          "faq": [
+            ["¿Las capturas que recibo por WhatsApp están en ese álbum?", "No. Tienen otro nombre y están con las fotos de WhatsApp. En Kleara las encuentras con tus otras fotos, mes por mes."],
+            ["¿Borrar una captura borra el mensaje o el boleto original?", "No. Una captura es solo una imagen de tu pantalla. El original se queda donde estaba."],
+            "prive", "prix"
+          ]
+        },
+        {
+          "id": "whatsapp", "adresse": "whatsapp-almacenamiento-lleno", "nom": "WhatsApp llena mi teléfono", "vers": "outil",
+          "titre": "¿WhatsApp llena tu teléfono? Haz espacio | Kleara",
+          "description": "Archivos pesados, fotos de grupos, copias ocultas de las fotos que envías: dónde las guarda WhatsApp en Android y cómo borrarlas.",
+          "h1": "¿WhatsApp llena tu teléfono?",
+          "intro": "WhatsApp puede guardar solo las fotos y los videos de tus grupos, incluso los que nunca abres. También guarda una copia de los que envías. Puedes hacer espacio sin perder tus mensajes.",
+          "etapes": [
+            ["Borra los archivos pesados", "En WhatsApp, abre Ajustes, Almacenamiento y datos, y luego Administrar almacenamiento. Empieza por los de más de 5 MB."],
+            ["Detén la descarga automática", "En «Almacenamiento y datos», en «Descarga automática», desmarca las fotos y los videos. Se cargarán cuando los toques."],
+            ["Borra las fotos duplicadas", "La misma imagen suele llegar de varios grupos. Nuestra herramienta gratis encuentra las copias sin subir tus fotos."]
+          ],
+          "sections": [
+            ["¿Dónde están las fotos que enviaste por WhatsApp?", [
+              "En Android, WhatsApp guarda las fotos que envías en una carpeta llamada Sent, que la galería no muestra. Abre tu administrador de archivos, activa los archivos ocultos en sus ajustes y sigue esta ruta: Almacenamiento interno › Android › media › com.whatsapp › WhatsApp › Media › WhatsApp Images › Sent. Los videos tienen la misma carpeta en WhatsApp Video.",
+              "La foto original suele seguir en tu galería. Revisa solo las que tomaste directamente en WhatsApp: a veces esa copia es la única."
+            ]],
+            ["¿«Visibilidad de archivos multimedia» libera espacio?", [
+              "No. Este ajuste, en Ajustes › Chats, evita que las próximas fotos recibidas aparezcan en tu galería, pero siguen en WhatsApp. Sirve para no mezclar las imágenes de los grupos con tus fotos."
+            ]],
+            ["¿Borraste un archivo y el espacio no vuelve?", [
+              "WhatsApp lo aclara: si hay varias copias de un archivo, tienes que borrarlas todas. Mira también en la papelera de tu galería, donde las fotos borradas esperan 30 días."
+            ]]
+          ],
+          "faq": [
+            ["¿Voy a perder mis chats?", "No. «Administrar almacenamiento» borra fotos, videos y archivos, no los mensajes escritos."],
+            ["¿Kleara también ordena las fotos de WhatsApp?", "Sí, las que tu galería muestra. Están con tus otras fotos, mes por mes."],
+            "prive", "prix"
+          ]
+        },
+        {
+          "id": "trier", "adresse": "ordenar-fotos-telefono", "nom": "Ordenar miles de fotos", "vers": "defi",
+          "titre": "Cómo ordenar miles de fotos en el teléfono | Kleara",
+          "description": "Por dónde empezar, cuánto tiempo toma y cómo no arrepentirte: un método sencillo para un teléfono Android, cinco minutos a la vez.",
+          "h1": "Cómo ordenar miles de fotos en el teléfono",
+          "intro": "No intentes hacerlo todo de una vez. Empieza por lo que más pesa y luego avanza un mes a la vez. A una foto por segundo, 300 fotos toman cinco minutos.",
+          "etapes": [
+            ["Primero, los videos pesados", "Son los que más rápido llenan un teléfono. Borra los que no volverás a ver."],
+            ["Después, las fotos casi iguales", "¿Diez fotos del mismo pastel? Conserva la mejor."],
+            ["Luego, un mes a la vez", "Empieza por el mes pasado, que recuerdas bien. Cinco minutos bastan para avanzar."]
+          ],
+          "sections": [
+            ["¿Conservar o borrar? Tres preguntas", [
+              "¿Está nítida? ¿Muestra a una persona o un momento que quieres volver a ver? ¿Tienes una mejor? Si dudas, consérvala: ya volverás a ella."
+            ]],
+            ["Haz una copia antes de empezar", [
+              "Una cuenta de Google ofrece 15 GB gratis, compartidos entre Google Fotos, Gmail y Drive. Con una computadora, conecta el teléfono y copia la carpeta DCIM: ahí están las fotos tomadas con la cámara."
+            ]],
+            ["¿Cómo lo hace Kleara?", [
+              "Kleara muestra tus fotos una por una: desliza a la izquierda para borrar, a la derecha para conservar. Los videos pesados, las capturas de pantalla y las fotos tomadas una tras otra tienen cada uno su lista. El resto está ordenado por mes.",
+              "Recuerda lo que ya ordenaste, así que sigues donde lo dejaste. Nada se borra antes de tu última revisión."
+            ]]
+          ],
+          "faq": [
+            ["¿Cuánto tiempo toma ordenar 5000 fotos?", "A una foto por segundo, un poco menos de una hora y media en total. Con cinco minutos al día, terminas en 17 días."],
+            ["¿Y si borro una foto por error?", "Antes de confirmar, un toque la salva. Después, se queda 30 días en la papelera, a partir de Android 11."],
+            "prive", "prix"
           ]
         }
       ]

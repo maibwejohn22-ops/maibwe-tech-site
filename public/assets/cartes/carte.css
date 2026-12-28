@@ -55,6 +55,8 @@
     radial-gradient(130% 75% at 50% 112%, #7b2457 0%, #2a1550 46%, #0a0a20 100%) #0a0a20;
 }
 .anniversaire .carte { background: radial-gradient(120% 80% at 50% 110%, #f0716b 0%, #a22d6b 42%, #35185f 100%) #35185f; }
+.amour .carte { background: radial-gradient(120% 80% at 50% 110%, #d94a6a 0%, #7d1b45 44%, #260a26 100%) #260a26; }
+.amour .voeu { text-shadow: 0 0 10px #260a26, 0 0 3px #260a26; } /* The hearts pass behind the words. */
 #ciel { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .scene, .bas { position: relative; min-width: 0; }
 .fermer {

@@ -1,0 +1,336 @@
+{
+  "teles": {
+    "samsung": ["oui", "samsung"], "lg": ["oui", "lg"], "roku": ["oui", "roku"], "firetv": ["oui", "firetv"], "google": ["oui", "android"],
+    "sony": ["oui", "android"], "tcl": ["oui", null], "xiaomi": ["oui", null],
+    "hisense": ["selon", null], "philips": ["selon", null], "panasonic": ["selon", null], "autres-marques": ["selon", null],
+    "vizio": ["non", null], "appletv": ["non", null], "sans-internet": ["non", null]
+  },
+  "fr": {
+    "choisir": "Choisissez votre télé",
+    "verdict": {"oui": "Zapio : oui", "selon": "Zapio : selon le modèle", "non": "Zapio : non"},
+    "aide": "Quelqu’un cherche la bonne application ?",
+    "partage": "Quelle application pour télécommander sa télé ? La réponse, marque par marque :",
+    "installer": "Zapio sur Google Play",
+    "page": {
+      "id": "choix", "adresse": "quelle-application-telecommande-tv", "nom": "Quelle application pour quelle télé ?",
+      "titre": "Application télécommande TV : laquelle pour votre marque ? | Zapio",
+      "description": "Samsung, LG, Sony, TCL, Hisense, Philips, Roku, Fire TV : l’application officielle de chaque télé, ce qu’elle demande, et si Zapio marche aussi.",
+      "h1": "Quelle application pour télécommander votre télé ?",
+      "intro": "Presque chaque marque a son application officielle, gratuite. Voici laquelle prendre, ce qu’elle demande, et si Zapio marche aussi avec votre télé.",
+      "franc": "Nous faisons Zapio, une télécommande pour Android. Cette page cite quand même l’application officielle en premier : si elle vous convient, gardez-la.",
+      "teles": [
+        ["samsung", "Samsung",
+          "L’application officielle de Samsung est [SmartThings](https://www.samsung.com/fr/support/mobile-devices/utiliser-votre-smartphone-comme-telecommande/). Elle demande un compte Samsung, une connexion Internet et le même Wi-Fi que la télé.",
+          "Zapio commande les Smart TV Samsung de 2016 et après, sans compte. La première fois, choisissez « Autoriser » sur la télé."],
+        ["lg", "LG",
+          "L’application officielle de LG est [LG ThinQ](https://www.lg.com/africa_fr/lg-thinq/app). Elle demande un compte LG et le même réseau que la télé.",
+          "Zapio commande les télés LG sous webOS, vendues depuis 2014, sans compte. La première fois, choisissez « Accepter » sur la télé."],
+        ["sony", "Sony",
+          "Sony cite deux applications : [Google TV et BRAVIA Connect](https://www.sony.fr/electronics/support/articles/00347983), la seconde pour ses modèles récents. Il faut un compte Google ouvert sur la télé et le même Wi-Fi.",
+          "Zapio commande les Sony sous Android TV ou Google TV. Un code s’affiche sur la télé : tapez-le sur le téléphone."],
+        ["tcl", "TCL",
+          "L’application dépend de l’écran d’accueil : [Google TV](#google), [Roku](#roku) ou [Fire TV](#firetv). Pour ses télés sous Google TV, TCL cite aussi [Google Home](https://support.tcl.com/en_US/us-googletv-setup-configuration/control-your-tcl-google-tv-with-the-google-home-app), avec le même compte Google que la télé.",
+          "Zapio commande les trois."],
+        ["hisense", "Hisense",
+          "Si l’écran d’accueil affiche VIDAA, l’application officielle est [VIDAA](https://www.vidaa.com/customer_support/how-can-i-connect-the-vidaa-app-to-my-tv/). Il faut le même réseau, et avoir accepté les conditions de VIDAA sur la télé. Sinon, voyez [Google TV](#google), [Roku](#roku) ou [Fire TV](#firetv).",
+          "Zapio commande les Hisense sous Google TV, Android TV, Roku ou Fire TV, mais pas celles sous VIDAA."],
+        ["philips", "Philips",
+          "Pour les télés de 2019 et après, l’application officielle est [Philips Smart TV](https://tv-sound-monitors.philips.com/s/article/Comment-utiliser-l-application-Philips-Smart-TV?language=fr). Il faut le même réseau et le code affiché sur la télé. Pour certains modèles Android de 2021 et 2022, Philips conseille [Google TV](#google). En Amérique du Nord, fiez-vous à l’écran d’accueil : [Roku](#roku) ou [Google TV](#google).",
+          "Zapio commande les Philips sous Google TV, Android TV ou Roku, mais pas celles sous Titan OS, le système des modèles récents."],
+        ["xiaomi", "Xiaomi",
+          "Xiaomi cite deux applications : [Mi Remote et Google Home](https://www.mi.com/fr/support/faq/details/KA-831962/). Pour Google Home, il faut d’abord y ajouter la télé.",
+          "Zapio commande les télés Xiaomi sous Google TV, Android TV ou Fire TV."],
+        ["panasonic", "Panasonic",
+          "L’application [TV Remote 3](https://play.google.com/store/apps/details?id=com.panasonic.ais_pfdc_tvremote3_gbl) est prévue pour les Panasonic de 2011 à 2018. Un modèle récent sous [Fire TV](#firetv) ou [Google TV](#google) se commande avec l’application de ce système.",
+          "Zapio commande les Panasonic sous Fire TV, Android TV ou Google TV, pas les autres."],
+        ["roku", "Roku",
+          "Pour une télé, une clé ou un boîtier Roku, l’application officielle est [l’application Roku](https://support.roku.com/fr-ca/article/connect-your-phone-to-a-roku-tv-system-or-streaming-player). Elle est gratuite et demande le même Wi-Fi. Roku invite à s’y connecter avec un compte Roku.",
+          "Zapio commande les télés et les boîtiers Roku, sans compte ni code. Les applications de télécommande doivent être autorisées dans les paramètres du Roku."],
+        ["firetv", "Fire TV",
+          "Pour une clé Fire TV ou une télé sous Fire TV, l’application officielle est [Amazon Fire TV](https://www.amazon.ca/-/fr/gp/help/customer/display.html?nodeId=GGKS6F6YNYGHK6YG). Elle demande un compte Amazon et le même Wi-Fi.",
+          "Zapio commande les Fire TV sans compte. Un code de 4 chiffres s’affiche : tapez-le sur le téléphone."],
+        ["google", "Google TV et Android TV",
+          "Pour ces télés, un Chromecast avec Google TV ou un Google TV Streamer, l’application officielle est [Google TV](https://support.google.com/androidtv/answer/6122465?hl=fr). Il faut le même Wi-Fi, puis taper le code affiché sur la télé.",
+          "Zapio les commande aussi, sans compte : un code de 6 caractères s’affiche sur la télé."],
+        ["appletv", "Apple TV",
+          "La télécommande est déjà dans [le centre de contrôle de l’iPhone et de l’iPad](https://support.apple.com/fr-fr/108778). Il faut le même Wi-Fi et un code de 4 chiffres. Le guide d’Apple ne propose rien pour Android.",
+          "Zapio ne commande pas l’Apple TV."],
+        ["vizio", "Vizio",
+          "L’application officielle est [VIZIO Mobile](https://www.vizio.com/en/vizio-mobile-app). Elle demande un compte VIZIO et le code de 4 chiffres affiché sur la télé.",
+          "Zapio ne commande pas les télés Vizio."],
+        ["autres-marques", "Toshiba, Sharp, Thomson, Insignia, Onn…",
+          "Ces marques changent de système selon le modèle et le pays. Regardez l’écran d’accueil : [Google TV](#google), [Roku](#roku), [Fire TV](#firetv), [VIDAA](#hisense) ou [VIZIO](#vizio). L’application est celle du système.",
+          "Zapio commande les télés sous Google TV, Android TV, Roku ou Fire TV, quelle que soit leur marque."],
+        ["sans-internet", "Une télé sans Internet",
+          "Elle n’obéit qu’à l’infrarouge. Il faut un téléphone avec un émetteur infrarouge, comme certains Xiaomi, et une application comme [Mi Remote](https://www.mi.com/global/support/article/KA-36411/).",
+          "Zapio passe par le Wi-Fi et ne commande pas cette télé. Mais si vous y branchez une clé Roku, Fire TV ou Google TV, Zapio commande la clé."]
+      ],
+      "sections": [
+        ["L’application officielle ou Zapio ?", [
+          "Gardez l’application officielle si toutes vos télés sont de la même marque et si vous avez déjà un compte. Elle fait parfois plus : celle de VIDAA, par exemple, envoie aussi sur la télé ce qui est dans votre téléphone.",
+          "Zapio est utile quand vous ne voulez pas créer de compte, quand vous êtes chez quelqu’un, ou quand la maison mélange les marques. Elle n’a pas de publicité. La télécommande de base est gratuite pour une télé ; plusieurs télés, le clavier et le pavé tactile sont dans Zapio Pro, un achat unique."
+        ]],
+        ["Comment savoir quel système a votre télé ?", [
+          "Regardez l’écran au démarrage, puis l’écran d’accueil : le nom du système s’y affiche souvent. Sinon, ouvrez les paramètres de la télé et cherchez « À propos » ou « Informations ».",
+          "La marque ne suffit pas : une Hisense peut être sous VIDAA, Google TV, Roku ou Fire TV."
+        ]],
+        ["Avant d’installer une application « universelle »", [
+          "Aucune application ne commande toutes les télés. Vérifiez que votre marque, ou votre système, est écrit sur sa fiche.",
+          "Sur Google Play, la fiche indique « Contient des annonces » quand l’application a de la publicité, et signale aussi les achats. Regardez si la version payante est un abonnement ou un achat unique."
+        ]]
+      ],
+      "faq": [
+        ["Faut-il un compte pour commander sa télé avec un téléphone ?", "Cela dépend de l’application. SmartThings, LG ThinQ, Amazon Fire TV et VIZIO Mobile demandent un compte. Zapio n’en demande pas."],
+        ["Une seule application peut-elle commander toutes les télés de la maison ?", "Oui, si elle connaît leurs systèmes. Zapio en connaît cinq : Samsung, LG, Google TV et Android TV, Roku, et Fire TV. Pour garder plusieurs télés dans l’application, il faut Zapio Pro."],
+        ["Et avec un iPhone ?", "Les applications officielles existent aussi sur l’iPhone. Zapio est sur Android seulement, pour le moment."],
+        "infrarouge", "prix"
+      ]
+    }
+  },
+  "en": {
+    "choisir": "Choose your TV",
+    "verdict": {"oui": "Zapio: yes", "selon": "Zapio: depends on the model", "non": "Zapio: no"},
+    "aide": "Is someone looking for the right app?",
+    "partage": "Which app controls your TV? The answer, brand by brand:",
+    "installer": "Zapio on Google Play",
+    "page": {
+      "id": "choix", "adresse": "which-tv-remote-app", "nom": "Which app for which TV?",
+      "titre": "TV Remote App: Which One Works With Your Brand? | Zapio",
+      "description": "Samsung, LG, Roku, Fire TV, Google TV, TCL, Hisense, Vizio, Sony: the official remote app for each TV, what it asks for, and whether Zapio works too.",
+      "h1": "Which app can control your TV?",
+      "intro": "Almost every brand has its own free app. Here is which one to get, what it asks for, and whether Zapio works with your TV too.",
+      "franc": "We make Zapio, a remote for Android. This page still names the official app first: if it suits you, keep it.",
+      "teles": [
+        ["samsung", "Samsung",
+          "Samsung’s official app is [SmartThings](https://www.samsung.com/us/support/answer/ANS10007047/). It needs a Samsung account, an internet connection and the same Wi-Fi as the TV.",
+          "Zapio controls Samsung smart TVs from 2016 onwards, without an account. The first time, choose “Allow” on the TV."],
+        ["lg", "LG",
+          "LG’s official app is [LG ThinQ](https://www.lg.com/us/support/help-library/lg-tv-how-to-set-up-the-lg-thinq-app-on-your-lg-smart-tv--20152745625356). It needs an LG account and the same network as the TV.",
+          "Zapio controls LG webOS TVs, sold since 2014, without an account. The first time, choose “Accept” on the TV."],
+        ["roku", "Roku",
+          "For a Roku TV, stick or player, the official app is [the Roku app](https://support.roku.com/article/connect-your-phone-to-a-roku-tv-system-or-streaming-player). It is free and needs the same Wi-Fi. Roku invites you to sign in with a Roku account.",
+          "Zapio controls Roku TVs and players, with no account and no code. Remote apps must be allowed in the settings of the Roku."],
+        ["firetv", "Fire TV",
+          "For a Fire TV Stick or a Fire TV set, the official app is [Amazon Fire TV](https://www.amazon.com/gp/help/customer/display.html?nodeId=GGKS6F6YNYGHK6YG). It needs an Amazon account and the same Wi-Fi.",
+          "Zapio controls Fire TV without an account. A 4-digit code appears: type it on the phone."],
+        ["google", "Google TV and Android TV",
+          "For these TVs, a Chromecast with Google TV or a Google TV Streamer, the official app is [Google TV](https://support.google.com/androidtv/answer/6122465?hl=en). It needs the same Wi-Fi, then you type the code shown on the TV.",
+          "Zapio controls them too, without an account: a 6-character code appears on the TV."],
+        ["tcl", "TCL",
+          "The app depends on the home screen: [Google TV](#google), [Roku](#roku) or [Fire TV](#firetv). For its Google TV sets, TCL also names [Google Home](https://support.tcl.com/en_US/us-googletv-setup-configuration/control-your-tcl-google-tv-with-the-google-home-app), with the same Google account as the TV.",
+          "Zapio controls all three."],
+        ["hisense", "Hisense",
+          "If the home screen says VIDAA, the official app is [VIDAA](https://www.vidaa.com/customer_support/how-can-i-connect-the-vidaa-app-to-my-tv/). It needs the same network, and VIDAA’s terms accepted on the TV. Otherwise, see [Google TV](#google), [Roku](#roku) or [Fire TV](#firetv).",
+          "Zapio controls Hisense TVs with Google TV, Android TV, Roku or Fire TV, but not the ones with VIDAA."],
+        ["vizio", "Vizio",
+          "The official app is [VIZIO Mobile](https://www.vizio.com/en/vizio-mobile-app). It needs a VIZIO account and the 4-digit code shown on the TV.",
+          "Zapio does not control Vizio TVs."],
+        ["sony", "Sony",
+          "Sony names two apps: [Google TV and BRAVIA Connect](https://www.sony.com/electronics/support/articles/00347983), the second one for its recent models. You need a Google account signed in on the TV and the same Wi-Fi.",
+          "Zapio controls Sony TVs with Android TV or Google TV. A code appears on the TV: type it on the phone."],
+        ["philips", "Philips",
+          "In the United States and Canada, go by the home screen: [Roku](#roku) or [Google TV](#google). Elsewhere, for TVs from 2019 onwards, the official app is [Philips Smart TV](https://tv-sound-monitors.philips.com/s/article/How-to-use-the-Philips-Smart-TV-app-NEW-1695141288841?language=en_US). It needs the same network and the code shown on the TV. For some Android models from 2021 and 2022, Philips suggests Google TV.",
+          "Zapio controls Philips TVs with Google TV, Android TV or Roku, but not the ones with Titan OS, the system of recent models."],
+        ["panasonic", "Panasonic",
+          "The [TV Remote 3](https://play.google.com/store/apps/details?id=com.panasonic.ais_pfdc_tvremote3_gbl) app is made for Panasonic TVs from 2011 to 2018. A recent model with [Fire TV](#firetv) or [Google TV](#google) uses the app of that system.",
+          "Zapio controls Panasonic TVs with Fire TV, Android TV or Google TV, not the others."],
+        ["xiaomi", "Xiaomi",
+          "Xiaomi names two apps: [Mi Remote and Google Home](https://www.mi.com/global/support/faq/details/KA-566217/). For Google Home, first add the TV to it.",
+          "Zapio controls Xiaomi TVs with Google TV, Android TV or Fire TV."],
+        ["appletv", "Apple TV",
+          "The remote is already in [Control Center on iPhone and iPad](https://support.apple.com/en-us/108778). It needs the same Wi-Fi and a 4-digit code. Apple’s guide offers nothing for Android.",
+          "Zapio does not control Apple TV."],
+        ["autres-marques", "Toshiba, Sharp, Insignia, Onn, Element…",
+          "These brands change systems with the model and the country. Look at the home screen: [Google TV](#google), [Roku](#roku), [Fire TV](#firetv), [VIDAA](#hisense) or [VIZIO](#vizio). The app is the one of the system.",
+          "Zapio controls TVs with Google TV, Android TV, Roku or Fire TV, whatever their brand."],
+        ["sans-internet", "A TV without internet",
+          "It only obeys infrared. You need a phone with an infrared emitter, like some Xiaomi phones, and an app such as [Mi Remote](https://www.mi.com/global/support/article/KA-36411/).",
+          "Zapio uses Wi-Fi and does not control this TV. But if you plug a Roku, Fire TV or Google TV stick into it, Zapio controls the stick."]
+      ],
+      "sections": [
+        ["The official app or Zapio?", [
+          "Keep the official app if all your TVs are from one brand and you already have an account. It sometimes does more: the VIDAA app, for example, also casts media from your phone to the TV.",
+          "Zapio helps when you don’t want to create an account, when you are at someone else’s place, or when a home mixes brands. It has no ads. The basic remote is free for one TV; several TVs, the keyboard and the touchpad are in Zapio Pro, a one-time purchase."
+        ]],
+        ["How do I know which system my TV has?", [
+          "Look at the screen when the TV starts, then at the home screen: the name of the system is often there. If not, open the TV’s settings and look for “About” or “Information”.",
+          "The brand is not enough: a Hisense can run VIDAA, Google TV, Roku or Fire TV."
+        ]],
+        ["Before you install a “universal” app", [
+          "No app controls every TV. Check that your brand, or your system, is written on its page.",
+          "On Google Play, the page says “Contains ads” when the app has advertising, and it also mentions purchases. Check whether the paid version is a subscription or a one-time purchase."
+        ]]
+      ],
+      "faq": [
+        ["Do I need an account to control my TV with my phone?", "It depends on the app. SmartThings, LG ThinQ, Amazon Fire TV and VIZIO Mobile need an account. Zapio does not."],
+        ["Can one app control every TV in the house?", "Yes, if it knows their systems. Zapio knows five: Samsung, LG, Google TV and Android TV, Roku, and Fire TV. To keep several TVs in the app, you need Zapio Pro."],
+        ["What about iPhone?", "The official apps are on iPhone too. Zapio is only on Android for now."],
+        "infrarouge", "prix"
+      ]
+    }
+  },
+  "es": {
+    "choisir": "Elige tu TV",
+    "verdict": {"oui": "Zapio: sí", "selon": "Zapio: según el modelo", "non": "Zapio: no"},
+    "aide": "¿Alguien busca la app correcta?",
+    "partage": "¿Qué app sirve de control remoto para la TV? La respuesta, marca por marca:",
+    "installer": "Zapio en Google Play",
+    "page": {
+      "id": "choix", "adresse": "que-app-de-control-remoto-para-tv", "nom": "Qué app para qué TV",
+      "titre": "App de control remoto para TV: ¿cuál sirve para tu marca? | Zapio",
+      "description": "Samsung, LG, Roku, Fire TV, Google TV, TCL, Hisense, Philips: la app oficial de cada TV, qué te pide y si Zapio también funciona.",
+      "h1": "¿Qué app sirve de control remoto para tu TV?",
+      "intro": "Casi todas las marcas tienen su propia app gratuita. Aquí ves cuál usar, qué te pide y si Zapio también funciona con tu TV.",
+      "franc": "Nosotros hacemos Zapio, un control remoto para Android. Aun así, esta página cita primero la app oficial: si te sirve, quédate con ella.",
+      "teles": [
+        ["samsung", "Samsung",
+          "La app oficial de Samsung es [SmartThings](https://www.samsung.com/co/support/tv-audio-video/how-to-control-your-tv-from-mobile-smartthings-app/). Pide una cuenta Samsung, conexión a Internet y el mismo Wi-Fi que la TV.",
+          "Zapio controla las Smart TV Samsung desde 2016, sin cuenta. La primera vez, elige «Permitir» en la TV."],
+        ["lg", "LG",
+          "La app oficial de LG es [LG ThinQ](https://www.lg.com/mx/soporte/lg-thinq/app/). Pide una cuenta LG y la misma red que la TV.",
+          "Zapio controla las TV LG con webOS, vendidas desde 2014, sin cuenta. La primera vez, elige «Aceptar» en la TV."],
+        ["roku", "Roku",
+          "Para una TV, un stick o un reproductor Roku, la app oficial es [la app de Roku](https://support.roku.com/es-mx/article/connect-your-phone-to-a-roku-tv-system-or-streaming-player). Es gratis y necesita el mismo Wi-Fi. Roku te invita a entrar con una cuenta Roku.",
+          "Zapio controla las TV y los reproductores Roku, sin cuenta ni código. Las apps de control deben estar permitidas en la configuración del Roku."],
+        ["firetv", "Fire TV",
+          "Para un Fire TV Stick o una TV con Fire TV, la app oficial es [Amazon Fire TV](https://www.amazon.com.mx/gp/help/customer/display.html?nodeId=GGKS6F6YNYGHK6YG). Pide una cuenta de Amazon y el mismo Wi-Fi.",
+          "Zapio controla los Fire TV sin cuenta. Aparece un código de 4 cifras: escríbelo en el teléfono."],
+        ["google", "Google TV y Android TV",
+          "Para estas TV, un Chromecast con Google TV o un Google TV Streamer, la app oficial es [Google TV](https://support.google.com/androidtv/answer/6122465?hl=es-419). Necesita el mismo Wi-Fi; luego escribes el código que muestra la TV.",
+          "Zapio también las controla, sin cuenta: en la TV aparece un código de 6 caracteres."],
+        ["tcl", "TCL",
+          "La app depende de la pantalla de inicio: [Google TV](#google), [Roku](#roku) o [Fire TV](#firetv). Para sus TV con Google TV, TCL también cita [Google Home](https://support.tcl.com/en_US/us-googletv-setup-configuration/control-your-tcl-google-tv-with-the-google-home-app), con la misma cuenta de Google que la TV.",
+          "Zapio controla las tres."],
+        ["hisense", "Hisense",
+          "Si la pantalla de inicio dice VIDAA, la app oficial es [VIDAA](https://www.vidaa.com/customer_support/how-can-i-connect-the-vidaa-app-to-my-tv/). Necesita la misma red y que hayas aceptado las condiciones de VIDAA en la TV. Si no, mira [Google TV](#google), [Roku](#roku) o [Fire TV](#firetv).",
+          "Zapio controla las Hisense con Google TV, Android TV, Roku o Fire TV, pero no las que usan VIDAA."],
+        ["sony", "Sony",
+          "Sony cita dos apps: [Google TV y BRAVIA Connect](https://www.sony.es/electronics/support/articles/00347983), la segunda para sus modelos recientes. Hace falta una cuenta de Google abierta en la TV y el mismo Wi-Fi.",
+          "Zapio controla las Sony con Android TV o Google TV. Aparece un código en la TV: escríbelo en el teléfono."],
+        ["philips", "Philips",
+          "Para las TV de 2019 en adelante, la app oficial es [Philips Smart TV](https://tv-sound-monitors.philips.com/s/article/C%C3%B3mo-utilizar-la-Aplicaci%C3%B3n-Smart-TV-de-Philips?language=es). Necesita la misma red y el código que muestra la TV. Para algunos modelos Android de 2021 y 2022, Philips sugiere [Google TV](#google). En México, Estados Unidos y Canadá, guíate por la pantalla de inicio: [Roku](#roku) o [Google TV](#google).",
+          "Zapio controla las Philips con Google TV, Android TV o Roku, pero no las que usan Titan OS, el sistema de los modelos recientes."],
+        ["xiaomi", "Xiaomi",
+          "Xiaomi cita dos apps: [Mi Remote y Google Home](https://www.mi.com/global/support/faq/details/KA-566217/). Para Google Home, primero hay que agregar la TV.",
+          "Zapio controla las TV Xiaomi con Google TV, Android TV o Fire TV."],
+        ["panasonic", "Panasonic",
+          "La app [TV Remote 3](https://play.google.com/store/apps/details?id=com.panasonic.ais_pfdc_tvremote3_gbl) está hecha para las Panasonic de 2011 a 2018. Un modelo reciente con [Fire TV](#firetv) o [Google TV](#google) usa la app de ese sistema.",
+          "Zapio controla las Panasonic con Fire TV, Android TV o Google TV, las demás no."],
+        ["vizio", "Vizio",
+          "La app oficial es [VIZIO Mobile](https://www.vizio.com/en/vizio-mobile-app). Pide una cuenta VIZIO y el código de 4 cifras que muestra la TV.",
+          "Zapio no controla las TV Vizio."],
+        ["appletv", "Apple TV",
+          "El control ya está en [el centro de control del iPhone y del iPad](https://support.apple.com/es-mx/108778). Necesita el mismo Wi-Fi y un código de 4 cifras. La guía de Apple no ofrece nada para Android.",
+          "Zapio no controla el Apple TV."],
+        ["autres-marques", "Toshiba, Sharp, RCA, Noblex, Kalley, Onn…",
+          "Estas marcas cambian de sistema según el modelo y el país. Mira la pantalla de inicio: [Google TV](#google), [Roku](#roku), [Fire TV](#firetv), [VIDAA](#hisense) o [VIZIO](#vizio). La app es la del sistema.",
+          "Zapio controla las TV con Google TV, Android TV, Roku o Fire TV, sea cual sea su marca."],
+        ["sans-internet", "Una TV sin Internet",
+          "Solo obedece al infrarrojo. Hace falta un teléfono con emisor infrarrojo, como algunos Xiaomi, y una app como [Mi Remote](https://www.mi.com/global/support/article/KA-36411/).",
+          "Zapio usa el Wi-Fi y no controla esta TV. Pero si le conectas un stick Roku, Fire TV o Google TV, Zapio controla el stick."]
+      ],
+      "sections": [
+        ["¿La app oficial o Zapio?", [
+          "Quédate con la app oficial si todas tus TV son de la misma marca y ya tienes una cuenta. A veces hace más: la de VIDAA, por ejemplo, también envía a la TV contenido de tu teléfono.",
+          "Zapio ayuda cuando no quieres crear una cuenta, cuando estás en casa de alguien o cuando en casa hay varias marcas. No tiene anuncios. El control básico es gratis para una TV; varias TV, el teclado y el panel táctil están en Zapio Pro, un pago único."
+        ]],
+        ["¿Cómo saber qué sistema tiene tu TV?", [
+          "Mira la pantalla al encenderla y luego la pantalla de inicio: el nombre del sistema suele estar ahí. Si no, abre la configuración de la TV y busca «Acerca de» o «Información».",
+          "La marca no basta: una Hisense puede usar VIDAA, Google TV, Roku o Fire TV."
+        ]],
+        ["Antes de instalar una app «universal»", [
+          "Ninguna app controla todas las TV. Comprueba que tu marca, o tu sistema, aparezca en su ficha.",
+          "En Google Play, la ficha dice «Contiene anuncios» cuando la app tiene publicidad, y también avisa si hay compras. Mira si la versión de pago es una suscripción o un pago único."
+        ]]
+      ],
+      "faq": [
+        ["¿Hace falta una cuenta para controlar la TV con el teléfono?", "Depende de la app. SmartThings, LG ThinQ, Amazon Fire TV y VIZIO Mobile piden una cuenta. Zapio no la pide."],
+        ["¿Una sola app puede controlar todas las TV de la casa?", "Sí, si conoce sus sistemas. Zapio conoce cinco: Samsung, LG, Google TV y Android TV, Roku, y Fire TV. Para guardar varias TV en la app hace falta Zapio Pro."],
+        ["¿Y con un iPhone?", "Las apps oficiales también existen para iPhone. Zapio está solo en Android por ahora."],
+        "infrarouge", "prix"
+      ]
+    }
+  },
+  "pt": {
+    "choisir": "Escolha a sua TV",
+    "verdict": {"oui": "Zapio: sim", "selon": "Zapio: depende do modelo", "non": "Zapio: não"},
+    "aide": "Alguém procura o app certo?",
+    "partage": "Qual app serve de controle remoto para a TV? A resposta, marca por marca:",
+    "installer": "Zapio no Google Play",
+    "page": {
+      "id": "choix", "adresse": "qual-app-de-controle-remoto-para-tv", "nom": "Qual app para qual TV",
+      "titre": "App de controle remoto para TV: qual serve para a sua? | Zapio",
+      "description": "Samsung, LG, Roku, Google TV, Fire TV, TCL, Hisense, Philips: o app oficial de cada TV, o que ele pede e se o Zapio também funciona.",
+      "h1": "Qual app serve de controle remoto para a sua TV?",
+      "intro": "Quase toda marca tem o seu próprio app gratuito. Veja qual usar, o que ele pede e se o Zapio também funciona com a sua TV.",
+      "franc": "Nós fazemos o Zapio, um controle remoto para Android. Mesmo assim, esta página cita primeiro o app oficial: se ele serve para você, fique com ele.",
+      "teles": [
+        ["samsung", "Samsung",
+          "O app oficial da Samsung é o [SmartThings](https://www.samsung.com/africa_pt/support/tv-audio-video/how-to-control-your-tv-from-mobile-smartthings-app/). Ele pede uma conta Samsung, conexão com a internet e o mesmo Wi-Fi da TV.",
+          "O Zapio controla as Smart TVs Samsung de 2016 em diante, sem conta. Na primeira vez, escolha “Permitir” na TV."],
+        ["lg", "LG",
+          "O app oficial da LG é o [LG ThinQ](https://www.lg.com/br/lg-thinq/app/). Ele pede uma conta LG e a mesma rede da TV.",
+          "O Zapio controla as TVs LG com webOS, vendidas desde 2014, sem conta. Na primeira vez, escolha “Aceitar” na TV."],
+        ["roku", "Roku",
+          "Para uma TV, um stick ou um aparelho Roku, o app oficial é [o app da Roku](https://support.roku.com/pt-br/article/connect-your-phone-to-a-roku-tv-system-or-streaming-player). Ele é grátis e precisa do mesmo Wi-Fi. A Roku convida você a entrar com uma conta Roku.",
+          "O Zapio controla as TVs e os aparelhos Roku, sem conta e sem código. Os apps de controle precisam estar permitidos nas configurações do Roku."],
+        ["google", "Google TV e Android TV",
+          "Para essas TVs, um Chromecast com Google TV ou um Google TV Streamer, o app oficial é o [Google TV](https://support.google.com/androidtv/answer/6122465?hl=pt-BR). Ele precisa do mesmo Wi-Fi; depois você digita o código que aparece na TV.",
+          "O Zapio também controla essas TVs, sem conta: um código de 6 caracteres aparece na TV."],
+        ["firetv", "Fire TV",
+          "Para um Fire TV Stick ou uma TV com Fire TV, o app oficial é o [Amazon Fire TV](https://www.amazon.com.br/gp/help/customer/display.html?nodeId=GGKS6F6YNYGHK6YG). Ele pede uma conta da Amazon e o mesmo Wi-Fi.",
+          "O Zapio controla os Fire TV sem conta. Um código de 4 dígitos aparece: digite no celular."],
+        ["tcl", "TCL",
+          "O app depende da tela inicial: [Google TV](#google), [Roku](#roku) ou [Fire TV](#firetv). Para as suas TVs com Google TV, a TCL também cita o [Google Home](https://support.tcl.com/en_US/us-googletv-setup-configuration/control-your-tcl-google-tv-with-the-google-home-app), com a mesma conta do Google da TV.",
+          "O Zapio controla os três."],
+        ["hisense", "Hisense",
+          "Se a tela inicial mostra VIDAA, o app oficial é o [VIDAA](https://www.vidaa.com/customer_support/how-can-i-connect-the-vidaa-app-to-my-tv/). Ele precisa da mesma rede e das condições da VIDAA aceitas na TV. Se não, veja [Google TV](#google), [Roku](#roku) ou [Fire TV](#firetv).",
+          "O Zapio controla as Hisense com Google TV, Android TV, Roku ou Fire TV, mas não as que usam VIDAA."],
+        ["philips", "Philips",
+          "Para as TVs de 2019 em diante, o app oficial é o [Philips Smart TV](https://tv-sound-monitors.philips.com/s/article/How-to-use-the-Philips-Smart-TV-app-NEW-1695141288841?language=en_US). Ele precisa da mesma rede e do código que aparece na TV. Para alguns modelos Android de 2021 e 2022, a Philips sugere o [Google TV](#google). Uma Philips que mostra Roku na tela inicial usa [o app da Roku](#roku).",
+          "O Zapio controla as Philips com Google TV, Android TV ou Roku, mas não as que usam Titan OS, o sistema dos modelos recentes."],
+        ["sony", "Sony",
+          "A Sony cita dois apps: [o Google TV e o BRAVIA Connect](https://www.sony.pt/electronics/support/articles/00347983), o segundo para os modelos recentes. É preciso ter uma conta do Google aberta na TV e o mesmo Wi-Fi.",
+          "O Zapio controla as Sony com Android TV ou Google TV. Um código aparece na TV: digite no celular."],
+        ["xiaomi", "Xiaomi",
+          "A Xiaomi cita dois apps: [o Mi Remote e o Google Home](https://www.mi.com/global/support/faq/details/KA-566217/). Para o Google Home, primeiro é preciso adicionar a TV.",
+          "O Zapio controla as TVs Xiaomi com Google TV, Android TV ou Fire TV."],
+        ["panasonic", "Panasonic",
+          "O app [TV Remote 3](https://play.google.com/store/apps/details?id=com.panasonic.ais_pfdc_tvremote3_gbl) foi feito para as Panasonic de 2011 a 2018. Um modelo recente com [Fire TV](#firetv) ou [Google TV](#google) usa o app desse sistema.",
+          "O Zapio controla as Panasonic com Fire TV, Android TV ou Google TV, as outras não."],
+        ["vizio", "Vizio",
+          "O app oficial é o [VIZIO Mobile](https://www.vizio.com/en/vizio-mobile-app). Ele pede uma conta VIZIO e o código de 4 dígitos que aparece na TV.",
+          "O Zapio não controla as TVs Vizio."],
+        ["appletv", "Apple TV",
+          "O controle já está na [Central de Controle do iPhone e do iPad](https://support.apple.com/pt-br/108778). Ele precisa do mesmo Wi-Fi e de um código de 4 dígitos. O guia da Apple não oferece nada para Android.",
+          "O Zapio não controla a Apple TV."],
+        ["autres-marques", "AOC, Philco, Semp, Toshiba, Multi…",
+          "Essas marcas mudam de sistema conforme o modelo e o país. Olhe a tela inicial: [Google TV](#google), [Roku](#roku), [Fire TV](#firetv) ou [VIDAA](#hisense). O app é o do sistema.",
+          "O Zapio controla as TVs com Google TV, Android TV, Roku ou Fire TV, seja qual for a marca."],
+        ["sans-internet", "Uma TV sem internet",
+          "Ela só obedece ao infravermelho. É preciso um celular com emissor infravermelho, como alguns Xiaomi, e um app como o [Mi Remote](https://www.mi.com/global/support/article/KA-36411/).",
+          "O Zapio usa o Wi-Fi e não controla essa TV. Mas, se você ligar nela um stick Roku, Fire TV ou Google TV, o Zapio controla o stick."]
+      ],
+      "sections": [
+        ["O app oficial ou o Zapio?", [
+          "Fique com o app oficial se todas as suas TVs são da mesma marca e você já tem uma conta. Às vezes ele faz mais: o da VIDAA, por exemplo, também envia para a TV conteúdos do seu celular.",
+          "O Zapio ajuda quando você não quer criar uma conta, quando está na casa de alguém ou quando a casa mistura marcas. Ele não tem anúncios. O controle básico é grátis para uma TV; várias TVs, o teclado e o touchpad estão no Zapio Pro, uma compra única."
+        ]],
+        ["Como saber qual sistema a sua TV usa?", [
+          "Olhe a tela quando a TV liga e depois a tela inicial: o nome do sistema costuma aparecer ali. Se não, abra as configurações da TV e procure “Sobre” ou “Informações”.",
+          "A marca não basta: uma Hisense pode usar VIDAA, Google TV, Roku ou Fire TV."
+        ]],
+        ["Antes de instalar um app “universal”", [
+          "Nenhum app controla todas as TVs. Confira se a sua marca, ou o seu sistema, aparece na página dele.",
+          "No Google Play, a página diz “Contém anúncios” quando o app tem publicidade, e também avisa se há compras. Veja se a versão paga é uma assinatura ou uma compra única."
+        ]]
+      ],
+      "faq": [
+        ["Preciso de uma conta para controlar a TV pelo celular?", "Depende do app. SmartThings, LG ThinQ, Amazon Fire TV e VIZIO Mobile pedem uma conta. O Zapio não pede."],
+        ["Um só app pode controlar todas as TVs da casa?", "Sim, se ele conhecer os sistemas delas. O Zapio conhece cinco: Samsung, LG, Google TV e Android TV, Roku, e Fire TV. Para guardar várias TVs no app, é preciso o Zapio Pro."],
+        ["E com um iPhone?", "Os apps oficiais também existem no iPhone. Por enquanto, o Zapio está só no Android."],
+        "infrarouge", "prix"
+      ]
+    }
+  }
+}
