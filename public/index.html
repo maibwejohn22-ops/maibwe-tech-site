@@ -37,7 +37,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Montserrat:wght@400;500;600;700;800&amp;display=swap">
-  <link rel="stylesheet" href="/assets/nouveau/nouveau.css?v=42e72203f4">
+  <link rel="stylesheet" href="/assets/nouveau/nouveau.css?v=1b1884265e">
   <noscript><style>
     /* Sans JavaScript : menu toujours visible, aucun bouton inactif. */
     .site-header { height: auto; background: #0C1729; color: #F5F0E6; }
@@ -61,6 +61,10 @@
         "name": "Applications John Maibwe",
         "alternateName": "AJM",
         "url": "https://johnmaibwe.com/",
+        "sameAs": [
+          "https://apps.apple.com/ca/developer/john-maibwe/id1888030014",
+          "https://play.google.com/store/apps/dev?id=7897629746898681381"
+        ],
         "logo": "https://johnmaibwe.com/assets/ajm-icon-512.png",
         "image": "https://johnmaibwe.com/assets/og-ajm-fr.png",
         "email": "john@johnmaibwe.com",
@@ -152,8 +156,8 @@
       <ul class="hero__facts hero__in" style="--i: 7" aria-label="En bref">
         <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>Hébergement au Québec</li>
         <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4"/></svg>Vie privée&nbsp;: Loi&nbsp;25</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6"/></svg>8 produits</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="7" y="2.5" width="10" height="19" rx="2.6"/><path d="M10.5 18.5h3"/></svg>4&nbsp;applications sur l’App Store, 4&nbsp;sur Google&nbsp;Play</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6"/></svg>14 produits</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="7" y="2.5" width="10" height="19" rx="2.6"/><path d="M10.5 18.5h3"/></svg>6&nbsp;applications sur l’App Store, 11&nbsp;sur Google&nbsp;Play</li>
       </ul>
     </div>
 
@@ -688,7 +692,7 @@
   </div>
 </section>
 <!-- ===== section: apps (tools/nouveau/sections/apps.html) ===== -->
-<!-- apps — « Nos applications » (theme navy). 8 products in a horizontal gallery.
+<!-- apps — « Nos applications » (theme navy). 8 products in a horizontal gallery, 6 more in the text.
      Without JS / reduced motion: a plain grid (CSS default). With motion, apps.js adds .apps--rail:
      ≥ 900 px wide (and ≥ 680 px tall) the stage is sticky and vertical scroll moves the track sideways;
      below that, the list is a native swipe row (scroll-snap). Facts: DESIGN.md § 11. -->
@@ -704,9 +708,9 @@
 
         <header class="apps__intro">
           <p class="eyebrow">Nos applications</p>
-          <h2 id="apps-title" class="display apps__title">Huit produits, <em>un même soin.</em></h2>
+          <h2 id="apps-title" class="display apps__title">14&nbsp;produits, <em>un même soin.</em></h2>
           <p class="lead apps__lead">Certains sont déjà sur l’App Store et Google Play, d’autres sont en chemin — leur état est toujours indiqué clairement.</p>
-          <p class="apps__lead">Nouveau sur Google Play&nbsp;: <a href="/kleara/">Kleara</a>, <a href="/zapio/">Zapio</a>, <a href="/pagelo/">Pagelo</a>, <a href="/lunavo/">Lunavo</a>, <a href="/pianova/">Pianova</a>. À essayer ici, sans rien installer&nbsp;: un <a href="/pianova/jouer/">piano en ligne</a> et des <a href="/lunavo/ecouter/">sons pour dormir</a>.</p>
+          <p class="apps__lead">Le compte rendu de vos réunions et de vos cours&nbsp;: <a href="https://meetika.johnmaibwe.com/fr">Meetika</a>. Nouveau sur Google Play&nbsp;: <a href="/kleara/">Kleara</a>, <a href="/zapio/">Zapio</a>, <a href="/pagelo/">Pagelo</a>, <a href="/lunavo/">Lunavo</a>, <a href="/pianova/">Pianova</a>. À essayer ici, sans rien installer&nbsp;: un <a href="/pianova/jouer/">piano en ligne</a> et des <a href="/lunavo/ecouter/">sons pour dormir</a>.</p>
           <p class="apps__hint" aria-hidden="true"><span class="apps__hint-desk">Continuez à défiler</span><span class="apps__hint-touch">Faites glisser</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p>
         </header>
@@ -756,7 +760,7 @@
                   </div>
                 </div>
               </figure>
-              <p class="apps__pitch">Les universités de la RDC réunies en un seul endroit&nbsp;: admission, frais, facultés et contacts officiels.</p>
+              <p class="apps__pitch">Les universités de la RDC réunies en un seul endroit&nbsp;: admission, frais, facultés et contacts. Un annuaire indépendant, qui cite ses sources.</p>
               <p class="apps__for"><span class="apps__for-label">Pour</span> les étudiants et leurs parents</p>
               <ul class="apps__links" role="list">
                 <li><a class="apps__link" href="https://apps.apple.com/ca/app/campus-rdc/id6764663959" target="_blank" rel="noopener">App Store<span class="sr-only"> — Campus RDC (nouvel onglet)</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
@@ -1141,15 +1145,15 @@
 
     <ul class="chiffres__grid" role="list">
       <li class="chiffres__item">
-        <p class="chiffres__num"><span class="chiffres__value">8</span></p>
+        <p class="chiffres__num"><span class="chiffres__value">14</span></p>
         <p class="chiffres__label">produits développés ou en chemin</p>
       </li>
       <li class="chiffres__item">
-        <p class="chiffres__num"><span class="chiffres__value">4</span></p>
+        <p class="chiffres__num"><span class="chiffres__value">6</span></p>
         <p class="chiffres__label">applications sur l’App Store</p>
       </li>
       <li class="chiffres__item">
-        <p class="chiffres__num"><span class="chiffres__value">4</span></p>
+        <p class="chiffres__num"><span class="chiffres__value">11</span></p>
         <p class="chiffres__label">applications sur Google Play</p>
       </li>
       <li class="chiffres__item">
@@ -1166,7 +1170,7 @@
       </li>
     </ul>
 
-    <p class="chiffres__note" id="chiffres-source"><span class="chiffres__note-label">Source</span> App Store Connect et Google Play Console, au 7&nbsp;octobre&nbsp;2026&nbsp;: 261 premiers téléchargements sur l’App Store et 104 sur Google Play depuis avril 2026. Ces chiffres sont arrêtés à cette date&nbsp;; ils ne s’actualisent pas en direct.</p>
+    <p class="chiffres__note" id="chiffres-source"><span class="chiffres__note-label">Source</span> Téléchargements&nbsp;: App Store Connect et Google Play Console, au 7&nbsp;octobre&nbsp;2026&nbsp;: 261 premiers téléchargements sur l’App Store et 104 sur Google Play depuis avril 2026. Ces chiffres sont arrêtés à cette date&nbsp;; ils ne s’actualisent pas en direct.</p>
   </div>
 </section>
 <!-- ===== section: methode (tools/nouveau/sections/methode.html) ===== -->
