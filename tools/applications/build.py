@@ -918,7 +918,7 @@ def id_copy(slug: str, lg: str, p: dict) -> tuple[str, str, dict]:
 
     return f"""<div class="cotes">{sides}
           </div>
-          <p class="aide">{b['aide']} <button type="button" id="exemple">{b['exemple']}</button></p>
+          <p class="aide exemple">{b['aide']} <button type="button" id="exemple">{b['exemple']}</button></p>
           <p id="etat" role="status"></p>
           <div id="reste" hidden>
             <div class="reglages">

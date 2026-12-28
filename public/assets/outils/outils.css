@@ -96,7 +96,7 @@ a.son small { font-size: 13px; font-weight: 400; color: var(--accent-ink); text-
 .cote > strong { display: block; margin: 0 0 10px; font-size: 18px; }
 .cote .reglages { margin: 0; }
 .copie .aide { margin: 16px 0 8px; font-size: 15px; color: var(--muted); }
-.copie .aide button { margin-left: 8px; }
+.copie .exemple { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
 .jeu .premier { background: var(--accent); border-color: var(--accent-ink); color: #fff; }
 .jeu .premier:hover:enabled { background: var(--accent); filter: brightness(1.12); }
 .photographier { display: none; }
