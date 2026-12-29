@@ -55,6 +55,59 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent-ink); o
 .btn small { display: block; font-size: 11px; font-weight: 600; opacity: 0.85; letter-spacing: 0.02em; }
 .btn span { display: grid; line-height: 1.15; text-align: start; }
 
+/* On a computer or a TV, a code to scan beside each Google Play button: the app goes on the phone,
+   not on this screen. Drawn here so that no page changes. Codes: tools/applications/codes.py */
+@media screen and (min-width: 1100px) and (min-height: 500px) {
+  a.btn[href*="play.google.com"] { position: relative; margin-inline-start: 167px; margin-block-end: 95px; }
+  a.btn[href*="play.google.com"]::after {
+    content: ""; position: absolute; top: 0; inset-inline-start: -167px; width: 147px; height: 147px;
+    border-radius: 14px; background: #fff center / 123px no-repeat;
+  }
+  a.btn[href*="play.google.com"]::before {
+    content: var(--scan, "Or scan this code with your Android phone"); position: absolute; top: calc(100% + 14px); inset-inline-start: 0; width: 195px;
+    font-size: 15px; font-weight: 500; line-height: 1.4; color: var(--muted); text-align: start;
+  }
+  :is(.maison, .libere) a.btn[href*="play.google.com"] { margin-block-end: 119px; }
+  a.btn[href*="maibwetech.zapio"]::after { background-image: url("/assets/applications/qr/zapio.svg"); }
+  a.btn[href*="maibwetech.pianova"]::after { background-image: url("/assets/applications/qr/pianova.svg"); }
+  a.btn[href*="maibwetech.lunavo"]::after { background-image: url("/assets/applications/qr/lunavo.svg"); }
+  a.btn[href*="maibwetech.kleara"]::after { background-image: url("/assets/applications/qr/kleara.svg"); }
+  a.btn[href*="maibwetech.pagelo"]::after { background-image: url("/assets/applications/qr/pagelo.svg"); }
+  a.btn[href*="maibwetech.velvet"]::after { background-image: url("/assets/applications/qr/velvet.svg"); }
+  .btn:lang(fr) { --scan: "Ou scannez ce code avec votre téléphone Android"; }
+  .btn:lang(es) { --scan: "O escanea este código con tu teléfono Android"; }
+  .btn:lang(pt) { --scan: "Ou escaneie este código com seu celular Android"; }
+  .btn:lang(de) { --scan: "Oder den Code mit dem Android-Handy scannen"; }
+  .btn:lang(it) { --scan: "Oppure scansiona il codice con il tuo telefono Android"; }
+  .btn:lang(nl) { --scan: "Of scan de code met je Android-telefoon"; }
+  .btn:lang(pl) { --scan: "Albo zeskanuj kod telefonem z Androidem"; }
+  .btn:lang(uk) { --scan: "Або відскануйте код телефоном Android"; }
+  .btn:lang(tr) { --scan: "Ya da kodu Android telefonunuzla tarayın"; }
+  .btn:lang(th) { --scan: "หรือสแกนโค้ดด้วยโทรศัพท์ Android"; }
+  .btn:lang(sk) { --scan: "Alebo naskenujte kód telefónom s Androidom"; }
+  .btn:lang(cs) { --scan: "Nebo naskenujte kód telefonem s Androidem"; }
+  .btn:lang(ro) { --scan: "Sau scanați codul cu telefonul Android"; }
+  .btn:lang(id) { --scan: "Atau pindai kode dengan ponsel Android"; }
+  .btn:lang(hu) { --scan: "Vagy olvasd be a kódot Android-telefonoddal"; }
+  .btn:lang(hr) { --scan: "Ili skenirajte kod Android telefonom"; }
+  .btn:lang(hi) { --scan: "या यह कोड अपने Android फ़ोन से स्कैन करें"; }
+  .btn:lang(he) { --scan: "או סרקו את הקוד עם טלפון Android"; }
+  .btn:lang(fi) { --scan: "Tai skannaa koodi Android-puhelimella"; }
+  .btn:lang(el) { --scan: "Ή σαρώστε τον κωδικό με κινητό Android"; }
+  .btn:lang(ar) { --scan: "أو امسح الرمز بهاتف أندرويد"; }
+  .btn:lang(sv) { --scan: "Eller skanna koden med din Android-telefon"; }
+  .btn:lang(nb) { --scan: "Eller skann koden med Android-telefonen"; }
+  .btn:lang(da) { --scan: "Eller scan koden med din Android-telefon"; }
+  .btn:lang(ca) { --scan: "O escaneja el codi amb el teu telèfon Android"; }
+  .btn:lang(ru) { --scan: "Или отсканируйте код телефоном Android"; }
+  .btn:lang(ms) { --scan: "Atau imbas kod dengan telefon Android"; }
+  .btn:lang(vi) { --scan: "Hoặc quét mã bằng điện thoại Android"; }
+  .btn:lang(ja) { --scan: "またはAndroidスマホでコードを読み取る"; }
+  .btn:lang(ko) { --scan: "또는 안드로이드 폰으로 코드를 스캔하세요"; }
+  .btn:lang(zh) { --scan: "或用安卓手机扫码"; }
+  .btn:lang(zh-Hant) { --scan: "或用 Android 手機掃描"; }
+}
+
 /* Hero */
 .hero { padding: 48px 0 32px; }
 .hero .wrap { display: grid; gap: 40px; align-items: center; }

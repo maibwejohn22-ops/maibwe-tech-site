@@ -36,7 +36,7 @@ APP_STORE = "https://apps.apple.com/app/scrollcast-teleprompter/id6762070943"
 APP_ID = "6762070943"
 GOOGLE_PLAY = "https://play.google.com/store/apps/details?id=com.johnmaibwe.scrollcast"
 BING_VERIFY = "911430DCED0921DA3C10176C6AD2E66E"  # Bing Webmaster Tools: keep it, or the site is unverified
-UPDATED_ISO = "2027-01-05"  # the day this goes online
+UPDATED_ISO = "2026-12-29"  # the day this goes online
 VERSION = "2.0.3"
 LANGUAGES = ["en", "fr", "es", "pt", "ar", "hi", "bn", "ur", "ru", "zh-Hans"]
 PRICES = [("4.99", "P1W"), ("7.99", "P1M"), ("39.99", "P1Y")]  # USD, App Store (U.S.)
@@ -194,7 +194,7 @@ T = {
         "made": "Scrollcast is made in Québec, Canada, by",
         "support": "Support", "privacy": "Privacy policy", "contact": "Contact",
         "support_href": COMPANY + "/promptcam/support.html#english", "privacy_href": COMPANY + "/promptcam/confidentialite.html",
-        "updated": "Page updated on January 5, 2027 · iPhone version 2.0.3 · Android version 1.0.0.",
+        "updated": "Page updated on December 29, 2026 · iPhone version 2.0.3 · Android version 1.0.0.",
         "trademark": ("Apple, iPhone, Apple Intelligence and App Store are trademarks of Apple Inc. Android and "
                       "Google Play are trademarks of Google LLC."),
         "breadcrumb_home": "Home",
@@ -345,7 +345,7 @@ T = {
         "made": "Scrollcast est conçue au Québec par",
         "support": "Assistance", "privacy": "Confidentialité", "contact": "Contact",
         "support_href": COMPANY + "/promptcam/support.html", "privacy_href": COMPANY + "/promptcam/confidentialite.html",
-        "updated": "Page mise à jour le 5 janvier 2027 · Version iPhone : 2.0.3 · Version Android : 1.0.0.",
+        "updated": "Page mise à jour le 29 décembre 2026 · Version iPhone : 2.0.3 · Version Android : 1.0.0.",
         "trademark": ("Apple, iPhone, Apple Intelligence et App Store sont des marques d’Apple Inc. Android et Google "
                       "Play sont des marques de Google LLC."),
         "breadcrumb_home": "Accueil",
