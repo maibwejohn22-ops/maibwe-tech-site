@@ -200,6 +200,26 @@ Key facts (December 2026):
 - Can I send what I play? Yes. Record your tune, then tap Send: the other person gets a link, listens in their browser and watches your notes fall onto the keys.
 - Is Pianova free? The grand piano and 5 songs are free. A one-time purchase unlocks everything, with no subscription.
 
+## Velvet: Private diary with a lock (Android)
+
+Velvet is an Android app for keeping a private diary. It locks with a four-digit passcode, or with a fingerprint or face if the phone has them, and your pages do not show in the list of recent apps. You note a mood, some text and photos; a different writing prompt every day helps when the page is blank. Search finds any page again, and “On this day” shows what you wrote on the same date in another year. Everything stays on the phone: no account, no server, no ads. The first ten pages are free, then a one-time purchase unlocks the rest, with no subscription.
+
+- [Velvet on Google Play](https://play.google.com/store/apps/details?id=com.maibwetech.velvet)
+- [A diary that opens only for you](https://johnmaibwe.com/en/velvet/): Velvet is a diary app for Android, locked with a passcode or your fingerprint. Moods, text and photos stay on your phone. No account, no ads.
+- [31 journal prompts to start a diary](https://johnmaibwe.com/en/velvet/31-journal-prompts/): What to write in a diary? One question a day for 31 days, and three lines are enough. A free calendar of journal prompts to tick online or print.
+- Velvet in other languages: [Français](https://johnmaibwe.com/velvet/), [Español](https://johnmaibwe.com/es/velvet/), [Português](https://johnmaibwe.com/pt/velvet/)
+
+Key facts (December 2026):
+- Android; 30 languages; No account, no ads; First 10 pages free.
+- Really locked: Four-digit passcode, fingerprint or face; Locks as soon as you leave the app, or after one or five minutes; Nothing shows in the list of recent apps; After five wrong passcodes, you have to wait before trying again.
+- Easy to keep: Mood, text and photos; A different writing prompt every day; Your page is saved as you type; A reminder at the time you choose, if you want one.
+- Yours for years: Search every page; “On this day”: what you wrote on the same date; Back up to a file, and keep it where you like; Your whole diary as a PDF, with Velvet Pro.
+- What happens if I forget my passcode? If fingerprint or face unlock is on, you can choose a new passcode. If not, nobody can open the diary, not even us: you have to erase everything, then restore your latest backup. Turn on your fingerprint, and make a backup from time to time.
+- Can anyone else read my pages? They stay on your phone: there is no account and no server, and nothing is sent to us. The backup file, however, is not protected by your passcode, so keep it somewhere safe.
+- How do I keep my diary when I change phones? In the settings, tap “Back up” and send the file wherever you like, for example to Google Drive. On the new phone, tap “Restore a backup”.
+- What should I write in a diary? Three lines are enough: what you did, something you heard, what made you feel good. Velvet suggests an idea every day, and our free “31 journal prompts” calendar helps you build the habit.
+- Is Velvet free? The download and your first ten pages are free. After that, a one-time purchase unlocks Velvet Pro: unlimited pages and your whole diary as a PDF. There is no subscription, and you can always read your pages.
+
 <!-- applications: end -->
 
 ## Company
