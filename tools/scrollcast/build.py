@@ -16,8 +16,9 @@ public-scrollcast/ is the web root of the subdomain (see deploy/nginx.conf). The
 the support page and the privacy policy stay on johnmaibwe.com.
 
 The visible FAQ and the FAQPage structured data come from the same text below, so they
-cannot drift apart. Only state what the shipped app does (App Store version 2.0.3): check
-the app's code or its App Store description before adding a feature.
+cannot drift apart. Only state what the shipped apps do (App Store version 2.0.3, Google Play
+version 1.0.0): check their code or their store listing before adding a feature. The Android
+app is younger and does less: T[…]["android_note"] says what is only on iPhone.
 Pure Python 3 standard library. Same inputs -> byte-identical outputs.
 """
 from __future__ import annotations
@@ -25,6 +26,7 @@ from __future__ import annotations
 import html
 import json
 from pathlib import Path
+from urllib.parse import quote
 
 REPO = Path(__file__).resolve().parent.parent.parent
 PUBLIC = REPO / "public-scrollcast"
@@ -32,8 +34,9 @@ SITE = "https://scrollcast.johnmaibwe.com"
 COMPANY = "https://johnmaibwe.com"
 APP_STORE = "https://apps.apple.com/app/scrollcast-teleprompter/id6762070943"
 APP_ID = "6762070943"
+GOOGLE_PLAY = "https://play.google.com/store/apps/details?id=com.johnmaibwe.scrollcast"
 BING_VERIFY = "911430DCED0921DA3C10176C6AD2E66E"  # Bing Webmaster Tools: keep it, or the site is unverified
-UPDATED_ISO = "2026-12-24"
+UPDATED_ISO = "2026-12-29"  # the day this goes online
 VERSION = "2.0.3"
 LANGUAGES = ["en", "fr", "es", "pt", "ar", "hi", "bn", "ur", "ru", "zh-Hans"]
 PRICES = [("4.99", "P1W"), ("7.99", "P1M"), ("39.99", "P1Y")]  # USD, App Store (U.S.)
@@ -47,26 +50,28 @@ APPLE_SVG = ('<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><p
              '1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.39-.92-2.41-3.66zM'
              '14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.1 1.76-.96 2.79 1.01.08 2.05-.52 '
              '2.68-1.27z"/></svg>')
+PLAY_SVG = ('<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">'
+            '<path d="M5 3.2c0-.8.9-1.3 1.6-.9l13 8.8c.6.4.6 1.4 0 1.8l-13 8.8c-.7.4-1.6-.1-1.6-.9z"/></svg>')
 
 T = {
     "en": {
         "lang": "en", "og_locale": "en_CA", "og_alt": "fr_CA",
         "path": "/", "other_path": "/fr/", "other_label": "Français",
         "other_hreflang": "fr-CA", "home": COMPANY + "/en/",
-        "title": "Scrollcast — iPhone Teleprompter App: Read Your Script on Camera",
-        "description": ("Scrollcast is a teleprompter app for iPhone. Your script scrolls right under the front "
+        "title": "Scrollcast — Teleprompter App for iPhone and Android",
+        "description": ("Teleprompter app for iPhone and Android. Your script scrolls right under the front "
                         "camera, so you keep eye contact while you record. 7-day free trial."),
-        "og_title": "Scrollcast — the iPhone teleprompter that keeps your eyes on the lens",
+        "og_title": "Scrollcast — the teleprompter that keeps your eyes on the lens",
         "og_image": "og-scrollcast-en.jpg",
         "skip": "Skip to content",
         "brand_label": "Back to the Applications John Maibwe home page",
         "nav_store": "App Store",
-        "app_line": "Teleprompter for iPhone",
+        "app_line": "Teleprompter for iPhone and Android",
         "h1": "Read your script while looking at the lens",
-        "lead": ("Scrollcast is a teleprompter app for iPhone. It shows your script right below the front camera "
+        "lead": ("Scrollcast is a teleprompter app for iPhone and Android. It shows your script right below the front camera "
                  "while you record, so you keep eye contact, stop memorizing and shoot fewer takes."),
-        "btn_small": "Download on the", "btn_big": "App Store",
-        "facts": ["iPhone · iOS 17 or later", "10 languages", "No account, no ads",
+        "btn_small": "Download on the", "btn_big": "App Store", "play_small": "Get it on",
+        "facts": ["iPhone · iOS 17 or later", "Android 10 or later", "10 languages", "No account, no ads",
                   "7-day free trial (yearly plan)"],
         "hero_alt": "Scrollcast on iPhone: the script scrolls just below the camera, with the speed control at the bottom",
         "how_h2": "How to read a script while looking at the camera on iPhone",
@@ -117,6 +122,8 @@ T = {
         ],
         "remote": ("Works with a keyboard or a Bluetooth remote: Space pauses the text, the arrows go to the "
                    "previous or next sentence, Return starts or stops recording."),
+        "android_note": ("Only on iPhone for now: captions, trimming, folders, markers, outline mode, the writing "
+                         "assistant, auto framing and 4K. The Android app adds Word import, and films in up to Full HD."),
         "gallery_h2": "See it on iPhone",
         "gallery": [("02-scripts", "Your scripts, ready to shoot", "Scrollcast scripts list with a Shoot button on each script"),
                     ("03-editor", "Write and format your script", "Scrollcast script editor"),
@@ -134,13 +141,13 @@ T = {
         "per": ["per week", "per month", "per year"],
         "trial": "7-day free trial",
         "best": "Best value",
-        "price_note": ("Prices in U.S. dollars from the U.S. App Store; the App Store shows the price in your "
-                       "currency. The subscription renews automatically unless you cancel it at least 24 hours "
-                       "before the end of the current period, in your App Store account settings."),
+        "price_note": ("Prices in U.S. dollars; the App Store and Google Play show the price in your currency. The "
+                       "subscription renews automatically unless you cancel it at least 24 hours before the end of the "
+                       "current period, in your App Store or Google Play account. The two stores sell separate subscriptions."),
         "faq_h2": "Questions",
         "faq": [
             ("What is Scrollcast?",
-             "Scrollcast is a teleprompter app for iPhone made by Applications John Maibwe (AJM), in Québec, "
+             "Scrollcast is a teleprompter app for iPhone and Android made by Applications John Maibwe (AJM), in Québec, "
              "Canada. It shows your script just below the front camera while you record video, so you read "
              "your text while looking into the lens."),
             ("How do I read a script while looking at the camera on iPhone?",
@@ -149,18 +156,24 @@ T = {
              "voice so the text follows what you say."),
             ("Is Scrollcast free?",
              "The download is free, but the app needs a Scrollcast Pro subscription: $4.99 a week, $7.99 a "
-             "month or $39.99 a year in the U.S. The yearly plan starts with a 7-day free trial."),
+             "month or $39.99 a year in the U.S., on the App Store as on Google Play. The yearly plan starts with "
+             "a 7-day free trial."),
+            ("Is Scrollcast available on Android?",
+             "Yes. Scrollcast is on Google Play for phones and tablets with Android 10 or later: the text under the "
+             "lens, Follow my voice (beta, Android 13 or later), practice mode, mirror mode, sideways filming, and "
+             "Word and text import, plus PDF on recent Android versions. Captions, trimming and the writing "
+             "assistant are only on iPhone for now."),
             ("Does the text follow my voice?",
              "Yes. Follow my voice (beta) moves the text as you speak and waits when you pause. Recognition "
-             "runs on your iPhone. If your language isn't available offline, the text scrolls at a fixed speed."),
+             "runs on your phone. If your language isn't available offline, the text scrolls at a fixed speed."),
             ("Are my scripts and videos private?",
              "Yes. Scrollcast has no account, no ads and no tracking. Your scripts and videos stay on your "
-             "iPhone, and the app works offline."),
+             "phone, and the app works offline."),
             ("Which iPhones are supported?",
              "Any iPhone with iOS 17 or later. Auto framing needs a compatible iPhone, and the writing "
              "assistant needs Apple Intelligence on iOS 26 or later."),
             ("Can I add captions to my video?",
-             "Yes. Scrollcast generates captions on your iPhone, matched to your script. You can edit them and "
+             "Yes, on iPhone. Scrollcast generates captions on your phone, matched to your script. You can edit them and "
              "burn them into the video, in vertical, square, 4:5 or 16:9 format."),
             ("Can I use a Bluetooth remote or a keyboard?",
              "Yes. Space pauses the text, the arrow keys go to the previous or next sentence, and Return "
@@ -169,8 +182,9 @@ T = {
              "The app is available in 10 languages: English, French, Spanish, Portuguese, Arabic, Hindi, "
              "Bengali, Urdu, Russian and Simplified Chinese."),
             ("How do I cancel my subscription?",
-             "Open the Settings app on your iPhone, tap your name, then Subscriptions, then Scrollcast Pro. "
-             "Cancel at least 24 hours before the renewal date."),
+             "On iPhone, open the Settings app, tap your name, then Subscriptions, then Scrollcast Pro. On Android, "
+             "open Google Play, tap your profile picture, then Payments & subscriptions. Cancel at least 24 hours "
+             "before the renewal date."),
             ("Was Scrollcast called PromptCam?",
              "Yes. Scrollcast was first published as PromptCam (TELEPromptCam Pro) and was renamed Scrollcast "
              "in November 2026. It is the same app, from the same developer."),
@@ -180,8 +194,9 @@ T = {
         "made": "Scrollcast is made in Québec, Canada, by",
         "support": "Support", "privacy": "Privacy policy", "contact": "Contact",
         "support_href": COMPANY + "/promptcam/support.html#english", "privacy_href": COMPANY + "/promptcam/confidentialite.html",
-        "updated": "Page updated on December 24, 2026 · App version 2.0.3.",
-        "trademark": "Apple, iPhone, Apple Intelligence and App Store are trademarks of Apple Inc.",
+        "updated": "Page updated on December 29, 2026 · iPhone version 2.0.3 · Android version 1.0.0.",
+        "trademark": ("Apple, iPhone, Apple Intelligence and App Store are trademarks of Apple Inc. Android and "
+                      "Google Play are trademarks of Google LLC."),
         "breadcrumb_home": "Home",
         "category": "Teleprompter",
     },
@@ -189,21 +204,21 @@ T = {
         "lang": "fr-CA", "og_locale": "fr_CA", "og_alt": "en_CA",
         "path": "/fr/", "other_path": "/", "other_label": "English",
         "other_hreflang": "en", "home": COMPANY + "/",
-        "title": "Scrollcast — Téléprompteur pour iPhone : lisez votre texte face caméra",
-        "description": ("Scrollcast est une app de téléprompteur pour iPhone. Votre texte défile juste sous la "
-                        "caméra avant : vous gardez le regard vers l’objectif. Essai gratuit de 7 jours."),
-        "og_title": "Scrollcast — le téléprompteur iPhone qui garde vos yeux vers l’objectif",
+        "title": "Scrollcast — Téléprompteur pour iPhone et Android",
+        "description": ("Téléprompteur pour iPhone et Android. Votre texte défile juste sous la caméra avant : vous "
+                        "gardez le regard vers l’objectif. Essai gratuit de 7 jours."),
+        "og_title": "Scrollcast — le téléprompteur qui garde vos yeux vers l’objectif",
         "og_image": "og-scrollcast-fr.jpg",
         "skip": "Aller au contenu",
         "brand_label": "Retour à l’accueil d’Applications John Maibwe",
         "nav_store": "App Store",
-        "app_line": "Téléprompteur pour iPhone",
+        "app_line": "Téléprompteur pour iPhone et Android",
         "h1": "Lisez votre texte en regardant l’objectif",
-        "lead": ("Scrollcast est une app de téléprompteur pour iPhone. Votre texte s’affiche juste sous la "
+        "lead": ("Scrollcast est une app de téléprompteur pour iPhone et Android. Votre texte s’affiche juste sous la "
                  "caméra avant pendant que vous filmez : vous gardez le contact visuel, sans apprendre par cœur, "
                  "et vous faites moins de prises."),
-        "btn_small": "Télécharger dans l’", "btn_big": "App Store",
-        "facts": ["iPhone · iOS 17 ou plus récent", "10 langues", "Sans compte, sans pub",
+        "btn_small": "Télécharger dans l’", "btn_big": "App Store", "play_small": "Disponible sur",
+        "facts": ["iPhone · iOS 17 ou plus récent", "Android 10 ou plus récent", "10 langues", "Sans compte, sans pub",
                   "Essai gratuit de 7 jours (forfait annuel)"],
         "hero_alt": "Scrollcast sur iPhone : le texte défile juste sous la caméra, avec le réglage de vitesse en bas (interface en anglais)",
         "how_h2": "Comment lire un texte en regardant la caméra sur iPhone",
@@ -254,6 +269,9 @@ T = {
         ],
         "remote": ("Fonctionne avec un clavier ou une télécommande Bluetooth : Espace met le texte en pause, les "
                    "flèches passent à la phrase précédente ou suivante, Retour lance ou arrête l’enregistrement."),
+        "android_note": ("Seulement sur iPhone pour l’instant : les sous-titres, la coupe, les dossiers, les repères, le "
+                         "mode plan, l’assistant d’écriture, le cadrage automatique et la 4K. L’app Android importe aussi "
+                         "les fichiers Word, et filme jusqu’en Full HD."),
         "gallery_h2": "Sur iPhone",
         "gallery": [("02-scripts", "Vos scripts, prêts à tourner", "Liste des scripts de Scrollcast, avec un bouton Tourner (interface en anglais)"),
                     ("03-editor", "Écrivez et mettez en forme", "Éditeur de texte de Scrollcast (interface en anglais)"),
@@ -271,14 +289,14 @@ T = {
         "per": ["par semaine", "par mois", "par an"],
         "trial": "Essai gratuit de 7 jours",
         "best": "Le plus avantageux",
-        "price_note": ("Prix en dollars américains de l’App Store des États-Unis ; l’App Store affiche le prix "
-                       "dans votre devise (au Canada, 49,99 $ CA par an). L’abonnement se renouvelle "
-                       "automatiquement, sauf si vous l’annulez au moins 24 heures avant la fin de la période "
-                       "en cours, dans les réglages de votre compte App Store."),
+        "price_note": ("Prix en dollars américains ; l’App Store et Google Play affichent le prix dans votre devise "
+                       "(au Canada, 49,99 $ CA par an dans l’App Store). L’abonnement se renouvelle automatiquement, "
+                       "sauf si vous l’annulez au moins 24 heures avant la fin de la période en cours, dans votre "
+                       "compte App Store ou Google Play. Chaque boutique vend son propre abonnement."),
         "faq_h2": "Questions",
         "faq": [
             ("Qu’est-ce que Scrollcast ?",
-             "Scrollcast est une app de téléprompteur pour iPhone créée par Applications John Maibwe (AJM), au "
+             "Scrollcast est une app de téléprompteur pour iPhone et Android créée par Applications John Maibwe (AJM), au "
              "Québec. Elle affiche votre texte juste sous la caméra avant pendant que vous filmez : vous lisez "
              "en regardant l’objectif."),
             ("Comment lire un texte en regardant la caméra sur iPhone ?",
@@ -287,20 +305,26 @@ T = {
              "toucher ou activez « Suivre ma voix » pour que le texte suive ce que vous dites."),
             ("Scrollcast est-elle gratuite ?",
              "Le téléchargement est gratuit, mais l’app demande un abonnement Scrollcast Pro : 4,99 $ US par "
-             "semaine, 7,99 $ US par mois ou 39,99 $ US par an (49,99 $ CA par an au Canada). Le forfait annuel "
-             "commence par un essai gratuit de 7 jours."),
+             "semaine, 7,99 $ US par mois ou 39,99 $ US par an, dans l’App Store comme sur Google Play. Le forfait "
+             "annuel commence par un essai gratuit de 7 jours."),
+            ("Scrollcast existe-t-elle sur Android ?",
+             "Oui. Scrollcast est sur Google Play, pour les téléphones et les tablettes avec Android 10 ou plus récent : "
+             "le texte sous l’objectif, « Suivre ma voix » (bêta, Android 13 ou plus récent), la répétition sans "
+             "caméra, le miroir, le téléphone couché, et l’import de fichiers Word et texte (PDF sur les versions "
+             "récentes d’Android). Les sous-titres, la coupe et l’assistant d’écriture sont seulement sur iPhone "
+             "pour l’instant."),
             ("Le texte peut-il suivre ma voix ?",
              "Oui. « Suivre ma voix » (bêta) fait avancer le texte quand vous parlez et l’arrête quand vous "
-             "faites une pause. La reconnaissance se fait sur votre iPhone. Si votre langue n’est pas "
+             "faites une pause. La reconnaissance se fait sur votre téléphone. Si votre langue n’est pas "
              "disponible hors ligne, le texte défile à vitesse fixe."),
             ("Mes textes et mes vidéos restent-ils privés ?",
              "Oui. Scrollcast n’a ni compte, ni publicité, ni pistage. Vos scripts et vos vidéos restent sur "
-             "votre iPhone, et l’app fonctionne hors ligne."),
+             "votre téléphone, et l’app fonctionne hors ligne."),
             ("Quels iPhone sont compatibles ?",
              "Tout iPhone sous iOS 17 ou plus récent. Le cadrage automatique demande un iPhone compatible, et "
              "l’assistant d’écriture demande Apple Intelligence sous iOS 26 ou plus récent."),
             ("Puis-je ajouter des sous-titres à ma vidéo ?",
-             "Oui. Scrollcast crée les sous-titres sur votre iPhone, alignés sur votre texte. Vous pouvez les "
+             "Oui, sur iPhone. Scrollcast crée les sous-titres sur votre téléphone, alignés sur votre texte. Vous pouvez les "
              "modifier et les incruster dans la vidéo, en format vertical, carré, 4:5 ou 16:9."),
             ("Puis-je utiliser une télécommande Bluetooth ou un clavier ?",
              "Oui. Espace met le texte en pause, les flèches passent à la phrase précédente ou suivante, et "
@@ -309,8 +333,9 @@ T = {
              "L’app est offerte en 10 langues : anglais, français, espagnol, portugais, arabe, hindi, bengali, "
              "ourdou, russe et chinois simplifié."),
             ("Comment annuler mon abonnement ?",
-             "Ouvrez Réglages sur votre iPhone, touchez votre nom, puis Abonnements, puis Scrollcast Pro. "
-             "Annulez au moins 24 heures avant la date de renouvellement."),
+             "Sur iPhone, ouvrez Réglages, touchez votre nom, puis Abonnements, puis Scrollcast Pro. Sur Android, "
+             "ouvrez Google Play, touchez votre photo de profil, puis Paiements et abonnements. Annulez au moins "
+             "24 heures avant la date de renouvellement."),
             ("Scrollcast s’appelait-elle PromptCam ?",
              "Oui. Scrollcast a d’abord été publiée sous le nom PromptCam (TELEPromptCam Pro), puis renommée "
              "Scrollcast en novembre 2026. C’est la même app, du même développeur."),
@@ -320,8 +345,9 @@ T = {
         "made": "Scrollcast est conçue au Québec par",
         "support": "Assistance", "privacy": "Confidentialité", "contact": "Contact",
         "support_href": COMPANY + "/promptcam/support.html", "privacy_href": COMPANY + "/promptcam/confidentialite.html",
-        "updated": "Page mise à jour le 24 décembre 2026 · Version de l’app : 2.0.3.",
-        "trademark": "Apple, iPhone, Apple Intelligence et App Store sont des marques d’Apple Inc.",
+        "updated": "Page mise à jour le 29 décembre 2026 · Version iPhone : 2.0.3 · Version Android : 1.0.0.",
+        "trademark": ("Apple, iPhone, Apple Intelligence et App Store sont des marques d’Apple Inc. Android et Google "
+                      "Play sont des marques de Google LLC."),
         "breadcrumb_home": "Accueil",
         "category": "Téléprompteur",
     },
@@ -352,8 +378,8 @@ def jsonld(t: dict) -> str:
          "alternateName": ["Scrollcast", "PromptCam", "TELEPromptCam Pro"],
          "description": T["en"]["lead"], "url": SITE + "/",
          "applicationCategory": "MultimediaApplication", "applicationSubCategory": "Teleprompter",
-         "operatingSystem": "iOS 17.0 or later", "softwareVersion": VERSION,
-         "downloadUrl": APP_STORE, "installUrl": APP_STORE, "sameAs": [APP_STORE],
+         "operatingSystem": "iOS 17.0 or later, Android 10 or later", "softwareVersion": VERSION,
+         "downloadUrl": [APP_STORE, GOOGLE_PLAY], "installUrl": [APP_STORE, GOOGLE_PLAY], "sameAs": [APP_STORE, GOOGLE_PLAY],
          "image": SITE + ASSETS + "/icon-512.png",
          "screenshot": [SITE + ASSETS + f"/{s}.webp" for s in SHOTS],
          "inLanguage": LANGUAGES, "isAccessibleForFree": False, "offers": offers,
@@ -373,9 +399,17 @@ def jsonld(t: dict) -> str:
     return data.replace("</", "<\\/")
 
 
-def store_button(t: dict) -> str:
-    return (f'<a class="btn" href="{APP_STORE}" rel="noopener">{APPLE_SVG}'
-            f'<span><small>{e(t["btn_small"])}</small>{e(t["btn_big"])}</span></a>')
+def play(place: str) -> str:
+    """Google Play link that says where the visit comes from, as on johnmaibwe.com (tools/applications/build.py)."""
+    origin = f"utm_source=scrollcast.johnmaibwe.com&utm_medium=site&utm_campaign={place}"
+    return f"{GOOGLE_PLAY}&{origin}&referrer={quote(origin)}"
+
+
+def store_buttons(t: dict, place: str) -> str:
+    return (f'<div class="stores"><a class="btn" href="{APP_STORE}" rel="noopener">{APPLE_SVG}'
+            f'<span><small>{e(t["btn_small"])}</small>{e(t["btn_big"])}</span></a>'
+            f'<a class="btn" href="{e(play(place))}" rel="noopener">{PLAY_SVG}'
+            f'<span><small>{e(t["play_small"])}</small>Google Play</span></a></div>')
 
 
 def alternates(paths: dict) -> dict:
@@ -458,7 +492,8 @@ def page(code: str) -> str:
       </a>
       <nav aria-label="Scrollcast">
         <a href="{t['other_path']}" hreflang="{t['other_hreflang']}" lang="{t['other_hreflang']}">{e(t['other_label'])}</a>
-        <a href="{APP_STORE}" rel="noopener">{e(t['nav_store'])}</a>
+        <a class="shop" href="{APP_STORE}" rel="noopener">{e(t['nav_store'])}</a>
+        <a class="shop" href="{e(play("nav"))}" rel="noopener">Google Play</a>
       </nav>
     </div>
   </header>
@@ -473,7 +508,7 @@ def page(code: str) -> str:
           </div>
           <h1 id="h1">{e(t['h1'])}</h1>
           <p class="lead">{e(t['lead'])}</p>
-          {store_button(t)}
+          {store_buttons(t, "top")}
           <p class="trial"><a href="{PROMPTER[code]['tool_path']}">{e(PROMPTER[code]['link'])}</a></p>
           <ul class="facts" role="list">{facts}</ul>
         </div>
@@ -499,6 +534,7 @@ def page(code: str) -> str:
 {chr(10).join(feats)}
         </div>
         <p class="note">{e(t['remote'])}</p>
+        <p class="note">{e(t['android_note'])}</p>
       </div>
     </section>
 
@@ -545,7 +581,7 @@ def page(code: str) -> str:
         <div class="cta-box">
         <h2 id="cta">{e(t['cta_h2'])}</h2>
         <p>{e(t['cta_p'])}</p>
-        {store_button(t)}
+        {store_buttons(t, "end")}
         </div>
       </div>
     </section>
@@ -586,7 +622,7 @@ def icon(name: str, css: str = "icon") -> str:
 
 
 def prompter(code: str) -> str:
-    """The page of the online teleprompter. Shared texts (footer, store button) come from T when it speaks the language."""
+    """The page of the online teleprompter. Shared texts (footer, store buttons) come from T when it speaks the language."""
     t = {**T.get(code, {}), **PROMPTER[code]}
     t.pop("og_title", None), t.pop("og_alt", None)
     u, paths = t["ui"], {c: PROMPTER[c]["tool_path"] for c in PROMPTER}
@@ -656,7 +692,7 @@ def prompter(code: str) -> str:
         <div class="next">
           <img src="{ASSETS}/icon-512.webp" width="64" height="64" alt="">
           <p><strong>{e(t['next'])}</strong>{e(t['next_text'])}</p>
-          {store_button(t)}
+          {store_buttons(t, "prompter")}
         </div>
       </div>
     </section>

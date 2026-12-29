@@ -1,26 +1,28 @@
 # Applications John Maibwe (AJM)
 
-> Applications John Maibwe (AJM) is a software studio in Québec, Canada. It builds web and mobile apps, custom software and AI automations, and publishes its own apps, including Scrollcast, a teleprompter app for iPhone.
+> Applications John Maibwe (AJM) is a software studio in Québec, Canada. It builds web and mobile apps, custom software and AI automations, and publishes its own apps, including Scrollcast, a teleprompter app for iPhone and Android.
 
-## Scrollcast: Teleprompter (iPhone)
+## Scrollcast: Teleprompter (iPhone, Android)
 
-Scrollcast is a teleprompter app for iPhone. It shows your script right below the front camera while you record, so you read your text while looking into the lens.
+Scrollcast is a teleprompter app for iPhone and Android. It shows your script right below the front camera while you record, so you read your text while looking into the lens.
 
 - [Scrollcast product page (English)](https://scrollcast.johnmaibwe.com/): features, price, FAQ
 - [Scrollcast, page en français](https://scrollcast.johnmaibwe.com/fr/)
 - [Free online teleprompter](https://scrollcast.johnmaibwe.com/online-teleprompter/): paste a script and read it full screen in any browser; speed, text size, mirror mode, keyboard control, no account. Also in [French](https://scrollcast.johnmaibwe.com/fr/prompteur-en-ligne/), [Spanish](https://scrollcast.johnmaibwe.com/es/teleprompter-online/) and [Portuguese](https://scrollcast.johnmaibwe.com/pt/teleprompter-online/)
 - [Scrollcast on the App Store](https://apps.apple.com/app/scrollcast-teleprompter/id6762070943)
+- [Scrollcast on Google Play](https://play.google.com/store/apps/details?id=com.johnmaibwe.scrollcast)
 - [Support](https://johnmaibwe.com/promptcam/support.html): subscription, trial, restore, camera permissions (French, then English)
-- [Privacy policy](https://johnmaibwe.com/promptcam/confidentialite.html): no data collected; scripts and videos stay on the iPhone
+- [Privacy policy](https://johnmaibwe.com/promptcam/confidentialite.html): no data collected; scripts and videos stay on the iPhone. [Android privacy policy](https://johnmaibwe.com/promptcam/confidentialite-android.html): the app has no Internet permission
 
-Key facts (December 2026, app version 2.0.3):
-- Platform: iPhone, iOS 17 or later. 10 languages: English, French, Spanish, Portuguese, Arabic, Hindi, Bengali, Urdu, Russian, Simplified Chinese.
+Key facts (January 2027, iPhone version 2.0.3, Android version 1.0.0):
+- Platforms: iPhone with iOS 17 or later; phones and tablets with Android 10 or later. 10 languages: English, French, Spanish, Portuguese, Arabic, Hindi, Bengali, Urdu, Russian, Simplified Chinese.
 - Teleprompter: text scrolls just under the front camera, speed adjustable while recording, one-tap pause, countdown, record or rehearse with the camera off.
-- Follow my voice (beta): the text follows your speech, with on-device speech recognition.
-- Scripts: unlimited, folders, favorites, text and PDF import, outline mode, on-device writing assistant (Apple Intelligence, iOS 26 or later).
-- Takes: trim, captions generated on the iPhone and burned into the video, formats 9:16, 1:1, 4:5 and 16:9, up to 4K, auto framing on compatible iPhones, keyboard or Bluetooth remote.
+- Follow my voice (beta): the text follows your speech, with on-device speech recognition (Android 13 or later on Android).
+- Scripts on iPhone: unlimited, folders, favorites, text and PDF import, outline mode, on-device writing assistant (Apple Intelligence, iOS 26 or later).
+- Takes on iPhone: trim, captions generated on the iPhone and burned into the video, formats 9:16, 1:1, 4:5 and 16:9, up to 4K, auto framing on compatible iPhones, keyboard or Bluetooth remote.
+- On Android: unlimited scripts, favorites, Word and text import (PDF on recent Android versions), mirror mode, portrait or landscape, up to Full HD, keyboard or Bluetooth remote. No captions, trimming, folders, outline mode, writing assistant, auto framing or 4K for now.
 - Privacy: no account, no ads, no tracking, works offline.
-- Price: Scrollcast Pro subscription required: US$4.99 per week, US$7.99 per month or US$39.99 per year, with a 7-day free trial on the yearly plan.
+- Price: Scrollcast Pro subscription required on both stores: US$4.99 per week, US$7.99 per month or US$39.99 per year, with a 7-day free trial on the yearly plan.
 - Formerly named PromptCam (TELEPromptCam Pro); renamed Scrollcast in November 2026.
 
 ## Company
