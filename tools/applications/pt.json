@@ -109,6 +109,28 @@
         ["Posso enviar o que eu toco?", "Sim. Grave sua melodia e toque em Enviar: a outra pessoa recebe um link, ouve no navegador e vê suas notas caírem sobre as teclas."],
         ["O Pianova é grátis?", "O piano de cauda e 5 músicas são grátis. Uma compra única desbloqueia tudo, sem assinatura."]
       ]
+    },
+    "velvet": {
+      "kind": "Diário com cadeado",
+      "title": "Velvet — Diário pessoal com senha, no Android",
+      "description": "Velvet é um diário para Android, fechado com senha ou com a sua digital. Humor, texto e fotos ficam no celular. Sem conta e sem anúncios.",
+      "h1": "Um diário que só abre para você",
+      "lead": "Uma senha ou a sua digital, e a página se abre. Um humor, algumas palavras, uma foto: dez segundos bastam, e tudo é salvo enquanto você escreve.",
+      "bref": "Velvet é um aplicativo Android para manter um diário pessoal e privado. Ele se fecha com uma senha de quatro dígitos, ou com a digital ou o rosto se o celular permitir, e suas páginas não aparecem na lista de aplicativos recentes. Você anota um humor, um texto e fotos; uma ideia de escrita diferente a cada dia ajuda quando a página está em branco. A busca encontra qualquer página, e “Neste dia” mostra o que você escreveu na mesma data em outro ano. Tudo fica no celular: sem conta, sem servidor e sem anúncios. As dez primeiras páginas são gratuitas; depois, uma compra única libera o resto, sem assinatura.",
+      "facts": ["Android", "20 idiomas", "Sem conta e sem anúncios", "10 primeiras páginas grátis"],
+      "features": [
+        ["Bem fechado", "Senha de quatro dígitos, digital ou rosto", "Bloqueia assim que você sai do aplicativo, ou depois de um ou cinco minutos", "Nada aparece na lista de aplicativos recentes", "Depois de cinco senhas erradas, é preciso esperar para tentar de novo"],
+        ["Fácil de manter", "Humor, texto e fotos", "Uma ideia de escrita diferente a cada dia", "A página é salva enquanto você escreve", "Um lembrete na hora que você escolher, se quiser"],
+        ["Seu por muitos anos", "Busca em todas as páginas", "“Neste dia”: o que você escreveu na mesma data", "Backup em um arquivo, para guardar onde quiser", "Todo o diário em PDF, com o Velvet Pro"]
+      ],
+      "shots": ["Velvet: a tela da senha, que protege o diário", "Velvet: as páginas do mês, com um humor e uma foto", "Velvet: uma página com seu humor, seu texto e duas fotos"],
+      "faq": [
+        ["O que acontece se eu esquecer a senha?", "Se a digital ou o rosto estiver ativado, você pode escolher uma nova senha. Se não, ninguém consegue abrir o diário, nem nós: é preciso apagar tudo e restaurar o último backup. Ative a digital e faça um backup de vez em quando."],
+        ["Outra pessoa pode ler minhas páginas?", "Elas ficam no seu celular: não há conta nem servidor, e nada é enviado para nós. Já o arquivo de backup não é protegido pela sua senha: guarde-o em um lugar seguro."],
+        ["Como levar meu diário para outro celular?", "Nas configurações, toque em “Fazer backup” e envie o arquivo para onde quiser, por exemplo para o Google Drive. No celular novo, toque em “Restaurar um backup”."],
+        ["O que escrever em um diário?", "Três linhas bastam: o que você fez, uma frase que ouviu, o que fez bem. O Velvet sugere uma ideia por dia, e nosso calendário gratuito “31 perguntas” ajuda a criar o hábito."],
+        ["O Velvet é grátis?", "O download e as suas dez primeiras páginas são gratuitos. Depois, uma compra única libera o Velvet Pro: páginas sem limite e todo o diário em PDF. Não há assinatura, e você sempre pode ler suas páginas."]
+      ]
     }
   },
   "outils": {

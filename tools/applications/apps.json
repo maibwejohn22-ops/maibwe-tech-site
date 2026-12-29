@@ -714,5 +714,151 @@
     ]
    ]
   }
+ },
+ "velvet": {
+  "name": "Velvet",
+  "package": "com.maibwetech.velvet",
+  "repo": "velvet-diary",
+  "dir": "store/screenshots",
+  "files": [
+   "android_{lg}_1.jpg",
+   "android_{lg}_2.jpg",
+   "android_{lg}_3.jpg"
+  ],
+  "shot": [
+   540,
+   960
+  ],
+  "accent": "#7a3fa4",
+  "glow": "#3a1650",
+  "category": "LifestyleApplication",
+  "fr": {
+   "kind": "Journal intime avec cadenas",
+   "title": "Velvet — Journal intime privé avec un code, sur Android",
+   "description": "Velvet est un journal intime pour Android, fermé par un code ou votre empreinte. Humeur, texte et photos restent sur le téléphone. Ni compte, ni pub.",
+   "h1": "Un journal intime qui ne s’ouvre que pour vous",
+   "lead": "Un code ou votre empreinte, et la page s’ouvre. Une humeur, quelques mots, une photo : dix secondes suffisent, et tout s’enregistre pendant que vous écrivez.",
+   "bref": "Velvet est une application Android pour tenir un journal intime privé. Elle se ferme avec un code à quatre chiffres, ou avec l’empreinte ou le visage si le téléphone le permet, et vos pages ne se voient pas dans la liste des applications récentes. On y note une humeur, un texte et des photos ; une idée d’écriture différente chaque jour aide à ne pas rester devant une page blanche. La recherche retrouve n’importe quelle page, et « Ce jour-là » montre ce que vous écriviez à la même date une autre année. Tout reste sur le téléphone : ni compte, ni serveur, ni publicité. Les dix premières pages sont gratuites, puis un achat unique débloque le reste, sans abonnement.",
+   "facts": [
+    "Android",
+    "20 langues",
+    "Sans compte, sans pub",
+    "10 premières pages gratuites"
+   ],
+   "features": [
+    [
+     "Vraiment fermé",
+     "Code à quatre chiffres, empreinte ou visage",
+     "Verrouillage dès que vous quittez l’application, ou après une ou cinq minutes",
+     "Rien ne se voit dans la liste des applications récentes",
+     "Après cinq mauvais codes, il faut attendre avant de réessayer"
+    ],
+    [
+     "Facile à tenir",
+     "Humeur, texte et photos",
+     "Une idée d’écriture différente chaque jour",
+     "La page s’enregistre pendant que vous écrivez",
+     "Un rappel à l’heure de votre choix, si vous le voulez"
+    ],
+    [
+     "À vous pour longtemps",
+     "Recherche dans toutes les pages",
+     "« Ce jour-là » : ce que vous écriviez à la même date",
+     "Sauvegarde dans un fichier, à garder où vous voulez",
+     "Tout le journal en PDF, avec Velvet Pro"
+    ]
+   ],
+   "shots": [
+    "Velvet : l’écran du code, qui protège le journal",
+    "Velvet : les pages du mois, avec une humeur et une photo",
+    "Velvet : une page avec son humeur, son texte et deux photos"
+   ],
+   "faq": [
+    [
+     "Que se passe-t-il si j’oublie mon code ?",
+     "Si l’empreinte ou le visage est activé, vous pouvez choisir un nouveau code. Sinon, personne ne peut ouvrir le journal, pas même nous : il faut tout effacer, puis restaurer votre dernière sauvegarde. Activez l’empreinte, et faites une sauvegarde de temps en temps."
+    ],
+    [
+     "Quelqu’un d’autre peut-il lire mes pages ?",
+     "Elles restent sur votre téléphone : il n’y a ni compte ni serveur, et rien ne nous est envoyé. Le fichier de sauvegarde, lui, n’est pas protégé par votre code : gardez-le dans un endroit sûr."
+    ],
+    [
+     "Comment garder mon journal quand je change de téléphone ?",
+     "Dans les réglages, touchez « Sauvegarder », et envoyez le fichier où vous voulez, par exemple sur Google Drive. Sur le nouveau téléphone, touchez « Restaurer une sauvegarde »."
+    ],
+    [
+     "Que mettre dans un journal intime ?",
+     "Trois lignes suffisent : ce que vous avez fait, une phrase entendue, ce qui vous a fait du bien. Velvet propose une idée chaque jour, et notre calendrier gratuit « 31 questions » aide à prendre l’habitude."
+    ],
+    [
+     "Velvet est-il gratuit ?",
+     "Le téléchargement et vos dix premières pages sont gratuits. Ensuite, un achat unique débloque Velvet Pro : des pages sans limite et tout le journal en PDF. Il n’y a pas d’abonnement, et vos pages restent toujours lisibles."
+    ]
+   ]
+  },
+  "en": {
+   "kind": "Private diary with a lock",
+   "title": "Velvet — Private Diary with a Passcode, on Android",
+   "description": "Velvet is a diary app for Android, locked with a passcode or your fingerprint. Moods, text and photos stay on your phone. No account, no ads.",
+   "h1": "A diary that opens only for you",
+   "lead": "A passcode or your fingerprint, and the page opens. A mood, a few words, a photo: ten seconds are enough, and everything is saved as you type.",
+   "bref": "Velvet is an Android app for keeping a private diary. It locks with a four-digit passcode, or with a fingerprint or face if the phone has them, and your pages do not show in the list of recent apps. You note a mood, some text and photos; a different writing prompt every day helps when the page is blank. Search finds any page again, and “On this day” shows what you wrote on the same date in another year. Everything stays on the phone: no account, no server, no ads. The first ten pages are free, then a one-time purchase unlocks the rest, with no subscription.",
+   "facts": [
+    "Android",
+    "20 languages",
+    "No account, no ads",
+    "First 10 pages free"
+   ],
+   "features": [
+    [
+     "Really locked",
+     "Four-digit passcode, fingerprint or face",
+     "Locks as soon as you leave the app, or after one or five minutes",
+     "Nothing shows in the list of recent apps",
+     "After five wrong passcodes, you have to wait before trying again"
+    ],
+    [
+     "Easy to keep",
+     "Mood, text and photos",
+     "A different writing prompt every day",
+     "Your page is saved as you type",
+     "A reminder at the time you choose, if you want one"
+    ],
+    [
+     "Yours for years",
+     "Search every page",
+     "“On this day”: what you wrote on the same date",
+     "Back up to a file, and keep it where you like",
+     "Your whole diary as a PDF, with Velvet Pro"
+    ]
+   ],
+   "shots": [
+    "Velvet: the passcode screen that protects the diary",
+    "Velvet: the pages of the month, each with a mood and a photo",
+    "Velvet: a page with its mood, its text and two photos"
+   ],
+   "faq": [
+    [
+     "What happens if I forget my passcode?",
+     "If fingerprint or face unlock is on, you can choose a new passcode. If not, nobody can open the diary, not even us: you have to erase everything, then restore your latest backup. Turn on your fingerprint, and make a backup from time to time."
+    ],
+    [
+     "Can anyone else read my pages?",
+     "They stay on your phone: there is no account and no server, and nothing is sent to us. The backup file, however, is not protected by your passcode, so keep it somewhere safe."
+    ],
+    [
+     "How do I keep my diary when I change phones?",
+     "In the settings, tap “Back up” and send the file wherever you like, for example to Google Drive. On the new phone, tap “Restore a backup”."
+    ],
+    [
+     "What should I write in a diary?",
+     "Three lines are enough: what you did, something you heard, what made you feel good. Velvet suggests an idea every day, and our free “31 journal prompts” calendar helps you build the habit."
+    ],
+    [
+     "Is Velvet free?",
+     "The download and your first ten pages are free. After that, a one-time purchase unlocks Velvet Pro: unlimited pages and your whole diary as a PDF. There is no subscription, and you can always read your pages."
+    ]
+   ]
+  }
  }
 }

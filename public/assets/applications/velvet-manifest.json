@@ -1,0 +1,28 @@
+{
+  "name": "Velvet",
+  "short_name": "Velvet",
+  "start_url": "/velvet/",
+  "display": "browser",
+  "background_color": "#05070d",
+  "theme_color": "#05070d",
+  "icons": [
+    {
+      "src": "/assets/applications/velvet-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/applications/velvet-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "prefer_related_applications": true,
+  "related_applications": [
+    {
+      "platform": "play",
+      "id": "com.maibwetech.velvet",
+      "url": "https://play.google.com/store/apps/details?id=com.maibwetech.velvet&utm_source=johnmaibwe.com&utm_medium=site&utm_campaign=velvet-fenetre&referrer=utm_source%3Djohnmaibwe.com%26utm_medium%3Dsite%26utm_campaign%3Dvelvet-fenetre"
+    }
+  ]
+}

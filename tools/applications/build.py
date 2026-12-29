@@ -32,7 +32,7 @@ Outputs (never edit them by hand, they are overwritten):
     public/<app>/<comparison>/    our app next to better known ones, below its online tool (lunavo, pianova, kleara,
                                   pagelo)
     public/pianova/<keyboard>/    a piano keyboard to print; its PDF files (--pdf only)
-    public/<app>/<challenge>/     31 small tasks to tick (pianova, kleara); the calendar to print (--defis only)
+    public/<app>/<challenge>/     31 small tasks to tick (pianova, kleara, velvet); the calendar to print (--defis only)
     public/pianova/<88 days>/     a piano that gains one key a day until Piano Day; the keyboard to colour
                                   in (--jours only)
     public/pianova/<record>/      records a tune on the online piano and puts it in a link; the same page plays
@@ -203,15 +203,15 @@ ADDED = {lg: texts["ui"] for group in (PARTLY, FIRE) for lg, texts in group.item
 WORDS = UI | {lg: dict(words, lang=lg, home="/en/") for lg, words in ADDED.items()}
 # Front pages: only the languages that the home page of the site does not speak.
 FRONT = {
-    "es": dict(title="Cinco apps para Android sin cuenta ni suscripción | AJM",
-               description="Piano, sonidos para dormir, control remoto de TV, escáner PDF y limpiador de fotos para Android. Sin cuenta, sin anuncios y sin suscripción.",
-               h1="Cinco apps para Android, sin cuenta ni suscripción",
-               lead="Un piano, sonidos para dormir, un control remoto para la TV, un escáner PDF y un limpiador de fotos. Se descargan gratis, no tienen anuncios y las versiones Pro se pagan una sola vez.",
+    "es": dict(title="Seis apps para Android sin cuenta ni suscripción | AJM",
+               description="Piano, sonidos para dormir, control remoto de TV, escáner PDF, diario íntimo y limpiador de fotos para Android. Sin cuenta, sin anuncios, sin suscripción.",
+               h1="Seis apps para Android, sin cuenta ni suscripción",
+               lead="Un piano, sonidos para dormir, un control remoto para la TV, un escáner PDF, un diario íntimo y un limpiador de fotos. Se descargan gratis, no tienen anuncios y las versiones Pro se pagan una sola vez.",
                apps="Las apps", tools="Prueba en línea, sin instalar nada"),
-    "pt": dict(title="Cinco apps para Android sem conta e sem assinatura | AJM",
-               description="Piano, sons para dormir, controle remoto de TV, scanner PDF e limpador de fotos para Android. Sem conta, sem anúncios e sem assinatura.",
-               h1="Cinco apps para Android, sem conta e sem assinatura",
-               lead="Um piano, sons para dormir, um controle remoto para a TV, um scanner PDF e um limpador de fotos. O download é grátis, não há anúncios e as versões Pro são pagas uma única vez.",
+    "pt": dict(title="Seis apps para Android sem conta e sem assinatura | AJM",
+               description="Piano, sons para dormir, controle remoto de TV, scanner PDF, diário e limpador de fotos para Android. Sem conta, sem anúncios e sem assinatura.",
+               h1="Seis apps para Android, sem conta e sem assinatura",
+               lead="Um piano, sons para dormir, um controle remoto para a TV, um scanner PDF, um diário e um limpador de fotos. O download é grátis, não há anúncios e as versões Pro são pagas uma única vez.",
                apps="Os apps", tools="Teste online, sem instalar nada"),
 }
 TOOL_UI = {
@@ -1873,7 +1873,7 @@ def challenge_pdf(slug: str, lg: str, paper: str) -> str:
 def challenge_page(slug: str, lg: str) -> str:
     app, t, c = APPS[slug], CHALLENGES[slug][lg], CHALLENGE_UI[lg]
     paths = {x: challenge_path(slug, x) for x in UI}
-    url, first = SITE + paths[lg], TOOLS[slug][lg]
+    url, first = SITE + paths[lg], TOOLS.get(slug, CHALLENGES[slug])[lg]  # An app without a tool says it in the challenge.
     place = f"{slug}-defi"
 
     def link(to: str) -> str:
@@ -3039,18 +3039,22 @@ def images() -> None:
     out = PUBLIC / IMG.lstrip("/")
     out.mkdir(parents=True, exist_ok=True)
     every = Image.new("RGB", (1200, 630), "#0b1328")
+    size = min(190, 1070 // len(APPS) - 25)
+    step, left = size + 25, (1225 - (size + 25) * len(APPS)) // 2
     for rank, (slug, app) in enumerate(APPS.items()):
         src = REPO.parent / app["repo"]
         icon = Image.open(src / "assets/icon.png").convert("RGB")
-        every.paste(icon.resize((190, 190), Image.LANCZOS), (65 + 220 * rank, 220))
+        every.paste(icon.resize((size, size), Image.LANCZOS), (left + step * rank, (630 - size) // 2))
         icon.resize((192, 192), Image.LANCZOS).save(out / f"{slug}-icon.webp", quality=88)
         for n in (192, 512):  # Manifest icons: Chrome wants PNG files.
             icon.resize((n, n), Image.LANCZOS).quantize(256, dither=Image.Dither.NONE).save(out / f"{slug}-icon-{n}.png", optimize=True)
+        # One folder per language, or the language in the name of the file.
+        picture = lambda src, lg, name, d=app["dir"]: src / d / name.format(lg=lg) if "{lg}" in name else src / d / lg / name
         for lg in app_paths(slug):
             for i, name in enumerate(app["files"], 1):
-                im = Image.open(src / app["dir"] / lg / name).convert("RGB")
+                im = Image.open(picture(src, lg, name)).convert("RGB")
                 im.resize(tuple(app["shot"]), Image.LANCZOS).save(out / f"{slug}-{lg}-{i}.webp", quality=80)
-            first = Image.open(src / app["dir"] / lg / app["files"][0]).convert("RGB")
+            first = Image.open(picture(src, lg, app["files"][0])).convert("RGB")
             card = Image.new("RGB", (1200, 630), app["glow"])
             first.thumbnail((640, 570), Image.LANCZOS)
             card.paste(icon.resize((300, 300), Image.LANCZOS), (110, 165))

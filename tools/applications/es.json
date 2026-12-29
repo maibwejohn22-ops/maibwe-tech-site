@@ -109,6 +109,28 @@
         ["¿Puedo enviar lo que toco?", "Sí. Graba tu melodía y toca Enviar: la otra persona recibe un enlace, escucha en su navegador y ve caer tus notas sobre las teclas."],
         ["¿Pianova es gratis?", "El piano de cola y 5 canciones son gratis. Un pago único desbloquea todo, sin suscripción."]
       ]
+    },
+    "velvet": {
+      "kind": "Diario íntimo con candado",
+      "title": "Velvet — Diario íntimo privado con código, en Android",
+      "description": "Velvet es un diario íntimo para Android, cerrado con un código o tu huella. Ánimo, texto y fotos se quedan en el teléfono. Sin cuenta ni anuncios.",
+      "h1": "Un diario íntimo que solo se abre para ti",
+      "lead": "Un código o tu huella, y la página se abre. Un ánimo, unas palabras, una foto: bastan diez segundos, y todo se guarda mientras escribes.",
+      "bref": "Velvet es una aplicación de Android para llevar un diario íntimo privado. Se cierra con un código de cuatro cifras, o con la huella o la cara si el teléfono lo permite, y tus páginas no se ven en la lista de aplicaciones recientes. Anotas un ánimo, un texto y fotos; una idea de escritura distinta cada día ayuda cuando la página está en blanco. La búsqueda encuentra cualquier página, y «Un día como hoy» muestra lo que escribiste en la misma fecha de otro año. Todo se queda en el teléfono: sin cuenta, sin servidor y sin anuncios. Las diez primeras páginas son gratis; después, un pago único desbloquea el resto, sin suscripción.",
+      "facts": ["Android", "20 idiomas", "Sin cuenta ni anuncios", "10 primeras páginas gratis"],
+      "features": [
+        ["Bien cerrado", "Código de cuatro cifras, huella o cara", "Se bloquea al salir de la aplicación, o después de uno o cinco minutos", "No se ve nada en la lista de aplicaciones recientes", "Tras cinco códigos incorrectos, hay que esperar para volver a probar"],
+        ["Fácil de llevar", "Ánimo, texto y fotos", "Una idea de escritura distinta cada día", "La página se guarda mientras escribes", "Un recordatorio a la hora que elijas, si lo quieres"],
+        ["Tuyo por muchos años", "Búsqueda en todas las páginas", "«Un día como hoy»: lo que escribiste en la misma fecha", "Copia de seguridad en un archivo, para guardarlo donde quieras", "Todo el diario en PDF, con Velvet Pro"]
+      ],
+      "shots": ["Velvet: la pantalla del código, que protege el diario", "Velvet: las páginas del mes, con un ánimo y una foto", "Velvet: una página con su ánimo, su texto y dos fotos"],
+      "faq": [
+        ["¿Qué pasa si olvido mi código?", "Si la huella o la cara están activadas, puedes elegir un código nuevo. Si no, nadie puede abrir el diario, ni siquiera nosotros: hay que borrarlo todo y restaurar tu última copia. Activa la huella y haz una copia de vez en cuando."],
+        ["¿Alguien más puede leer mis páginas?", "Se quedan en tu teléfono: no hay cuenta ni servidor, y no se nos envía nada. El archivo de la copia, en cambio, no está protegido por tu código: guárdalo en un lugar seguro."],
+        ["¿Cómo conservo mi diario al cambiar de teléfono?", "En los ajustes, toca «Copia de seguridad» y envía el archivo a donde quieras, por ejemplo a Google Drive. En el teléfono nuevo, toca «Restaurar una copia»."],
+        ["¿Qué se escribe en un diario íntimo?", "Bastan tres líneas: lo que hiciste, una frase que oíste, lo que te hizo bien. Velvet propone una idea cada día, y nuestro calendario gratuito «31 preguntas» ayuda a tomar la costumbre."],
+        ["¿Velvet es gratis?", "La descarga y tus diez primeras páginas son gratis. Después, un pago único desbloquea Velvet Pro: páginas sin límite y todo el diario en PDF. No hay suscripción, y siempre puedes leer tus páginas."]
+      ]
     }
   },
   "outils": {

@@ -451,8 +451,8 @@ starting point — keep the facts exact (§ 11). Reuse/adapt the current site's 
   au Québec pour les paroisses, les écoles, les organismes, les PME et les entrepreneurs, ici
   comme en Afrique francophone. »
 - CTAs: `.btn--primary` « Parlons de votre projet » → `#contact`; `.btn--ghost` « Voir nos applications » → `#apps`.
-- Small facts line under CTAs (real): « 6 applications sur l’App Store, 11 sur Google Play »
-  (numbers of 25 Dec 2026, see § 11).
+- Small facts line under CTAs (real): « 6 applications sur l’App Store, 12 sur Google Play »
+  (numbers of 28 Dec 2026, see § 11).
 - **The object:** one `.device-phone` (with `--shadow-3` and a soft gold glow behind), slightly turned
   in 3D (e.g. `rotateY(-14deg) rotateX(6deg)`). Its screen holds 4 real screenshots stacked
   (`ec-accueil` eager + `fetchpriority="high"`; `cr-accueil`, `vm-accueil`, `pc-teleprompteur` lazy)
@@ -538,8 +538,8 @@ starting point — keep the facts exact (§ 11). Reuse/adapt the current site's 
 ### 9.4 `apps` — theme `navy` (+ subtle `bg-signal` optional) — 7 products, ARIA tabs
 (Original brief. As built: a horizontal gallery, see the comment at the top of `sections/apps.html`.
 Since 2026-12-20 it has 8 products — PDF Origami is card 05, one screenshot only (the 700 KB budget
-has no room for a second). Since 2026-12-25 six more are named in the text above the cards — Meetika,
-Kleara, Zapio, Pagelo, Lunavo, Pianova — and the h2 reads « 14 produits ».)
+has no room for a second). Since 2026-12-29 seven more are named in the text above the cards — Meetika,
+Kleara, Zapio, Pagelo, Lunavo, Pianova, Velvet — and the h2 reads « 15 produits ».)
 - Head: eyebrow « Produits », h2 « Sept produits, <em>un même soin.</em> », lead « Certains sont
   déjà sur l’App Store et Google Play, d’autres sont en chemin — leur état est toujours indiqué
   clairement. »
@@ -593,7 +593,7 @@ Kleara, Zapio, Pagelo, Lunavo, Pianova — and the h2 reads « 14 produits ».)
 - Head: eyebrow « En chiffres », h2 « Des faits, <em>pas des promesses.</em> »
 - 6 figures in a grid with hairline dividers; number in Montserrat 800 at
   `clamp(4rem, 2rem + 8vw, 9rem)`, tracking −0.05em, label below (`--fg-muted`):
-  « 14 » produits développés ou en chemin · « 6 » applications sur l’App Store · « 11 » applications
+  « 15 » produits développés ou en chemin · « 6 » applications sur l’App Store · « 12 » applications
   sur Google Play (see § 11) · « 8 » services · « 2 » marchés — Québec · RDC et Afrique francophone ·
   « 360+ » téléchargements depuis avril 2026.
 - Footnote (small, muted): « Premiers téléchargements cumulés : 261 sur l’App Store et 104 sur
@@ -727,11 +727,11 @@ Test on the mobile preset: no horizontal scroll (`document.documentElement.scrol
 
 - **Also on the stores, in the text above the cards and not as cards:** Meetika (AI minutes of meetings and
   classes; iPhone, Android, web; https://meetika.johnmaibwe.com/fr, EN: `/en`), Kleara, Zapio, Pagelo,
-  Lunavo and Pianova (Android; their pages are on this site). Nexora Caisse has no page here.
-- **Numbers you may show:** 14 produits (the 8 cards and the 6 of the text) · 6 applications sur l’App Store (Église Connect, Campus RDC,
-  VillageMap RDC, Scrollcast, Meetika, Nexora Caisse) · 11 sur Google Play (the same without Scrollcast, plus
-  PDF Origami, Kleara, Zapio, Pagelo, Lunavo and Pianova), counted on the two developer pages on
-  25 Dec 2026 · 8 services · 2 marchés · « plus de 360 téléchargements depuis avril 2026 » (App Store
+  Lunavo, Pianova and Velvet (Android; their pages are on this site). Nexora Caisse has no page here.
+- **Numbers you may show:** 15 produits (the 8 cards and the 7 of the text) · 6 applications sur l’App Store (Église Connect, Campus RDC,
+  VillageMap RDC, Scrollcast, Meetika, Nexora Caisse) · 12 sur Google Play (the same without Scrollcast, plus
+  PDF Origami, Kleara, Zapio, Pagelo, Lunavo, Pianova and Velvet), counted on the two developer pages on
+  28 Dec 2026 · 8 services · 2 marchés · « plus de 360 téléchargements depuis avril 2026 » (App Store
   261 + Google Play 104 first-time downloads, to 7 Oct 2026, before PDF Origami). Nothing else: no
   client counts, no percentages, no « 100 % », no years of experience, no response times, no uptime.
 - **Infrastructure & trust:** own server hosted in Québec (OVHcloud, Beauharnois); Docker + Coolify;
