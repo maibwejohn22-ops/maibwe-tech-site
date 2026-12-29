@@ -210,7 +210,7 @@ Velvet is an Android app for keeping a private diary. It locks with a four-digit
 - Velvet in other languages: [Français](https://johnmaibwe.com/velvet/), [Español](https://johnmaibwe.com/es/velvet/), [Português](https://johnmaibwe.com/pt/velvet/)
 
 Key facts (December 2026):
-- Android; 20 languages; No account, no ads; First 10 pages free.
+- Android; 30 languages; No account, no ads; First 10 pages free.
 - Really locked: Four-digit passcode, fingerprint or face; Locks as soon as you leave the app, or after one or five minutes; Nothing shows in the list of recent apps; After five wrong passcodes, you have to wait before trying again.
 - Easy to keep: Mood, text and photos; A different writing prompt every day; Your page is saved as you type; A reminder at the time you choose, if you want one.
 - Yours for years: Search every page; “On this day”: what you wrote on the same date; Back up to a file, and keep it where you like; Your whole diary as a PDF, with Velvet Pro.

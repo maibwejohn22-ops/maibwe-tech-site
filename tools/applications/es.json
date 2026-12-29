@@ -117,7 +117,7 @@
       "h1": "Un diario íntimo que solo se abre para ti",
       "lead": "Un código o tu huella, y la página se abre. Un ánimo, unas palabras, una foto: bastan diez segundos, y todo se guarda mientras escribes.",
       "bref": "Velvet es una aplicación de Android para llevar un diario íntimo privado. Se cierra con un código de cuatro cifras, o con la huella o la cara si el teléfono lo permite, y tus páginas no se ven en la lista de aplicaciones recientes. Anotas un ánimo, un texto y fotos; una idea de escritura distinta cada día ayuda cuando la página está en blanco. La búsqueda encuentra cualquier página, y «Un día como hoy» muestra lo que escribiste en la misma fecha de otro año. Todo se queda en el teléfono: sin cuenta, sin servidor y sin anuncios. Las diez primeras páginas son gratis; después, un pago único desbloquea el resto, sin suscripción.",
-      "facts": ["Android", "20 idiomas", "Sin cuenta ni anuncios", "10 primeras páginas gratis"],
+      "facts": ["Android", "30 idiomas", "Sin cuenta ni anuncios", "10 primeras páginas gratis"],
       "features": [
         ["Bien cerrado", "Código de cuatro cifras, huella o cara", "Se bloquea al salir de la aplicación, o después de uno o cinco minutos", "No se ve nada en la lista de aplicaciones recientes", "Tras cinco códigos incorrectos, hay que esperar para volver a probar"],
         ["Fácil de llevar", "Ánimo, texto y fotos", "Una idea de escritura distinta cada día", "La página se guarda mientras escribes", "Un recordatorio a la hora que elijas, si lo quieres"],
