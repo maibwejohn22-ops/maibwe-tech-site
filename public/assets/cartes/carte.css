@@ -98,6 +98,7 @@
 .apres, .bas > .envoi { display: none; }
 .carte[data-vue="essai"] .bas > .envoi { display: flex; }
 .carte[data-vue="recue"][data-etat="jeu"] .apres { display: grid; gap: 14px; justify-items: center; width: 100%; max-width: 620px; animation: arrive 0.6s; }
+@media screen and (min-width: 1100px) and (min-height: 500px) { .carte[data-vue="recue"][data-etat="jeu"] .apres { max-width: 860px; } }
 @keyframes arrive { from { opacity: 0; } }
 .apres .suite { margin: 4px 0 0; width: 100%; text-align: left; background: rgba(0, 0, 0, 0.32); }
 .apres .suite p { color: #eadff0; font-size: 16px; line-height: 1.45; }
