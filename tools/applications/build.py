@@ -2760,7 +2760,8 @@ def fire_page(lg: str) -> str:
     paths = {x: fire_path(x) for x in FIRE}
     home = path("lunavo", lg if lg in app else "en")
     url, short = SITE + paths[lg], f"{SITE.split('//')[1]}/{t['court']}"
-    typed = lambda s: re.sub(r"(?<=\d) (?=M[Bo])", "\N{NO-BREAK SPACE}", linked(s)).replace("{court}", f'<strong class="uni">{short}</strong>')
+    television = play({"package": "com.maibwetech.lunavo.tv"}, "lunavo-feu")  # Another app, only for Google TV and Android TV.
+    typed = lambda s: re.sub(r"(?<=\d) (?=M[Bo])", "\N{NO-BREAK SPACE}", linked(s.replace("{tv}", television))).replace("{court}", f'<strong class="uni">{short}</strong>')
     faq = [(q, a.replace("{court}", short)) for q, a in t["faq"]]
     names = {name: title.replace("\N{SOFT HYPHEN}", "") for name, title in t["scenes"].items()}  # It only helps the captions.
     films = [
@@ -2998,8 +2999,10 @@ def sitemap() -> None:
     pictures |= {fire_path(lg): f"{SITE}{FILMS}/partage.jpg" for lg in FIRE}
     pictures |= {guide_path("zapio", lg, p["id"]): SITE + button_picture(p["id"]) for lg in BUTTON for p in BUTTON[lg]["pages"]}
     pictures |= {sign_path(lg): SITE + house_picture("affiche", lg) for lg in UI} | {scan_path(lg): SITE + scan_picture(lg) for lg in UI}
+    # Pages that changed after UPDATED: only their own date moves, and IndexNow is told only about them.
+    later = {fire_path(lg): "2026-12-30" for lg in FIRE}
     rows = "".join(
-        f"  <url><loc>{SITE + to}</loc><lastmod>{UPDATED}</lastmod><priority>0.8</priority>"
+        f"  <url><loc>{SITE + to}</loc><lastmod>{later.get(to, UPDATED)}</lastmod><priority>0.8</priority>"
         + "".join(f'<xhtml:link rel="alternate" hreflang="{code}" href="{link}"/>' for code, link in alternates(paths).items())
         + (f'<image:image xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"><image:loc>{pictures[to]}</image:loc></image:image>' if to in pictures else "")
         + "</url>\n" for paths in addresses() for to in paths.values())
