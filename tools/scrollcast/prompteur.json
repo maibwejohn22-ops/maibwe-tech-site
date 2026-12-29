@@ -15,7 +15,7 @@
       "stage": "Teleprompter", "play": "Play", "pause": "Pause", "slower": "Slower", "faster": "Faster", "smaller": "Smaller text", "larger": "Larger text",
       "flip": "Mirror", "restart": "Back to the start", "close": "Leave", "left": "{time} left"
     },
-    "next": "Film yourself while you read, on iPhone",
+    "next": "Film yourself while you read, on iPhone or Android",
     "next_text": "With the Scrollcast app, the text scrolls right below the front camera while you record, and can follow your voice (beta). 7-day free trial with the yearly plan.",
     "how_h2": "How to use it",
     "steps": [
@@ -30,7 +30,7 @@
       ["Is my script saved or sent anywhere?", "It is not sent anywhere. It stays in this browser, so that you find it on your next visit. To delete it, empty the text box."],
       ["How do I keep my eyes on the camera?", "Put the screen right below the lens, step back at least three feet and make the text narrower: your eyes move less."],
       ["Can I use a remote?", "Yes, if it works like a keyboard, as presentation remotes do: next page and previous page move the text by three lines."],
-      ["Can this teleprompter film me?", "No, it only shows the text. To read and film with the same device, you need an app. On iPhone, Scrollcast scrolls your script right below the front camera."]
+      ["Can this teleprompter film me?", "No, it only shows the text. To read and film with the same device, you need an app. On iPhone and Android, Scrollcast scrolls your script right below the front camera."]
     ]
   },
   "fr": {
@@ -49,7 +49,7 @@
       "stage": "Prompteur", "play": "Lire", "pause": "Pause", "slower": "Moins vite", "faster": "Plus vite", "smaller": "Texte plus petit", "larger": "Texte plus grand",
       "flip": "Miroir", "restart": "Revenir au début", "close": "Quitter", "left": "Reste {time}"
     },
-    "next": "Filmez-vous en lisant, sur iPhone",
+    "next": "Filmez-vous en lisant, sur iPhone ou Android",
     "next_text": "Avec l’application Scrollcast, le texte défile juste sous la caméra avant pendant que vous filmez, et peut suivre votre voix (bêta). Essai gratuit de 7 jours avec le forfait annuel.",
     "how_h2": "Comment s’en servir",
     "steps": [
@@ -64,7 +64,7 @@
       ["Mon texte est-il enregistré ou envoyé quelque part ?", "Il n’est envoyé nulle part. Il reste dans ce navigateur, pour que vous le retrouviez à la prochaine visite. Pour l’effacer, videz la zone de texte."],
       ["Comment garder les yeux vers la caméra ?", "Placez l’écran juste sous l’objectif, reculez d’au moins un mètre et réduisez la largeur du texte : vos yeux bougent moins."],
       ["Puis-je utiliser une télécommande ?", "Oui, si elle fonctionne comme un clavier, comme les télécommandes de présentation : page suivante et page précédente déplacent le texte de trois lignes."],
-      ["Ce prompteur peut-il me filmer ?", "Non, il affiche seulement le texte. Pour lire et filmer avec le même appareil, il faut une application. Sur iPhone, Scrollcast fait défiler votre texte juste sous la caméra avant."]
+      ["Ce prompteur peut-il me filmer ?", "Non, il affiche seulement le texte. Pour lire et filmer avec le même appareil, il faut une application. Sur iPhone et Android, Scrollcast fait défiler votre texte juste sous la caméra avant."]
     ]
   },
   "es": {
@@ -72,10 +72,10 @@
     "code": "es",
     "lang": "es", "og_locale": "es_ES", "home": "https://johnmaibwe.com/en/", "path": "/",
     "skip": "Ir al contenido", "brand_label": "Página de inicio de Applications John Maibwe (en inglés)",
-    "btn_small": "Consíguela en el", "btn_big": "App Store", "og_image": "og-scrollcast-en.jpg",
+    "btn_small": "Consíguela en el", "btn_big": "App Store", "play_small": "Disponible en", "og_image": "og-scrollcast-en.jpg",
     "made": "Scrollcast está hecha en Quebec, Canadá, por", "support": "Ayuda (en inglés)", "privacy": "Privacidad (en francés)", "contact": "Contacto",
     "support_href": "https://johnmaibwe.com/promptcam/support.html#english", "privacy_href": "https://johnmaibwe.com/promptcam/confidentialite.html",
-    "trademark": "Apple, iPhone y App Store son marcas de Apple Inc.",
+    "trademark": "Apple, iPhone y App Store son marcas de Apple Inc. Android y Google Play son marcas de Google LLC.",
     "title": "Teleprompter online gratis: pantalla completa y espejo | Scrollcast",
     "description": "Pega tu texto y léelo en pantalla completa. Velocidad en palabras por minuto, letra grande, modo espejo. Gratis y sin registro: tu texto se queda en tu navegador.",
     "h1": "Teleprompter online gratis",
@@ -88,7 +88,7 @@
       "stage": "Teleprompter", "play": "Leer", "pause": "Pausa", "slower": "Más lento", "faster": "Más rápido", "smaller": "Texto más pequeño", "larger": "Texto más grande",
       "flip": "Espejo", "restart": "Volver al inicio", "close": "Salir", "left": "Quedan {time}"
     },
-    "next": "Grábate mientras lees, en iPhone",
+    "next": "Grábate mientras lees, en iPhone o Android",
     "next_text": "Con la app Scrollcast, el texto pasa justo debajo de la cámara frontal mientras grabas y puede seguir tu voz (beta). Prueba gratis de 7 días con el plan anual.",
     "how_h2": "Cómo usarlo",
     "steps": [
@@ -103,7 +103,7 @@
       ["¿Se guarda o se envía mi texto?", "No se envía a ningún sitio. Se queda en este navegador para que lo encuentres en tu próxima visita. Para borrarlo, vacía el cuadro de texto."],
       ["¿Cómo mantengo la mirada en la cámara?", "Pon la pantalla justo debajo del objetivo, aléjate al menos un metro y reduce el ancho del texto: tus ojos se mueven menos."],
       ["¿Puedo usar un control remoto?", "Sí, si funciona como un teclado, igual que los controles para presentaciones: página siguiente y página anterior mueven el texto tres líneas."],
-      ["¿Este teleprompter puede grabarme?", "No, solo muestra el texto. Para leer y grabar con el mismo dispositivo hace falta una app. En iPhone, Scrollcast pasa tu texto justo debajo de la cámara frontal."]
+      ["¿Este teleprompter puede grabarme?", "No, solo muestra el texto. Para leer y grabar con el mismo dispositivo hace falta una app. En iPhone y Android, Scrollcast pasa tu texto justo debajo de la cámara frontal."]
     ]
   },
   "pt": {
@@ -111,10 +111,10 @@
     "code": "pt",
     "lang": "pt-BR", "og_locale": "pt_BR", "home": "https://johnmaibwe.com/en/", "path": "/",
     "skip": "Ir para o conteúdo", "brand_label": "Página inicial da Applications John Maibwe (em inglês)",
-    "btn_small": "Baixar na", "btn_big": "App Store", "og_image": "og-scrollcast-en.jpg",
+    "btn_small": "Baixar na", "btn_big": "App Store", "play_small": "Disponível no", "og_image": "og-scrollcast-en.jpg",
     "made": "O Scrollcast é feito em Quebec, Canadá, por", "support": "Suporte (em inglês)", "privacy": "Privacidade (em francês)", "contact": "Contato",
     "support_href": "https://johnmaibwe.com/promptcam/support.html#english", "privacy_href": "https://johnmaibwe.com/promptcam/confidentialite.html",
-    "trademark": "Apple, iPhone e App Store são marcas da Apple Inc.",
+    "trademark": "Apple, iPhone e App Store são marcas da Apple Inc. Android e Google Play são marcas da Google LLC.",
     "title": "Teleprompter online grátis: tela cheia e espelho | Scrollcast",
     "description": "Cole seu texto e leia em tela cheia. Velocidade em palavras por minuto, letra grande, modo espelho. Grátis e sem cadastro: seu texto fica no seu navegador.",
     "h1": "Teleprompter online grátis",
@@ -127,7 +127,7 @@
       "stage": "Teleprompter", "play": "Ler", "pause": "Pausar", "slower": "Mais lento", "faster": "Mais rápido", "smaller": "Texto menor", "larger": "Texto maior",
       "flip": "Espelho", "restart": "Voltar ao início", "close": "Sair", "left": "Faltam {time}"
     },
-    "next": "Grave enquanto você lê, no iPhone",
+    "next": "Grave enquanto você lê, no iPhone ou Android",
     "next_text": "Com o app Scrollcast, o texto passa logo abaixo da câmera frontal enquanto você grava e pode seguir sua voz (beta). Teste grátis de 7 dias no plano anual.",
     "how_h2": "Como usar",
     "steps": [
@@ -142,7 +142,7 @@
       ["Meu texto é salvo ou enviado?", "Ele não é enviado a lugar nenhum. Fica neste navegador para você encontrá-lo na próxima visita. Para apagar, esvazie a caixa de texto."],
       ["Como manter os olhos na câmera?", "Coloque a tela logo abaixo da lente, afaste-se pelo menos um metro e deixe o texto mais estreito: seus olhos se movem menos."],
       ["Posso usar um controle remoto?", "Sim, se ele funcionar como um teclado, como os controles de apresentação: próxima página e página anterior movem o texto três linhas."],
-      ["Este teleprompter pode me filmar?", "Não, ele só mostra o texto. Para ler e filmar com o mesmo aparelho, é preciso um app. No iPhone, o Scrollcast passa seu texto logo abaixo da câmera frontal."]
+      ["Este teleprompter pode me filmar?", "Não, ele só mostra o texto. Para ler e filmar com o mesmo aparelho, é preciso um app. No iPhone e no Android, o Scrollcast passa seu texto logo abaixo da câmera frontal."]
     ]
   }
 }
