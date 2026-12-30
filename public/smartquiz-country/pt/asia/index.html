@@ -39,7 +39,7 @@ body:not(.ready) .play,body:not(.ready) form,body:not(.ready) .link{visibility:h
 #game{justify-content:flex-start;gap:12px}.steps{display:flex;gap:4px;width:100%}.steps i{flex:1;height:10px;border-radius:5px;background:rgba(23,19,10,.16)}.steps i:last-child{flex:1.6}.steps .now{background:#fff}.steps .ok,.marks .ok{background:#0B8A4B}.steps .bad,.marks .bad{background:#EE3524}
 .beat{width:100%;display:flex;justify-content:space-between;font-weight:800;font-size:16px}.beat span{display:flex;gap:8px;align-items:center}
 .clock{width:100%;height:12px;border-radius:6px;background:rgba(23,19,10,.16);overflow:hidden}.clock i{display:block;height:100%;border-radius:6px;background:#17130A;animation:run var(--s) linear forwards;transform-origin:0 0}[dir=rtl] .clock i{transform-origin:100% 0}.clock.stop i{animation-play-state:paused}@keyframes run{to{transform:scaleX(0)}}
-.ask{flex:1;width:100%;min-height:220px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}.kind{font-weight:700;font-size:15px;color:#6B5B2E}.double{background:#EE3524;color:#fff;border-radius:10px;padding:4px 12px;font-size:14px}
+.ask{flex:1;width:100%;min-height:220px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}.kind{font-weight:700;font-size:15px;color:#574A20}.double{background:#EE3524;color:#fff;border-radius:10px;padding:4px 12px;font-size:14px}
 .sum,.who{font-size:30px;font-weight:900;color:#1230B4}.sum{font-size:38px}.who{display:flex;gap:12px;align-items:center;justify-content:center}
 .big{width:200px;border-radius:14px}.small{width:56px;border-radius:8px}.tiny{width:30px;border-radius:5px}.shape{width:170px;height:170px}.choice{width:108px;border-radius:9px}.big,.small,.tiny,.choice{box-shadow:0 0 0 1px rgba(23,19,10,.2)}
 .said{min-height:26px;font-weight:900;font-size:17px}.yes{color:#075C32}.no{color:#9C1709}
@@ -49,7 +49,7 @@ aside{width:100%;max-width:520px;background:#FFFBEE;border-radius:24px;padding:1
 .get{grid-column:1/-1;display:grid;gap:10px}.get a{background:#1D43E8;color:#fff;font-weight:800;font-size:18px;text-align:center;text-decoration:none;padding:16px 26px;border-radius:18px;box-shadow:0 5px 0 #1230B4;margin-bottom:5px}.ios .android{display:none}
 footer{display:grid;gap:14px;justify-items:center;max-width:1100px}footer a{color:#17130A}#game:not([hidden])~:is(aside,footer,#list),#result:not([hidden])~#list{display:none}
 .langs{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 6px}.langs>*{padding:7px 6px;font-size:15px;color:#17130A}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.two .btn{padding-inline:8px}
+.two{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:10px}.two .btn{padding-inline:8px}
 /* A page in one language */
 .one{justify-content:flex-start;gap:14px}.one #t{font-size:clamp(28px,7.6vw,42px)}.brand{display:flex;align-items:center;gap:10px;color:#1230B4;font-weight:800;font-size:17px;text-decoration:none}.brand img{border-radius:9px}
 #hero{width:100%;min-height:396px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:#FFFBEE;border-radius:24px;padding:18px 14px}#hero h2{font-size:21px;line-height:1.25}#hero .opts button{border:2px solid #EFE3BD;padding:8px 10px;font-size:17px;line-height:1.2}
@@ -58,6 +58,13 @@ h2,h3{margin:0;line-height:1.2;text-wrap:balance}#list{width:100%;max-width:1100
 #list ul,.missed{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(136px,1fr))}#list li{background:#FFFBEE;border-radius:16px;padding:10px;display:flex;flex-direction:column;align-items:center;gap:3px;content-visibility:auto;contain-intrinsic-size:auto 150px}#list li img{width:100%;height:auto;border-radius:8px;box-shadow:0 0 0 1px rgba(23,19,10,.2);margin-bottom:5px}
 li b{color:inherit;font-size:16px;line-height:1.25;overflow-wrap:anywhere}li span{font-size:15px;line-height:1.3}.tools{width:100%;max-width:520px;margin:auto;display:grid;gap:12px}.tools .btn{font-size:17px}.tools a{display:grid;place-items:center;text-align:center;text-decoration:none}@media screen{.solo h3{display:none}}#find{direction:inherit;letter-spacing:0;font-weight:600;font-size:17px}.paper{display:none}
 .missed{width:100%;grid-template-columns:1fr}.missed li{display:flex;align-items:center;gap:12px;background:#FFFBEE;border-radius:14px;padding:9px 12px;text-align:start}.missed b{flex:1}
+/* The world ranking */
+.team,.board{width:100%;background:#FFFBEE;border-radius:24px;padding:18px 16px;display:flex;flex-direction:column;align-items:center;gap:12px}.team .who{flex-direction:column;gap:10px;font-size:26px;line-height:1.2}.team .row{flex-direction:row;font-size:23px}.team .big{width:148px}.team b{font-size:inherit}.team b,#rows b{overflow-wrap:anywhere}
+#standing{width:100%;min-height:86px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px}.place{font-weight:700;text-wrap:balance}.bar{width:100%;max-width:300px;height:14px;border-radius:7px;background:#EFE3BD;overflow:hidden}.bar i{display:block;height:100%;width:var(--w);border-radius:7px;background:#0B8A4B}#limit{width:100%;display:grid;gap:12px}
+#send{width:100%}.wa{background:#0B7A43;box-shadow:0 5px 0 #075C32}.duel{display:flex;gap:12px;align-items:center;justify-content:center;font-size:26px}.duel b{font-size:30px}
+.board{padding-inline:12px}.board .pills>*{padding:8px 13px;font-size:15px}#rows{list-style:none;margin:0;padding:0;width:100%;display:grid;gap:8px}#rows li{display:flex;align-items:center;gap:8px;background:#fff;border-radius:14px;padding:9px 10px;text-align:start}#rows i{font-style:normal;font-weight:900;min-width:22px;text-align:center}#rows span{flex:1;min-width:0;display:grid}#rows b{color:inherit;font-size:16px;line-height:1.2}#rows small{color:#6B5B2E}#rows strong{font-size:16px;font-weight:900;white-space:nowrap}#rows .me{background:#1D43E8;color:#fff}#rows .me small{color:#fff}#note:empty{display:none}
+#pick input{letter-spacing:0;font-weight:600;direction:inherit}#countries{list-style:none;margin:0;padding:0;width:100%;display:grid;gap:8px}#countries button{width:100%;min-height:52px;display:flex;align-items:center;gap:14px;background:#FFFBEE;border-radius:14px;padding:8px 14px;font-size:17px;font-weight:700;text-align:start;overflow-wrap:anywhere}#countries b{color:inherit;font-weight:inherit}#pick .plain{position:sticky;bottom:12px}
+.ios .app,#pick:not([hidden])~:is(aside,footer){display:none}a.btn{display:grid;place-items:center;text-decoration:none}
 /* On paper: one sheet per continent, each with the address of the page */
 @media print{body{display:block;min-height:0;padding:0;background:#fff;color:#000}body>:not(#list),#list>h2,#list .tools,#none{display:none!important}#list{display:block;max-width:none;padding:0}
 #list section{display:block;position:relative;break-after:page}#list section:last-of-type{break-after:auto}#list h3{font-size:22pt;line-height:10mm;color:#000;text-align:start}.paper{display:block;font-size:10pt;line-height:6mm;height:10mm;text-align:start}.paper img{position:absolute;top:0;inset-inline-end:0;width:18mm;height:18mm}
@@ -77,6 +84,7 @@ li b{color:inherit;font-size:16px;line-height:1.25;overflow-wrap:anywhere}li spa
 <p>49 bandeiras e 44 capitais para reconhecer. Uma partida nova a cada vez, grátis e sem instalar nada.</p>
 <div class="play"><button type="button" class="btn mine" id="capitals">Capitais</button><small>10 perguntas, sem limite de tempo</small></div>
 <div class="play"><button type="button" class="btn goal" id="daily">Desafio do dia</button><small>5 perguntas, 12 segundos cada</small></div>
+<a class="btn plain" href="../../pt/ranking/">Qual país responde melhor?</a>
 <button type="button" class="link" id="friend">Criar um desafio</button>
 </main>
 <main id="game" hidden></main>

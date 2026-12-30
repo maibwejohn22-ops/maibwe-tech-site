@@ -15,6 +15,11 @@ PUBLIC = Path(__file__).resolve().parents[2] / "public"
 HOME = "https://johnmaibwe.com/smartquiz-country/"
 
 
+def listed(page: Path) -> bool:
+    """The live ranking is made to be shared: its pages say « noindex » and stay out of the plan."""
+    return page.exists() and 'name="robots" content="noindex"' not in page.read_text(encoding="utf-8")
+
+
 def main(source: str, day: str = datetime.date.today().isoformat()) -> None:
     here = PUBLIC / "smartquiz-country"
     if not (Path(source) / "jeu.js").exists():
@@ -33,8 +38,9 @@ def main(source: str, day: str = datetime.date.today().isoformat()) -> None:
         assert page in dict(links).values() and all((here / to.removeprefix(HOME) / "index.html").exists() for _, to in links), page
         others = "".join(f'<xhtml:link rel="alternate" hreflang="{lg}" href="{to}"/>' for lg, to in links)
         rows += f"  <url><loc>{page}</loc><lastmod>{day}</lastmod><priority>{0.8 if page.count('/') < 6 else 0.6}</priority>{others}</url>\n"
-        todo += [to for _, to in links] + [f"{page}{x.name}/" for x in sorted(folder.iterdir()) if page != HOME and (x / "index.html").exists()]
-    assert len(done) == len(list(here.rglob("index.html")))
+        todo += [to for _, to in links] + [f"{page}{x.name}/" for x in sorted(folder.iterdir()) if page != HOME and listed(x / "index.html")]
+    every = list(here.rglob("index.html"))
+    assert len(done) == len([x for x in every if listed(x)])
     plan = PUBLIC / "sitemap.xml"
     x = plan.read_text(encoding="utf-8")
     x, n = re.subn(r"  <!-- smartquiz: start -->\n.*?  <!-- smartquiz: end -->\n", "", x, flags=re.S)
@@ -43,7 +49,7 @@ def main(source: str, day: str = datetime.date.today().isoformat()) -> None:
     mark = "  <!-- applications: start -->\n"
     assert n == 1 and x.count(mark) == 1
     plan.write_text(x.replace(mark, f"  <!-- smartquiz: start -->\n{rows}  <!-- smartquiz: end -->\n{mark}"), encoding="utf-8")
-    print(f"{len(done)} pages, {day}")
+    print(f"{len(done)} pages in the plan, {len(every) - len(done)} to share, {day}")
 
 
 main(*sys.argv[1:])
