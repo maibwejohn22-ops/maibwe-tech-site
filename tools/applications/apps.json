@@ -25,7 +25,7 @@
    "bref": "Kleara est une application Android qui aide à faire le ménage dans les photos du téléphone et à libérer de la place. On glisse à gauche pour supprimer, à droite pour garder, mois par mois. Elle rassemble aussi les photos et les vidéos reçues sur WhatsApp, les fichiers enregistrés en double, les captures d’écran, les photos prises coup sur coup et les grosses vidéos. La corbeille du téléphone se vide sans quitter l’application. Rien n’est supprimé avant votre vérification, et vos photos ne quittent pas votre téléphone. Pas de publicité, pas de compte, pas d’abonnement : les 500 premières photos sont gratuites, puis un achat unique débloque le reste.",
    "facts": [
     "Android",
-    "33 langues",
+    "43 langues",
     "Sans compte, sans pub",
     "500 premières photos gratuites"
    ],
@@ -90,7 +90,7 @@
    "bref": "Kleara is an Android app that helps you clean up the photos on your phone and free up space. You swipe left to delete and right to keep, month by month. It also gathers photos and videos received on WhatsApp, files saved more than once, screenshots, shots taken in a burst and large videos. You can empty the phone’s trash without leaving the app. Nothing is deleted before you review it, and your photos never leave your phone. No ads, no account, no subscription: the first 500 photos are free, then a one-time purchase unlocks the rest.",
    "facts": [
     "Android",
-    "33 languages",
+    "43 languages",
     "No account, no ads",
     "First 500 photos free"
    ],
@@ -170,21 +170,23 @@
    "description": "Télécommande perdue ? Zapio pilote votre téléviseur connecté par le Wi-Fi : Samsung, LG, Philips, Panasonic, Vizio, Android TV, Google TV, Roku et Fire TV.",
    "h1": "Télécommande perdue ? Votre téléphone la remplace",
    "lead": "Zapio trouve votre téléviseur connecté sur le Wi-Fi de la maison. Acceptez une fois sur l’écran de la TV, et vous avez la main.",
-   "bref": "Zapio est une application Android qui remplace la télécommande d’un téléviseur connecté, par le Wi-Fi. Elle dépanne quand la télécommande est perdue, cassée ou sans piles, même si le téléphone n’a pas d’infrarouge. Elle fonctionne avec les téléviseurs Samsung (2016 et plus récents), LG, Philips, Panasonic, Vizio, Android TV, Google TV et Roku, et avec Amazon Fire TV. Pas de publicité, pas de compte, pas d’abonnement : la télécommande de base est gratuite pour une TV, et un achat unique débloque le reste.",
+   "bref": "Zapio est une application Android qui remplace la télécommande d’un téléviseur connecté, par le Wi-Fi. Elle dépanne quand la télécommande est perdue, cassée ou sans piles, même si le téléphone n’a pas d’infrarouge. Elle fonctionne avec les téléviseurs Samsung (2016 et plus récents), LG, Philips, Panasonic, Vizio, Android TV, Google TV et Roku, et avec Amazon Fire TV. Elle commande aussi des box TV : celles sous Android TV ou Google TV, la plupart des anciens décodeurs Orange, Sky Q, Sky+ HD, DIRECTV et TiVo. Pas de publicité, pas de compte, pas d’abonnement : la télécommande de base est gratuite pour une TV, et un achat unique débloque le reste.",
    "facts": [
     "Android",
-    "33 langues",
+    "43 langues",
     "Sans infrarouge",
     "Télécommande de base gratuite pour une TV"
    ],
    "features": [
     [
-     "Téléviseurs compatibles",
+     "Téléviseurs et box compatibles",
      "Samsung (Tizen, 2016 et plus récents)",
      "LG (webOS)",
      "Philips (Titan OS, Saphi), Panasonic et Vizio",
      "Android TV et Google TV",
-     "Roku et Amazon Fire TV"
+     "Roku et Amazon Fire TV",
+     "Box sous Android TV ou Google TV : Freebox Pop, Freebox Mini 4K, Bbox 4K, boîte Télé Fibe",
+     "Anciens décodeurs Orange, Sky Q, Sky+ HD, DIRECTV et TiVo"
     ],
     [
      "Inclus gratuitement, pour une TV",
@@ -211,7 +213,11 @@
     ],
     [
      "Quels téléviseurs ne sont pas pris en charge ?",
-     "Les Hisense sous VIDAA, les téléviseurs sous TiVo et ceux qui ne se connectent pas à Internet ne sont pas pris en charge."
+     "Les Hisense sous VIDAA, les téléviseurs sous TiVo OS et ceux qui ne se connectent pas à Internet ne sont pas pris en charge."
+    ],
+    [
+     "Zapio commande-t-elle aussi les box TV ?",
+     "Oui : celles qui sont sous Android TV ou Google TV, la plupart des anciens décodeurs Orange, et les box Sky Q, Sky+ HD, DIRECTV et TiVo."
     ],
     [
      "Puis-je allumer la TV avec Zapio ?",
@@ -229,21 +235,23 @@
    "description": "Lost the remote? Zapio controls your smart TV over Wi-Fi: Samsung, LG, Philips, Panasonic, Vizio, Android TV, Google TV, Roku and Fire TV.",
    "h1": "Lost the remote? Use your phone",
    "lead": "Zapio finds your smart TV on your home Wi-Fi. Accept once on the TV screen, and you are in control.",
-   "bref": "Zapio is an Android app that replaces the remote of a smart TV over Wi-Fi. It helps when the remote is lost, broken or out of batteries, even if the phone has no infrared. It works with Samsung (2016 and newer), LG, Philips, Panasonic, Vizio, Android TV, Google TV and Roku TVs, and with Amazon Fire TV. No ads, no account, no subscription: the basic remote is free for one TV, and a one-time purchase unlocks the rest.",
+   "bref": "Zapio is an Android app that replaces the remote of a smart TV over Wi-Fi. It helps when the remote is lost, broken or out of batteries, even if the phone has no infrared. It works with Samsung (2016 and newer), LG, Philips, Panasonic, Vizio, Android TV, Google TV and Roku TVs, and with Amazon Fire TV. It also controls TV boxes: those with Android TV or Google TV, most older Orange boxes (France), Sky Q, Sky+ HD, DIRECTV satellite receivers and TiVo. No ads, no account, no subscription: the basic remote is free for one TV, and a one-time purchase unlocks the rest.",
    "facts": [
     "Android",
-    "33 languages",
+    "43 languages",
     "No infrared needed",
     "Basic remote free for one TV"
    ],
    "features": [
     [
-     "Supported TVs",
+     "Supported TVs and boxes",
      "Samsung (Tizen, 2016 and newer)",
      "LG (webOS)",
      "Philips (Titan OS, Saphi), Panasonic and Vizio",
      "Android TV and Google TV",
-     "Roku and Amazon Fire TV"
+     "Roku and Amazon Fire TV",
+     "Boxes with Android TV or Google TV: DIRECTV Stream, Dish Hopper Plus, Fibe TV Box, Airtel Xstream",
+     "Older Orange boxes (France), Sky Q, Sky+ HD, DIRECTV and TiVo"
     ],
     [
      "Free for one TV",
@@ -270,7 +278,11 @@
     ],
     [
      "Which TVs are not supported?",
-     "Hisense TVs with VIDAA, TVs with TiVo and non-smart TVs are not supported."
+     "Hisense TVs with VIDAA, TVs with TiVo OS and non-smart TVs are not supported."
+    ],
+    [
+     "Does Zapio control TV boxes too?",
+     "Yes: boxes with Android TV or Google TV, most older Orange boxes in France, and Sky Q, Sky+ HD, DIRECTV satellite and TiVo boxes."
     ],
     [
      "Can Zapio turn my TV on?",
@@ -309,7 +321,7 @@
    "bref": "Pagelo est une application Android qui transforme un papier ou des photos en PDF. On vise la feuille : l’application trouve les bords, redresse la page, et on en ajoute autant que nécessaire. On peut aussi choisir jusqu’à 30 photos, ou les partager depuis WhatsApp ou la galerie, pour en faire un seul PDF. Elle copie le texte d’une page sur le téléphone même et retrouve un document par les mots qu’il contient. Pas de publicité, pas de compte, pas de filigrane, pas d’abonnement : les 3 premiers documents sont gratuits, puis un paiement unique débloque le reste.",
    "facts": [
     "Android",
-    "33 langues",
+    "43 langues",
     "Sans compte, sans pub",
     "3 premiers documents gratuits"
    ],
@@ -374,7 +386,7 @@
    "bref": "Pagelo is an Android app that turns paper or photos into a PDF. You point the camera at the sheet: the app finds the edges, straightens the page, and you add as many pages as you need. You can also pick up to 30 photos, or share them from WhatsApp or your gallery, to make one PDF. It copies the text of a page right on the phone and finds a document by the words inside it. No ads, no account, no watermark, no subscription: the first 3 documents are free, then a single payment unlocks the rest.",
    "facts": [
     "Android",
-    "33 languages",
+    "43 languages",
     "No account, no ads",
     "First 3 documents free"
    ],
@@ -457,7 +469,7 @@
    "bref": "Lunavo est une application Android de sons pour dormir, se détendre ou se concentrer : bruit blanc, rose et brun, pluie, vagues, vent, feu de camp, ventilateur. On mélange plusieurs sons et on règle une minuterie de 15 minutes à 4 heures, qui baisse le son en douceur. Un mélange s’envoie aussi par un lien : l’autre personne écoute ses sons gratuits dans son navigateur, sans rien installer. Elle fonctionne sans Internet et écran éteint. Pas de publicité, pas de compte, pas d’abonnement : huit sons, dont le bruit brun, et les mélanges de 3 sons sont gratuits. Un achat unique débloque les 24 sons.",
    "facts": [
     "Android",
-    "33 langues",
+    "43 langues",
     "Hors ligne",
     "8 sons gratuits"
    ],
@@ -519,7 +531,7 @@
    "bref": "Lunavo is an Android app with sounds to sleep, relax or focus: white, pink and brown noise, rain, waves, wind, campfire, fan. You mix several sounds and set a timer from 15 minutes to 4 hours that fades out gently. You can also send a mix as a link: the other person hears its free sounds in the browser, with nothing to install. It works offline and with the screen off. No ads, no account, no subscription: eight sounds, brown noise included, and mixes of 3 sounds are free. A one-time purchase unlocks all 24 sounds.",
    "facts": [
     "Android",
-    "33 languages",
+    "43 languages",
     "Works offline",
     "8 free sounds"
    ],
@@ -599,7 +611,7 @@
    "bref": "Pianova est une application Android qui transforme le téléphone ou la tablette en piano de 88 touches, avec le son enregistré d’un vrai piano de concert. Elle convient bien pour débuter : les touches s’allument, et la chanson attend la bonne note. Les notes s’affichent en do ré mi ou en C D E, avec le nom des accords. On peut envoyer un air par un lien : l’autre personne voit les notes tomber sur les touches, dans son navigateur. Elle fonctionne sans Internet. Pas de publicité, pas de compte, pas d’abonnement : le piano à queue et 5 morceaux sont gratuits, et un achat unique débloque les 24 morceaux et les 6 instruments.",
    "facts": [
     "Android, téléphone et tablette",
-    "33 langues",
+    "43 langues",
     "Hors ligne",
     "5 morceaux gratuits"
    ],
@@ -661,7 +673,7 @@
    "bref": "Pianova is an Android app that turns a phone or tablet into an 88-key piano with the recorded sound of a real concert grand. It suits beginners: the keys light up, and the song waits for the right note. Notes show as Do Re Mi or C D E, with the name of each chord. You can send a tune as a link: the other person watches the notes fall onto the keys, in their browser. It works offline. No ads, no account, no subscription: the grand piano and 5 songs are free, and a one-time purchase unlocks all 24 songs and 6 instruments.",
    "facts": [
     "Android phones and tablets",
-    "33 languages",
+    "43 languages",
     "Works offline",
     "5 free songs"
    ],

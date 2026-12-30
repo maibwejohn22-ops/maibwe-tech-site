@@ -32,9 +32,9 @@
       "h1": "Kaukosäädin hukassa? Käytä puhelinta",
       "lead": "Zapio löytää älytelevisiosi kodin wifistä. Hyväksy kerran television ruudulla, ja ohjaat sitä jo puhelimella.",
       "bref": "Zapio on Android-sovellus, joka korvaa älytelevision kaukosäätimen ja toimii wifin kautta. Siitä on apua, kun kaukosäädin on hukassa tai rikki tai sen paristot ovat lopussa, vaikka puhelimessa ei olisi infrapunaa. Se toimii Samsungin (vuodesta 2016), LG:n, Philipsin, Panasonicin, Android TV-, Google TV- ja Roku-televisioiden sekä Amazon Fire TV:n kanssa. Ei mainoksia, ei tiliä eikä tilausta: perusohjain on ilmainen yhdelle televisiolle, ja kertaostolla saat loput.",
-      "facts": ["Android", "33 kieltä", "Ei infrapunaa", "Perusohjain ilmaiseksi yhdelle televisiolle"],
+      "facts": ["Android", "43 kieltä", "Ei infrapunaa", "Perusohjain ilmaiseksi yhdelle televisiolle"],
       "features": [
-        ["Tuetut televisiot", "Samsung (Tizen, vuodesta 2016)", "LG (webOS)", "Philips (Titan OS, Saphi), Panasonic ja Vizio", "Android TV ja Google TV", "Roku ja Amazon Fire TV"],
+        ["Tuetut televisiot", "Samsung (Tizen, vuodesta 2016)", "LG (webOS)", "Philips (Titan OS, Saphi), Panasonic ja Vizio", "Android TV ja Google TV", "Roku ja Amazon Fire TV", "Android TV- ja Google TV -digiboksit, esimerkiksi DNA TV-hubi tai Elisa Viihde Plus", "Orangen vanhemmat digiboksit (Ranska), Sky Q, Sky+ HD, DIRECTV ja TiVo"],
         ["Ilmainen yhdelle televisiolle", "Nuolet, OK, takaisin, koti, valikko ja lähde", "Äänenvoimakkuus, mykistys ja kanavat", "Värinä jokaisella painalluksella"],
         ["Zapio Prossa", "Kosketuslevy ja puhelimen näppäimistö", "Sovellusten pikakuvakkeet ja numeronäppäimet", "Useita televisioita"]
       ],

@@ -32,9 +32,9 @@
       "h1": "Afstandsbediening kwijt? Gebruik je telefoon",
       "lead": "Zapio vindt je smart-tv op je wifi thuis. Accepteer één keer op het tv-scherm en je kunt hem bedienen.",
       "bref": "Zapio is een app voor Android die de afstandsbediening van je smart-tv vervangt en via wifi werkt. Handig als de afstandsbediening kwijt of kapot is of als de batterijen leeg zijn, ook als je telefoon geen infrarood heeft. Werkt met tv’s van Samsung (vanaf 2016), LG, Philips en Panasonic, met Android TV, Google TV en Roku, en met Amazon Fire TV. Geen advertenties, geen account en geen abonnement: de basisbediening is gratis voor één tv, de rest ontgrendel je met één aankoop.",
-      "facts": ["Android", "33 talen", "Geen infrarood nodig", "Basisbediening gratis voor één tv"],
+      "facts": ["Android", "43 talen", "Geen infrarood nodig", "Basisbediening gratis voor één tv"],
       "features": [
-        ["Ondersteunde tv’s", "Samsung (Tizen, vanaf 2016)", "LG (webOS)", "Philips (Titan OS, Saphi), Panasonic en Vizio", "Android TV en Google TV", "Roku en Amazon Fire TV"],
+        ["Ondersteunde tv’s", "Samsung (Tizen, vanaf 2016)", "LG (webOS)", "Philips (Titan OS, Saphi), Panasonic en Vizio", "Android TV en Google TV", "Roku en Amazon Fire TV", "Tv-ontvangers met Android TV of Google TV, bijvoorbeeld KPN TV+ Box of Odido Mediabox", "Oudere ontvangers van Orange (Frankrijk), Sky Q, Sky+ HD, DIRECTV en TiVo"],
         ["Gratis voor één tv", "Pijlen, OK, terug, home, menu en bron", "Volume, dempen en zenders", "Trilling bij elke druk"],
         ["In Zapio Pro", "Touchpad en het toetsenbord van je telefoon", "Snelkoppelingen naar apps en cijfertoetsen", "Meerdere tv’s"]
       ],

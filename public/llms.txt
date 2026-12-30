@@ -49,6 +49,8 @@ SmartQUIZ Country PRO is a free country quiz for Android. A match is five quick 
 
 - [SmartQUIZ Country PRO on Google Play](https://play.google.com/store/apps/details?id=com.maibwetech.countryquiz)
 - [Play the challenge of the day in your browser](https://johnmaibwe.com/smartquiz-country/): the same five questions for everybody, every day, in 33 languages.
+- [Flags of the world quiz](https://johnmaibwe.com/smartquiz-country/en/): ten flags or ten capitals in your browser, with no time limit, for the whole world or one continent ([Africa](https://johnmaibwe.com/smartquiz-country/en/africa/), [Europe](https://johnmaibwe.com/smartquiz-country/en/europe/)), and the list of 197 flags with their capitals to print, one sheet per continent, with or without the names. In 33 languages, for example [French](https://johnmaibwe.com/smartquiz-country/fr/), [Spanish](https://johnmaibwe.com/smartquiz-country/es/), [Portuguese](https://johnmaibwe.com/smartquiz-country/pt/) and [Arabic](https://johnmaibwe.com/smartquiz-country/ar/).
+- [Which country answers best?](https://johnmaibwe.com/smartquiz-country/en/ranking/): the live world ranking of countries. Anyone can play one minute for their country in the browser, with no account and nothing to install; the ranking starts again every Monday. In 33 languages, also [in French](https://johnmaibwe.com/smartquiz-country/fr/classement/).
 
 Key facts (December 2026):
 - Free; No ads; Nothing to buy; No account; 33 languages; Works offline against robots, which are always named as such.
@@ -72,7 +74,7 @@ Kleara is an Android app that helps you clean up the photos on your phone and fr
 - Kleara in other languages: [Français](https://johnmaibwe.com/kleara/), [Español](https://johnmaibwe.com/es/kleara/), [Português](https://johnmaibwe.com/pt/kleara/)
 
 Key facts (December 2026):
-- Android; 33 languages; No account, no ads; First 500 photos free.
+- Android; 43 languages; No account, no ads; First 500 photos free.
 - Find the clutter: Photos and videos received on WhatsApp; Duplicates: the same file saved more than once; Screenshots you forgot about; Similar photos and bursts, with the best shot kept; Large videos; Sorting month by month.
 - Delete without worry: Review everything before deleting; One tap rescues a photo; Deleted photos can be recovered for 30 days (Android 11 and later); Empty your phone’s trash without leaving Kleara.
 - Private: Everything happens on your phone; No cloud upload; No account, no ads, no tracking.
@@ -84,11 +86,12 @@ Key facts (December 2026):
 
 ## Zapio: Wi-Fi TV remote (Android)
 
-Zapio is an Android app that replaces the remote of a smart TV over Wi-Fi. It helps when the remote is lost, broken or out of batteries, even if the phone has no infrared. It works with Samsung (2016 and newer), LG, Philips, Panasonic, Vizio, Android TV, Google TV and Roku TVs, and with Amazon Fire TV. No ads, no account, no subscription: the basic remote is free for one TV, and a one-time purchase unlocks the rest.
+Zapio is an Android app that replaces the remote of a smart TV over Wi-Fi. It helps when the remote is lost, broken or out of batteries, even if the phone has no infrared. It works with Samsung (2016 and newer), LG, Philips, Panasonic, Vizio, Android TV, Google TV and Roku TVs, and with Amazon Fire TV. It also controls TV boxes: those with Android TV or Google TV, most older Orange boxes (France), Sky Q, Sky+ HD, DIRECTV satellite receivers and TiVo. No ads, no account, no subscription: the basic remote is free for one TV, and a one-time purchase unlocks the rest.
 
 - [Zapio on Google Play](https://play.google.com/store/apps/details?id=com.maibwetech.zapio)
 - [Lost the remote? Use your phone](https://johnmaibwe.com/en/zapio/): Lost the remote? Zapio controls your smart TV over Wi-Fi: Samsung, LG, Philips, Panasonic, Vizio, Android TV, Google TV, Roku and Fire TV.
 - [Which app can control your TV?](https://johnmaibwe.com/en/zapio/which-tv-remote-app/): Samsung, LG, Roku, Fire TV, Google TV, TCL, Hisense, Vizio, Sony: the official remote app for each TV, what it asks for, and whether Zapio works too.
+- [Which app can control your TV box?](https://johnmaibwe.com/en/zapio/tv-box-remote-app/): Lost the remote of your TV box? Sky Q, DIRECTV, TiVo, Xfinity, Virgin Media, Fibe TV: the official app for each box, and whether Zapio works too.
 - [Lost your Samsung TV remote? Use your phone](https://johnmaibwe.com/en/zapio/samsung-tv/): Control a Samsung smart TV with an Android phone over Wi-Fi. And how to choose “Allow” on the TV when you have no remote at all.
 - [Lost your LG TV remote? Use your phone](https://johnmaibwe.com/en/zapio/lg-tv/): Control an LG webOS TV with an Android phone over Wi-Fi. How to accept the connection without a remote, and what the button on the TV can do.
 - [Lost your Android TV or Google TV remote? A code is enough](https://johnmaibwe.com/en/zapio/android-tv-google-tv/): Sony, TCL, Philips, Xiaomi, Chromecast with Google TV: the TV shows a code, you type it on an Android phone. No remote needed.
@@ -115,12 +118,13 @@ Zapio is an Android app that replaces the remote of a smart TV over Wi-Fi. It he
 - Zapio in other languages: [Français](https://johnmaibwe.com/zapio/), [Español](https://johnmaibwe.com/es/zapio/), [Português](https://johnmaibwe.com/pt/zapio/), [العربية](https://johnmaibwe.com/ar/zapio/), [Čeština](https://johnmaibwe.com/cs/zapio/), [Ελληνικά](https://johnmaibwe.com/el/zapio/), [Suomi](https://johnmaibwe.com/fi/zapio/), [עברית](https://johnmaibwe.com/he/zapio/), [हिन्दी](https://johnmaibwe.com/hi/zapio/), [Hrvatski](https://johnmaibwe.com/hr/zapio/), [Magyar](https://johnmaibwe.com/hu/zapio/), [Bahasa Indonesia](https://johnmaibwe.com/id/zapio/), [Nederlands](https://johnmaibwe.com/nl/zapio/), [Polski](https://johnmaibwe.com/pl/zapio/), [Română](https://johnmaibwe.com/ro/zapio/), [Slovenčina](https://johnmaibwe.com/sk/zapio/), [ไทย](https://johnmaibwe.com/th/zapio/), [Türkçe](https://johnmaibwe.com/tr/zapio/), [Українська](https://johnmaibwe.com/uk/zapio/)
 
 Key facts (December 2026):
-- Android; 33 languages; No infrared needed; Basic remote free for one TV.
-- Supported TVs: Samsung (Tizen, 2016 and newer); LG (webOS); Philips (Titan OS, Saphi), Panasonic and Vizio; Android TV and Google TV; Roku and Amazon Fire TV.
+- Android; 43 languages; No infrared needed; Basic remote free for one TV.
+- Supported TVs and boxes: Samsung (Tizen, 2016 and newer); LG (webOS); Philips (Titan OS, Saphi), Panasonic and Vizio; Android TV and Google TV; Roku and Amazon Fire TV; Boxes with Android TV or Google TV: DIRECTV Stream, Dish Hopper Plus, Fibe TV Box, Airtel Xstream; Older Orange boxes (France), Sky Q, Sky+ HD, DIRECTV and TiVo.
 - Free for one TV: D-pad, OK, back, home, menu and source; Volume, mute and channels; Haptic feedback.
 - With Zapio Pro: Touchpad and phone keyboard; App shortcuts and number pad; Several TVs.
 - Does Zapio work without infrared? Yes. Zapio uses Wi-Fi. Your phone and TV must be on the same network.
-- Which TVs are not supported? Hisense TVs with VIDAA, TVs with TiVo and non-smart TVs are not supported.
+- Which TVs are not supported? Hisense TVs with VIDAA, TVs with TiVo OS and non-smart TVs are not supported.
+- Does Zapio control TV boxes too? Yes: boxes with Android TV or Google TV, most older Orange boxes in France, and Sky Q, Sky+ HD, DIRECTV satellite and TiVo boxes.
 - Can Zapio turn my TV on? Only if the TV keeps its network on in standby.
 - Is Zapio free? The basic remote is free for one TV. A one-time purchase unlocks Zapio Pro, with no subscription.
 
@@ -136,7 +140,7 @@ Pagelo is an Android app that turns paper or photos into a PDF. You point the ca
 - Pagelo in other languages: [Français](https://johnmaibwe.com/pagelo/), [Español](https://johnmaibwe.com/es/pagelo/), [Português](https://johnmaibwe.com/pt/pagelo/)
 
 Key facts (December 2026):
-- Android; 33 languages; No account, no ads; First 3 documents free.
+- Android; 43 languages; No account, no ads; First 3 documents free.
 - Scan: Automatic edge detection and crop; Several pages in one PDF; Up to 30 photos (JPG, PNG) in one PDF; From WhatsApp or your gallery: Share, then Pagelo.
 - Find and reuse: Copy the text (OCR on your device); Search by name or by the words inside; Send the PDF by email or message, or save it to Downloads.
 - Private: No account, no server, no tracking; Scans only leave when you share them.
@@ -171,7 +175,7 @@ Lunavo is an Android app with sounds to sleep, relax or focus: white, pink and b
 - Lunavo in other languages: [Français](https://johnmaibwe.com/lunavo/), [Español](https://johnmaibwe.com/es/lunavo/), [Português](https://johnmaibwe.com/pt/lunavo/)
 
 Key facts (December 2026):
-- Android; 33 languages; Works offline; 8 free sounds.
+- Android; 43 languages; Works offline; 8 free sounds.
 - 24 sounds: Rain, waves, wind, crickets, campfire; White, pink and brown noise; Fan, airplane, night train.
 - Your mixes: Several sounds at once, each with its own volume; Ready-made mixes; Save your favourites; A link to send a mix, which plays in the browser.
 - Made for the night: Timer from 15 minutes to 4 hours; Gentle fade-out; Keeps playing on a locked screen.
@@ -203,7 +207,7 @@ Pianova is an Android app that turns a phone or tablet into an 88-key piano with
 - Pianova in other languages: [Français](https://johnmaibwe.com/pianova/), [Español](https://johnmaibwe.com/es/pianova/), [Português](https://johnmaibwe.com/pt/pianova/)
 
 Key facts (December 2026):
-- Android phones and tablets; 33 languages; Works offline; 5 free songs.
+- Android phones and tablets; 43 languages; Works offline; 5 free songs.
 - Learn: 24 songs, including Für Elise; Glowing keys that wait for you; Up to 3 stars per song.
 - Play: Recorded concert grand sound; 6 instruments; Two keyboards at once; A link to send a tune: the notes fall onto the keys.
 - Practise: Chord names on screen; Notes in Do Re Mi or C D E; Metronome, pedal and recorder.

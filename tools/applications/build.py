@@ -171,6 +171,8 @@ for lg in ("fr", "en", "es", "pt"):  # And this one comes first: it leads to the
     if {row[0] for row in CHOICE[lg]["page"]["teles"]} != set(CHOICE["teles"]):
         raise SystemExit(f"choix.json, {lg}: not the same TVs as in « teles »")
     GUIDES["zapio"][lg]["pages"].insert(0, CHOICE[lg]["page"])
+for lg, texts in json.loads((HERE / "box.json").read_text(encoding="utf-8")).items():  # Then the boxes of the TV providers.
+    GUIDES["zapio"][lg]["pages"].insert(1, texts)
 COMPARE = json.loads((HERE / "comparer.json").read_text(encoding="utf-8"))
 SCAN = json.loads((HERE / "scan.json").read_text(encoding="utf-8"))
 PRESS = json.loads((HERE / "presse.json").read_text(encoding="utf-8"))
@@ -1463,18 +1465,22 @@ def linked(s: str) -> str:
 
 
 def choice_page(lg: str, p: dict) -> str:
-    """Which app controls which TV: the official one first and what it asks for, then whether Zapio does too."""
-    app, t, c = APPS["zapio"], GUIDES["zapio"][lg], CHOICE[lg]
+    """Which app controls which TV (« teles ») or which box of a TV provider (« boites »): the official one
+    first and what it asks for, then whether Zapio does too. The TVs are the same in every language, so their
+    answers are kept once, in choix.json. The boxes change with the country: each one holds its own answer."""
+    app, t, c = APPS["zapio"], GUIDES["zapio"][lg], CHOICE[lg] | p.get("mots", {})
+    rows = ([(ident, name, *CHOICE["teles"][ident], official, ours) for ident, name, official, ours in p["teles"]]
+            if "teles" in p else [(ident, name, answer, None, official, ours) for ident, name, answer, official, ours in p["boites"]])
     place = f"zapio-{p['id']}"
     paths, btn = guide_paths("zapio", p["id"]), button("zapio", lg, place)
     url = SITE + paths[lg]
     faq = shared(t, p, "faq")
+    text = lambda s: linked(s).replace("Wi-Fi", "Wi\N{NON-BREAKING HYPHEN}Fi")  # Never cut after its hyphen, as in joined().
     ld = [breadcrumbs([(app["name"], path("zapio", lg)), (p["h1"], paths[lg])]), faq_ld(url, lg, faq)]
     brands = "".join(f'<li><a href="#{ident}">{esc(BUTTON[lg]["autres"] if ident == "autres-marques" else name)}</a></li>'
-                     for ident, name, *_ in p["teles"])
+                     for ident, name, *_ in rows)
     cards, there = "", {q["id"] for q in t["pages"]}  # Portuguese has no guide for the brands not sold in Brazil.
-    for ident, name, official, ours in p["teles"]:
-        answer, guide = CHOICE["teles"][ident]
+    for ident, name, answer, guide, official, ours in rows:
         links = [(guide_path("zapio", lg, guide), BUTTON[lg]["guide"], f"{BUTTON[lg]['guide']} ({name})")] if guide in there else []
         if answer != "non":
             links.append((play(app, place), c["installer"], f"{c['installer']} ({name})"))
@@ -1482,15 +1488,15 @@ def choice_page(lg: str, p: dict) -> str:
         cards += f"""
           <article class="card" id="{ident}">
             <div><h3>{esc(name)}</h3><span class="{answer}">{esc(c['verdict'][answer])}</span></div>
-            <p>{linked(official)}</p>
-            <p>{linked(ours)}</p>{f'{chr(10)}            <p class="vers">{more}</p>' if more else ""}
+            <p>{text(official)}</p>
+            <p>{text(ours)}</p>{f'{chr(10)}            <p class="vers">{more}</p>' if more else ""}
           </article>"""
     main = f"""    <section class="outil" aria-labelledby="h1">
       <div class="wrap">
         <nav class="fil" aria-label="{TOOL_UI[lg]['trail']}"><a href="{path('zapio', lg)}">{esc(app['name'])}</a></nav>
         <h1 id="h1">{esc(p['h1'])}</h1>
         <p class="lead">{esc(p['intro'])}</p>
-        <p class="intro">{esc(p['franc'])}</p>
+        <p class="intro">{linked(p['franc'])}</p>
         <h2 id="choisir">{esc(c['choisir'])}</h2>
         <ul class="liens" role="list">{brands}</ul>
         <div class="choix">{cards}
@@ -3000,7 +3006,8 @@ def sitemap() -> None:
     pictures |= {guide_path("zapio", lg, p["id"]): SITE + button_picture(p["id"]) for lg in BUTTON for p in BUTTON[lg]["pages"]}
     pictures |= {sign_path(lg): SITE + house_picture("affiche", lg) for lg in UI} | {scan_path(lg): SITE + scan_picture(lg) for lg in UI}
     # Pages that changed after UPDATED: only their own date moves, and IndexNow is told only about them.
-    later = {fire_path(lg): "2026-12-30" for lg in FIRE}
+    later = {to: "2026-12-30" for paths in (app_paths("zapio"), guide_paths("zapio", "choix"), guide_paths("zapio", "box")) for to in paths.values()}
+    later |= {fire_path(lg): "2026-12-30" for lg in FIRE}
     rows = "".join(
         f"  <url><loc>{SITE + to}</loc><lastmod>{later.get(to, UPDATED)}</lastmod><priority>0.8</priority>"
         + "".join(f'<xhtml:link rel="alternate" hreflang="{code}" href="{link}"/>' for code, link in alternates(paths).items())
@@ -3135,7 +3142,7 @@ def main() -> None:
         write(path(f"{slug}/{p['adresse']}", lg), tool_page(slug, lg, p))
     guides = [(s, lg, p) for s in GUIDES for lg in WORDS if lg in GUIDES[s] for p in GUIDES[s][lg]["pages"]]
     for slug, lg, p in guides:
-        special = button_page if "places" in p else choice_page if "teles" in p else None
+        special = button_page if "places" in p else choice_page if "teles" in p or "boites" in p else None
         write(guide_path(slug, lg, p["id"]), special(lg, p) if special else guide_page(slug, lg, p))
     for lg in UI:
         write(keyboard_path(lg), keyboard_page(lg))

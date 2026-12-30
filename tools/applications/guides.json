@@ -88,7 +88,10 @@
             ]],
             ["Votre marque n’est pas dans la liste ?", [
               "Ce qui compte, c’est le système : cherchez « Android TV » ou « Google TV » à l’allumage ou dans les réglages. Une Hisense sous Google TV fonctionne ; une Hisense sous VIDAA, non."
-            ]]
+            ]],
+            ["Et la box de votre opérateur ?", [
+              "Beaucoup de box TV sont aussi sous Android TV ou Google TV : le même code les commande."
+            ], "box"]
           ],
           "faq": [
             ["Faut-il créer un compte ?", "Non. Zapio parle directement à la télé, sur votre Wi-Fi, sans compte ni publicité."],
@@ -504,7 +507,10 @@
             ]],
             ["Your brand is not in the list?", [
               "What matters is the system: look for “Android TV” or “Google TV” at startup or in the settings. A Hisense with Google TV works; a Hisense with VIDAA does not."
-            ]]
+            ]],
+            ["What about the box from your TV provider?", [
+              "Many TV boxes also run Android TV or Google TV: the same code controls them."
+            ], "box"]
           ],
           "faq": [
             ["Do I need to create an account?", "No. Zapio talks directly to the TV, on your Wi-Fi, with no account and no ads."],

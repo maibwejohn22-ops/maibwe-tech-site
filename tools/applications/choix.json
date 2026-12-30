@@ -78,7 +78,10 @@
         ["Avant d’installer une application « universelle »", [
           "Aucune application ne commande toutes les télés. Vérifiez que votre marque, ou votre système, est écrit sur sa fiche.",
           "Sur Google Play, la fiche indique « Contient des annonces » quand l’application a de la publicité, et signale aussi les achats. Regardez si la version payante est un abonnement ou un achat unique."
-        ]]
+        ]],
+        ["La télécommande perdue est celle de la box ?", [
+          "Pour un décodeur Orange, une Freebox, une Bbox ou la boîte Télé Fibe, ce n’est pas toujours la même application que pour la télé."
+        ], "box"]
       ],
       "faq": [
         ["Faut-il un compte pour commander sa télé avec un téléphone ?", "Cela dépend de l’application. SmartThings, LG ThinQ, Amazon Fire TV et VIZIO Mobile demandent un compte. Zapio n’en demande pas."],
@@ -160,7 +163,10 @@
         ["Before you install a “universal” app", [
           "No app controls every TV. Check that your brand, or your system, is written on its page.",
           "On Google Play, the page says “Contains ads” when the app has advertising, and it also mentions purchases. Check whether the paid version is a subscription or a one-time purchase."
-        ]]
+        ]],
+        ["Is it the remote of the TV box that is lost?", [
+          "For a Sky Q, DIRECTV, TiVo, Xfinity or Fibe box, the app is not always the same as for the TV."
+        ], "box"]
       ],
       "faq": [
         ["Do I need an account to control my TV with my phone?", "It depends on the app. SmartThings, LG ThinQ, Amazon Fire TV and VIZIO Mobile need an account. Zapio does not."],
@@ -242,7 +248,10 @@
         ["Antes de instalar una app «universal»", [
           "Ninguna app controla todas las TV. Comprueba que tu marca, o tu sistema, aparezca en su ficha.",
           "En Google Play, la ficha dice «Contiene anuncios» cuando la app tiene publicidad, y también avisa si hay compras. Mira si la versión de pago es una suscripción o un pago único."
-        ]]
+        ]],
+        ["¿Se perdió el control del decodificador?", [
+          "Para un decodificador de izzi, Claro, Movistar, DIRECTV, Orange o DIGI, la app no siempre es la misma que para la TV."
+        ], "box"]
       ],
       "faq": [
         ["¿Hace falta una cuenta para controlar la TV con el teléfono?", "Depende de la app. SmartThings, LG ThinQ, Amazon Fire TV y VIZIO Mobile piden una cuenta. Zapio no la pide."],
@@ -324,7 +333,10 @@
         ["Antes de instalar um app “universal”", [
           "Nenhum app controla todas as TVs. Confira se a sua marca, ou o seu sistema, aparece na página dele.",
           "No Google Play, a página diz “Contém anúncios” quando o app tem publicidade, e também avisa se há compras. Veja se a versão paga é uma assinatura ou uma compra única."
-        ]]
+        ]],
+        ["O controle perdido é o da box?", [
+          "Para uma box da Claro, da SKY, da MEO ou da NOS, o app nem sempre é o mesmo que para a TV."
+        ], "box"]
       ],
       "faq": [
         ["Preciso de uma conta para controlar a TV pelo celular?", "Depende do app. SmartThings, LG ThinQ, Amazon Fire TV e VIZIO Mobile pedem uma conta. O Zapio não pede."],
