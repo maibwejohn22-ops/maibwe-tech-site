@@ -1,0 +1,61 @@
+/* Page to recommend an app to someone (tools/amis/build.py). Comes on top of applications.css. */
+.tete { padding: 32px 0 20px; }
+.tete h1 { font-size: clamp(32px, 5.4vw, 52px); text-wrap: balance; }
+.tete .lead { margin: 0 0 24px; text-wrap: pretty; }
+.tete ~ section { padding: 36px 0; }
+[hidden] { display: none !important; }
+
+/* One line per person. Closed, it says who; open, it shows the message and how to send it. */
+.qui { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; align-items: start; }
+@media (min-width: 860px) { .qui { grid-template-columns: 1fr 1fr; gap: 14px; } }
+.qui details { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+.qui details[open] { background: var(--card-hi); border-color: rgba(134, 227, 168, 0.45); }
+.qui summary {
+  display: grid; grid-template-columns: 48px 1fr 14px; gap: 12px; align-items: center;
+  padding: 12px 14px; cursor: pointer; list-style: none; line-height: 1.35; border-radius: var(--radius);
+}
+.qui summary::-webkit-details-marker { display: none; }
+.qui summary::after {
+  content: ""; width: 10px; height: 10px; margin: -5px 0 0; border: solid var(--muted); border-width: 0 2px 2px 0; transform: rotate(45deg);
+}
+.qui details[open] summary::after { margin-top: 5px; transform: rotate(-135deg); }
+.qui img { width: 48px; height: 48px; border-radius: 11px; }
+.qui strong { display: block; font-size: 17px; text-wrap: balance; }
+.qui .quoi { display: block; margin-top: 2px; font-size: 14.5px; color: var(--muted); text-wrap: pretty; }
+.qui .pour, .qui .merci { display: inline-block; margin-top: 6px; padding: 1px 9px; border: 1px solid var(--line); border-radius: 999px; font-size: 13px; color: var(--muted); }
+.qui .merci { background: #86e3a8; border-color: #86e3a8; color: #0b2a1a; font-weight: 700; }
+.message {
+  margin: 0 14px 14px; padding: 13px 16px; border-radius: 16px 16px 4px 16px;
+  background: #0d4a3a; color: #f0fff8; font-size: 16px; line-height: 1.5; white-space: pre-line; overflow-wrap: anywhere;
+}
+.message .lien { color: #9fe8ff; text-decoration: underline; text-underline-offset: 3px; }
+.tete .note { margin-top: 20px; font-size: 16px; }
+
+.whatsapp { background: #0b7a43; border: 0; font: inherit; font-weight: 700; cursor: pointer; }
+.whatsapp:disabled { opacity: 0.7; cursor: progress; }
+.envoi { display: flex; flex-wrap: wrap; gap: 10px; padding: 0 14px 14px; }
+.envoi .whatsapp { flex: 1 1 100%; }
+.qui details .note { margin: 0 14px 14px; font-size: 16px; color: var(--text); }
+.autre {
+  flex: 1 1 auto; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 10px;
+  font: inherit; font-size: 15px; font-weight: 600; color: var(--text); text-align: center; text-decoration: none; cursor: pointer;
+  background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.24); border-radius: 14px;
+}
+:is(.autre, .whatsapp):focus-visible { outline: 3px solid var(--accent-ink); outline-offset: 2px; }
+
+/* Videos for a status */
+.videos { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+@media (min-width: 860px) { .videos { grid-template-columns: 1fr 1fr; } }
+.videos li { display: grid; grid-template-columns: minmax(110px, 38%) 1fr; gap: 18px; align-items: center; padding: 16px; }
+.videos :is(video, img) { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 14px; background: #000; }
+.voir { position: relative; display: block; }
+.voir::before, .voir::after { content: ""; position: absolute; left: 50%; top: 50%; translate: -50% -50%; }
+.voir::before { width: 56px; height: 56px; border-radius: 50%; background: rgba(5, 7, 13, 0.78); }
+.voir::after { margin-left: 3px; border-style: solid; border-width: 11px 0 11px 18px; border-color: transparent transparent transparent #fff; }
+.voir:focus-visible { outline: 3px solid var(--accent-ink); outline-offset: 3px; border-radius: 14px; }
+.videos div { display: grid; gap: 12px; }
+.videos h3, .videos p { margin: 0; }
+.videos .btn { padding: 8px 10px; line-height: 1.25; font-size: 16px; text-align: center; }
+
+.magasins h3 { margin: 22px 0 0; }
+.magasins .liens { margin-top: 12px; }
