@@ -7,7 +7,7 @@
       "h1": "Limpe suas fotos deslizando o dedo",
       "lead": "Para a esquerda, apagar; para a direita, manter. O Kleara também encontra as fotos recebidas no WhatsApp, os duplicados, os prints esquecidos e os vídeos pesados que enchem o celular.",
       "bref": "O Kleara é um aplicativo para Android que ajuda a limpar as fotos do celular e a liberar espaço. Você desliza para a esquerda para apagar e para a direita para manter, mês a mês. Ele também reúne as fotos e os vídeos recebidos no WhatsApp, os arquivos salvos mais de uma vez, os prints, as fotos tiradas em sequência e os vídeos pesados. Dá para esvaziar a lixeira do celular sem sair do aplicativo. Nada é apagado antes da sua revisão, e suas fotos não saem do celular. Sem anúncios, sem conta e sem assinatura: as primeiras 500 fotos são grátis e depois uma compra única desbloqueia o resto.",
-      "facts": ["Android", "33 idiomas", "Sem conta e sem anúncios", "Primeiras 500 fotos grátis"],
+      "facts": ["Android", "43 idiomas", "Sem conta e sem anúncios", "Primeiras 500 fotos grátis"],
       "features": [
         ["Encontra o que sobra", "Fotos e vídeos recebidos no WhatsApp", "Duplicados: o mesmo arquivo salvo mais de uma vez", "Prints de tela esquecidos", "Fotos parecidas e sequências, com a melhor já escolhida", "Vídeos pesados", "Limpeza mês a mês"],
         ["Apague sem medo", "Reveja tudo antes de apagar", "Um toque salva uma foto", "Fotos apagadas podem ser recuperadas por 30 dias (Android 11 ou superior)", "Esvazie a lixeira do celular sem sair do Kleara"],
@@ -28,17 +28,18 @@
       "description": "Perdeu o controle remoto? O Zapio controla sua Smart TV por Wi-Fi: Samsung, LG, Philips, Panasonic, Android TV, Google TV, Roku e Fire TV.",
       "h1": "Perdeu o controle remoto? Use o celular",
       "lead": "O Zapio encontra sua Smart TV no Wi-Fi de casa. Aceite uma única vez na tela da TV e o controle é seu.",
-      "bref": "O Zapio é um aplicativo para Android que substitui o controle remoto de uma Smart TV pelo Wi-Fi. Ele ajuda quando o controle sumiu, quebrou ou está sem pilhas, mesmo que o celular não tenha infravermelho. Funciona com TVs Samsung (2016 em diante), LG, Philips, Panasonic, Android TV, Google TV e Roku, e com o Amazon Fire TV. Sem anúncios, sem conta e sem assinatura: o controle básico é grátis para uma TV e uma compra única desbloqueia o resto.",
-      "facts": ["Android", "33 idiomas", "Não precisa de infravermelho", "Controle básico grátis para uma TV"],
+      "bref": "O Zapio é um aplicativo para Android que substitui o controle remoto de uma Smart TV pelo Wi-Fi. Ele ajuda quando o controle sumiu, quebrou ou está sem pilhas, mesmo que o celular não tenha infravermelho. Funciona com TVs Samsung (2016 em diante), LG, Philips, Panasonic, Android TV, Google TV e Roku, e com o Amazon Fire TV. Também controla boxes de TV: as que usam Android TV ou Google TV, a maioria das antigas da Orange (França), Sky Q, Sky+ HD, DIRECTV dos EUA e TiVo. Sem anúncios, sem conta e sem assinatura: o controle básico é grátis para uma TV e uma compra única desbloqueia o resto.",
+      "facts": ["Android", "43 idiomas", "Não precisa de infravermelho", "Controle básico grátis para uma TV"],
       "features": [
-        ["TVs compatíveis", "Samsung (Tizen, 2016 em diante)", "LG (webOS)", "Philips (Titan OS, Saphi), Panasonic e Vizio", "Android TV e Google TV", "Roku e Amazon Fire TV"],
+        ["TVs e boxes compatíveis", "Samsung (Tizen, 2016 em diante)", "LG (webOS)", "Philips (Titan OS, Saphi), Panasonic e Vizio", "Android TV e Google TV", "Roku e Amazon Fire TV", "Boxes com Android TV ou Google TV: Claro tv+, SKY Connect, Brisabox, MEOBox 4K", "Decodificadores antigos da Orange (França), Sky Q, Sky+ HD, DIRECTV dos EUA e TiVo"],
         ["Grátis para uma TV", "Setas, OK, voltar, início, menu e fonte", "Volume, mudo e canais", "Vibração ao toque"],
         ["Com o Zapio Pro", "Touchpad e teclado do celular", "Atalhos de apps e teclado numérico", "Várias TVs"]
       ],
       "shots": ["Zapio: o controle remoto na tela do celular", "Zapio: a TV aparece sozinha", "Zapio: o touchpad"],
       "faq": [
         ["O Zapio funciona sem infravermelho?", "Sim. O Zapio usa o Wi-Fi. O celular e a TV precisam estar na mesma rede."],
-        ["Quais TVs não são compatíveis?", "As Hisense com VIDAA, as TVs com TiVo e as que não são smart."],
+        ["Quais TVs não são compatíveis?", "As Hisense com VIDAA, as TVs com TiVo OS e as que não são smart."],
+        ["O Zapio também controla boxes de TV?", "Sim: as que usam Android TV ou Google TV, a maioria das antigas da Orange na França e as boxes Sky Q, Sky+ HD, DIRECTV (satélite, EUA) e TiVo."],
         ["O Zapio consegue ligar a TV?", "Só se a TV mantiver a rede ativa em espera."],
         ["O Zapio é grátis?", "O controle básico é grátis para uma TV. Uma compra única desbloqueia o Zapio Pro, sem assinatura."]
       ]
@@ -50,7 +51,7 @@
       "h1": "Escaneie um documento. Guarde no seu celular.",
       "lead": "Aponte a câmera: o Pagelo encontra as bordas, endireita a página e cria um PDF limpo. Já tem as fotos? Elas viram um único PDF. Você também pode copiar o texto do documento.",
       "bref": "O Pagelo é um aplicativo para Android que transforma papel ou fotos em PDF. Você aponta a câmera para a folha: o aplicativo encontra as bordas, endireita a página, e você adiciona quantas precisar. Também dá para escolher até 30 fotos, ou compartilhá-las do WhatsApp ou da galeria, e fazer um único PDF. Ele copia o texto de uma página no próprio celular e encontra um documento pelas palavras que ele contém. Sem anúncios, sem conta, sem marca d’água e sem assinatura: os primeiros 3 documentos são grátis e depois uma compra única desbloqueia o resto.",
-      "facts": ["Android", "33 idiomas", "Sem conta e sem anúncios", "Primeiros 3 documentos grátis"],
+      "facts": ["Android", "43 idiomas", "Sem conta e sem anúncios", "Primeiros 3 documentos grátis"],
       "features": [
         ["Escanear", "Detecção automática de bordas e corte", "Várias páginas em um único PDF", "Até 30 fotos (JPG, PNG) em um único PDF", "Do WhatsApp ou da galeria: Compartilhar e depois Pagelo"],
         ["Encontrar e reutilizar", "Copie o texto (OCR no seu celular)", "Busque pelo nome ou pelas palavras do documento", "Envie o PDF por e-mail ou mensagem, ou salve em Downloads"],
@@ -73,7 +74,7 @@
       "h1": "Sons para dormir, sem anúncio para te acordar",
       "lead": "Misture chuva, ondas, uma fogueira ou ruído marrom. O Lunavo toca sem internet e com a tela apagada, e o timer abaixa o volume aos poucos.",
       "bref": "O Lunavo é um aplicativo para Android com sons para dormir, relaxar ou se concentrar: ruído branco, rosa e marrom, chuva, ondas, vento, fogueira, ventilador. Você mistura vários sons e define um timer de 15 minutos a 4 horas que abaixa o volume aos poucos. Também dá para enviar uma mistura por um link: a outra pessoa ouve os sons grátis dela no navegador, sem instalar nada. Funciona sem internet e com a tela apagada. Sem anúncios, sem conta e sem assinatura: oito sons, incluindo o ruído marrom, e as misturas de 3 sons são grátis. Uma compra única desbloqueia os 24 sons.",
-      "facts": ["Android", "33 idiomas", "Funciona sem internet", "8 sons grátis"],
+      "facts": ["Android", "43 idiomas", "Funciona sem internet", "8 sons grátis"],
       "features": [
         ["24 sons", "Chuva, ondas, vento, grilos, fogueira", "Ruído branco, rosa e marrom", "Ventilador, avião, trem noturno"],
         ["Suas misturas", "Vários sons ao mesmo tempo, cada um com seu volume", "Misturas prontas para ouvir", "Salve suas favoritas", "Um link para enviar uma mistura, que toca no navegador"],
@@ -95,7 +96,7 @@
       "h1": "Um piano de 88 teclas no seu bolso",
       "lead": "Siga as teclas iluminadas para aprender uma música: elas esperam por você. O Pianova mostra o nome de cada acorde e as notas em Dó Ré Mi.",
       "bref": "O Pianova é um aplicativo para Android que transforma o celular ou o tablet em um piano de 88 teclas, com o som gravado de um piano de concerto real. É bom para quem está começando: as teclas acendem e a música espera a nota certa. As notas aparecem em Dó Ré Mi ou em C D E, com o nome de cada acorde. Dá para enviar uma melodia por um link: a outra pessoa vê as notas caírem sobre as teclas, no navegador. Funciona sem internet. Sem anúncios, sem conta e sem assinatura: o piano de cauda e 5 músicas são grátis, e uma compra única desbloqueia as 24 músicas e os 6 instrumentos.",
-      "facts": ["Celulares e tablets Android", "33 idiomas", "Funciona sem internet", "5 músicas grátis"],
+      "facts": ["Celulares e tablets Android", "43 idiomas", "Funciona sem internet", "5 músicas grátis"],
       "features": [
         ["Aprender", "24 músicas, entre elas Para Elisa", "Teclas iluminadas que esperam por você", "Até 3 estrelas por música"],
         ["Tocar", "Som gravado de um piano de concerto", "6 instrumentos", "Dois teclados ao mesmo tempo", "Um link para enviar uma melodia: as notas caem sobre as teclas"],
@@ -716,7 +717,10 @@
             ]],
             ["Sua marca não está na lista?", [
               "O que importa é o sistema: procure “Android TV” ou “Google TV” ao ligar ou nas configurações. Uma Hisense com Google TV funciona; uma Hisense com VIDAA, não."
-            ]]
+            ]],
+            ["E a box da sua operadora?", [
+              "Muitas boxes também usam Android TV ou Google TV: o mesmo código controla essas boxes."
+            ], "box"]
           ],
           "faq": [
             ["Preciso criar uma conta?", "Não. O Zapio fala direto com a TV, no seu Wi-Fi, sem conta e sem anúncios."],

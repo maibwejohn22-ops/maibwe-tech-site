@@ -32,9 +32,9 @@
       "h1": "Ai pierdut telecomanda? Folosește telefonul",
       "lead": "Zapio găsește televizorul Smart TV în rețeaua Wi-Fi de acasă. Accepți o dată pe ecranul televizorului și gata, îl controlezi.",
       "bref": "Zapio este o aplicație pentru Android care înlocuiește telecomanda televizorului Smart TV și funcționează prin Wi-Fi. E utilă când telecomanda s-a pierdut, s-a stricat sau are bateriile descărcate, chiar dacă telefonul nu are infraroșu. Merge cu televizoare Samsung (din 2016), LG, Philips, Panasonic, Android TV, Google TV și Roku, precum și cu Amazon Fire TV. Fără reclame, fără cont și fără abonament: telecomanda de bază este gratuită pentru un televizor, iar o singură plată deblochează restul.",
-      "facts": ["Android", "33 de limbi", "Fără infraroșu", "Telecomandă de bază gratuită pentru un televizor"],
+      "facts": ["Android", "43 de limbi", "Fără infraroșu", "Telecomandă de bază gratuită pentru un televizor"],
       "features": [
-        ["Televizoare compatibile", "Samsung (Tizen, din 2016)", "LG (webOS)", "Philips (Titan OS, Saphi), Panasonic și Vizio", "Android TV și Google TV", "Roku și Amazon Fire TV"],
+        ["Televizoare compatibile", "Samsung (Tizen, din 2016)", "LG (webOS)", "Philips (Titan OS, Saphi), Panasonic și Vizio", "Android TV și Google TV", "Roku și Amazon Fire TV", "Receptoare cu Android TV sau Google TV, de exemplu Vodafone TV Stick", "Receptoare mai vechi Orange (Franța), Sky Q, Sky+ HD, DIRECTV și TiVo"],
         ["Gratuit pentru un televizor", "Săgeți, OK, înapoi, acasă, meniu și sursă", "Volum, fără sunet și canale", "Vibrație la apăsare"],
         ["În Zapio Pro", "Touchpad și tastatura telefonului", "Scurtături către aplicații și tastatură numerică", "Mai multe televizoare"]
       ],

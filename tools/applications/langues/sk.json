@@ -32,9 +32,9 @@
       "h1": "Stratený ovládač? Použite telefón",
       "lead": "Zapio nájde váš Smart TV v domácej sieti Wi-Fi. Raz potvrďte na obrazovke televízora a môžete ovládať.",
       "bref": "Zapio je aplikácia pre Android, ktorá nahrádza ovládač televízora Smart TV a funguje cez Wi-Fi. Hodí sa, keď sa ovládač stratí, pokazí alebo sa mu vybijú batérie, aj keď telefón nemá infraport. Funguje s televízormi Samsung (od roku 2016), LG, Philips, Panasonic, Android TV, Google TV a Roku a tiež s Amazon Fire TV. Bez reklám, bez účtu a bez predplatného: základný ovládač je zadarmo pre jeden televízor a jednorazový nákup odomkne zvyšok.",
-      "facts": ["Android", "33 jazykov", "Bez infraportu", "Základný ovládač zadarmo pre jeden televízor"],
+      "facts": ["Android", "43 jazykov", "Bez infraportu", "Základný ovládač zadarmo pre jeden televízor"],
       "features": [
-        ["Podporované televízory", "Samsung (Tizen, od roku 2016)", "LG (webOS)", "Philips (Titan OS, Saphi), Panasonic a Vizio", "Android TV a Google TV", "Roku a Amazon Fire TV"],
+        ["Podporované televízory", "Samsung (Tizen, od roku 2016)", "LG (webOS)", "Philips (Titan OS, Saphi), Panasonic a Vizio", "Android TV a Google TV", "Roku a Amazon Fire TV", "Set-top boxy s Android TV alebo Google TV, napríklad Magio GO TV Box", "Staršie boxy Orange (Francúzsko), Sky Q, Sky+ HD, DIRECTV a TiVo"],
         ["Zadarmo pre jeden televízor", "Šípky, OK, späť, domov, menu a zdroj", "Hlasitosť, stlmenie a kanály", "Vibrácia pri stlačení"],
         ["V Zapio Pro", "Touchpad a klávesnica telefónu", "Skratky aplikácií a číselná klávesnica", "Viac televízorov"]
       ],
