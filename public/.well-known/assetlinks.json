@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.maibwetech.countryquiz",
+      "sha256_cert_fingerprints": [
+        "DB:CA:FC:6A:78:A6:A8:AA:EA:F5:13:DE:F4:2F:8B:A7:26:F2:07:68:AC:57:69:2E:94:C8:A2:04:9F:6A:3A:BD",
+        "97:4B:46:C3:61:14:70:81:C2:53:E4:5A:AD:D9:77:A1:EC:4F:4E:AB:A2:BC:4D:80:24:41:6B:E8:46:4B:42:71",
+        "13:2E:21:34:DB:5C:94:F2:F2:BC:E0:1C:F7:76:2E:EA:C4:86:53:3B:30:B7:B6:CA:80:62:84:AE:26:04:0D:CC"
+      ]
+    }
+  }
+]
