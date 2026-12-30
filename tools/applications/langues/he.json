@@ -33,9 +33,9 @@
       "h1": "השלט אבד? השתמשו בטלפון",
       "lead": "‏Zapio מוצא את הטלוויזיה החכמה ברשת ה-Wi-Fi הביתית. מאשרים פעם אחת על מסך הטלוויזיה, ושולטים בה מהטלפון.",
       "bref": "‏Zapio היא אפליקציה ל-Android שמחליפה את השלט של הטלוויזיה החכמה ועובדת דרך Wi-Fi. היא שימושית כשהשלט אבד, התקלקל או שנגמרו לו הסוללות, גם אם אין בטלפון אינפרה אדום. היא עובדת עם טלוויזיות Samsung (משנת 2016)‏, LG‏, Philips‏, Panasonic‏, Android TV‏, Google TV ו-Roku, וגם עם Amazon Fire TV. בלי פרסומות, בלי חשבון ובלי מנוי: השלט הבסיסי חינמי לטלוויזיה אחת, ורכישה חד-פעמית פותחת את השאר.",
-      "facts": ["Android", "33 שפות", "בלי אינפרה אדום", "שלט בסיסי חינם לטלוויזיה אחת"],
+      "facts": ["Android", "43 שפות", "בלי אינפרה אדום", "שלט בסיסי חינם לטלוויזיה אחת"],
       "features": [
-        ["טלוויזיות נתמכות", "‏Samsung (מערכת Tizen, משנת 2016)", "LG (webOS)", "‏Philips (Titan OS ו-Saphi)‏, Panasonic ו-Vizio", "‏Android TV ו-Google TV", "‏Roku ו-Amazon Fire TV"],
+        ["טלוויזיות נתמכות", "‏Samsung (מערכת Tizen, משנת 2016)", "LG (webOS)", "‏Philips (Titan OS ו-Saphi)‏, Panasonic ו-Vizio", "‏Android TV ו-Google TV", "‏Roku ו-Amazon Fire TV", "ממירים עם Android TV או Google TV, למשל HOT Streamer,‏ yes+,‏ Partner TV או Cellcom", "ממירים ישנים יותר של Orange (צרפת), Sky Q,‏ Sky+ HD,‏ DIRECTV ו-TiVo"],
         ["חינם לטלוויזיה אחת", "חצים, OK, חזרה, בית, תפריט ומקור", "עוצמה, השתקה וערוצים", "רטט בכל לחיצה"],
         ["ב-Zapio Pro", "משטח מגע ומקלדת הטלפון", "קיצורי דרך לאפליקציות ומקשי ספרות", "כמה טלוויזיות"]
       ],

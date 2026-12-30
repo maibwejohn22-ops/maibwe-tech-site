@@ -32,9 +32,9 @@
       "h1": "Zgubiony pilot? Użyj telefonu",
       "lead": "Zapio znajdzie Twój telewizor Smart TV w domowym Wi-Fi. Zaakceptuj raz na ekranie telewizora i już nim sterujesz.",
       "bref": "Zapio to aplikacja na Androida, która zastępuje pilota do telewizora Smart TV i działa przez Wi-Fi. Przydaje się, gdy pilot się zgubił, zepsuł albo ma wyczerpane baterie, nawet jeśli telefon nie ma podczerwieni. Działa z telewizorami Samsung (od 2016 roku), LG, Philips, Panasonic, Android TV, Google TV i Roku oraz z Amazon Fire TV. Bez reklam, bez konta i bez subskrypcji: podstawowy pilot jest darmowy dla jednego telewizora, a jednorazowy zakup odblokowuje resztę.",
-      "facts": ["Android", "33 języki", "Bez podczerwieni", "Podstawowy pilot za darmo dla jednego telewizora"],
+      "facts": ["Android", "43 języki", "Bez podczerwieni", "Podstawowy pilot za darmo dla jednego telewizora"],
       "features": [
-        ["Obsługiwane telewizory", "Samsung (Tizen, od 2016 roku)", "LG (webOS)", "Philips (Titan OS, Saphi), Panasonic i Vizio", "Android TV i Google TV", "Roku i Amazon Fire TV"],
+        ["Obsługiwane telewizory", "Samsung (Tizen, od 2016 roku)", "LG (webOS)", "Philips (Titan OS, Saphi), Panasonic i Vizio", "Android TV i Google TV", "Roku i Amazon Fire TV", "Dekodery z Android TV lub Google TV, na przykład Dekoder Orange 4K, Play BOX TV, Canal+ Box 4K lub Polsat Soundbox 4K", "Starsze dekodery Orange (Francja), Sky Q, Sky+ HD, DIRECTV i TiVo"],
         ["Za darmo dla jednego telewizora", "Strzałki, OK, wstecz, ekran główny, menu i źródło", "Głośność, wyciszenie i kanały", "Wibracja przy naciśnięciu"],
         ["W Zapio Pro", "Touchpad i klawiatura telefonu", "Skróty do aplikacji i klawiatura numeryczna", "Kilka telewizorów"]
       ],

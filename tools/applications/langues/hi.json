@@ -32,9 +32,9 @@
       "h1": "टीवी का रिमोट खो गया? फ़ोन से चलाएँ",
       "lead": "Zapio घर के Wi-Fi पर आपका स्मार्ट टीवी ढूँढ लेता है। टीवी स्क्रीन पर एक बार स्वीकार करें और फ़ोन से चलाएँ।",
       "bref": "Zapio एक Android ऐप है जो स्मार्ट टीवी के रिमोट की जगह लेता है और Wi-Fi से चलता है। रिमोट खो जाए, टूट जाए या उसकी बैटरी ख़त्म हो जाए, तब यह काम आता है, चाहे फ़ोन में इन्फ़्रारेड न हो। यह Samsung (2016 से), LG, Philips, Panasonic, Android TV, Google TV और Roku टीवी के साथ, और Amazon Fire TV के साथ चलता है। कोई विज्ञापन नहीं, कोई अकाउंट नहीं, कोई सब्सक्रिप्शन नहीं: बेसिक रिमोट एक टीवी के लिए मुफ़्त है और एक बार की ख़रीद से बाकी सब खुल जाता है।",
-      "facts": ["Android", "33 भाषाएँ", "इन्फ़्रारेड की ज़रूरत नहीं", "एक टीवी के लिए बेसिक रिमोट मुफ़्त"],
+      "facts": ["Android", "43 भाषाएँ", "इन्फ़्रारेड की ज़रूरत नहीं", "एक टीवी के लिए बेसिक रिमोट मुफ़्त"],
       "features": [
-        ["कौन से टीवी चलेंगे", "Samsung (Tizen, 2016 से)", "LG (webOS)", "Philips (Titan OS, Saphi), Panasonic और Vizio", "Android TV और Google TV", "Roku और Amazon Fire TV"],
+        ["कौन से टीवी चलेंगे", "Samsung (Tizen, 2016 से)", "LG (webOS)", "Philips (Titan OS, Saphi), Panasonic और Vizio", "Android TV और Google TV", "Roku और Amazon Fire TV", "Android TV या Google TV वाले बॉक्स, जैसे Airtel Xstream, Tata Play Binge+, Dish SMRT Hub या d2h Stream", "Orange के पुराने बॉक्स (फ़्रांस), Sky Q, Sky+ HD, DIRECTV और TiVo"],
         ["एक टीवी के लिए मुफ़्त", "तीर, OK, वापस, होम, मेन्यू और सोर्स", "आवाज़, म्यूट और चैनल", "हर दबाव पर वाइब्रेशन"],
         ["Zapio Pro में", "टचपैड और फ़ोन का कीबोर्ड", "ऐप्स के शॉर्टकट और नंबर पैड", "एक से ज़्यादा टीवी"]
       ],

@@ -32,9 +32,9 @@
       "h1": "Remote TV hilang? Pakai ponsel Anda",
       "lead": "Zapio menemukan Smart TV di Wi-Fi rumah Anda. Setujui sekali di layar TV, lalu kendalikan dari ponsel.",
       "bref": "Zapio adalah aplikasi Android yang menggantikan remote Smart TV dan bekerja lewat Wi-Fi. Berguna saat remote hilang, rusak, atau baterainya habis, meskipun ponsel Anda tidak punya inframerah. Bisa dipakai dengan TV Samsung (mulai 2016), LG, Philips, Panasonic, Android TV, Google TV, dan Roku, serta Amazon Fire TV. Tanpa iklan, tanpa akun, dan tanpa langganan: remote dasar gratis untuk satu TV, dan sekali bayar membuka sisanya.",
-      "facts": ["Android", "33 bahasa", "Tanpa inframerah", "Remote dasar gratis untuk satu TV"],
+      "facts": ["Android", "43 bahasa", "Tanpa inframerah", "Remote dasar gratis untuk satu TV"],
       "features": [
-        ["TV yang didukung", "Samsung (Tizen, mulai 2016)", "LG (webOS)", "Philips (Titan OS, Saphi), Panasonic, dan Vizio", "Android TV dan Google TV", "Roku dan Amazon Fire TV"],
+        ["TV yang didukung", "Samsung (Tizen, mulai 2016)", "LG (webOS)", "Philips (Titan OS, Saphi), Panasonic, dan Vizio", "Android TV dan Google TV", "Roku dan Amazon Fire TV", "TV box dengan Android TV atau Google TV, misalnya IndiHome, First Media atau XL Home", "TV box lama Orange (Prancis), Sky Q, Sky+ HD, DIRECTV, dan TiVo"],
         ["Gratis untuk satu TV", "Panah, OK, kembali, beranda, menu, dan sumber", "Volume, bisu, dan saluran", "Getar di setiap tekanan"],
         ["Di Zapio Pro", "Touchpad dan keyboard ponsel", "Pintasan aplikasi dan tombol angka", "Beberapa TV"]
       ],

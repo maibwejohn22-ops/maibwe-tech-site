@@ -1,0 +1,380 @@
+{
+ "fr": {
+  "mots": {
+   "choisir": "Choisissez votre box",
+   "partage": "La télécommande de la box est perdue ? Quelle application la remplace, box par box :"
+  },
+  "id": "box",
+  "adresse": "application-telecommande-box-tv",
+  "nom": "Quelle application pour quelle box ?",
+  "titre": "Application télécommande box TV : Orange, Freebox, SFR | Zapio",
+  "description": "Télécommande du décodeur perdue ? Orange, Freebox, SFR, Bbox, Fibe : l’application officielle de chaque box, ce qu’elle demande, et si Zapio marche aussi.",
+  "h1": "Quelle application pour télécommander votre box TV ?",
+  "intro": "La télécommande du décodeur est perdue ou cassée ? Votre téléphone peut souvent la remplacer. Voici l’application officielle de chaque box, ce qu’elle demande, et si Zapio marche aussi.",
+  "franc": "Nous faisons Zapio, une télécommande pour Android. Cette page cite quand même l’application officielle en premier : si elle vous convient, gardez-la. Zapio commande les anciens décodeurs Orange depuis décembre 2026, et nous n’avons pas encore pu l’essayer sur les vraies box de chaque opérateur : si la vôtre ne répond pas, [écrivez-nous](mailto:john@johnmaibwe.com).",
+  "boites": [
+   [
+    "orange",
+    "Décodeur Orange",
+    "selon",
+    "L’application officielle est [Orange TV](https://play.google.com/store/apps/details?id=com.orange.owtv). Sa « télécommande virtuelle » commande le décodeur TV et la Clé TV. Le téléphone doit être sur le Wi-Fi de la Livebox.",
+    "Zapio commande la plupart des anciens décodeurs Orange, sans compte ni code. Pour les décodeurs récents sous Google TV, un code s’affiche sur la télé : tapez-le sur le téléphone."
+   ],
+   [
+    "freebox",
+    "Freebox",
+    "selon",
+    "L’application officielle est [Free](https://assistance.free.fr/articles/1968) : elle a une télécommande depuis février 2026. Le téléphone doit être sur le Wi-Fi de la Freebox.",
+    "Zapio commande les Player sous Android TV : Freebox Pop, Ultra et Mini 4K. Elle ne commande ni la Révolution, ni la One, ni le Player Devialet de la Delta."
+   ],
+   [
+    "sfr",
+    "Décodeur SFR",
+    "selon",
+    "L’application officielle est [SFR TV](https://play.google.com/store/apps/details?id=com.sfr.android.gen8). Elle demande un compte SFR et le Wi-Fi de la box, et elle ne commande pas tous les décodeurs.",
+    "Zapio commande seulement le boîtier SFR Connect TV, qui est sous Android TV."
+   ],
+   [
+    "bbox",
+    "Bbox de Bouygues Telecom",
+    "oui",
+    "Les Bbox Miami et 4K sont sous Android TV : l’application officielle de ce système, [Google TV](https://support.google.com/androidtv/answer/6122465?hl=fr), les commande par le même Wi-Fi. Regardez aussi dans l’application B.tv : des guides récents y citent une rubrique « Télécommande ».",
+    "Zapio les commande aussi : un code s’affiche sur la télé, tapez-le sur le téléphone. L’ancienne Bbox Sensation n’est pas compatible."
+   ],
+   [
+    "quebec",
+    "Télé Fibe, EPICO, Helix",
+    "selon",
+    "Pour la boîte Télé Fibe, Bell conseille [l’application Google TV](https://support.bell.ca/Fibe_TV/Receivers/Connecting_your_Google_account_and_Fibe_TV_Box). La boîte EPICO de Cogeco est aussi sous Android TV. Pour Helix de Vidéotron, nous n’avons pas trouvé d’application officielle qui remplace la télécommande.",
+    "Zapio commande la boîte Télé Fibe et EPICO, avec le code affiché sur la télé. Elle ne commande ni Helix, ni les anciens récepteurs de Bell."
+   ],
+   [
+    "autre-box",
+    "Une autre box",
+    "selon",
+    "Regardez son écran d’accueil ou ses paramètres. S’il y est écrit « Android TV » ou « Google TV », l’application officielle est [Google TV](https://support.google.com/androidtv/answer/6122465?hl=fr). C’est le cas de beaucoup de box, par exemple celles de Proximus et d’Orange en Belgique.",
+    "Zapio commande les box sous Android TV ou Google TV, sans compte. Mais beaucoup de petites box sans marque ont l’Android des téléphones : ni Google TV ni Zapio ne les trouvent. Pour une clé Roku ou Fire TV, voyez [la page des télés](/zapio/quelle-application-telecommande-tv/)."
+   ]
+  ],
+  "sections": [
+   [
+    "Avant d’essayer",
+    [
+     "Allumez la télé et la box, puis connectez le téléphone au Wi-Fi de la box : pas aux données mobiles, ni à un réseau « invité ».",
+     "En veille profonde, beaucoup de box quittent le réseau, et aucune application ne peut plus les joindre. Allumez la vôtre avec son bouton, ou débranchez-la quelques secondes."
+    ]
+   ],
+   [
+    "Sans application : la télécommande de la télé",
+    [
+     "Avec la fonction HDMI-CEC, une seule télécommande peut commander la télé et la box. Elle s’active dans les réglages de la box et dans ceux de la télé : [Free l’explique pour ses Player](https://assistance.free.fr/articles/1754), et [Orange la conseille aussi](https://communaute.orange.fr/t5/Livebox/Commander-le-d%C3%A9codeur-TV-Orange-Livebox-7-depuis-t%C3%A9l%C3%A9commande/m-p/3344161) pour ses décodeurs.",
+     "Son nom change selon la marque de la télé : Anynet+ chez Samsung, SimpLink chez LG, BRAVIA Sync chez Sony, EasyLink chez Philips."
+    ]
+   ],
+   [
+    "Demandez quand même une nouvelle télécommande",
+    [
+     "L’application dépanne, mais elle ne rallume pas toujours une box éteinte. Votre opérateur peut vous fournir une nouvelle télécommande : demandez-la dans votre espace client."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Zapio commande-t-elle ma box TV ?",
+    "Oui, si la box est sous Android TV ou Google TV, ou si c’est un ancien décodeur Orange. Zapio commande aussi les box Sky Q, DIRECTV et TiVo, vendues dans d’autres pays. Elle ne commande pas les Freebox Révolution, One et Delta, ni la plupart des décodeurs SFR."
+   ],
+   [
+    "Une seule application peut-elle commander la télé et la box ?",
+    "Oui. Dans Zapio, la télé et la box s’ajoutent de la même façon. La télécommande de base est gratuite pour un appareil ; pour garder les deux, il faut Zapio Pro, un achat unique."
+   ],
+   [
+    "Et avec un iPhone ?",
+    "Les applications officielles existent aussi sur l’iPhone. Zapio est sur Android seulement, pour le moment."
+   ],
+   "infrarouge",
+   "prix"
+  ]
+ },
+ "en": {
+  "mots": {
+   "choisir": "Choose your box",
+   "partage": "Lost the remote of your TV box? Which app replaces it, box by box:"
+  },
+  "id": "box",
+  "adresse": "tv-box-remote-app",
+  "nom": "Which app for which TV box?",
+  "titre": "TV Box Remote App: Sky Q, DIRECTV, TiVo, Xfinity | Zapio",
+  "description": "Lost the remote of your TV box? Sky Q, DIRECTV, TiVo, Xfinity, Virgin Media, Fibe TV: the official app for each box, and whether Zapio works too.",
+  "h1": "Which app can control your TV box?",
+  "intro": "Is the remote of your TV box lost or broken? Your phone can often replace it. Here is the official app for each box, what it asks for, and whether Zapio works too.",
+  "franc": "We make Zapio, a remote for Android. This page still names the official app first: if it suits you, keep it. Zapio has controlled Sky Q, DIRECTV and TiVo boxes since December 2026, and we have not been able to try it on a real box from every provider yet: if yours does not respond, [write to us](mailto:john@johnmaibwe.com).",
+  "boites": [
+   [
+    "sky",
+    "Sky Q and Sky+ HD",
+    "oui",
+    "Sky’s own app is Sky Go, which holds [a virtual Sky Q remote](https://helpforum.sky.com/t5/Sky-TV/Virtual-Sky-Q-Remote-Now-Available-on-Sky-Go/ba-p/4363637). It came to iPhone and iPad first; some people now have it on Android too. The phone and the box must be on the same Wi-Fi.",
+    "Zapio controls Sky Q and Sky+ HD boxes, with no account and no code. It does not control Sky Stream."
+   ],
+   [
+    "directv",
+    "DIRECTV",
+    "oui",
+    "The official app is [DIRECTV](https://www.directv.com/support/satellite/article/000080238). It controls satellite receivers from the HR20 on, over the same Wi-Fi, but not the TV itself.",
+    "Zapio controls DIRECTV satellite receivers without an account. Allow it on the receiver first: Menu › Settings › Whole Home › External Device › External Access."
+   ],
+   [
+    "tivo",
+    "TiVo",
+    "oui",
+    "The official app is [TiVo](https://play.google.com/store/apps/details?id=com.tivophone.android). It has a remote for your DVR.",
+    "Zapio controls TiVo boxes without an account. First turn on “Network Remote Control” in the settings of the box, under Remote, CableCARD & Devices. TVs that run TiVo OS are not supported."
+   ],
+   [
+    "xfinity",
+    "Xfinity X1",
+    "non",
+    "Comcast no longer offers its Xfinity TV Remote app. [A web page replaces it](https://www.xfinity.com/support/articles/x1-accessible-tv-remote-web-app): open remote.xfinity.com in a browser, sign in with your Xfinity ID and choose your X1 box. It has no power or volume buttons.",
+    "Zapio does not control Xfinity boxes."
+   ],
+   [
+    "virgin",
+    "Virgin Media",
+    "non",
+    "Virgin Media has [two apps that turn a phone into a remote](https://www.virginmedia.com/help/how-to/tv/using/mobile-apps): Virgin TV Go for TV 360 and Stream boxes, Virgin TV Control for V6 and TiVo boxes.",
+    "Zapio is not made for Virgin Media boxes."
+   ],
+   [
+    "fibe",
+    "Fibe TV Box",
+    "oui",
+    "Bell recommends [the Google TV app](https://support.bell.ca/Fibe_TV/Receivers/Connecting_your_Google_account_and_Fibe_TV_Box): put the phone on the same Wi-Fi, then type the code shown on the TV.",
+    "Zapio controls it the same way, without an account. Older Bell receivers are not supported."
+   ],
+   [
+    "other-box",
+    "Another box",
+    "selon",
+    "Many boxes from TV providers run Android TV or Google TV: DIRECTV Stream, Dish Hopper Plus and Verizon Stream TV in the United States, TELUS TV+ in Canada, Airtel Xstream, Tata Play Binge+ and Dish SMRT Hub in India. The name of the system often shows on the home screen or in the settings. Its official app is [Google TV](https://support.google.com/androidtv/answer/6122465?hl=en).",
+    "Zapio controls boxes that run Android TV or Google TV: a code appears on the TV, type it on the phone. But many cheap boxes with no brand run the Android of phones: neither Google TV nor Zapio can find them. For a Roku or Fire TV stick, see [the page about TVs](/en/zapio/which-tv-remote-app/)."
+   ]
+  ],
+  "sections": [
+   [
+    "Before you try",
+    [
+     "Turn on the TV and the box, then connect the phone to the same home network as the box: not mobile data, not a guest network.",
+     "In deep standby, many boxes leave the network and no app can reach them. Wake yours with the button on the box, or unplug it for a few seconds."
+    ]
+   ],
+   [
+    "When a setting must be changed on the box first",
+    [
+     "DIRECTV and TiVo boxes ask you to allow apps once, in their own menus. If the remote is already lost, look for buttons on the front of the box, or borrow the same remote for a minute."
+    ]
+   ],
+   [
+    "No app at all: the TV’s own remote",
+    [
+     "With HDMI-CEC, one remote can control the TV and what is plugged into it. Turn it on in the settings of the TV, and of the box if it has the option. Its name changes with the brand of the TV: Anynet+ on Samsung, SimpLink on LG, BRAVIA Sync on Sony, EasyLink on Philips."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Can Zapio control my TV box?",
+    "Yes, if the box runs Android TV or Google TV, or if it is a Sky Q, Sky+ HD, DIRECTV satellite or TiVo box. Zapio also controls most older Orange boxes in France. It does not control Xfinity, Virgin Media or Sky Stream boxes."
+   ],
+   [
+    "Can one app control both the TV and the box?",
+    "Yes. In Zapio, you add the TV and the box the same way. The basic remote is free for one device; to keep both, you need Zapio Pro, a one-time purchase."
+   ],
+   [
+    "Why don’t the volume keys work with my box?",
+    "With a Sky, DIRECTV or TiVo box, the sound is set on the TV. Add the TV in Zapio too, and the volume keys go to it."
+   ],
+   [
+    "What about iPhone?",
+    "The official apps are on iPhone too. Zapio is only on Android for now."
+   ],
+   "infrarouge",
+   "prix"
+  ]
+ },
+ "es": {
+  "mots": {
+   "choisir": "Elige tu decodificador",
+   "partage": "¿Perdiste el control del decodificador? Qué app lo reemplaza, uno por uno:"
+  },
+  "id": "box",
+  "adresse": "app-control-remoto-decodificador",
+  "nom": "Qué app para qué decodificador",
+  "titre": "App de control remoto para decodificador de TV | Zapio",
+  "description": "¿Perdiste el control del decodificador? izzi, Claro, Movistar, DIRECTV, Orange, DIGI: la app oficial de cada uno, qué te pide y si Zapio también funciona.",
+  "h1": "¿Qué app sirve de control remoto para tu decodificador?",
+  "intro": "¿Se perdió o se rompió el control (o el mando) del decodificador? Muchas veces tu teléfono puede reemplazarlo. Aquí ves la app oficial de cada uno, qué te pide y si Zapio también funciona.",
+  "franc": "Nosotros hacemos Zapio, un control remoto para Android. Aun así, esta página cita primero la app oficial: si te sirve, quédate con ella. Todavía no hemos podido probar Zapio con un decodificador real de cada operador: si el tuyo no responde, [escríbenos](mailto:john@johnmaibwe.com).",
+  "boites": [
+   [
+    "america",
+    "izzi tv, Claro Box TV, Movistar Play Box, Xview+…",
+    "oui",
+    "Muchos decodificadores de América Latina usan Android TV: el nombre suele verse en la pantalla de inicio o en la configuración. La app oficial de ese sistema es [Google TV](https://support.google.com/androidtv/answer/6122465?hl=es-419). Necesita el mismo Wi-Fi.",
+    "Zapio también los controla, sin cuenta: en la TV aparece un código, escríbelo en el teléfono."
+   ],
+   [
+    "espana",
+    "Orange, Yoigo, DIGI y Euskaltel (España)",
+    "oui",
+    "Sus decodificadores con Android TV, como el DIGI TV Box, el Deco 4K o los de Agile TV, se controlan con la app oficial de ese sistema, [Google TV](https://support.google.com/androidtv/answer/6122465?hl=es), desde la misma red Wi-Fi.",
+    "Zapio también los controla: en la TV aparece un código, escríbelo en el teléfono. Los decodificadores antiguos, sin Android TV, no son compatibles."
+   ],
+   [
+    "movistar",
+    "Movistar Plus+ (España)",
+    "non",
+    "En [la app Movistar Plus+](https://comunidad.movistar.es/t5/Blog-Movisfera/Funcionalidad-Movistar-Plus-Lanza-contenidos-desde-tus/ba-p/3221033), el icono del mando convierte el móvil en un mando virtual. Hacen falta fibra o ADSL y el Wi-Fi de casa. La guía oficial es de 2022: la app puede haber cambiado.",
+    "Zapio no controla el decodificador de Movistar Plus+."
+   ],
+   [
+    "directv",
+    "DIRECTV (Estados Unidos)",
+    "oui",
+    "La app oficial es [DIRECTV](https://www.directv.com/support/satellite/article/000080238). Controla los receptores satelitales a partir del HR20, por el mismo Wi-Fi, pero no la TV.",
+    "Zapio los controla sin cuenta. Primero permítelo en el receptor: Menu › Settings › Whole Home › External Device › External Access. No sabemos todavía si funciona con los equipos de América Latina: si tienes uno, [escríbenos](mailto:john@johnmaibwe.com)."
+   ],
+   [
+    "otro",
+    "Otro decodificador",
+    "selon",
+    "Mira su pantalla de inicio o su configuración. Si dice «Android TV» o «Google TV», la app oficial es [Google TV](https://support.google.com/androidtv/answer/6122465?hl=es-419).",
+    "Zapio controla los decodificadores con Android TV o Google TV. Pero muchos TV Box baratos, sin marca, usan el Android de los teléfonos: ni Google TV ni Zapio los encuentran. Para un Roku o un Fire TV, mira [la página de las TV](/es/zapio/que-app-de-control-remoto-para-tv/)."
+   ]
+  ],
+  "sections": [
+   [
+    "Antes de probar",
+    [
+     "Enciende la TV y el decodificador, y conecta el teléfono a la misma red Wi-Fi: no a los datos móviles ni a una red de invitados.",
+     "En reposo profundo, muchos decodificadores salen de la red y ninguna app puede alcanzarlos. Enciende el tuyo con su botón, o desenchúfalo unos segundos."
+    ]
+   ],
+   [
+    "Sin ninguna app: el control de la TV",
+    [
+     "Con la función HDMI-CEC, un solo control puede manejar la TV y lo que está conectado a ella. Actívala en la configuración de la TV, y en la del decodificador si tiene la opción. Su nombre cambia según la marca de la TV: Anynet+ en Samsung, SimpLink en LG, BRAVIA Sync en Sony, EasyLink en Philips."
+    ]
+   ],
+   [
+    "Pide un control nuevo de todos modos",
+    [
+     "La app te saca del apuro, pero no siempre enciende un decodificador apagado. Pregunta a tu operador cómo conseguir otro control."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "¿Zapio controla mi decodificador?",
+    "Sí, si usa Android TV o Google TV, o si es un receptor satelital de DIRECTV en Estados Unidos, un TiVo o un Sky Q. No controla el decodificador de Movistar Plus+ ni los que solo reciben infrarrojos."
+   ],
+   [
+    "¿Una sola app puede controlar la TV y el decodificador?",
+    "Sí. En Zapio, la TV y el decodificador se agregan de la misma forma. El control básico es gratis para un aparato; para guardar los dos hace falta Zapio Pro, un pago único."
+   ],
+   [
+    "¿Y con un iPhone?",
+    "Las apps oficiales también existen para iPhone. Zapio está solo en Android por ahora."
+   ],
+   "infrarouge",
+   "prix"
+  ]
+ },
+ "pt": {
+  "mots": {
+   "choisir": "Escolha a sua box",
+   "partage": "Perdeu o controle da box de TV? Qual app substitui, box por box:"
+  },
+  "id": "box",
+  "adresse": "app-controle-remoto-box-tv",
+  "nom": "Qual app para qual box de TV",
+  "titre": "App de controle remoto para box de TV: Claro, SKY, MEO | Zapio",
+  "description": "Perdeu o controle da box? Claro tv+, SKY Connect, Brisabox, MEO, NOS, Vodafone: o app oficial de cada uma, o que ele pede e se o Zapio também funciona.",
+  "h1": "Qual app serve de controle remoto para a sua box de TV?",
+  "intro": "O controle da box sumiu ou quebrou? Muitas vezes o seu celular pode substituí-lo. Veja o app oficial de cada uma, o que ele pede e se o Zapio também funciona.",
+  "franc": "Nós fazemos o Zapio, um controle remoto para Android. Mesmo assim, esta página cita primeiro o app oficial: se ele serve para você, fique com ele. Ainda não conseguimos testar o Zapio com uma box real de cada operadora: se a sua não responder, [escreva para nós](mailto:john@johnmaibwe.com).",
+  "boites": [
+   [
+    "brasil",
+    "Claro tv+, SKY Connect, Brisabox, Oi…",
+    "oui",
+    "Essas boxes usam Android TV: o nome costuma aparecer na tela inicial ou nas configurações. O app oficial desse sistema é o [Google TV](https://support.google.com/androidtv/answer/6122465?hl=pt-BR). Ele precisa do mesmo Wi-Fi.",
+    "O Zapio também controla essas boxes, sem conta: um código aparece na TV, digite no celular. Os aparelhos antigos, a cabo ou por satélite, não são compatíveis."
+   ],
+   [
+    "portugal",
+    "MEO, NOS e Vodafone com Android TV (Portugal)",
+    "oui",
+    "A MEOBox 4K, a NOS Box Android TV 4K e a Vodafone TV Play usam Android TV. O app oficial é o [Google TV](https://support.google.com/androidtv/answer/6122465?hl=pt-PT), na mesma rede Wi-Fi.",
+    "O Zapio também controla essas boxes, com o código que aparece na TV."
+   ],
+   [
+    "meo",
+    "MEO, box mais antiga (Portugal)",
+    "non",
+    "O app oficial é o [MEO Remote](https://apps.apple.com/pt/app/meo-remote/id400895046), para clientes com fibra ou ADSL. O celular precisa estar no Wi-Fi da MEO, em casa. A última versão para iPhone é de 2021.",
+    "O Zapio não controla essas boxes."
+   ],
+   [
+    "nos",
+    "NOS Iris e UMA (Portugal)",
+    "non",
+    "O app oficial é o [NOS Comando TV](https://selectra.pt/tv-net-voz/operadoras/nos/comando), gratuito e sem login. O celular precisa estar no Wi-Fi da NOS, em casa.",
+    "O Zapio não controla essas boxes."
+   ],
+   [
+    "outra",
+    "Outra box",
+    "selon",
+    "Olhe a tela inicial ou as configurações. Se aparecer “Android TV” ou “Google TV”, o app oficial é o [Google TV](https://support.google.com/androidtv/answer/6122465?hl=pt-BR).",
+    "O Zapio controla as boxes com Android TV ou Google TV. Mas muitas TV boxes baratas, sem marca, usam o Android dos celulares: nem o Google TV nem o Zapio as encontram. Para um Roku ou um Fire TV, veja [a página das TVs](/pt/zapio/qual-app-de-controle-remoto-para-tv/)."
+   ]
+  ],
+  "sections": [
+   [
+    "Antes de tentar",
+    [
+     "Ligue a TV e a box, e conecte o celular ao mesmo Wi-Fi: não aos dados móveis nem a uma rede de visitantes.",
+     "Em espera profunda, muitas boxes saem da rede e nenhum app consegue alcançá-las. Ligue a sua pelo botão, ou tire-a da tomada por alguns segundos."
+    ]
+   ],
+   [
+    "Sem nenhum app: o controle da TV",
+    [
+     "Com a função HDMI-CEC, um só controle pode comandar a TV e o que está ligado nela. Ative-a nas configurações da TV, e nas da box se houver a opção. O nome muda conforme a marca da TV: Anynet+ na Samsung, SimpLink na LG, BRAVIA Sync na Sony, EasyLink na Philips."
+    ]
+   ],
+   [
+    "Peça um controle novo mesmo assim",
+    [
+     "O app quebra um galho, mas nem sempre liga uma box desligada. Pergunte à sua operadora como conseguir outro controle."
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "O Zapio controla a minha box?",
+    "Sim, se ela usa Android TV ou Google TV. O Zapio também controla decodificadores antigos da Orange e boxes Sky Q, DIRECTV e TiVo, vendidos em outros países. Ele não controla as boxes antigas da MEO e da NOS, nem os aparelhos que só recebem infravermelho."
+   ],
+   [
+    "Um só app pode controlar a TV e a box?",
+    "Sim. No Zapio, a TV e a box são adicionadas do mesmo jeito. O controle básico é grátis para um aparelho; para guardar os dois, é preciso o Zapio Pro, uma compra única."
+   ],
+   [
+    "E com um iPhone?",
+    "Os apps oficiais também existem no iPhone. Por enquanto, o Zapio está só no Android."
+   ],
+   "infrarouge",
+   "prix"
+  ]
+ }
+}

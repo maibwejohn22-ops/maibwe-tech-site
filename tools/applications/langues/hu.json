@@ -32,9 +32,9 @@
       "h1": "Elveszett a távirányító? Használd a telefonod",
       "lead": "A Zapio megtalálja az okostévédet az otthoni Wi-Fin. Egyszer jóváhagyod a tévé képernyőjén, és már irányíthatod is.",
       "bref": "A Zapio androidos alkalmazás, amely Wi-Fin keresztül helyettesíti az okostévé távirányítóját. Jól jön, ha a távirányító elveszett, elromlott vagy lemerült benne az elem, akkor is, ha a telefonban nincs infravörös adó. Samsung (2016-tól), LG, Philips, Panasonic, Android TV, Google TV és Roku tévékkel, valamint Amazon Fire TV-vel működik. Nincs reklám, nincs fiók, nincs előfizetés: az alap távirányító egy tévéhez ingyenes, a többit egyszeri vásárlás oldja fel.",
-      "facts": ["Android", "33 nyelv", "Infravörös nélkül", "Ingyenes alap távirányító egy tévéhez"],
+      "facts": ["Android", "43 nyelv", "Infravörös nélkül", "Ingyenes alap távirányító egy tévéhez"],
       "features": [
-        ["Támogatott tévék", "Samsung (Tizen, 2016-tól)", "LG (webOS)", "Philips (Titan OS, Saphi), Panasonic és Vizio", "Android TV és Google TV", "Roku és Amazon Fire TV"],
+        ["Támogatott tévék", "Samsung (Tizen, 2016-tól)", "LG (webOS)", "Philips (Titan OS, Saphi), Panasonic és Vizio", "Android TV és Google TV", "Roku és Amazon Fire TV", "Android TV-s és Google TV-s tévéboxok, például a Telekom TV SmartBox", "Az Orange régebbi boxai (Franciaország), Sky Q, Sky+ HD, DIRECTV és TiVo"],
         ["Egy tévéhez ingyenes", "Nyilak, OK, vissza, kezdőlap, menü és forrás", "Hangerő, némítás és csatornák", "Rezgés minden gombnyomásnál"],
         ["A Zapio Próban", "Érintőpad és a telefon billentyűzete", "Alkalmazásindítók és számbillentyűzet", "Több tévé"]
       ],

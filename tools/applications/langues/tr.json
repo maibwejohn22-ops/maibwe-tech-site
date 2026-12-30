@@ -32,9 +32,9 @@
       "h1": "Kumanda mı kayboldu? Telefonunuzu kullanın",
       "lead": "Zapio, akıllı TV’nizi evinizin Wi-Fi ağında bulur. TV ekranında bir kez onaylayın, kumanda artık telefonunuz.",
       "bref": "Zapio, akıllı TV’nin kumandasının yerini alan ve Wi-Fi ile çalışan bir Android uygulamasıdır. Kumanda kaybolduğunda, bozulduğunda ya da pili bittiğinde işe yarar, telefonda kızılötesi olmasa bile. Samsung (2016 ve sonrası), LG, Philips, Panasonic, Android TV, Google TV ve Roku televizyonlarla ve Amazon Fire TV ile çalışır. Reklam yok, hesap yok, abonelik yok: temel kumanda bir TV için ücretsizdir, gerisini tek seferlik bir satın alma açar.",
-      "facts": ["Android", "33 dil", "Kızılötesi gerekmez", "Temel kumanda bir TV için ücretsiz"],
+      "facts": ["Android", "43 dil", "Kızılötesi gerekmez", "Temel kumanda bir TV için ücretsiz"],
       "features": [
-        ["Desteklenen TV’ler", "Samsung (Tizen, 2016 ve sonrası)", "LG (webOS)", "Philips (Titan OS, Saphi), Panasonic ve Vizio", "Android TV ve Google TV", "Roku ve Amazon Fire TV"],
+        ["Desteklenen TV’ler", "Samsung (Tizen, 2016 ve sonrası)", "LG (webOS)", "Philips (Titan OS, Saphi), Panasonic ve Vizio", "Android TV ve Google TV", "Roku ve Amazon Fire TV", "Android TV veya Google TV kullanan kutular, örneğin Turkcell TV+ Pro veya Tivibu", "Orange’ın eski kutuları (Fransa), Sky Q, Sky+ HD, DIRECTV ve TiVo"],
         ["Bir TV için ücretsiz", "Oklar, OK, geri, ana sayfa, menü ve kaynak", "Ses, sessiz ve kanallar", "Her basışta titreşim"],
         ["Zapio Pro ile", "Touchpad ve telefonun klavyesi", "Uygulama kısayolları ve sayı tuşları", "Birden fazla TV"]
       ],
