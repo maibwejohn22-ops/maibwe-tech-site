@@ -43,6 +43,17 @@ Key facts (January 2027, iPhone version 2.0.3, Android version 1.0.0):
 - [VillageMap RDC](https://villagemap-rdc.vercel.app) (iPhone, Android, web): anyone can submit a village of DR Congo, with its GPS location and photos, to put it on the map. [App Store](https://apps.apple.com/app/id6784472711) · [Google Play](https://play.google.com/store/apps/details?id=com.maibwetech.villagemaprdc)
 - [PDF Origami](https://pdforigami.johnmaibwe.com/en) (web): free PDF tools (merge, split, compress, convert) and AI translation of PDF and Word files, with no account and no ads.
 
+## SmartQUIZ Country PRO: World country quiz (Android)
+
+SmartQUIZ Country PRO is a free country quiz for Android. A match is five quick questions, twelve seconds each, on flags, capitals, culture and numbers, against a player from another country, or a robot when nobody is there. Every right answer moves your country up a world ranking that starts again every Monday. The challenge of the day and the codes between friends can also be played in a web browser, with nothing to install.
+
+- [SmartQUIZ Country PRO on Google Play](https://play.google.com/store/apps/details?id=com.maibwetech.countryquiz)
+- [Play the challenge of the day in your browser](https://johnmaibwe.com/smartquiz-country/): the same five questions for everybody, every day, in 33 languages.
+
+Key facts (December 2026):
+- Free; No ads; Nothing to buy; No account; 33 languages; Works offline against robots, which are always named as such.
+- A map of 196 countries to complete, and a code to challenge a friend on the same questions.
+
 <!-- applications: start -->
 ## Kleara: Swipe photo cleaner (Android)
 
