@@ -50,7 +50,8 @@
       "intro": "Wähle, was du zu Hause hast. Die kurze Adresse, leicht einzutippen: {court}",
       "liste": [
         ["Fernseher mit Webbrowser", "Viele Fernseher von Samsung und LG haben einen. Öffne den Webbrowser des Fernsehers, tippe {court} ein und wähle dann „Vollbild mit Ton“."],
-        ["Google TV, Android TV oder Chromecast", "Öffne diese Seite in Chrome auf einem Computer im selben WLAN. Wähle oben rechts die drei Punkte, dann „Streamen, speichern und teilen“ und „Streamen…“. Wähle den Fernseher aus und dann „Vollbild mit Ton“."],
+        ["Google TV oder Android TV", "Installiere [Lunavo TV]({tv}): Feuer, Regen und Meer, kostenlos und ohne Werbung, auch ohne Internet. Oder suche auf dem Fernseher in Google Play nach „Lunavo TV“."],
+        ["Chromecast", "Öffne diese Seite in Chrome auf einem Computer im selben WLAN. Wähle oben rechts die drei Punkte, dann „Streamen, speichern und teilen“ und „Streamen…“. Wähle den Fernseher aus und dann „Vollbild mit Ton“."],
         ["Computer mit HDMI-Kabel", "Der Fernseher zeigt den Bildschirm des Computers. Öffne diese Seite und wähle „Vollbild mit Ton“."],
         ["iPhone oder iPad und Fernseher mit AirPlay", "Verbinde beide mit demselben WLAN. Öffne das Kontrollzentrum, tippe auf „Bildschirmsynchronisierung“ und wähle den Fernseher aus. Geh zurück zu dieser Seite und dreh das Gerät ins Querformat."]
       ],
@@ -65,6 +66,7 @@
     ],
     "faq": [
       ["Wie bekomme ich ein Kaminfeuer ohne Netflix oder YouTube auf den Fernseher?", "Öffne {court} im Webbrowser des Fernsehers oder auf einem Computer, der mit dem Fernseher verbunden ist, und wähle „Vollbild mit Ton“. Das ist kostenlos, ohne Konto und ohne Werbung."],
+      ["Welche Kaminfeuer-App passt zu Google TV oder Android TV?", "Lunavo TV, von derselben Person wie diese Seite: kostenlos, ohne Werbung und ohne Konto. Die App hat sechs bewegte Bilder, 24 Geräusche und einen Timer und läuft nach der Installation ohne Internet. Suche auf dem Fernseher in Google Play nach „Lunavo TV“."],
       ["Kann ich den Ton ausschalten und das Bild behalten?", "Ja. Die Taste „Ton“ schaltet das Knistern aus, und das Feuer brennt weiter. Mit dem Regler stellst du die Lautstärke ein."],
       ["Geht der Bildschirm in den Ruhezustand?", "Im Vollbild bittet die Seite das Gerät, eingeschaltet zu bleiben, und die meisten neueren Browser machen das mit. Geht der Bildschirm trotzdem aus, stell in den Einstellungen des Geräts eine längere Zeit bis zum Ruhezustand ein."],
       ["Kann ich es im Café oder im Wartezimmer zeigen?", "Ja, kostenlos. Es läuft keine Musik, nur das Knistern und Naturgeräusche, die für Lunavo entstanden sind."],
@@ -122,7 +124,8 @@
       "intro": "Scegli quello che hai in casa. L’indirizzo breve, facile da scrivere: {court}",
       "liste": [
         ["TV con un browser web", "Molte TV Samsung e LG ne hanno uno. Apri il browser web della TV, scrivi {court}, poi scegli «Schermo intero con audio»."],
-        ["Google TV, Android TV o Chromecast", "Su un computer collegato allo stesso Wi-Fi, apri questa pagina in Chrome. In alto a destra scegli i tre puntini, poi «Trasmetti, salva e condividi» e «Trasmetti…». Scegli la TV, poi «Schermo intero con audio»."],
+        ["Google TV o Android TV", "Installa [Lunavo TV]({tv}): ci sono il fuoco, la pioggia e il mare, gratis e senza pubblicità, anche senza Internet. Oppure cerca «Lunavo TV» in Google Play, sulla TV."],
+        ["Chromecast", "Su un computer collegato allo stesso Wi-Fi, apri questa pagina in Chrome. In alto a destra scegli i tre puntini, poi «Trasmetti, salva e condividi» e «Trasmetti…». Scegli la TV, poi «Schermo intero con audio»."],
         ["Computer collegato con un cavo HDMI", "La TV mostra lo schermo del computer. Apri questa pagina, poi scegli «Schermo intero con audio»."],
         ["iPhone o iPad e TV con AirPlay", "Collega entrambi allo stesso Wi-Fi. Apri il Centro di Controllo, tocca «Duplica schermo» e scegli la TV. Torna a questa pagina e gira il dispositivo in orizzontale."]
       ],
@@ -137,6 +140,7 @@
     ],
     "faq": [
       ["Come si mette un caminetto sulla TV senza Netflix né YouTube?", "Apri {court} nel browser web della TV, o su un computer collegato alla TV, poi scegli «Schermo intero con audio». È gratis, senza account e senza pubblicità."],
+      ["Quale app con il caminetto installare su Google TV o Android TV?", "Lunavo TV, fatta dalla stessa persona di questa pagina: gratis, senza pubblicità e senza account. Ha sei immagini animate, 24 suoni e un timer, e una volta installata funziona senza Internet. Cerca «Lunavo TV» in Google Play sulla TV."],
       ["Si può togliere l’audio e tenere le immagini?", "Sì. Il pulsante «Audio» spegne lo scoppiettio e il fuoco continua. Il cursore regola il volume."],
       ["Lo schermo andrà in standby?", "A schermo intero la pagina chiede al dispositivo di restare acceso, e la maggior parte dei browser recenti accetta. Se lo schermo si spegne lo stesso, allunga il tempo di standby nelle impostazioni del dispositivo."],
       ["Si può usare in un bar o in una sala d’attesa?", "Sì, gratis. Non c’è musica, solo lo scoppiettio e suoni della natura creati per Lunavo."],
@@ -178,7 +182,8 @@
       "intro": "Kies wat je in huis hebt. Het korte adres, makkelijk in te typen: {court}",
       "liste": [
         ["Tv met een webbrowser", "Veel tv’s van Samsung en LG hebben er een. Open de webbrowser van de tv, typ {court} en kies „Volledig scherm met geluid”."],
-        ["Google TV, Android TV of Chromecast", "Open deze pagina in Chrome op een computer die met dezelfde wifi verbonden is. Kies rechtsboven de drie puntjes, dan „Casten, opslaan en delen” en „Casten”. Kies de tv en daarna „Volledig scherm met geluid”."],
+        ["Google TV of Android TV", "Installeer [Lunavo TV]({tv}): met vuur, regen en zee, gratis en zonder reclame, ook zonder internet. Of zoek op de tv in Google Play naar „Lunavo TV”."],
+        ["Chromecast", "Open deze pagina in Chrome op een computer die met dezelfde wifi verbonden is. Kies rechtsboven de drie puntjes, dan „Casten, opslaan en delen” en „Casten”. Kies de tv en daarna „Volledig scherm met geluid”."],
         ["Computer met een hdmi-kabel", "De tv laat het scherm van de computer zien. Open deze pagina en kies „Volledig scherm met geluid”."],
         ["iPhone of iPad en een tv met AirPlay", "Verbind ze allebei met dezelfde wifi. Open het bedieningspaneel, tik op „Synchrone weergave” en kies de tv. Ga terug naar deze pagina en draai het apparaat een kwartslag."]
       ],
@@ -193,6 +198,7 @@
     ],
     "faq": [
       ["Hoe zet ik een haardvuur op tv zonder Netflix of YouTube?", "Open {court} in de webbrowser van de tv, of op een computer die op de tv is aangesloten, en kies „Volledig scherm met geluid”. Het is gratis, zonder account en zonder reclame."],
+      ["Welke haardvuur-app installeer ik op Google TV of Android TV?", "Lunavo TV, gemaakt door dezelfde persoon als deze pagina: gratis, zonder reclame en zonder account. De app heeft zes bewegende beelden, 24 geluiden en een timer, en werkt na installatie zonder internet. Zoek op de tv in Google Play naar „Lunavo TV”."],
       ["Kan ik het geluid uitzetten en het beeld houden?", "Ja. Met de knop „Geluid” stopt het geknapper en brandt het vuur door. Met de schuifregelaar stel je het volume in."],
       ["Gaat het scherm op stand-by?", "Op volledig scherm vraagt de pagina het apparaat om aan te blijven, en de meeste recente browsers doen dat. Gaat het scherm toch uit, stel dan in de instellingen van het apparaat een langere tijd in voor de slaapstand."],
       ["Mag ik het gebruiken in een café of wachtkamer?", "Ja, gratis. Er is geen muziek, alleen het geknapper en natuurgeluiden die voor Lunavo zijn gemaakt."],
@@ -234,7 +240,8 @@
       "intro": "Wybierz to, co masz w domu. Krótki adres, łatwy do wpisania: {court}",
       "liste": [
         ["Telewizor z przeglądarką internetową", "Ma ją wiele telewizorów Samsung i LG. Otwórz przeglądarkę w telewizorze, wpisz {court}, a potem wybierz „Pełny ekran z dźwiękiem”."],
-        ["Google TV, Android TV lub Chromecast", "Otwórz tę stronę w Chrome na komputerze połączonym z tą samą siecią Wi-Fi. W prawym górnym rogu wybierz trzy kropki, potem „Przesyłaj, zapisuj i udostępniaj” i opcję przesyłania (Cast). Wybierz telewizor, a na koniec „Pełny ekran z dźwiękiem”."],
+        ["Google TV lub Android TV", "Zainstaluj [Lunavo TV]({tv}): ogień, deszcz i morze, za darmo i bez reklam, także bez Internetu. Możesz też wyszukać „Lunavo TV” w Google Play na telewizorze."],
+        ["Chromecast", "Otwórz tę stronę w Chrome na komputerze połączonym z tą samą siecią Wi-Fi. W prawym górnym rogu wybierz trzy kropki, potem „Przesyłaj, zapisuj i udostępniaj” i opcję przesyłania (Cast). Wybierz telewizor, a na koniec „Pełny ekran z dźwiękiem”."],
         ["Komputer podłączony kablem HDMI", "Telewizor pokazuje ekran komputera. Otwórz tę stronę i wybierz „Pełny ekran z dźwiękiem”."],
         ["iPhone lub iPad i telewizor z AirPlay", "Połącz oba urządzenia z tą samą siecią Wi-Fi. Otwórz centrum sterowania, stuknij w „Klonowanie ekranu” i wybierz telewizor. Wróć na tę stronę i obróć urządzenie poziomo."]
       ],
@@ -249,6 +256,7 @@
     ],
     "faq": [
       ["Jak włączyć kominek na telewizorze bez Netflixa i YouTube’a?", "Otwórz {court} w przeglądarce telewizora albo na komputerze podłączonym do telewizora, a potem wybierz „Pełny ekran z dźwiękiem”. Za darmo, bez konta i bez reklam."],
+      ["Jaką aplikację z kominkiem zainstalować na Google TV lub Android TV?", "Lunavo TV, zrobiona przez tę samą osobę co ta strona: za darmo, bez reklam i bez konta. Ma sześć ruchomych obrazów, 24 dźwięki i wyłącznik czasowy, a po zainstalowaniu działa bez Internetu. Wyszukaj „Lunavo TV” w Google Play na telewizorze."],
       ["Czy można wyłączyć dźwięk i zostawić obraz?", "Tak. Przycisk „Dźwięk” wyłącza trzaskanie, a ogień pali się dalej. Suwak reguluje głośność."],
       ["Czy ekran się wygasi?", "Na pełnym ekranie strona prosi urządzenie, żeby nie wygaszało ekranu, i większość nowych przeglądarek się na to zgadza. Jeśli ekran mimo to gaśnie, ustaw dłuższy czas do uśpienia w ustawieniach urządzenia."],
       ["Czy można go używać w kawiarni albo poczekalni?", "Tak, za darmo. Nie ma muzyki, tylko trzaskanie ognia i odgłosy natury stworzone dla Lunavo."],
@@ -306,7 +314,8 @@
       "intro": "Vælg det, du har derhjemme. Den korte adresse, nem at skrive: {court}",
       "liste": [
         ["Tv med webbrowser", "Mange tv fra Samsung og LG har en. Åbn tv’ets webbrowser, skriv {court}, og vælg ”Fuld skærm med lyd”."],
-        ["Google TV, Android TV eller Chromecast", "Åbn denne side i Chrome på en computer på samme wifi. Vælg de tre prikker øverst til højre og derefter ”Cast, gem og del” og ”Cast…”. Vælg tv’et og så ”Fuld skærm med lyd”."],
+        ["Google TV eller Android TV", "Installer [Lunavo TV]({tv}): ild, regn og hav, gratis og uden reklamer, også uden internet. Eller søg efter ”Lunavo TV” i Google Play på tv’et."],
+        ["Chromecast", "Åbn denne side i Chrome på en computer på samme wifi. Vælg de tre prikker øverst til højre og derefter ”Cast, gem og del” og ”Cast…”. Vælg tv’et og så ”Fuld skærm med lyd”."],
         ["Computer tilsluttet med HDMI-kabel", "Tv’et viser computerens skærm. Åbn denne side, og vælg ”Fuld skærm med lyd”."],
         ["iPhone eller iPad og et tv med AirPlay", "Forbind begge til samme wifi. Åbn Kontrolcenter, tryk på ”Dubler skærm”, og vælg tv’et. Gå tilbage til denne side, og drej enheden om på siden."]
       ],
@@ -321,6 +330,7 @@
     ],
     "faq": [
       ["Hvordan får jeg en pejs på tv’et uden Netflix eller YouTube?", "Åbn {court} i tv’ets webbrowser eller på en computer, der er sluttet til tv’et, og vælg ”Fuld skærm med lyd”. Det er gratis, uden konto og uden reklamer."],
+      ["Hvilken pejse-app skal jeg installere på Google TV eller Android TV?", "Lunavo TV, lavet af samme person som denne side: gratis, uden reklamer og uden konto. Den har seks levende billeder, 24 lyde og en timer, og den virker uden internet, når den er installeret. Søg efter ”Lunavo TV” i Google Play på tv’et."],
       ["Kan jeg slukke for lyden og beholde billedet?", "Ja. Knappen ”Lyd” stopper knitrelyden, og ilden brænder videre. Skyderen styrer lydstyrken."],
       ["Går skærmen på dvale?", "I fuld skærm beder siden enheden om at forblive tændt, og det går de fleste nyere browsere med til. Slukker skærmen alligevel, så vælg en længere tid til dvale i enhedens indstillinger."],
       ["Må jeg bruge den på en café eller i et venteværelse?", "Ja, gratis. Der er ingen musik, kun knitren og naturlyde lavet til Lunavo."],
@@ -378,7 +388,8 @@
       "intro": "Välj det du har hemma. Den korta adressen, lätt att skriva: {court}",
       "liste": [
         ["Tv med webbläsare", "Många tv-apparater från Samsung och LG har en. Öppna tv:ns webbläsare, skriv {court} och välj ”Helskärm med ljud”."],
-        ["Google TV, Android TV eller Chromecast", "Öppna den här sidan i Chrome på en dator på samma wifi. Välj de tre prickarna längst upp till höger, sedan ”Casta, spara och dela” och ”Casta …”. Välj tv:n och sedan ”Helskärm med ljud”."],
+        ["Google TV eller Android TV", "Installera [Lunavo TV]({tv}): eld, regn och hav, gratis och utan reklam, även utan internet. Eller sök efter ”Lunavo TV” i Google Play på tv:n."],
+        ["Chromecast", "Öppna den här sidan i Chrome på en dator på samma wifi. Välj de tre prickarna längst upp till höger, sedan ”Casta, spara och dela” och ”Casta …”. Välj tv:n och sedan ”Helskärm med ljud”."],
         ["Dator ansluten med HDMI-kabel", "Tv:n visar datorns skärm. Öppna den här sidan och välj ”Helskärm med ljud”."],
         ["iPhone eller iPad och en tv med AirPlay", "Anslut båda till samma wifi. Öppna Kontrollcenter, tryck på ”Skärmdubblering” och välj tv:n. Gå tillbaka till den här sidan och vrid enheten på sidan."]
       ],
@@ -393,6 +404,7 @@
     ],
     "faq": [
       ["Hur får jag en brasa på tv:n utan Netflix eller YouTube?", "Öppna {court} i tv:ns webbläsare, eller på en dator som är ansluten till tv:n, och välj ”Helskärm med ljud”. Det är gratis, utan konto och utan reklam."],
+      ["Vilken app med brasa ska jag installera på Google TV eller Android TV?", "Lunavo TV, gjord av samma person som den här sidan: gratis, utan reklam och utan konto. Den har sex rörliga bilder, 24 ljud och en timer, och den fungerar utan internet när den är installerad. Sök efter ”Lunavo TV” i Google Play på tv:n."],
       ["Kan jag stänga av ljudet och behålla bilden?", "Ja. Knappen ”Ljud” stoppar sprakandet och elden brinner vidare. Med reglaget ställer du in volymen."],
       ["Går skärmen i viloläge?", "I helskärm ber sidan enheten att hålla skärmen tänd, och det går de flesta nyare webbläsare med på. Om skärmen ändå släcks kan du välja en längre tid till viloläge i enhetens inställningar."],
       ["Får jag använda den på ett kafé eller i ett väntrum?", "Ja, gratis. Det är ingen musik, bara sprakandet och naturljud som gjorts för Lunavo."],
@@ -450,7 +462,8 @@
       "intro": "Velg det du har hjemme. Den korte adressen, lett å skrive: {court}",
       "liste": [
         ["TV med nettleser", "Mange TV-er fra Samsung og LG har en. Åpne nettleseren på TV-en, skriv {court}, og velg «Fullskjerm med lyd»."],
-        ["Google TV, Android TV eller Chromecast", "Åpne denne siden i Chrome på en datamaskin på samme wifi. Velg de tre prikkene øverst til høyre, og deretter «Cast, lagre og del» og «Cast…». Velg TV-en og så «Fullskjerm med lyd»."],
+        ["Google TV eller Android TV", "Installer [Lunavo TV]({tv}): ild, regn og hav, gratis og uten reklame, også uten internett. Eller søk etter «Lunavo TV» i Google Play på TV-en."],
+        ["Chromecast", "Åpne denne siden i Chrome på en datamaskin på samme wifi. Velg de tre prikkene øverst til høyre, og deretter «Cast, lagre og del» og «Cast…». Velg TV-en og så «Fullskjerm med lyd»."],
         ["Datamaskin koblet til med HDMI-kabel", "TV-en viser skjermen på datamaskinen. Åpne denne siden, og velg «Fullskjerm med lyd»."],
         ["iPhone eller iPad og en TV med AirPlay", "Koble begge til samme wifi. Åpne Kontrollsenter, trykk på «Skjermdeling», og velg TV-en. Gå tilbake til denne siden, og vri enheten på siden."]
       ],
@@ -465,6 +478,7 @@
     ],
     "faq": [
       ["Hvordan får jeg en peis på TV-en uten Netflix eller YouTube?", "Åpne {court} i nettleseren på TV-en, eller på en datamaskin som er koblet til TV-en, og velg «Fullskjerm med lyd». Det er gratis, uten konto og uten reklame."],
+      ["Hvilken peis-app skal jeg installere på Google TV eller Android TV?", "Lunavo TV, laget av samme person som denne siden: gratis, uten reklame og uten konto. Den har seks levende bilder, 24 lyder og en timer, og den virker uten internett når den er installert. Søk etter «Lunavo TV» i Google Play på TV-en."],
       ["Kan jeg slå av lyden og beholde bildet?", "Ja. Knappen «Lyd» stopper knitringen, og bålet brenner videre. Med glidebryteren stiller du inn volumet."],
       ["Går skjermen i dvale?", "I fullskjerm ber siden enheten om å holde skjermen på, og det godtar de fleste nyere nettlesere. Slår skjermen seg av likevel, kan du velge lengre tid før dvale i innstillingene på enheten."],
       ["Kan jeg bruke den på en kafé eller et venterom?", "Ja, gratis. Det er ingen musikk, bare knitring og naturlyder laget for Lunavo."],
