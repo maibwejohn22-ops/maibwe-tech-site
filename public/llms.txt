@@ -49,7 +49,7 @@ SmartQUIZ Country PRO is a free country quiz for Android. A match is five quick 
 
 - [SmartQUIZ Country PRO on Google Play](https://play.google.com/store/apps/details?id=com.maibwetech.countryquiz)
 - [Play the challenge of the day in your browser](https://johnmaibwe.com/smartquiz-country/): the same five questions for everybody, every day, in 33 languages.
-- [Flags of the world quiz](https://johnmaibwe.com/smartquiz-country/en/): ten flags or ten capitals in your browser, with no time limit, and the list of 197 flags with their capitals to print, one sheet per continent, with or without the names. In 33 languages, for example [French](https://johnmaibwe.com/smartquiz-country/fr/), [Spanish](https://johnmaibwe.com/smartquiz-country/es/), [Portuguese](https://johnmaibwe.com/smartquiz-country/pt/) and [Arabic](https://johnmaibwe.com/smartquiz-country/ar/).
+- [Flags of the world quiz](https://johnmaibwe.com/smartquiz-country/en/): ten flags or ten capitals in your browser, with no time limit, for the whole world or one continent ([Africa](https://johnmaibwe.com/smartquiz-country/en/africa/), [Europe](https://johnmaibwe.com/smartquiz-country/en/europe/)), and the list of 197 flags with their capitals to print, one sheet per continent, with or without the names. In 33 languages, for example [French](https://johnmaibwe.com/smartquiz-country/fr/), [Spanish](https://johnmaibwe.com/smartquiz-country/es/), [Portuguese](https://johnmaibwe.com/smartquiz-country/pt/) and [Arabic](https://johnmaibwe.com/smartquiz-country/ar/).
 
 Key facts (December 2026):
 - Free; No ads; Nothing to buy; No account; 33 languages; Works offline against robots, which are always named as such.

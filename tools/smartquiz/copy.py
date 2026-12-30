@@ -21,11 +21,20 @@ def main(source: str, day: str = datetime.date.today().isoformat()) -> None:
         sys.exit(f"No game in {source}")
     shutil.rmtree(here)
     shutil.copytree(source, here)
-    # The order and the codes of the languages are those of the shared page.
-    links = dict(re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">', (here / "index.html").read_text(encoding="utf-8")))
-    others = "".join(f'<xhtml:link rel="alternate" hreflang="{lg}" href="{to}"/>' for lg, to in links.items())
-    assert links["x-default"] == HOME and all((here / to.removeprefix(HOME) / "index.html").exists() for to in links.values())
-    rows = "".join(f"  <url><loc>{to}</loc><lastmod>{day}</lastmod><priority>0.8</priority>{others}</url>\n" for to in [HOME, *(to for lg, to in links.items() if lg != "x-default")])
+    # Each page names its own translations: one page per language, and in some languages one per continent.
+    done, rows, todo = set(), "", [HOME]
+    while todo:
+        page = todo.pop(0)
+        if page in done:
+            continue
+        done.add(page)
+        folder = here / page.removeprefix(HOME)
+        links = re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">', (folder / "index.html").read_text(encoding="utf-8"))
+        assert page in dict(links).values() and all((here / to.removeprefix(HOME) / "index.html").exists() for _, to in links), page
+        others = "".join(f'<xhtml:link rel="alternate" hreflang="{lg}" href="{to}"/>' for lg, to in links)
+        rows += f"  <url><loc>{page}</loc><lastmod>{day}</lastmod><priority>{0.8 if page.count('/') < 6 else 0.6}</priority>{others}</url>\n"
+        todo += [to for _, to in links] + [f"{page}{x.name}/" for x in sorted(folder.iterdir()) if page != HOME and (x / "index.html").exists()]
+    assert len(done) == len(list(here.rglob("index.html")))
     plan = PUBLIC / "sitemap.xml"
     x = plan.read_text(encoding="utf-8")
     x, n = re.subn(r"  <!-- smartquiz: start -->\n.*?  <!-- smartquiz: end -->\n", "", x, flags=re.S)
@@ -34,7 +43,7 @@ def main(source: str, day: str = datetime.date.today().isoformat()) -> None:
     mark = "  <!-- applications: start -->\n"
     assert n == 1 and x.count(mark) == 1
     plan.write_text(x.replace(mark, f"  <!-- smartquiz: start -->\n{rows}  <!-- smartquiz: end -->\n{mark}"), encoding="utf-8")
-    print(f"{len(links) - 1} languages, {day}")
+    print(f"{len(done)} pages, {day}")
 
 
 main(*sys.argv[1:])
