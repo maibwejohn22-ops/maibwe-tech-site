@@ -1,0 +1,60 @@
+{
+  "annee": 2027,
+  "verifie": "30 décembre 2026",
+  "adresse": "examen-etat-rdc/",
+  "courte": "johnmaibwe.com/exetat",
+  "calendrier": "https://edu-nc.gouv.cd/calendrier-scolaire",
+  "epreuves": [
+    {"cle": "preliminaire", "nom": "Épreuve préliminaire", "court": "Préliminaire", "avant": "avant l’épreuve préliminaire", "note": "Pour les candidats autodidactes", "debut": "2027-02-13", "fin": "2027-02-13"},
+    {"cle": "dissertation", "nom": "Dissertation", "court": "Dissertation", "avant": "avant la dissertation", "debut": "2027-05-03", "fin": "2027-05-03"},
+    {"cle": "techniques", "nom": "Épreuves des options techniques", "court": "Options techniques", "avant": "avant les épreuves des options techniques", "debut": "2027-05-04", "fin": "2027-05-04"},
+    {"cle": "oraux", "nom": "Oraux de français et d’anglais", "court": "Oraux", "avant": "avant les oraux", "debut": "2027-05-05", "fin": "2027-05-08"},
+    {"cle": "pratique", "nom": "Pratique professionnelle", "court": "Pratique", "avant": "avant la pratique professionnelle", "debut": "2027-05-10", "fin": "2027-05-18"},
+    {"cle": "ordinaire", "nom": "Session ordinaire", "court": "Session ordinaire", "avant": "avant la session ordinaire", "note": "Quatre jours, dans tout le pays", "debut": "2027-06-21", "fin": "2027-06-24"}
+  ],
+  "autres": [
+    {"nom": "TENASOSP, à la fin de la 8e année", "debut": "2027-06-03", "fin": "2027-06-04"},
+    {"nom": "ENAFEP, à la fin du primaire", "debut": "2027-06-08", "fin": "2027-06-09"}
+  ],
+  "conseils": [
+    "Commence par la matière qui te fait peur.",
+    "Refais l’exercice que tu as raté hier.",
+    "Explique une leçon à quelqu’un : si tu y arrives, tu la sais.",
+    "Une fiche par chapitre, pas plus.",
+    "Écris les formules à la main, sans regarder le cahier.",
+    "Un ancien exercice, une montre, et le cahier fermé.",
+    "Révise à deux : l’un demande, l’autre répond.",
+    "Ce que tu apprends aujourd’hui, tu n’auras plus à l’apprendre en juin.",
+    "Relis tes erreurs : ce sont tes meilleures leçons.",
+    "Note ta question. Demain, pose-la au professeur.",
+    "Quarante minutes de travail, dix minutes de pause.",
+    "Calcule de tête aujourd’hui : le prix, la monnaie, l’heure.",
+    "Lis un texte à voix haute : l’oral se prépare aussi.",
+    "Cinq mots d’anglais ce soir, cinq autres demain.",
+    "Range ta table avant de réviser : tu chercheras moins.",
+    "Ferme ce statut et ouvre ton cahier.",
+    "Résume ta leçon en trois phrases.",
+    "Une heure chaque jour vaut mieux qu’une nuit blanche.",
+    "Lis bien la question avant de regarder les réponses.",
+    "Aide un ami : tu réviseras deux fois.",
+    "Fais le plan de ta dissertation avant la première phrase."
+  ],
+  "veille": "Prépare ta carte et tes stylos, et couche-toi tôt.",
+  "jour": "Respire. Lis chaque question jusqu’au bout. Tu en sais plus que tu ne crois.",
+  "matieres": {
+    "toutes": ["Français", "Mathématiques", "Anglais", "Culture générale"],
+    "option": ["Biologie", "Chimie", "Physique", "Géographie", "Histoire", "Philosophie", "Latin", "Pédagogie", "Psychologie", "Comptabilité", "Économie", "Droit", "Informatique", "Électricité", "Électronique", "Mécanique", "Construction", "Nutrition", "Coupe et couture", "Agriculture"]
+  },
+  "titre": "Examen d’État 2027 (Exetat, RDC) : dates et jours restants",
+  "description": "Toutes les dates de l’Examen d’État 2027 en RD Congo, les jours qui restent, une image pour votre statut et une semaine de révision à imprimer. Gratuit.",
+  "h1": "Examen d’État 2027 : le compte à rebours",
+  "lead": "Les dates de l’Exetat lues dans le calendrier du ministère, les jours qui restent, et une semaine de révision faite pour vos matières. Gratuit et sans compte.",
+  "faq": [
+    ["Quand a lieu l’Examen d’État 2027 en RDC ?", "La session ordinaire a lieu du lundi 21 au jeudi 24 juin 2027. Avant elle viennent la dissertation, le lundi 3 mai, les oraux de français et d’anglais, du 5 au 8 mai, et la pratique professionnelle, du 10 au 18 mai."],
+    ["Qui passe l’épreuve préliminaire du 13 février ?", "Les candidats autodidactes. Elle sert à choisir ceux qui pourront passer les épreuves de mai et de juin."],
+    ["Ces dates peuvent-elles changer ?", "Oui. Le ministère peut les déplacer pendant l’année. Demandez toujours à votre école avant un voyage ou une dépense."],
+    ["Où voir les résultats et l’attestation ?", "Le ministère renvoie vers diplome.cd. Le 20 octobre 2026, il a prévenu qu’un site au nom presque pareil, avec un « s », n’est pas officiel : ne payez pas et ne donnez votre code à personne."],
+    ["Cette page est-elle officielle ?", "Non. Elle est faite par un développeur indépendant, John Maibwe. Les dates sont recopiées du calendrier du ministère, dont le lien est plus haut."],
+    ["Ce que j’écris est-il envoyé quelque part ?", "Non. L’image et la semaine de révision sont faites sur votre téléphone et y restent, sauf si vous les partagez vous-même."]
+  ]
+}

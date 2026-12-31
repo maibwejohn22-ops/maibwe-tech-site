@@ -1,0 +1,146 @@
+/* Page about the state exam of DR Congo (tools/examen-etat/build.py). Comes on top of applications.css.
+   Its colors and its titles are those of Campus RDC, the app that the page leads to. */
+@font-face { font-family: Titres; src: url("/assets/examen-etat/titres-800.woff2") format("woff2"); font-weight: 800; font-display: swap; }
+[hidden] { display: none !important; }
+h1, h2, h3 { font-family: Titres, var(--font); font-weight: 800; text-wrap: balance; }
+.tete { padding: 28px 0 20px; }
+.tete h1 { font-size: clamp(33px, 5.6vw, 56px); margin: 0 0 12px; }
+.tete .lead { margin: 0 0 22px; text-wrap: pretty; }
+main > section ~ section { padding: 36px 0; }
+
+/* Countdown, and the picture made from it */
+.compte {
+  display: grid; gap: 28px; padding: 20px; border-radius: 26px;
+  background: linear-gradient(rgba(255, 255, 255, 0.055) 1px, transparent 1px) 8px 8px / 32px 32px,
+    linear-gradient(90deg, rgba(255, 255, 255, 0.055) 1px, transparent 1px) 8px 8px / 32px 32px, linear-gradient(158deg, #2447e4, #13299a);
+}
+.compte > * { min-width: 0; }
+@media (min-width: 900px) { .compte { grid-template-columns: 1fr 420px; gap: 44px; padding: 34px; align-items: center; } }
+.nombre { margin: 0 0 24px; font-size: clamp(20px, 2.6vw, 25px); font-weight: 600; line-height: 1.35; text-wrap: balance; }
+.nombre b {
+  display: table; margin: 0 0 14px; padding: 0 0.1em 0.03em; border-radius: 0.1em; background: #ffd24a; color: #0b1020;
+  font: 800 clamp(116px, 25vw, 210px)/1 Titres, var(--font); letter-spacing: -0.045em;
+}
+.nombre .mot { padding: 0.06em 0.18em 0.12em; font-size: clamp(46px, 12vw, 92px); letter-spacing: -0.03em; }
+.puces { min-width: 0; margin: 0; padding: 0; border: 0; }
+.puces legend { margin: 0 0 10px; padding: 0; font-weight: 700; }
+.puces label { position: relative; display: inline-block; margin: 0 6px 8px 0; }
+.puces input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.puces span {
+  display: block; min-width: 46px; padding: 11px 15px; border: 1px solid rgba(255, 255, 255, 0.32); border-radius: 999px;
+  background: rgba(255, 255, 255, 0.07); font-size: 15.5px; font-weight: 600; line-height: 1.35; text-align: center;
+}
+.puces input:checked + span { border-color: #fff; background: #fff; color: #0b1020; }
+.puces input:focus-visible + span { outline: 3px solid #ffd24a; outline-offset: 2px; }
+.puces input:disabled + span { opacity: 0.5; text-decoration: line-through; }
+.statut { display: grid; grid-template-columns: minmax(118px, 42%) 1fr; gap: 14px 16px; align-items: start; }
+.statut h2 { grid-column: 1 / -1; margin: 0; font-size: 21px; letter-spacing: -0.01em; }
+.apercu { width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 14px; background: rgba(255, 255, 255, 0.12); box-shadow: 0 14px 40px rgba(3, 8, 40, 0.45); }
+.statut > div { display: grid; gap: 12px; }
+.statut .note { margin: 0; color: #dfe6ff; }
+.champ { display: grid; gap: 7px; font-size: 15px; font-weight: 600; line-height: 1.35; }
+.champ input {
+  width: 100%; min-width: 0; min-height: 48px; padding: 0 14px; border: 0; border-radius: 12px; background: #fff; color: #0b1020; font: inherit; font-size: 16px;
+}
+:is(.champ input, button.btn, .autre, .vert):focus-visible { outline: 3px solid #ffd24a; outline-offset: 2px; }
+button.btn { border: 0; font: inherit; font-weight: 700; line-height: 1.25; cursor: pointer; }
+.btn:disabled, .autre:disabled { opacity: 0.5; cursor: default; }
+.btn.vert { background: #0b7a43; }
+.statut .btn { padding: 8px 12px; }
+.autre {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 6px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.28); border-radius: 14px; background: rgba(255, 255, 255, 0.09);
+  color: var(--text); font: inherit; font-size: 16px; font-weight: 600; line-height: 1.25; text-align: center; text-decoration: none; cursor: pointer;
+}
+.autre:hover { background: rgba(255, 255, 255, 0.16); }
+.envoi { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 22px 0 0; }
+@media (max-width: 520px) { .envoi > * { flex: 1 1 auto; } .envoi .btn { flex-basis: 100%; } }
+
+/* The dates */
+.dates { list-style: none; margin: 22px 0 0; padding: 0; display: grid; gap: 10px; }
+.dates li { display: grid; grid-template-columns: 84px 1fr; gap: 8px 14px; align-items: center; padding: 14px 16px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); line-height: 1.35; }
+.dates time { color: #b9c8ff; font: 800 17px/1.1 Titres, var(--font); }
+.dates time b { display: block; color: #fff; font-size: 29px; letter-spacing: -0.03em; white-space: nowrap; }
+.dates strong { display: block; font-size: 18px; }
+.dates span { color: var(--muted); font-size: 15.5px; }
+.reste { grid-column: 2; justify-self: start; padding: 2px 11px; border-radius: 999px; background: rgba(157, 184, 255, 0.17); font-size: 14.5px; font-style: normal; font-weight: 700; white-space: nowrap; }
+.dates [data-epreuve="ordinaire"] { border-color: #ffd24a; }
+.dates [data-epreuve="ordinaire"] :is(time, time b) { color: #ffd24a; }
+.dates [data-epreuve="ordinaire"] .reste { background: #ffd24a; color: #0b1020; }
+.dates .fini { opacity: 0.6; }
+@media (min-width: 700px) {
+  .dates li { grid-template-columns: 120px 1fr auto; padding: 14px 22px; }
+  .dates time b { font-size: 34px; }
+  .reste { grid-column: 3; }
+}
+
+/* A week of revision */
+.reglages { display: grid; gap: 20px; }
+.champ.plus { max-width: 480px; }
+.champ.plus > span { display: flex; gap: 10px; }
+.resultat { margin: 28px 0 0; background: var(--card-hi); }
+.resultat h3 { font-size: 26px; }
+.jours { width: 100%; border-collapse: collapse; }
+.jours tr + tr { border-top: 1px solid var(--line); }
+.jours th { width: 5.6em; padding: 15px 12px 8px 0; font: 800 17px/1.3 Titres, var(--font); text-align: start; vertical-align: top; }
+.jours td { padding: 9px 0 3px; }
+.jours span { display: inline-block; margin: 0 6px 6px 0; padding: 5px 12px; border-radius: 10px; background: rgba(157, 184, 255, 0.17); font-weight: 600; line-height: 1.35; }
+.jours .dur { background: #ffd24a; color: #0b1020; }
+.resultat .total { margin: 14px 0 0; color: #d3daea; text-wrap: pretty; }
+
+/* Campus RDC */
+.ecrans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; max-width: 760px; margin: 30px 0 0; }
+.ecrans img { width: 100%; border-radius: 14px; }
+@media (min-width: 640px) { .ecrans { gap: 20px; } .ecrans img { border-radius: 22px; } }
+.apres .btn { min-width: min(100%, 290px); }
+@media screen and (min-width: 1100px) and (min-height: 500px) {
+  a.btn[href*="campusrdc.mobile"]::after { background-image: url("/assets/examen-etat/campus-code.svg"); }
+  .apres .envoi { align-items: flex-start; }
+}
+
+/* Two sheets: the dates for a classroom wall, and the week of one person */
+@media screen { .papier { display: none; } }
+@media print {
+  @page { size: A4; margin: 11mm 13mm; }
+  :root { color-scheme: light; }
+  body { background: #fff; color: #0b1020; font-size: 11pt; line-height: 1.35; }
+  body > :not(.papier) { display: none !important; }
+  .papier { display: none; padding: 0; }
+  body:not([data-papier="semaine"]) .affiche, [data-papier="semaine"] .semaine { display: block; }
+  .papier * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .papier p { margin: 0; }
+  .papier .sur { font-weight: 700; color: #2447e4; }
+  .papier .bas { display: grid; grid-template-columns: 1fr 1fr; gap: 9mm; }
+  .papier figure { display: grid; grid-template-columns: auto 1fr; gap: 4mm; align-items: center; margin: 0; }
+  .papier figcaption { font-size: 10.5pt; }
+  .affiche .sur { font-size: 17pt; }
+  .affiche h2 { margin: 1mm 0 8mm; font-size: 59pt; line-height: 1; letter-spacing: -0.035em; white-space: nowrap; }
+  .affiche ul { list-style: none; margin: 0; padding: 0; border-top: 0.7mm solid #0b1020; }
+  .affiche li { display: grid; grid-template-columns: 76mm 1fr; gap: 5mm; align-items: center; min-height: 27.5mm; padding: 0 4mm; border-bottom: 0.3mm solid #aab3cc; }
+  .affiche li b { font: 800 28pt/1 Titres, sans-serif; letter-spacing: -0.03em; white-space: nowrap; }
+  .affiche li span { font-size: 18pt; font-weight: 700; line-height: 1.2; }
+  .affiche small { display: block; font-size: 12pt; font-weight: 500; color: #46506c; }
+  .affiche li:last-child { margin: 4mm 0 0; min-height: 34mm; border: 0; border-radius: 4mm; background: #ffd24a; }
+  .affiche li:last-child b { font-size: 29pt; }
+  .affiche li:last-child span { font-size: 21pt; }
+  .affiche li:last-child small { color: #0b1020; }
+  .affiche .source { margin: 6mm 0 9mm; font-size: 9.5pt; color: #46506c; }
+  .affiche .bas img { width: 35mm; height: auto; }
+  .semaine h2 { margin: 0.5mm 0 3mm; font-size: 34pt; line-height: 1; }
+  .semaine h3 { margin: 6mm 0 2mm; font-size: 14pt; }
+  .semaine .nom { display: flex; gap: 3mm; }
+  .semaine .nom i { flex: 1; border-bottom: 0.3mm solid #0b1020; }
+  .semaine .jours { margin: 3mm 0 0; border-top: 0.5mm solid #0b1020; }
+  .semaine .jours tr { border: 0; border-bottom: 0.3mm solid #aab3cc; }
+  .semaine .jours th { width: 28mm; padding: 2.1mm 0; font-size: 13pt; }
+  .semaine .jours td { padding: 1.9mm 0; }
+  .semaine .jours span { margin: 0 2mm 0 0; padding: 0.4mm 2.4mm; border: 0.3mm solid #aab3cc; border-radius: 2mm; background: none; font-size: 12pt; }
+  .semaine .jours .dur { border-color: #ffd24a; background: #ffd24a; }
+  .cases { list-style: none; margin: 0 0 7mm; padding: 0; columns: 2; column-gap: 9mm; }
+  .cases li { display: flex; align-items: center; gap: 0.9mm; height: 8.4mm; border-bottom: 0.2mm solid #d5dbea; font-size: 9.5pt; break-inside: avoid; }
+  .cases b { flex: none; width: 16mm; }
+  .cases i { flex: none; width: 5.4mm; height: 5.4mm; border: 0.3mm solid #0b1020; border-radius: 1mm; color: #7a849e; font-size: 6.5pt; font-style: normal; line-height: 4.9mm; text-align: center; }
+  .cases span { margin-left: auto; padding: 0 1.2mm; border-radius: 1mm; background: #ffd24a; font-size: 7.5pt; font-weight: 700; white-space: nowrap; }
+  .semaine .bas img { width: 24mm; height: auto; }
+  .semaine figcaption { font-size: 9.5pt; }
+}

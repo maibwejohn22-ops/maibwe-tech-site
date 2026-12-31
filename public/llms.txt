@@ -39,7 +39,7 @@ Key facts (January 2027, iPhone version 2.0.3, Android version 1.0.0):
 
 ## Other apps
 
-- Campus RDC (iPhone, Android): an independent directory of public information about universities in DR Congo, with its sources. [App Store](https://apps.apple.com/app/id6764663959) · [Google Play](https://play.google.com/store/apps/details?id=com.campusrdc.mobile)
+- Campus RDC (iPhone, Android): an independent directory of public information about universities in DR Congo, with its sources. [App Store](https://apps.apple.com/app/id6764663959) · [Google Play](https://play.google.com/store/apps/details?id=com.campusrdc.mobile). In French, for finalists: [Examen d’État 2027 (Exetat), dates and countdown](https://johnmaibwe.com/examen-etat-rdc/), copied from the ministry's school calendar (ordinary session June 21 to 24, 2027), with a revision week to print
 - [VillageMap RDC](https://villagemap-rdc.vercel.app) (iPhone, Android, web): anyone can submit a village of DR Congo, with its GPS location and photos, to put it on the map. [App Store](https://apps.apple.com/app/id6784472711) · [Google Play](https://play.google.com/store/apps/details?id=com.maibwetech.villagemaprdc)
 - [PDF Origami](https://pdforigami.johnmaibwe.com/en) (web): free PDF tools (merge, split, compress, convert) and AI translation of PDF and Word files, with no account and no ads.
 
